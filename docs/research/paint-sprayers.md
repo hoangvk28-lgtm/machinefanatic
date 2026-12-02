@@ -1,0 +1,15 @@
+# Paint sprayers research notes
+- Airless sprayers pump paint at very high pressure (roughly 1,500 to 3,000 psi class) through a small tip: fast on walls, fences, decks and exteriors, but heavy overspray and a skin-injection hazard at the tip. Never put a hand over the tip.
+- HVLP sprayers use high volume at low pressure (about 10 psi at the cap): finer finish and less overspray, best for cabinets, furniture and trim, but slower and often need thinned paint.
+- Airless tips use a three digit code: first digit times two is the fan width in inches at 12 in distance, last two digits are the orifice size in thousandths of an inch. A 515 is a 6 in fan with a 0.015 in hole.
+- Larger orifices pass thicker paint; stains and thin coatings want smaller tips (about 0.011 to 0.013), latex wall paint 0.015 to 0.019.
+- Flow is rated in gallons per minute or gallons per hour; a higher rating covers more area but demands tip match.
+- Lower the pressure until the fan is even to cut overspray; excessive pressure creates mist and runs.
+- HVLP and latex paint usually need thinning to the manufacturer's viscosity cup spec; check the paint label.
+- Cleaning: airless needs flushing of the hose, pump and tip; HVLP needs cup, gun and passages cleaned after each use. Dried paint is the main reason sprayers fail.
+- Cabinets want a fine finish: HVLP or a small fine-finish airless tip, plus cabinet-grade paint and good masking.
+- Fences and decks want a handheld or cart airless with a stain tip; wind drives overspray onto cars and neighbors.
+- Handheld airless units trade capacity for portability; stand or cart units suit long jobs.
+- Use a filter in the gun or pump to prevent clogs and strain the paint.
+- Mask everything and wear a respirator rated for the coating; ventilate indoor jobs.
+- Test pattern on cardboard before spraying the finished surface.

@@ -1,0 +1,13 @@
+# Vinyl cutters research notes
+- Craft cutters (Cricut, Likcut) cut 12 in or narrower mats; wide-format plotters (USCutter 34 in) feed rolls and suit signs and decals.
+- Cutting force and blade type decide materials: vinyl, HTV, cardstock cut easily; thicker materials like leather or chipboard need a stronger machine and a deep-cut blade.
+- Heat transfer vinyl (HTV) is cut mirrored with the carrier sheet side down, then pressed; software has a mirror toggle and a separate HTV material setting.
+- Adhesive vinyl is cut unmirrored. Weeding (removing the negative) and transfer tape are the manual steps.
+- A heat press or EasyPress style press gives even heat and pressure; a household iron works for small items but is uneven.
+- Print Then Cut needs a home inkjet printer and the machine reads registration marks with a sensor.
+- Mat-fed machines are limited to mat length; roll-fed plotters allow long cuts.
+- Software matters: Cricut Design Space is easy but cloud and account based; third-party and plotter software like VinylMaster is offline.
+- Blades are brand specific and wear; replace the fine point blade when cuts tear.
+- Always run a test cut on scrap with a new vinyl brand to set pressure and speed.
+- Small machines are limited in width; check design size against machine width.
+- Material and bundle costs add to the machine; HTV, transfer tape and weeding tools are ongoing costs.

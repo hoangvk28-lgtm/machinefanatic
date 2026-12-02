@@ -4116,7 +4116,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "skip"
  },
  {
   "slug": "best-budget-washer-dryer-combos",
@@ -7406,7 +7406,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-easythreed-3d-printers",
@@ -8373,7 +8373,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-fdm-3d-printers",
@@ -11383,7 +11383,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-label-printers-compatible-with-square",
@@ -13946,7 +13946,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-printers-for-dorm-rooms",
@@ -14038,7 +14038,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-printers-for-home-use",
@@ -14061,7 +14061,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-printers-for-homeschooling",
@@ -14129,7 +14129,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-printers-for-occasional-use",
@@ -14220,7 +14220,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-printers-for-small-spaces",
@@ -14243,7 +14243,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-printers-for-stickers-and-cricut",
@@ -14310,7 +14310,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-printers-that-dont-jam",
@@ -14373,7 +14373,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-printers-under-200",
@@ -17179,7 +17179,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "skip"
  },
  {
   "slug": "best-small-space-heater-for-rv",
@@ -56754,7 +56754,7 @@
   "category": "kitchen-machines",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "skip"
  },
  {
   "slug": "best-2-pound-bread-machines",
@@ -57375,7 +57375,7 @@
   "category": "home-machines",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-rotisserie-air-fryers",
@@ -57474,7 +57474,7 @@
   "category": "home-machines",
   "source": "popmech-gap",
   "asins": [],
-  "status": "inprogress"
+  "status": "done"
  },
  {
   "slug": "best-3d-printers-under-1000",
@@ -57886,6 +57886,420 @@
   "title": "Best Embroidery Machines Under $1000 (2026)",
   "mainKeyword": "embroidery machines under 1000",
   "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-laser-engravers",
+  "title": "Best Laser Engravers (2026)",
+  "mainKeyword": "laser engravers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-laser-engravers-for-beginners",
+  "title": "Best Laser Engravers for Beginners (2026)",
+  "mainKeyword": "laser engravers for beginners",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-laser-engravers-for-wood",
+  "title": "Best Laser Engravers for Wood (2026)",
+  "mainKeyword": "laser engravers for wood",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-laser-engravers-for-metal",
+  "title": "Best Laser Engravers for Metal (2026)",
+  "mainKeyword": "laser engravers for metal",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-laser-engravers-for-leather",
+  "title": "Best Laser Engravers for Leather (2026)",
+  "mainKeyword": "laser engravers for leather",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-laser-engravers-for-tumblers",
+  "title": "Best Laser Engravers for Tumblers (2026)",
+  "mainKeyword": "laser engravers for tumblers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-diode-laser-engravers",
+  "title": "Best Diode Laser Engravers (2026)",
+  "mainKeyword": "diode laser engravers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-co2-laser-engravers",
+  "title": "Best CO2 Laser Engravers (2026)",
+  "mainKeyword": "co2 laser engravers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-fiber-laser-engravers",
+  "title": "Best Fiber Laser Engravers (2026)",
+  "mainKeyword": "fiber laser engravers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-enclosed-laser-engravers",
+  "title": "Best Enclosed Laser Engravers (2026)",
+  "mainKeyword": "enclosed laser engravers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-portable-laser-engravers",
+  "title": "Best Portable Laser Engravers (2026)",
+  "mainKeyword": "portable laser engravers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-laser-engravers-under-500",
+  "title": "Best Laser Engravers Under $500 (2026)",
+  "mainKeyword": "laser engravers under 500",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-vinyl-cutters-for-beginners",
+  "title": "Best Vinyl Cutters for Beginners (2026)",
+  "mainKeyword": "vinyl cutters for beginners",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-vinyl-cutters-for-t-shirts",
+  "title": "Best Vinyl Cutters for T-Shirts (2026)",
+  "mainKeyword": "vinyl cutters for t-shirts",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-meat-slicers",
+  "title": "Best Meat Slicers (2026)",
+  "mainKeyword": "meat slicers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-meat-slicers-for-home-use",
+  "title": "Best Meat Slicers for Home Use (2026)",
+  "mainKeyword": "meat slicers for home use",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-meat-slicers-for-jerky",
+  "title": "Best Meat Slicers for Jerky (2026)",
+  "mainKeyword": "meat slicers for jerky",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-commercial-meat-slicers",
+  "title": "Best Commercial Meat Slicers (2026)",
+  "mainKeyword": "commercial meat slicers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-water-distillers",
+  "title": "Best Water Distillers (2026)",
+  "mainKeyword": "water distillers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-countertop-water-distillers",
+  "title": "Best Countertop Water Distillers (2026)",
+  "mainKeyword": "countertop water distillers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-chest-freezers",
+  "title": "Best Chest Freezers (2026)",
+  "mainKeyword": "chest freezers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-small-chest-freezers",
+  "title": "Best Small Chest Freezers (2026)",
+  "mainKeyword": "small chest freezers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-chest-freezers-for-garages",
+  "title": "Best Chest Freezers for Garages (2026)",
+  "mainKeyword": "chest freezers for garages",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-upright-freezers",
+  "title": "Best Upright Freezers (2026)",
+  "mainKeyword": "upright freezers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-mini-fridges",
+  "title": "Best Mini Fridges (2026)",
+  "mainKeyword": "mini fridges",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-mini-fridges-with-freezers",
+  "title": "Best Mini Fridges with Freezers (2026)",
+  "mainKeyword": "mini fridges with freezers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-quiet-mini-fridges",
+  "title": "Best Quiet Mini Fridges (2026)",
+  "mainKeyword": "quiet mini fridges",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wine-coolers",
+  "title": "Best Wine Coolers (2026)",
+  "mainKeyword": "wine coolers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dual-zone-wine-coolers",
+  "title": "Best Dual Zone Wine Coolers (2026)",
+  "mainKeyword": "dual zone wine coolers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-beverage-refrigerators",
+  "title": "Best Beverage Refrigerators (2026)",
+  "mainKeyword": "beverage refrigerators",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-kegerators",
+  "title": "Best Kegerators (2026)",
+  "mainKeyword": "kegerators",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-floor-scrubbers",
+  "title": "Best Floor Scrubbers (2026)",
+  "mainKeyword": "floor scrubbers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-cordless-floor-scrubbers",
+  "title": "Best Cordless Floor Scrubbers (2026)",
+  "mainKeyword": "cordless floor scrubbers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-paint-sprayers",
+  "title": "Best Paint Sprayers (2026)",
+  "mainKeyword": "paint sprayers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-airless-paint-sprayers",
+  "title": "Best Airless Paint Sprayers (2026)",
+  "mainKeyword": "airless paint sprayers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-hvlp-paint-sprayers",
+  "title": "Best HVLP Paint Sprayers (2026)",
+  "mainKeyword": "hvlp paint sprayers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-paint-sprayers-for-cabinets",
+  "title": "Best Paint Sprayers for Cabinets (2026)",
+  "mainKeyword": "paint sprayers for cabinets",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-paint-sprayers-for-fences",
+  "title": "Best Paint Sprayers for Fences (2026)",
+  "mainKeyword": "paint sprayers for fences",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-electric-concrete-mixers",
+  "title": "Best Electric Concrete Mixers (2026)",
+  "mainKeyword": "electric concrete mixers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-earth-augers",
+  "title": "Best Earth Augers (2026)",
+  "mainKeyword": "earth augers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-gas-post-hole-diggers",
+  "title": "Best Gas Post Hole Diggers (2026)",
+  "mainKeyword": "gas post hole diggers",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-atv-winches",
+  "title": "Best ATV Winches (2026)",
+  "mainKeyword": "atv winches",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-truck-winches",
+  "title": "Best Truck Winches (2026)",
+  "mainKeyword": "truck winches",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-electric-winches",
+  "title": "Best Electric Winches (2026)",
+  "mainKeyword": "electric winches",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-electric-outboard-motors",
+  "title": "Best Electric Outboard Motors (2026)",
+  "mainKeyword": "electric outboard motors",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-electric-kilns-for-pottery",
+  "title": "Best Electric Kilns for Pottery (2026)",
+  "mainKeyword": "electric kilns for pottery",
+  "category": "shop-garage",
   "source": "popmech-gap",
   "asins": [],
   "status": "done"

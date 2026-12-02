@@ -1,0 +1,16 @@
+# Mini fridges research
+- Compressor mini fridges use refrigerant like full-size units and are the only type that reliably holds food-safe temperatures; thermoelectric (Peltier) coolers suit drinks, skincare and short trips.
+- Thermoelectric units cool only a set number of degrees below room temperature; they struggle in warm rooms and cars in summer.
+- Thermoelectric units hum steadily (low fan sound); compressor units are quiet between cycles but click on and off, usually in a 35 to 45 dB range per maker claims.
+- Maker dB claims are rarely independent measurements; sound type (hum vs cycling click) matters as much as the number.
+- Small built-in freezer boxes (icebox) are often only a chiller: they make ice and hold short-term frozen items but are not for long-term ice cream; some makers state the fridge range is "not for ice cream".
+- A true freezer compartment states a freezer temperature below 0 F (-18 C) or a freezer range; a bare 'freezer' label with only a fridge range is a chiller.
+- Two-door mini fridges separate the freezer compartment so fridge air does not mix; single-door models share a door and lose cold faster.
+- Interior capacity is gross; the freezer box and shelves take space, and door bins hold only tall bottles.
+- Energy Star certified units use less power; at roughly 0.5 to 1 kWh per day small units cost little to run.
+- Reversible doors let you hinge to suit the room; leave airflow gaps behind and beside.
+- Defrosting: freezer boxes frost up in mini fridges and need manual defrost every few months.
+- Leveling and a few hours of standing still before plug-in lets compressor oil settle.
+- Compressor mini fridges are rated for normal room temperatures; avoid hot garages.
+- 24-can beverage coolers hold 40 to 61 F ranges: great for drinks, not meant for raw meat or dairy safety.
+- Thermoelectric coolers/warmers (4 to 6 L) are for skincare, snacks, cans; they are not appliances for groceries.

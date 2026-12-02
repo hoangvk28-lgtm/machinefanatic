@@ -1,0 +1,27 @@
+# Wine coolers and beverage fridges research
+- Single-zone units hold one temperature; dual-zone have two independently controlled compartments (e.g. reds warmer, whites/sparkling colder).
+- In dual-zone units the zones are often unequal; check which section is larger and which temperature range each reaches.
+- Compressor coolers handle warm rooms and larger loads; thermoelectric (Peltier) units are quieter and vibration-free but weaker, suited to small units in cool rooms.
+- Vibration disturbs sediment in long-aged wine; thermoelectric or well-isolated compressors preferred for long aging.
+- Freestanding units vent at the back: keep 2 to 3 inches (check manual) around the cabinet; built-in (under-counter) units vent from the front and are designed to sit flush in cabinetry.
+- Blocking a rear vent makes the compressor overwork.
+- Bottle counts assume slim Bordeaux-shaped bottles; wide Burgundy, Champagne and magnums cut real capacity; remove shelves to fit.
+- Rule of thumb: buy larger than you think; collections grow.
+- Typical wine ranges: sparkling/white colder (roughly 40s to 50s F), reds warmer (50s to low 60s F); long-term storage is steady cellar-style temperature.
+- Wine fridge ranges often begin near 40 F; they are not for food safety.
+- Glass doors let in light/UV; UV-protective or tinted glass helps long storage; wooden shelves reduce friction and vibration.
+- Door locks matter in households with kids; digital panels allow 1 degree steps.
+- Beverage refrigerators (can coolers) use shelves spaced for cans and often run colder (35 to 40 F low end) than wine units.
+- Compressor units cycle with a click and hum; expect some noise, quieter with firm floor.
+- Interior LED lighting should be low-heat.
+# Kegerators
+- Kegs: full-size half barrel (about 15.5 gal), quarter barrel, sixth barrel (about 5.2 gal), and ball-lock Corny kegs (about 5 gal); kegerators fit specific sizes; some do not support Coors/Miller or oversized kegs.
+- US Sankey D-system coupler is the standard for most commercial kegs; ball-lock Corny kegs need different fittings.
+- Beer is dispensed with CO2 via a regulator; keep keg cold with low 30s to mid 40s F.
+- CO2 tank sits outside or inside the cabinet; an external bracket frees interior room.
+- Dual or triple tap models need space for more than one keg; check width and interior height for the keg.
+- Tower cooling (fan or glycol) prevents foamy first pours; beer line length and pressure balance affect foam.
+- Clean beer lines regularly (about every two weeks to monthly) to avoid off flavors.
+- Convertible kegerators can switch to a refrigerator by removing the tap kit.
+- Indoor-only vs outdoor-rated units differ; outdoor units tolerate weather.
+- Casters help access; plan door swing and rear clearance.

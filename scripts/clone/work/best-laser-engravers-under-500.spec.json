@@ -1,0 +1,495 @@
+{
+ "guideSlug": "best-laser-engravers-under-500",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "laser engravers under 500",
+ "guideTitle": "Best Laser Engravers Under $500 (2026)",
+ "metaTitle": "Best Laser Engravers Under $500 (2026)",
+ "metaDescription": "Four laser engravers priced under $500 at listing time, compared on optical power, honeycomb bed size and what the cap really buys in 2026.",
+ "lastUpdated": "2026-12-02",
+ "readTime": "13 min",
+ "expertTake": "The Longer Ray5 20W with the 500 mm honeycomb bed is the best pick under $500 because it puts 20W of optical power and a huge bed inside the cap. The Twotrees TTS-10 Pro is the value pick for a plain 10W on a smaller bench. Skip this price band if you want an enclosed machine or cameras, since those features sit above the cap.",
+ "introParagraphs": [
+  "Under a $500 cap you can now buy a diode laser with real cutting power and a large bed, which was unthinkable a few years ago. What you give up is the cabinet, the cameras and most of the polish, so the buying question becomes how much beam and bed the money actually gets you.",
+  "Prices move, and the cap here reflects listing prices when this guide was last updated. Inside the cap the useful comparison is optical output, bed size and whether the kit includes a honeycomb panel and air assist, because those three decide what you can really make."
+ ],
+ "products": [
+  {
+   "id": "B0FSZ91MYR",
+   "badge": "Best Overall Under $500",
+   "name": "Longer Ray5 20W laser engraver with 500 x 500 mm honeycomb bed",
+   "specs": [
+    "20W optical",
+    "500 x 500 mm bed",
+    "Honeycomb panel",
+    "Open frame"
+   ],
+   "specList": [
+    {
+     "label": "Laser",
+     "value": "20W optical diode"
+    },
+    {
+     "label": "Bed",
+     "value": "500 x 500 mm honeycomb"
+    },
+    {
+     "label": "Controller",
+     "value": "ESP32 class"
+    },
+    {
+     "label": "Frame",
+     "value": "Open desktop"
+    },
+    {
+     "label": "Best material",
+     "value": "Plywood, acrylic, leather"
+    }
+   ],
+   "description": "The Ray5 20W is the clear value leader under the cap. Twenty watts of optical output cuts well beyond the 6 to 8 mm plywood that a 10W unit manages and does it in fewer passes, and the 500 by 500 mm honeycomb bed is big enough for full-size signs and several items at once. The honeycomb lets smoke and flame vent downward, which keeps the underside of cuts clean.\n\nThe weak point is that it is an open frame, so wavelength-rated eyewear, a ducted fan and constant supervision are required, and a 20W beam ignites wood fast if a cut goes wrong. The large bed also spreads smoke over a wide area and needs a bigger table. Against the Falcon 10W with the same bed it has twice the power, and against the TTS-10 Pro it has more than twice the area.\n\nOwnership is a matter of lens care, belt checks and keeping the honeycomb free of ash. Square the frame at assembly and verify the focus holds at the corners of such a wide bed. Run a power and speed grid on each material, because 20W punishes lazy settings. If the cap is the limit and you want the most cutting capability, this is the machine, and it also grows with you into production work. Budget for a decent exhaust fan from the start, because a 20W beam over a 500 mm bed makes more smoke than any of the other machines in this cap.",
+   "bestFor": "Buyers who want maximum cutting power and bed size inside the cap.",
+   "pros": [
+    "20W optical cuts thicker stock in fewer passes",
+    "500 mm honeycomb bed fits full-size signs",
+    "Honeycomb keeps cut backs clean",
+    "Most capability under the cap"
+   ],
+   "cons": [
+    "Open frame needs eyewear and constant supervision",
+    "Large bed spreads smoke and needs a duct",
+    "No cabinet or camera at this price"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0FSZ91MYR?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51krN9kvgVL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DFMDKV3D",
+   "badge": "Best Large Bed with 10W",
+   "name": "Creality Falcon 10W laser engraver with 500 x 500 mm honeycomb bed",
+   "specs": [
+    "10W optical",
+    "500 x 500 mm bed",
+    "0.06 mm spot",
+    "10,000 mm/min"
+   ],
+   "specList": [
+    {
+     "label": "Laser",
+     "value": "10W optical diode"
+    },
+    {
+     "label": "Bed",
+     "value": "500 x 500 mm honeycomb"
+    },
+    {
+     "label": "Spot",
+     "value": "0.06 x 0.06 mm"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 10,000 mm/min"
+    },
+    {
+     "label": "Best material",
+     "value": "Wood, leather, slate"
+    }
+   ],
+   "description": "This Falcon pairs a compressed 10W beam with the same 500 mm square honeycomb bed as the Ray5 20W. Ten optical watts cuts roughly 6 to 8 mm plywood over several passes, and the 0.06 mm spot gives sharper small text than a larger module can draw. It is the version to buy if fine detail on a big bed matters more than cutting speed.\n\nThe tradeoff against the Ray5 is power, since thick stock takes more passes and more time. Against the TTS-10 Pro it has the same optical power but a much bigger bed and a finer spot. It is open frame, so the same eyewear and ventilation rules apply, and the wider bed means smoke travels further.\n\nUpkeep centers on lens cleaning, belt checks and a clear honeycomb. Falcon owners publish huge libraries of settings, so starting values for new materials are easy to find. For someone who engraves more than cuts and wants a big bed under the cap, it is a smart middle path, and it also leaves money for eyewear and a good fan. Spend an hour on a settings grid for each wood species, then save the results, since the same file will give different depth on pine and maple.",
+   "bestFor": "Makers who engrave more than they cut and want fine detail on a big bed.",
+   "pros": [
+    "Fine 0.06 mm spot keeps small text crisp",
+    "500 mm bed with honeycomb for big projects",
+    "Quoted optical power is the honest figure",
+    "Huge library of owner settings"
+   ],
+   "cons": [
+    "10W cuts thick stock slowly",
+    "Open frame needs eyewear and venting",
+    "Wide bed spreads smoke"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0DFMDKV3D?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51yzYxvu5ZL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HDNCZL8V",
+   "badge": "Best Value 10W",
+   "name": "Twotrees TTS-10 Pro 10W 450 nm laser engraver, 300 x 300 mm",
+   "specs": [
+    "10W optical",
+    "450 nm diode",
+    "300 x 300 mm bed",
+    "Open frame"
+   ],
+   "specList": [
+    {
+     "label": "Laser",
+     "value": "10,000 mW optical, 450 nm"
+    },
+    {
+     "label": "Bed",
+     "value": "300 x 300 mm"
+    },
+    {
+     "label": "Frame",
+     "value": "Open desktop"
+    },
+    {
+     "label": "Use",
+     "value": "Coasters, jewelry, small signs"
+    },
+    {
+     "label": "Best material",
+     "value": "Wood, leather, dark acrylic"
+    }
+   ],
+   "description": "The TTS-10 Pro keeps things simple: a 10,000 mW optical blue diode on a 300 mm square bed, which is plenty for coasters, jewelry blanks and small signs. The listing quotes the honest optical figure, and the 450 nm beam suits wood, leather and dark acrylic. It is the lowest-cost machine here that still cuts plywood in a few passes.\n\nThe tradeoff is bed size. At 300 mm square it has about a third of the area of the 500 mm machines, so full-size signs will not fit. It also lacks a camera and an enclosure, like everything under the cap. Against the Falcon 10W 500 it gives up area and spot detail for a smaller footprint and a lower cost.\n\nPlan for a small bench, eyewear, a fan and an air pump if one is not bundled. Clean the lens and check belts on schedule. For a hobbyist with limited space who wants a real 10W without paying for a giant bed, it is the sensible, honest tool. Because the bed is smaller, jobs finish sooner and smoke stays modest, which makes a basic window fan workable for short sessions.",
+   "bestFor": "Hobbyists with limited space who want a real 10W at the lowest cost.",
+   "pros": [
+    "Quoted 10,000 mW is real optical output",
+    "300 mm bed fits coasters and small signs",
+    "Smaller footprint suits a small bench",
+    "Lowest cost for a cutting-capable diode here"
+   ],
+   "cons": [
+    "Bed is far smaller than the 500 mm options",
+    "No camera or enclosure",
+    "Smaller owner community"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0HDNCZL8V?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/515aVnXF5oL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DNMYNGY8",
+   "badge": "Best Budget Large Bed",
+   "name": "Creality Falcon 5W upgraded laser engraver with 500 x 500 mm honeycomb bed",
+   "specs": [
+    "5W optical",
+    "500 x 500 mm bed",
+    "Honeycomb panel",
+    "10,000 mm/min"
+   ],
+   "specList": [
+    {
+     "label": "Laser",
+     "value": "5W optical diode"
+    },
+    {
+     "label": "Bed",
+     "value": "500 x 500 mm honeycomb"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 10,000 mm/min"
+    },
+    {
+     "label": "Accuracy",
+     "value": "Upgraded motion"
+    },
+    {
+     "label": "Best material",
+     "value": "Engraving on wood, leather, paper"
+    }
+   ],
+   "description": "This is the entry to a giant bed. A 5W optical diode on a 500 by 500 mm honeycomb bed engraves wood, leather and paper across a huge area, and the upgraded motion system aims at accuracy over that span. It is the cheapest way to get a large working area, which matters if you make big engraved signs or batch many small items.\n\nThe catch is that 5W cuts very thin material only, so this is an engraver, not a plywood cutter. Against the Falcon 10W 500 it has half the power, and against the Ray5 20W it is a quarter. The large bed also spreads smoke, so ventilation is essential, and it is open frame with an exposed beam.\n\nOwnership is simple but needs care: square the frame, verify focus at the corners and clean the lens. Budget for eyewear and a duct. It suits makers who engrave large flat pieces and rarely cut, and it is a good way to learn laser work on a big canvas for the least money. Run slower passes instead of raising power when you want deeper marks, since the low output rewards patience and gives a cleaner floor.",
+   "bestFor": "Engravers who want the largest bed for the least spend.",
+   "pros": [
+    "500 mm honeycomb bed at the lowest cost",
+    "Upgraded motion aims at accuracy over a wide bed",
+    "5W is gentle on leather and thin wood",
+    "Large community and spares"
+   ],
+   "cons": [
+    "5W cuts only very thin material",
+    "Open frame needs eyewear and ventilation",
+    "Wide bed spreads smoke over a large area"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0DNMYNGY8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51kh9ISPxCL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "What $500 actually buys",
+   "explanation": "Under the cap you get an open-frame diode with 5W to 20W of optical power and a bed from 300 mm to 500 mm. You do not get an enclosure, cameras or a rotary in the box. The Ray5 20W is the best use of the budget, while the TTS-10 Pro is the cheapest 10W. Prices move, so recheck the listing before you buy. The cap is a listing price at the update date, so confirm the current figure and what the bundle includes before ordering."
+  },
+  {
+   "criterion": "Optical power, not labels",
+   "explanation": "The beam output is the number that cuts, and electrical labels such as 72W mislead. The Falcon 5W gives 5W, the Falcon 10W and TTS-10 Pro give 10W and the Ray5 gives 20W. A 10W unit cuts roughly 6 to 8 mm plywood over several passes, and 20W cuts it faster. Match power to the thickest stock you cut. The simplest way to compare is to write each machine's optical watts and bed side by side and ignore every other number on the page."
+  },
+  {
+   "criterion": "Bed size inside the cap",
+   "explanation": "A 500 mm bed fits signs and batches, while 300 mm suits coasters and small items. Larger beds need a bigger table and spread smoke wider. Measure your biggest project and the space you have. Many buyers choose too small a bed and regret it within months. If you will cut parts, put the largest share of the budget into power, and if you will only engrave, put it into bed and detail."
+  },
+  {
+   "criterion": "Honeycomb and air assist",
+   "explanation": "A honeycomb panel lets flame and smoke vent downward and keeps cut backs clean, while air assist reduces flare-ups at the cut. Check which are included, since they add cost if bought separately. The 500 mm units list honeycomb panels. Cutting without them leaves scorch marks and uneven edges. Air assist is cheap when bought separately but only if the nozzle fits, so check compatibility with the exact model."
+  },
+  {
+   "criterion": "Spot size and detail",
+   "explanation": "A smaller spot draws finer lines. The Falcon quotes a spot near 0.06 mm, which is sharp for small text. Bigger spots cut more aggressively but soften detail. Choose by whether you engrave fine art or cut parts. Fine detail matters for small text and portraits, and matters little for large signs where a thicker line is fine."
+  },
+  {
+   "criterion": "Safety without an enclosure",
+   "explanation": "Every machine here is an open beam, so eyewear rated for 450 nm, a clear bench and constant supervision are mandatory. A fire extinguisher belongs nearby. Budget a small amount for eyewear and an exhaust fan because they are not optional extras. Spend the first free weekend on a scrap board and a settings grid rather than a customer order."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Optical output",
+   "meaning": "The beam power at the surface. It sets cutting thickness and speed. Real power decides whether a machine can cut at all. Check the figure against the manual.",
+   "watchFor": "The four machines span 5W, 10W and 20W; ignore electrical labels."
+  },
+  {
+   "spec": "Bed size",
+   "meaning": "The reach of the head. It caps the size of a single job. Area decides your biggest product.",
+   "watchFor": "Three machines offer 500 mm and the TTS-10 Pro offers 300 mm."
+  },
+  {
+   "spec": "Honeycomb bed",
+   "meaning": "A grid that lets smoke and flame vent below the work. It keeps the underside clean. Honeycomb is small money for a big improvement in cut quality.",
+   "watchFor": "The 500 mm listings include honeycomb."
+  },
+  {
+   "spec": "Spot size",
+   "meaning": "The focused beam dimensions. Smaller gives finer detail. A fine spot costs cutting speed.",
+   "watchFor": "The Falcon models quote about 0.06 mm."
+  },
+  {
+   "spec": "Speed",
+   "meaning": "Maximum travel in mm/min. Cutting is much slower. Quoted speed is a ceiling and not a working figure.",
+   "watchFor": "Falcon units list up to 10,000 mm/min."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Cap eligibility",
+   "description": "We required every pick to sit at or under the cap at listing price, and set aside machines that did not. Prices move, so recheck before buying. We read the cap against listing prices at the update date and dropped anything above it. Prices move, so treat the order as a snapshot of the update date."
+  },
+  {
+   "title": "Optical output",
+   "description": "We compared real beam power across 5W, 10W and 20W units. Every pick had to be a complete engraver rather than a bare module."
+  },
+  {
+   "title": "Bed and honeycomb",
+   "description": "We weighed working area and included honeycomb, since a 500 mm bed changes what you can make. Ranking weighed beam, bed and detail in that order."
+  },
+  {
+   "title": "Detail and speed",
+   "description": "We looked at quoted spot sizes and travel speeds based on the spec sheet and owner feedback patterns."
+  },
+  {
+   "title": "Ownership cost",
+   "description": "We counted eyewear, fan and duct as part of the true cost."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Primary Need",
+   "table": {
+    "headers": [
+     "Need",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Cutting thick plywood",
+      "Longer Ray5 20W",
+      "20W cuts thicker stock in fewer passes"
+     ],
+     [
+      "Fine detail on a big bed",
+      "Creality Falcon 10W 500",
+      "0.06 mm spot with a 500 mm bed"
+     ],
+     [
+      "Smallest footprint",
+      "Twotrees TTS-10 Pro",
+      "300 mm bed fits a small bench"
+     ],
+     [
+      "Largest bed for engraving",
+      "Creality Falcon 5W 500",
+      "500 mm bed at the lowest cost"
+     ],
+     [
+      "Signs and batches",
+      "Longer Ray5 20W",
+      "Power and bed for production"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget Within the Cap",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest",
+      "Creality Falcon 5W 500",
+      "Cheapest large bed"
+     ],
+     [
+      "Low",
+      "Twotrees TTS-10 Pro",
+      "Cheapest 10W"
+     ],
+     [
+      "Middle",
+      "Creality Falcon 10W 500",
+      "Adds a large bed to 10W"
+     ],
+     [
+      "Top of cap",
+      "Longer Ray5 20W",
+      "Uses the budget for 20W power"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Power vs Bed Size",
+   "cards": [
+    {
+     "label": "Power first",
+     "text": "The Ray5 20W puts the most beam inside the cap and cuts thick plywood fastest. It is the pick for sign makers who cut."
+    },
+    {
+     "label": "Bed first",
+     "text": "The Falcon 5W and Falcon 10W 500 stress area and detail. They suit engravers who make large flat pieces."
+    }
+   ],
+   "note": "Choose power if you cut; choose bed if you mostly engrave."
+  },
+  {
+   "subheading": "By Workspace",
+   "table": {
+    "headers": [
+     "Space",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Small bench",
+      "Twotrees TTS-10 Pro",
+      "300 mm frame stays compact"
+     ],
+     [
+      "Large garage table",
+      "Longer Ray5 20W",
+      "Room for the wide bed and smoke"
+     ],
+     [
+      "Shared room",
+      "Creality Falcon 5W 500",
+      "Lower power and gentler work"
+     ],
+     [
+      "Dedicated shop",
+      "Creality Falcon 10W 500",
+      "Big bed with moderate power"
+     ],
+     [
+      "Dorm or apartment",
+      "Twotrees TTS-10 Pro",
+      "Small footprint and honest power"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Plywood Cutting Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "At least 10W optical, air assist and a honeycomb bed. Expect several passes past 6 mm."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Longer Ray5 20W cuts best, and the TTS-10 Pro does it for the least money."
+    }
+   ]
+  },
+  {
+   "subheading": "What a Higher Budget Adds",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want an enclosure, cameras or inkjet; those sit above the cap and need a different guide."
+    },
+    {
+     "label": "Save if",
+     "text": "You only engrave small items; the TTS-10 Pro or Falcon 5W is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the lens",
+   "interval": "After every few jobs",
+   "why": "Smoke film absorbs energy and weakens cuts. Wipe gently with lens cleaner. Wide beds need belts checked more often."
+  },
+  {
+   "task": "Check belts and square",
+   "interval": "Monthly",
+   "why": "A wide bed amplifies belt slack. Retighten and confirm square. Ash on the panel is the usual starting point for flare-ups."
+  },
+  {
+   "task": "Clear ash from honeycomb",
+   "interval": "After cutting",
+   "why": "Ash causes flare-ups and uneven focus. Vacuum the panel. A warped sheet fools the focus."
+  },
+  {
+   "task": "Verify focus at the corners",
+   "interval": "Per material",
+   "why": "A warped sheet changes focus. Check it before long jobs. Blocked fans raise the smoke load."
+  },
+  {
+   "task": "Inspect fan and duct",
+   "interval": "Monthly",
+   "why": "A blocked duct raises smoke. Clear it. Bench screws can loosen from vibration, so snug them."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is a good laser possible under $500?",
+   "a": "Yes, as an open-frame diode. A 10W to 20W optical unit with a large bed cuts plywood and engraves well. You give up the enclosure, cameras and polish. Listing prices move, so recheck before buying. Treat the cap as a moving target, since sale prices change the ranking."
+  },
+  {
+   "q": "Which is better, 10W or 20W?",
+   "a": "Twenty watts cuts thicker stock in fewer passes, and 10W is plenty for engraving and thin cuts. The Ray5 20W costs near the cap and needs stronger ventilation. Pick power if you cut often. Smoke from a 20W cut can fill a garage quickly, so ventilate before you start."
+  },
+  {
+   "q": "Is a 500 mm bed worth it?",
+   "a": "If you make signs or batches, yes. It also needs more table space and spreads smoke wider. For coasters and small items a 300 mm bed is enough. A larger bed is also more work to keep flat and clean, so be honest about the space."
+  },
+  {
+   "q": "What extras must I budget for?",
+   "a": "Eyewear rated for 450 nm, a ducted fan, an air pump if not included and scrap material. These are required, not optional. Include them in your total. Plan on about the cost of a nice dinner for eyewear, a fan and a duct."
+  },
+  {
+   "q": "Can these cut clear acrylic or engrave bare metal?",
+   "a": "No. Blue diodes pass through clear acrylic and reflect off bare metal. Dark acrylic works, and coated or sprayed metal can be marked. If you need either, a CO2 laser or fiber unit costs more and belongs in a different budget."
+  },
+  {
+   "q": "Are these safe without an enclosure?",
+   "a": "Only with care. Wear eyewear, supervise every job and keep a fire extinguisher close. For shared spaces consider a higher budget enclosed machine. A fire blanket and a small extinguisher cost little compared with a ruined bench."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/51krN9kvgVL._SL500_.jpg"
+}

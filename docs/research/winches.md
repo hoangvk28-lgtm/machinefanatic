@@ -1,0 +1,15 @@
+# Winches research notes
+- Rated line pull is measured on the first layer of rope on the drum; pull drops as more layers wrap on.
+- A common rule of thumb is a rating about one and a half times the vehicle's gross weight, to cover mud, slope and suction. Treat it as a guideline, not a standard.
+- ATV and UTV winches run roughly 1,500 to 4,500 lb; trucks and SUVs run 8,000 to 12,000+ lb; heavy off-road trucks go higher.
+- Synthetic rope is lighter, floats, stores less energy if it fails and is easier on hands, but needs protection from abrasion, heat and UV. Steel cable resists abrasion and heat better but is heavy and can kink and store dangerous energy.
+- Use a hook-line damper or blanket and gloves with either line type.
+- Electric winches draw very high current; a strong battery, good cables and a running engine during use matter. Short duty cycles: pull in bursts and let the motor cool.
+- Wireless and wired remotes both common; a corded remote adds reliability.
+- Gear train: planetary gears are compact and common; worm gear holds a load with a brake but is slower.
+- Waterproof rating (IP) matters for muddy or water recoveries.
+- A winch is a recovery tool, not a lifting or towing device.
+- Use a tree trunk strap or recovery anchor; do not wrap the line around itself.
+- Mounting plate, fairlead (hawse for synthetic, roller for steel) and solenoid wiring are separate checks.
+- Keep at least five wraps of line on the drum during a pull.
+- Respool under light tension after use to avoid line bunching.

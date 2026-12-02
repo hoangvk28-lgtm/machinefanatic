@@ -1,0 +1,14 @@
+# Countertop water distillers research
+- Distillers boil water and condense the steam; dissolved minerals, metals and most microbes stay behind in the boil chamber.
+- Cycle time depends on heating element wattage: 580 W units are listed near 5.5 hours per gallon; 750 W units near 4 hours per gallon; 900 W units faster. Listings quoting 6 gal/day are on-paper maximums.
+- Volatile organic compounds (VOCs) can evaporate and carry over with steam; a carbon post-filter on the output is what addresses them. Some sources say RO plus carbon is better if VOCs are the main concern.
+- Carbon post-filters are consumable; life varies by maker (weeks to a few months); check replacement cost.
+- Descale the boil chamber with citric acid every few weeks to months depending on water hardness; hard water scales fastest.
+- Stainless interior (304) resists corrosion; glass carafe avoids plastic contact but is fragile; BPA-free plastic is lighter and cheaper.
+- Hot-surface and flame-retardant housing, auto shut-off when the tank is empty, and UL listing are safety points; verify certifications directly.
+- Distilled water tastes flat; some add minerals back for taste.
+- Output volume per batch ranges 1 to 1.6 gallons; larger batches need more hours.
+- Electricity use is roughly a few tenths of a kWh per quart; cost per gallon depends on local rates.
+- Noise: boiling water and a small fan; not silent, usually fine overnight.
+- Timer or delayed start lets you run the batch overnight.
+- Distilled water is useful for appliances (CPAP, irons, humidifiers) and for drinking by choice; it is not required for health.

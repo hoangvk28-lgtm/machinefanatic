@@ -1,0 +1,15 @@
+# Meat slicers research
+- Blade size sets slice width: 7.5 to 8.7 in blades suit home salami, ham and cheese; 10 in and above are commercial (wider cut, bigger carriage, heavier motor).
+- Blade material: stainless resists corrosion but dulls faster; chromium-plated or carbon steel hold an edge longer but need drying and oil; serrated blades suit bread and soft items.
+- Motor wattage on listings (150 to 200 W home, 240 to 500 W commercial) is rated input; torque and gear or belt drive matter more for frozen or dense meat.
+- Gear drive is rugged but louder; belt drive is quieter and cheaper to repair but belts wear. DC motors give steadier torque and lower noise.
+- Frozen meat: slice partially frozen (firm, not rock hard) for deli-thin cuts; very hard frozen meat stalls home motors.
+- Removable blade and carriage make cleaning far easier; food residue between blade and guard plate is the main hygiene risk.
+- Adjustable thickness 0 to 15 mm typical home range; deli thin is 1 to 2 mm.
+- Safety: blade guard, non-slip suction feet, food pusher/hand guard, child lock switch; never feed with fingers.
+- Built-in sharpener on some models; sharpening with stones requires correct angle; dull blades tear and bind.
+- Duty cycle: home slicers are not for continuous use; rest the motor after a few minutes.
+- Small blade (6.5 to 7.5 in) limits what you can slice whole (round of salami, ham slabs).
+- Jerky: slice with the grain for chewy jerky, across for tender; partially freeze strips; manual jerky slicers are blade-roller tools that cut uniform strips; electric slicers do long strips fast.
+- Commercial slicers (10 to 12 in) are heavy; check ETL/NSF-style listings only if stated; 12 in blades handle larger roasts and bulk cheese.
+- Cleanup: unplug, set thickness to zero, wipe blade from the back with a cloth, never reach across the edge.

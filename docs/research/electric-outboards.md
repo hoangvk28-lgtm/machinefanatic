@@ -1,0 +1,14 @@
+# Electric outboard motors research notes
+- Electric motors are rated in pounds of thrust or watts, not horsepower; hp-equivalent labels can be marketing. A true 3 hp electric needs about 2,200 W of continuous output.
+- Higher system voltage (24V, 36V, 48V) delivers more thrust with lower current and better efficiency than 12V.
+- Shaft length must suit the transom so the prop stays submerged; too short ventilates and cavitates, too long can foul. Short is about 15 in and long about 20 to 25 in.
+- Runtime depends on battery capacity (Ah), voltage and motor draw. Running below roughly 70 percent throttle extends range a great deal.
+- LiFePO4 batteries are lighter and give steady voltage; deep-cycle lead acid and AGM are cheaper but heavier. Check the maker's battery compatibility.
+- Brushless motors are more efficient and need less upkeep than brushed motors.
+- Trolling motors (12V to 36V) push small boats and kayaks at low speed; true outboards use higher voltage and a long shaft with a tiller.
+- Saltwater use needs corrosion-resistant construction and rinsing after each use.
+- A kill switch or lanyard is a basic safety feature.
+- Check hull speed: small boats gain little from extra thrust once at hull speed.
+- Weight matters on inflatables and kayaks; battery weight adds to it.
+- Jet pump drives avoid prop strikes in weeds but are less efficient than props.
+- Charge at the correct current and store batteries partly charged in the off-season.

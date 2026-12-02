@@ -1,0 +1,13 @@
+# Pottery kilns research notes
+- Only small kilns run on 120V household power; most kilns need 240V and a dedicated circuit with a breaker sized above the kiln's amp rating per the manual.
+- Cone ratings: cone 6 stoneware is about 2230 F and cone 10 about 2345 F. A kiln rated higher than your usual firing lasts longer, since firing at the maximum shortens element life.
+- Low-fire (cone 06 to 04, around 1830 to 1945 F) suits earthenware, china paint, glass fusing and enameling; mid-fire (cone 5 to 6) suits most hobby stoneware.
+- Controller types: a kiln sitter is a mechanical cone shutoff; digital controllers run programmable ramp and hold schedules and are easier for beginners.
+- Firing creates fumes from clay, glaze and binders; ventilate the room or use a kiln vent system. Place the kiln away from combustibles with clearances from the manual.
+- Top-loading kilns are common and compact; front-loading kilns are easier to load but heavier and costlier.
+- Element and brick care: coat shelves with kiln wash, do not let glaze touch the shelf, avoid hitting the lining.
+- Interior size limits pot size; measure the tallest piece including shelves and posts.
+- Kiln furniture (shelves, posts, cones) is separate and adds cost.
+- Bisque fires first, then glaze; slow ramps reduce cracking on thick work.
+- Cone packs or a witness cone confirm the actual temperature reached.
+- Many hobby kilns are for ceramics only; glass fusing uses a different schedule.

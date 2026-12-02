@@ -1,0 +1,18 @@
+# Laser engravers research notes
+- Diode lasers are the cheapest per watt; they cut and engrave wood, leather, dark acrylic, paper, slate and tile, but cannot cut clear or light-colored acrylic because the beam passes through or reflects.
+- CO2 (10.6 micron) cuts and engraves clear acrylic, glass marking, wood, leather, fabric cleanly; cannot mark bare metal directly (needs marking spray or coating). Tube life is limited and needs water cooling on larger units.
+- Fiber (1064 nm) marks and engraves bare metals (steel, aluminum, brass), some plastics; poor on wood and clear acrylic. MOPA fiber adds adjustable pulse width for color marking on stainless and titanium.
+- Hybrid machines pair a diode with an IR or fiber source so one frame covers wood and bare metal.
+- Compare optical output power, not the electrical "input" watts; marketing labels such as 72W or 80W are often input power for a 10W optical module. Optical 10W is typically the real cutting figure.
+- Spot size (for example 0.06 mm compressed spot) controls detail; a bigger spot cuts thicker stock but engraves softer lines.
+- Practical diode cutting: 10W optical handles roughly 6 to 8 mm plywood in several passes; 20W optical handles thicker stock but with more passes and charring.
+- Air assist (a small pump blowing at the cut) reduces flare-ups, soot and edge charring; treat it as mandatory for cutting.
+- Most open-frame diode lasers are Class 4 hazards: eye damage from direct or reflected beam. Wear wavelength-rated goggles (450 nm blue diodes) and never run unattended; fire is the main real risk.
+- Enclosed Class 1 machines contain the beam with an interlocked lid; they still need fumes vented outdoors or through a filter.
+- Never laser PVC, vinyl or anything with chlorine; it releases corrosive hydrogen chloride that attacks the machine and lungs. Also avoid unknown plastics, fiberglass and leather tanned with chromium without research.
+- Ventilation: engraving wood and acrylic makes smoke and fine particulates; an inline fan ducted outdoors beats a small internal filter.
+- Focus matters: fixed-focus modules hold a set distance; autofocus and cameras save setup time on uneven items.
+- Rotary attachments (roller or chuck) engrave round items such as tumblers; tumblers with powder coat engrave easily, bare stainless needs a different laser or marking paste.
+- Software: LightBurn is the common third-party control app; free vendor apps are easier to start with. Offline touchscreen controllers remove the PC.
+- Bed size and honeycomb bed: honeycomb lets debris and heat fall away and gives cleaner cut backs.
+- Ownership: keep lens clean, check belts, rails and focus, never leave running unattended, keep a fire extinguisher nearby.

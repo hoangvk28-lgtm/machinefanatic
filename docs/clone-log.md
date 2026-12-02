@@ -773,3 +773,10 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Skips: embroidery-machines-under-500, quiet-vacuum-sealers, quiet-ice-makers, quiet-food-dehydrators, transfer-switches-under-100/200/1000, label-printers-under-150/300.
 - Lineup overlap flagged, kept per user: food-dehydrators-under-50 shares all 5 picks with published under-100. Partial: hot-tubs-under-500 vs hot-tubs 4/6, label-printers-under-30 vs under-50 3/5, stand-mixers-under-300 vs under-100 3/5.
 - Checks: neardup 0 on 92, no 【, audit ok, tsc + build green.
+
+## Round 58 (2026-12-02): 57 guides in new clusters (laser engravers, vinyl cutters, paint sprayers, winches, augers, concrete mixer, outboard, kiln, freezers, mini fridges, wine coolers, kegerators, meat slicers, water distillers, floor scrubbers) + 11 home printers
+- Topic research: Clarity 11/18-11/27 (439 sessions; traffic from Bing/DDG/Yahoo lands on long-tail modifier slugs). 60 sibling slugs in existing clusters were checked and ~80% already published, so round 58 opened clusters with 0 guides (docs/rounds/r58-candidates.txt).
+- Same-intent drops before add-topics: vinyl-cutters (= vinyl-cutting-machines), kayak-trolling-motors (= electric-trolling-motors-for-kayaks). Printer skips: budget-printers-for-home-offices (= printers-under-150), small-printers-for-home-offices (= printers-for-small-spaces).
+- Leftovers: 3d-printers-under-400 + heavy-duty-exercise-bikes registered; gluten-free-bread-machines skip (= bread-makers-for-gluten-free-bread).
+- Writers: Sonnet A (27 shop), Sonnet B (19 kitchen/home, then 11 printers as wave 2), 1 Sonnet opener-fix agent (2 passes). 0 writer skips. First drafts 2,200 to 2,900 words, so 1 to 3 pad calls per guide; aim the first Write at ~3,500.
+- Checks: audit ok, no 【, neardup 0, no pair with 3+ shared ASINs, top 4-word openers <= 5 guides, tsc + build green.

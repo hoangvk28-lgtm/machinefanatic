@@ -1,0 +1,17 @@
+# Freezers research (chest, upright, small, garage)
+- Common sizing rule of thumb: about 2.5 to 3 cu ft per person for general freezer storage; a family of four lands near 10 to 12 cu ft.
+- Chest freezers are almost all manual defrost; uprights more often offer frost-free or auto-defrost fans.
+- Manual defrost units hold temperature steadier and are generally more energy efficient; plan to defrost once or twice a year.
+- A front defrost drain makes defrosting far easier than tipping water out of the lid opening.
+- "Garage-ready" means the maker rates the unit for a wider ambient range than a kitchen appliance; always read the stated ambient range on the spec sheet, never assume.
+- Ordinary freezers in an unheated garage can struggle in deep winter (thermostat sees cold room, compressor may not cycle) and in heat waves (compressor runs constantly).
+- Chest freezers need airflow clearance around the back and sides; crammed against a wall they run hot.
+- Chest freezers fit more per cubic foot than uprights; uprights lose a share of capacity to shelf and door structure but are easier to organize.
+- Baskets, dividers and hanging bins prevent the dig-to-the-bottom problem in chest units.
+- Convertible freezer/fridge units trade peak cold for flexibility; check the lowest rated temperature.
+- A thermostat dial with numbered settings is not a degrees reading; an inexpensive standalone thermometer is the honest check (target 0 F / -18 C).
+- Lid should seal on a gasket; a lid that does not hold open on its own is a real ownership annoyance.
+- Noise comes from the compressor cycling; small units with minimal insulation cycle more often.
+- Power outage rule: a full, closed chest freezer holds safe temperature much longer than a half-empty one.
+- Full freezers run more efficiently than empty ones; fill gaps with water jugs.
+- Mini upright freezers under about 3 cu ft are good for overflow but lose usable space to shelves and door bins.

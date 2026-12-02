@@ -1,0 +1,14 @@
+# Gas earth augers and post hole diggers research notes
+- One-person augers are usually 2-stroke and need a gas and oil mix; the ratio varies by model (25:1, 30:1, 40:1 or 50:1 are all seen), so follow the manual exactly.
+- Two-person augers are generally 4-stroke with more torque and no fuel mixing; they suit large bits and rocky soil.
+- Engine displacement correlates with torque as a general rule; 43cc to 52cc suits 4 to 8 inch bits, 63cc to 72cc handles larger bits and tougher soil.
+- Torque kickback is the main hazard: when the bit hits a rock or root it can twist the machine violently. Use a two-handed grip, a stable stance and a throttle you can release instantly.
+- Standard bits dig roughly 3 ft; extensions add depth; common kits include 4, 6 and 8 inch bits.
+- Match bit diameter to the post size plus room for gravel or concrete; deeper holes need extensions and a strong, stable operator.
+- Bit teeth and replaceable blades wear and need sharpening or replacement in rocky soil.
+- Do not dig near buried utilities; call before you dig.
+- Cordless electric augers are quieter and need no fuel mixing but limit runtime and torque.
+- Ice augers share the same powerhead but use different bits; make sure a dual-purpose powerhead has the right bit and guard.
+- Wear eye and hearing protection, gloves and sturdy boots; never wear loose clothing near the rotating bit.
+- Prime and choke per the manual for cold starts; stale mixed fuel gums carburetors.
+- Store with a stabilizer or empty the tank before long storage.

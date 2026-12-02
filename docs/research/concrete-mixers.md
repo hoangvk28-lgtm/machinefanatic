@@ -1,0 +1,14 @@
+# Electric concrete mixers research notes
+- Drum capacity in cubic feet is the volume of the drum; the usable mixed batch is far smaller (roughly half to two thirds), so a 4 cu ft drum makes about 2 to 3 cu ft of concrete.
+- About 2 cu ft suits occasional use; 5 to 6 cu ft suits frequent work. Match capacity to project size, not the biggest drum.
+- Electric barrel mixers are typically about 1/2 to 3/4 hp (about 375W to 750W+); motor power and gear reduction set drum speed, usually near 28 to 30 rpm.
+- Electric needs a nearby outlet; gas is for remote sites. Use a heavy extension cord rated for the amps to avoid voltage drop.
+- Steel drums are durable; polyethylene drums resist rust and dents and clean easily. Wash out right after each batch.
+- A stand or wheelbarrow-style frame affects portability; wheel and tilt design decide how easily you pour.
+- Do not overfill; add water gradually; mix until uniform, usually a few minutes.
+- Concrete starts setting in about an hour, so mix only what you can place; a mixer does not make concrete stronger.
+- Handheld paddle mixers suit mortar, thinset and small batches, not a full wheelbarrow of concrete.
+- Dust and cement are caustic and fine dust is harmful: wear gloves, eye protection and a mask.
+- Clean the drum and paddles before concrete hardens; chipping hardened concrete damages the drum.
+- A tilt lock and a sturdy stand matter when the drum is full and heavy; mixed concrete is very heavy.
+- Check the duty cycle and thermal overload; small motors can overheat on stiff mixes.
