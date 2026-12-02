@@ -1,0 +1,7 @@
+- Plate size: home units 7.5 to 16 in; 12 in common beginner size; 8 in for single crepes; 16 in for volume.
+- Wattage: match to batch size; around 1000 to 1200 W common for 12 in; small low-watt units slow for crowds.
+- Adjustable temperature dial with several settings beats on/off; nonstick coating essential, check PFOA free and ceramic options.
+- Dipping style (8 in units) dips the hot plate into batter; spreader style uses a T-shaped spreader on a flat griddle.
+- Electric crepe makers hold steady temperature, easier for beginners than a pan; rim or no-edge flat surface helps.
+- Batter rest improves texture; thin batter spreads easier.
+- Care: do not use metal utensils, wipe with damp cloth, do not immerse base.

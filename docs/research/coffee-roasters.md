@@ -1,0 +1,8 @@
+- Air vs drum: air roasters faster and brighter, smaller batches; drum richer, bigger batch.
+- Home machines typically handle about 100 to 300 g per batch; some drum units 500 g to 1 kg.
+- Ventilation: roasting makes smoke and chaff, run near an open window or under a hood; smoke filter helps.
+- Cooling matters: beans keep roasting after heat stops, so a cooling tray or cooler stops over-roasting.
+- Temperature range and timer or profile control separate beginner auto modes from manual.
+- Fresh roast needs rest after roasting before brewing.
+- Buy green beans in small bags; roast by smell and sound at first crack.
+- Capacity quoted raw vs roasted differs (beans swell and lose weight).

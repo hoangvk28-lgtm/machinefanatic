@@ -1,0 +1,13 @@
+# Demolition hammers
+- Impact energy (joules or ft-lb) and blows per minute matter more than watts or amps. Classes: about 10 to 12 lb light, 20 to 25 lb medium, 30 to 35 lb heavy.
+- SDS-Max suits lighter units; 1-1/8 in. hex and 30 mm hex bits are for heavy units; shank must match tool.
+- Hammer-only tools cannot rotate: they chip, not drill.
+- Variable speed or soft start helps control a stuck bit.
+- Anti-vibration handles cut fatigue.
+- Chisels: point, flat, spade, tamper, scaling.
+- 12 lb units suit tile and bench work; 30+ lb units break slabs and footings.
+- Corded 120V units draw 11 to 15 amps; use heavy gauge short extension cords.
+- Wear eye, ear, dust and hand protection; silica dust needs control.
+- Check brushes; grease gearbox per manual.
+- Huge wattage and joule claims on cheap units may be loose; compare weight and blow rate.
+- Rental can beat buying for one job.

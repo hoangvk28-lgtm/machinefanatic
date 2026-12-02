@@ -1,0 +1,10 @@
+- Beginner: digital thermostat, forced-air fan, automatic turner; still-air units have uneven temperature and need manual turning.
+- Start with a reliable tabletop unit around 22 to 50 eggs.
+- Auto turning helps track fertile vs infertile eggs; auto humidity cuts manual work.
+- Typical chicken setpoint about 99.5 F in forced-air units, but confirm against the manual.
+- Lockdown: product-specific; check what the setting does (turning stops, humidity up).
+- Run the incubator empty 24 hours before loading eggs.
+- Accessories often forgotten: candler, hygrometer, spare turner.
+- Different species (chicken, duck, quail) have different timelines and humidity.
+- Water refill from outside avoids opening the lid and shocking temperature.
+- Dividers or trays for mixed egg sizes; capacity differs for chicken vs duck vs quail.

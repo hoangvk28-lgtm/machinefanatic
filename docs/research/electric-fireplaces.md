@@ -1,0 +1,12 @@
+# Electric fireplaces
+- Plug-in units use a 1,500W heater on a standard 120V circuit, about 5,100 BTU per hour. Rule of thumb 10W per sq ft, so roughly 150 to 400 sq ft depending on insulation.
+- Flame effect uses LED and draws little power; flame-only mode costs almost nothing. One hour at full heat is 1.5 kWh.
+- Types: freestanding stove, TV stand with firebox, wall-mounted or recessed linear unit, drop-in insert, log set for an existing hearth.
+- Inserts must match opening width, height and depth; allow vent clearance around the heater outlet.
+- Wall units are 3 to 6 inches deep; recessed installs need framing and a nearby outlet.
+- Heater outlet placement matters if a TV sits above the unit; check clearance.
+- TV stands: check the TV weight rating and max screen size; many ship in two boxes.
+- Thermostat, timer, tip-over and overheat shutoff matter; flame colors and crackle sound are cosmetic.
+- App or Wi-Fi control helps preheat a room.
+- Keep on its own circuit; no extension cords.
+- Realism depends on flame depth, log and ember bed, viewing angle.

@@ -1,0 +1,12 @@
+# Electric chainsaw sharpeners
+- Chain pitch, gauge and cutter type must match the wheel or bit; common pitches 1/4 in., 3/8 in. low-profile, .325 in., 3/8 in., .404 in.
+- Bench or wall grinders hold the chain in a vise with adjustable angle and depth stop; fast and even.
+- Handheld rotary sharpeners (12V or 120V) grind each cutter with small stones or bits.
+- Top plate angle commonly about 25 to 35 degrees depending on chain; follow the chain maker chart.
+- Grind lightly; overheating blues the steel and softens it.
+- Check and file depth gauges after several sharpenings.
+- Wheel thickness and diameter must match the pitch.
+- Dull chain signs: dust not chips, pulling to one side, forcing the cut.
+- Eye protection essential.
+- Cordless units suit field work but give less angle control than bench grinders.
+- Diamond or titanium-coated bits last longer.

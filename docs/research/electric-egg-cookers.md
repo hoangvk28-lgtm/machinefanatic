@@ -1,0 +1,8 @@
+- Capacity typically 6, 7, 10, 12 or 14 eggs.
+- Water measuring cup sets doneness; some have markings for soft, medium, hard.
+- Auto shut-off is key; check each model since some lack true shut-off.
+- Bundled poaching and omelet trays vary (for example 4-egg poaching tray, 3-egg omelet tray).
+- Easy peel claims are mostly owner feedback; steam cooking cools in ice water helps.
+- Non-electric parts often dishwasher safe; wipe base only.
+- Stainless parts avoid plastic and are easy to clean.
+- Descale with vinegar when mineral film builds on the heating plate.

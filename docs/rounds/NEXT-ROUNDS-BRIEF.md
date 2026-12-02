@@ -266,3 +266,10 @@ fs.readFileSync(process.env.LIST,'utf8').split(/\r?\n/).filter(Boolean).forEach(
 - Writers (Sonnet): A = scripts/clone/work/r58a.txt (27 shop: laser, vinyl, paint sprayer, winch, auger, concrete, outboard, kiln; skip-a.txt), B = r58b.txt (19 fridge/freezer/wine/keg/meat slicer/distiller/floor scrubber; skip-b.txt). Wave 2: r58c.txt (11 printers, research docs/research/home-printers.md + label-printers.md; lineups overlap heavily, force distinct #1 picks).
 - Unfinished: `for s in $(cat scripts/clone/work/r58[abc].txt); do [ -f data/guides/$s.ts ] || grep -q "^$s:" scripts/clone/skip-?.txt || echo $s; done`
 - Then standard Finish (register, mark, audit, 【, neardup + lineup overlap, openers, tsc, build, clone-log, commit). Push only after approval.
+
+## RESUME (2026-12-02, later): round 58 PUSHED (63956b3, IndexNow 59 URLs), round 59 writers running
+- Round 59 = 41 new-cluster topics (docs/rounds/r59-candidates.txt): riding mowers, kerosene/propane heaters, electric fireplaces, pellet/wood stoves, metal detectors, canners, egg incubator, chicken plucker, coffee roaster, range hoods, glue/staple guns, demolition hammers, chainsaw sharpener, small kitchen (hot dog roller, crepe, mini donut, egg cooker), air scrubber, sublimation/DTF printers. Stage A done on THIS machine.
+- Dropped before add-topics: zero-turn-mowers (= zero-turn-lawn-mowers), shaved-ice-machines (= snow-cone-machines), electric-garage-heaters (= space-heaters-for-garage), multimeters/welding helmets (not machines). Skips marked: automatic-egg-incubators (same lineup as egg-incubators), electric-jackhammers (= demolition-hammers).
+- Writers (Sonnet): A = scripts/clone/work/r59a.txt (20, skip-a.txt), B = r59b.txt (21, skip-b.txt).
+- Unfinished: `for s in $(cat scripts/clone/work/r59[ab].txt); do [ -f data/guides/$s.ts ] || grep -q "^$s:" scripts/clone/skip-?.txt || echo $s; done`
+- IndexNow needs a base ref: `node scripts/indexnow.mjs --diff 63956b3`.

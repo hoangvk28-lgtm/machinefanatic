@@ -1,0 +1,12 @@
+- VLF: cheap, easy, good for shallow coins and jewelry; discriminates trash metals. PI: deeper, ignores ground mineralization and saltwater, heavier, costlier, steeper learning curve.
+- Gold VLF uses higher frequency (about 18 kHz up to 45 to 56 kHz) because small nuggets respond better; low frequency suits coins and relics.
+- Bigger coil: more depth and area, less sensitivity to tiny targets and more trash pickup. Smaller coil: better separation in trashy ground and small gold.
+- Waterproof: check whole unit vs coil only. IP68 coil means coil submersible; control box usually still splash resistant. Submersible to depth in feet is the stricter claim.
+- Modes: all-metal gives most depth, disc rejects iron/foil, notch, pinpoint. Ground balance matters in mineralized soil; automatic is easier for beginners.
+- Weight under about 3 lb helps long sessions and kids; adjustable stem for height.
+- Headphones and quiet audio help hear faint signals; rechargeable lithium vs AA batteries.
+- Depth claims on listings are air-test marketing; real depth in soil is far less.
+- Beach hunting: wet salt sand is conductive and causes false signals on many VLF units; beach modes help.
+- Check local rules: parks, historic sites and archaeological land often prohibit detecting; ask permission on private land.
+- Kids: lightweight, short stem, simple one-button modes, small coil is fine for yard play.
+- Pinpointer separate handheld tool speeds recovery.

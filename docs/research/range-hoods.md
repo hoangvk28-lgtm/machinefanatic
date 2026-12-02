@@ -1,0 +1,11 @@
+- CFM rule of thumb: about 100 CFM per 12 inches of stove width for electric; gas and high-output ranges need more.
+- Sones measure noise; about 1 sone like a refrigerator, 4 sones conversation level; high CFM raises sones.
+- Ducted vents outdoors and is more effective; ductless recirculating uses charcoal filter, simpler install, less effective.
+- Hood width should match or exceed the cooktop width.
+- Mount height about 24 to 36 inches above the cooktop; follow manufacturer.
+- Under-cabinet hoods are the most popular; can be ducted or ductless.
+- Island hoods hang from ceiling and need higher CFM as there is no wall to contain the plume (general engineering knowledge).
+- Wall-mount chimney hoods vent through a duct up the wall; decorative.
+- Charcoal filters need replacement about every 3 to 6 months for ductless.
+- Baffle and mesh filters wash in dishwasher; baffle is more grease-resistant.
+- Makeup air may be required for very high CFM; check local code.

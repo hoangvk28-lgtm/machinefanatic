@@ -780,3 +780,8 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Leftovers: 3d-printers-under-400 + heavy-duty-exercise-bikes registered; gluten-free-bread-machines skip (= bread-makers-for-gluten-free-bread).
 - Writers: Sonnet A (27 shop), Sonnet B (19 kitchen/home, then 11 printers as wave 2), 1 Sonnet opener-fix agent (2 passes). 0 writer skips. First drafts 2,200 to 2,900 words, so 1 to 3 pad calls per guide; aim the first Write at ~3,500.
 - Checks: audit ok, no 【, neardup 0, no pair with 3+ shared ASINs, top 4-word openers <= 5 guides, tsc + build green.
+
+## Round 59 (2026-12-02): 41 guides in new clusters (riding mowers, kerosene/propane heaters, electric fireplaces, pellet/wood stoves, metal detectors, canners, egg incubator, chicken plucker, coffee roaster, range hoods, glue/staple guns, demolition hammers, chainsaw sharpener, hot dog roller, crepe, mini donut, egg cooker, air scrubber, sublimation/DTF printers)
+- Dropped before add-topics: zero-turn-mowers, shaved-ice-machines, electric-garage-heaters (same intent as published), multimeters, welding helmets (not machines). Skips: automatic-egg-incubators (same lineup as egg-incubators), electric-jackhammers (= demolition-hammers).
+- Writers: Sonnet A (20), Sonnet B (21), 1 Sonnet fix pass (openers, hills-mower lineup swap 4 -> 2 shared). 0 writer skips. Writer A built research from data without web search; first drafts still ~20-25% under 3,000.
+- Checks: audit ok, no 【, neardup 0, openers <= 5 guides, tsc + build green.

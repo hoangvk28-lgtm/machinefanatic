@@ -1,0 +1,12 @@
+# Riding mowers, lawn tractors, zero-turns
+- Lawn tractor: front-wheel steering, rear drive, best on 1 to 3 acres with gentle ground. Zero-turn: rear wheels steered by lap bars, fastest but least stable on slopes.
+- Manufacturer slope guidance is about 10 to 15 degrees maximum; tractors mow up and down a slope, never across; wet grass cuts traction.
+- Hydrostatic drive: no clutch or belt shifting, smooth speed control. Pedal-operated hydrostatic keeps hands on the wheel. Gear drives are cheaper but jerky.
+- Differential lock sends power to both rear wheels, helps on wet or loose ground and light slopes.
+- Horsepower is a gross or net marketing number; displacement in cc and twin-cylinder layout say more about torque and smoothness.
+- Deck: 42 inch fits gates; 46 to 54 inch cuts faster. Stamped decks are lighter; fabricated welded decks are stiffer and last longer.
+- Electric riders: runtime claims assume light, dry grass; thick or hilly grass cuts it. Charging takes hours. No oil, filter or spark plug; blades, tires and battery care remain.
+- Gas upkeep: oil and filter yearly, spark plug, blades sharpened, fuel stabilizer for winter, belts after several seasons.
+- Remote slope mowers (tracked or 4WD) handle steep banks a rider cannot, but have narrow decks and are slow.
+- Safety: ROPS and seat switches; cut no more than one third of blade height per pass.
+- Storage: cover keeps seat dry; keep batteries at partial charge for winter.

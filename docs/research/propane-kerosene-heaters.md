@@ -1,0 +1,14 @@
+# Kerosene and propane heaters
+- Use only water-clear 1-K kerosene in kerosene heaters; never gasoline or fuel with additives.
+- Unvented kerosene heaters need a cracked window and a CO alarm; soot and smell signal a dirty wick or poor fuel. Some jurisdictions restrict them.
+- Radiant kerosene stoves use a wick that needs trimming; torpedo forced-air kerosene units are for ventilated workshops and jobsites only.
+- BTU rule of thumb: about 20 BTU per sq ft in a moderately insulated space. 9,000 BTU is a small room; 23,000 BTU a large open area.
+- Tank size and burn rate set runtime; about 1.2 gallons on a 10,000 BTU unit is roughly a day on low.
+- Indoor propane portable heaters rely on an oxygen depletion sensor (ODS) and tip-over switch. Never defeat them.
+- Indoor approval varies: some listings note indoor use is not approved in Canada or Massachusetts.
+- Propane burns cleaner than kerosene but produces moisture and combustion gases; ventilate.
+- 1 lb cylinders run out in hours at high; a hose adapter to a 20 lb tank extends runtime.
+- Vent-free blue flame heaters are wall or cabinet type, thermostat controlled, ODS equipped; many states restrict them in bedrooms.
+- Forced-air propane torpedo heaters: 50,000 to 125,000 BTU, for garages and jobsites, need fresh air and 120V for the fan.
+- Torpedo heaters need a listed regulator and hose; thermocouple safety shuts gas if the flame dies.
+- Keep combustibles at least 3 feet away; store cylinders outdoors upright.

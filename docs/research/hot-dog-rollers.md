@@ -1,0 +1,7 @@
+- Capacity: commercial roller grills hold roughly 12 to 50 dogs; home units 8 to 12 dogs or about 30 on an 11-roller unit; 12 is a home sweet spot.
+- Heat control: dual independent zones, adjustable dials; some only a timer or high/low; check dial accuracy with a thermometer.
+- Stainless rollers conduct heat evenly and last; nonstick coatings clean easily but can wear.
+- Glass hood, drip tray and removable parts speed cleanup; bun warmer or toaster oven adds convenience.
+- Commercial builds have heavier gauge and longer warranty; home units short warranties.
+- Rollers rotate dogs so they cook and brown evenly; keep-warm setting holds cooked dogs.
+- Food safety: hold cooked hot dogs hot, do not leave out for long (general knowledge).

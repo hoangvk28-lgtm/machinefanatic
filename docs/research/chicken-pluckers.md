@@ -1,0 +1,8 @@
+- Scald water about 65 to 75 C (149 to 167 F) matters; too cool feathers stay, too hot skin tears. Use a thermometer.
+- Most consumer drums about 20 inches, 2 to 4 birds per run in small units.
+- Rubber fingers about 90 to 120 on consumer units; soft rubber protects skin.
+- Motor power about 550 W to over 2 kW; match to flock size.
+- Larger waterfowl and turkeys need bigger drums or one bird at a time guided by hand.
+- Water supply, drain and GFCI outlet matter; stainless drum cleans easily.
+- Spec listings for same model differ between sellers; confirm.
+- Wheels and weight matter for storage; noise is loud.

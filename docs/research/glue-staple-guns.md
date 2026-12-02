@@ -1,0 +1,13 @@
+# Cordless glue guns and electric staple guns
+- Hot glue sticks melt at low (about 250F) or high (about 380F) temperature; low suits foam and fabric, high suits wood, metal, ceramics.
+- Cordless glue guns heat on a dock or battery; built-in lithium, USB-C and tool-battery adapters differ in runtime and recharge.
+- Preheat varies from seconds to minutes; cordless guns hold heat for a limited time.
+- Mini sticks about 7 mm, full-size about 11 mm; the gun takes one size.
+- Dual-temperature guns serve delicate and structural jobs. Hot glue is not structural on metal or in heat.
+- Auto shutoff protects battery.
+- Electric staple guns mostly use T50 staples; corded units drive into hardwood, 4V cordless units suit upholstery and light jobs.
+- 2-in-1 and 5-in-1 units also drive brad nails; check staple lengths 1/4 to 9/16 in.
+- Pneumatic staplers need a compressor.
+- Hardwood and thick plywood stall small 4V tools.
+- Nose guard, trigger lock, eye protection.
+- Wide crown 3/8 in. staplers suit roofing felt, insulation, house wrap.

@@ -1,0 +1,12 @@
+# Sublimation and DTF printers
+- Sublimation transfers dye into polyester or polymer-coated surfaces; it does not work on cotton and works best on white or light blanks.
+- Dedicated sublimation printers (Sawgrass, Epson F170, Brother) use proprietary inks with ICC profiles; converted EcoTank printers use third-party ink and may affect warranty.
+- Never mix sublimation and regular ink in one printer.
+- Sublimation needs a heat press, paper and heat tape; press temperatures are about 380 to 400F for roughly 45 to 60 seconds, varying by blank.
+- DTF prints CMYK plus white ink on PET film, powder is applied and cured, then heat pressed onto cotton, polyester and blends.
+- White ink settles; printers need circulation, shaking or auto-maintenance, and idle gaps cause clogs.
+- A3 (13 inch) is the common small business format; A4 is entry level.
+- Many DTF printers ship as bundles with oven, shaker and cutting accessories.
+- Ventilate around powder curing.
+- Printhead families: Epson L1800, R1390, XP600, F1080; consider speed, parts availability, support.
+- Print a nozzle check weekly, clean cap station, avoid dust.

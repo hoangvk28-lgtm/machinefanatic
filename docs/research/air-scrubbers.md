@@ -1,0 +1,13 @@
+# Air scrubbers (negative air machines)
+- Used in restoration and construction: air passes a pre-filter, MERV stage and HEPA, and can be ducted outside for negative pressure.
+- CFM is airflow with clean filters; loaded filters reduce it. Needed CFM = room volume (cu ft) times air changes per hour divided by 60.
+- Commercial units are about 500 to 800 CFM, stackable.
+- HEPA means 99.97 percent at 0.3 micron when sealed.
+- Pre-filter protects the HEPA; change it often.
+- Carbon adds odor control; it does not replace ventilation.
+- UV-C add-ons have limited effect at job-site airflow.
+- Rotomolded housings survive job sites.
+- Variable speed trades noise for airflow; commercial units are loud.
+- Ducting to a window creates negative pressure to keep dust inside containment.
+- 120V, typically a few amps.
+- Not designed for quiet bedrooms like home purifiers.

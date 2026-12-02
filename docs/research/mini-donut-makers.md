@@ -1,0 +1,7 @@
+- Built for thin pourable cake-style batter like pancake batter; thick dough clogs plates and leaves gaps.
+- Nonstick plate quality varies; check whether the manual wants light oil.
+- Count per batch: 4 to 16 donuts; bake 3 to 6 minutes; plates top and bottom so no flipping.
+- Cleaning: usually damp cloth wipe, no abrasives, no immersion; cool first.
+- Use a piping bag or squeeze bottle for clean filling; do not overfill.
+- Extra batter helps dial in timing for new recipes.
+- Cool-touch handles and indicator lights are helpful for kids.

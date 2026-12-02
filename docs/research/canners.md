@@ -1,0 +1,12 @@
+- Low-acid foods (meat, poultry, fish, most vegetables) need pressure canning; boiling water bath is for high-acid foods (fruit, pickles, jams, acidified tomatoes).
+- Dial gauges should be checked against a master gauge every year; replace if off by more than 2 lb at 5, 10 or 15 lb. Extension offices often test lids and gauges.
+- Weighted gauges need no accuracy testing and are more precise.
+- Electric pressure canners are a contested category: some extension sources say they do not consistently hold temperature, pressure and venting; others say not officially tested by NCHFP. State carefully, advise following maker's tested recipes and current extension guidance.
+- Size to jars: check quart-jar capacity (tall canners), count of pint jars, cooktop fit; induction needs magnetic base.
+- Heavy canners are hard to damage; gaskets and vent pipes are cheap replaceable parts.
+- Altitude adjusts processing pressure; follow tested recipe tables.
+- Venting steam 10 minutes before pressurizing; let pressure return to zero before opening.
+- Water bath canners: need rack, depth of water over jars, rolling boil timing; electric units hold temperature without stove burner.
+- Electric water bath canners are for high-acid foods only; temperature control range e.g. 86 to 212 F; not a substitute for pressure canning.
+- Capacity quoted in quarts vs jar count; check jar height for pints, quarts.
+- Stainless steel 304 resists staining; clean mineral scale with vinegar.

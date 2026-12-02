@@ -1,0 +1,13 @@
+# Pellet stoves and wood stoves
+- US EPA 2020 limits particulate emissions for new wood heaters; look for EPA certification. Camping tent stoves are not certified home heaters.
+- Pellet stoves feed pellets from a hopper by auger and need electricity for auger and fans; a power outage stops them without battery backup.
+- Hopper size sets runtime: a 25 to 55 lb hopper may last 10 to 20 hours at low; a 130 lb hopper can run a day or two on low.
+- BTU and square foot claims depend on insulation, layout and climate.
+- Premium low-ash pellets need less cleaning than cheap high-ash pellets.
+- Maintenance: empty ash pan every few days, clean burn pot, clean venting each season.
+- Pellet stoves use small-diameter vent; wood stoves need a certified chimney and clearances to combustibles.
+- Secondary combustion burns smoke for higher efficiency and cleaner exhaust.
+- Seasoned firewood under about 20 percent moisture burns cleaner and reduces creosote; sweep the chimney yearly.
+- Firebox size sets log length and burn time; cooktop tops can heat a kettle in an outage.
+- Codes and insurers often require permitted or professional installation.
+- Tax credit rules change; check current rules.
