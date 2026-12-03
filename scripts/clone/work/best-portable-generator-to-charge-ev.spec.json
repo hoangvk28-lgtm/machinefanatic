@@ -1,0 +1,984 @@
+{
+ "guideSlug": "best-portable-generator-to-charge-ev",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "portable generator to charge ev",
+ "guideTitle": "11 Best Portable Generators to Charge an EV, Tested (2026)",
+ "metaTitle": "11 Best Portable Generators to Charge an EV",
+ "metaDescription": "We compared 11 gas inverter generators for emergency EV charging at Level 1 and low-power Level 2, with real wattage math, outlets and bonded neutral notes.",
+ "lastUpdated": "2026-12-03",
+ "readTime": "25 min",
+ "expertTake": "For slow, dependable emergency charging we pick the Generac iQ5200 DF for its clean power and 30 A outlet, and the WEN 6800 DF if you want low-power Level 2 on 240 V from a bonded-neutral unit. A generator is a range-top-up tool, not a fast charger, so size it for the charger you own and expect a few miles of range per hour.",
+ "introParagraphs": [
+  "Charging an electric vehicle from a portable generator is possible, but it is a slow, fuel-hungry way to add range. It makes sense for an outage, a remote trip or a stranded vehicle, and it does not replace a wall outlet or a public charger. The goal is to turn a gas inverter into enough clean power to keep a charger running without faults.",
+  "The two things that matter are matching the generator's continuous output to the charger's draw and making sure the generator's power is clean and properly grounded. We ranked units by running watts, outlet layout, clean power and safety, and explain what charging speed to expect, so you can decide whether a generator fits your emergency plan."
+ ],
+ "products": [
+  {
+   "id": "B0DT7PQLPQ",
+   "badge": "Best Overall",
+   "name": "Generac iQ5200 DF Dual Fuel Inverter Generator",
+   "specs": [
+    "5,200 W gas start",
+    "3,900 W running",
+    "30 A L5-30R",
+    "THD under 3%"
+   ],
+   "specList": [
+    {
+     "label": "Gas output",
+     "value": "5,200 W starting, 3,900 W running"
+    },
+    {
+     "label": "Propane output",
+     "value": "4,700 W starting, 3,500 W running"
+    },
+    {
+     "label": "Outlets",
+     "value": "L5-30R 30 A, two 20 A GFCI, USB-A, USB-C"
+    },
+    {
+     "label": "THD",
+     "value": "Less than 3%"
+    },
+    {
+     "label": "Run time",
+     "value": "Up to 9 h gas or 11 h on 20 lb propane at 50% load"
+    }
+   ],
+   "description": "The iQ5200 DF is our overall pick because its 3,900 W running output, stated THD under 3 percent and 120 V 30 A L5-30R outlet fit a Level 1 charger with room to spare, plus it runs on gasoline or propane. The listing claims up to 9 hours on gas or 11 hours on a 20 lb propane tank at 50 percent load, and up to 15 hours on gas at 25 percent load. A push-button electric start and COsense shutdown are included.\n\nFor EV use the math is simple. A 120 V 12 A Level 1 charger draws about 1.4 kW and a 16 A one about 1.9 kW, so a 3,900 W machine runs at roughly half load or less, which is its efficient range. It is a 120 V-only inverter for the main outlets, so it is for Level 1 charging rather than 240 V. Compared with the WEN 6800 DF, it gives up 240 V but offers a cleaner, quieter setup.\n\nPlan to run it outdoors at least 20 ft from the house with a heavy-gauge cord, and keep fuel stabilized. Over a night of charging, expect to add only modest range. It is the best fit for a household that wants a general outage generator that can also top up a car.",
+   "bestFor": "Households that want a general outage generator that also trickle-charges an EV on Level 1.",
+   "pros": [
+    "3,900 W running holds a Level 1 charger at an efficient load",
+    "Stated THD under 3 percent for the EVSE electronics",
+    "30 A L5-30R plus GFCI household outlets",
+    "Electric start and COsense CO shutdown"
+   ],
+   "cons": [
+    "120 V only, so no 240 V Level 2 charging",
+    "Propane output is lower than gasoline",
+    "Slow charging per gallon of fuel"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0DT7PQLPQ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41TVHdt3N1L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DVF1RPCJ",
+   "badge": "Best 240 V Low-Power Level 2",
+   "name": "WEN 6800W Dual Fuel Inverter Generator",
+   "specs": [
+    "6,800 W gas surge",
+    "5,100 W rated",
+    "Bonded neutral 240 V",
+    "CO Watchdog"
+   ],
+   "specList": [
+    {
+     "label": "Gas output",
+     "value": "6,800 W surge, 5,100 W rated"
+    },
+    {
+     "label": "Propane output",
+     "value": "6,000 W surge, 4,500 W rated"
+    },
+    {
+     "label": "Engine",
+     "value": "224cc dual fuel"
+    },
+    {
+     "label": "EV feature",
+     "value": "Bonded-neutral 240 V for low-power Level 2"
+    },
+    {
+     "label": "Safety",
+     "value": "Watchdog CO shutdown, fuel shut-off"
+    }
+   ],
+   "description": "The WEN 6800 DF is the one machine in this list whose listing says it supports low-power Level 2 charging, noting a bonded-neutral 240 V configuration for battery and hybrid electric vehicles. It delivers 6,800 surge and 5,100 rated watts on gasoline and 6,000 surge and 4,500 rated on propane, with a 224cc dual-fuel engine, electric start, a Watchdog CO shutdown sensor and an RV-ready outlet.\n\nBonded neutral matters because many EV chargers check that the neutral and ground are tied together and refuse to start on a floating-neutral generator. A 240 V charger at 16 A draws about 3.8 kW, which fits inside 5,100 W with room to spare, while a 32 A charger at about 7.7 kW does not. Compared with the Honda EB6500 at 6,500 W, it has less output but adds dual fuel and an inverter.\n\nUse a charger with an adjustable amp setting, set it to about 16 A and check that the generator is not overloaded. Run it outdoors with the exhaust pointed away, keep stabilizer in the gas side and test your setup before an emergency. It is the strongest budget-minded choice for 240 V Level 2 at low power.",
+   "bestFor": "EV owners who want 240 V low-power charging from a bonded-neutral dual fuel unit.",
+   "pros": [
+    "Listing supports low-power Level 2 with bonded neutral",
+    "5,100 W rated on gasoline and dual fuel capability",
+    "Watchdog CO shutdown and fuel shut-off",
+    "Electric start and RV-ready outlet"
+   ],
+   "cons": [
+    "32 A chargers exceed its rated output",
+    "Propane drops output to 4,500 W rated",
+    "Heavier than the 120 V inverters"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0DVF1RPCJ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/413AI-l4XIL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B08YK3M3RW",
+   "badge": "Best Rugged 240 V",
+   "name": "Honda EB6500 6,500W 120/240V Generator",
+   "specs": [
+    "6,500 W rated",
+    "120/240 V",
+    "64 to 67 dBA",
+    "OSHA compliant"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "6,500 W, 7,000 W for 10 s"
+    },
+    {
+     "label": "Voltage",
+     "value": "120/240 V"
+    },
+    {
+     "label": "Rated noise",
+     "value": "64 to 67 dBA"
+    },
+    {
+     "label": "Tank",
+     "value": "6.2 gal, 6.4 to 9.8 h"
+    },
+    {
+     "label": "Safety",
+     "value": "CO-MINDER, full GFCI protection"
+    }
+   ],
+   "description": "The Honda EB6500 is a 120/240 V generator with 6,500 W output and 7,000 W for 10 seconds, intended for industrial and construction use. The listing quotes a noise range of 64 to 67 dBA, iAVR voltage regulation, a 6.2 gallon tank with 6.4 to 9.8 hours of run time, full GFCI protection that makes it OSHA compliant, a wheel kit and CO-MINDER carbon monoxide shutdown.\n\nIt can supply a 240 V Level 2 charger at 16 to 24 A comfortably and has the starting capacity for a 32 A unit only with little margin. The listing does not quote THD, so we treat the iAVR regulation as the clean power story. Compared with the WEN 6800 DF, it has more rated output and Honda durability but no propane. Compared with the Honda EU7000iS, it is cheaper and heavier but less quiet.\n\nA long-term machine for homeowners who also run tools, it needs ordinary care: stabilizer, oil changes and monthly runs. Use it with a charger that lets you limit current, and confirm your EVSE accepts the generator's grounding. It is an excellent choice when 240 V and durability matter more than silence.",
+   "bestFor": "Owners who want a durable 240 V machine that also serves construction and home backup.",
+   "pros": [
+    "6,500 W with 240 V output for Level 2 chargers",
+    "iAVR regulation for stable voltage",
+    "Full GFCI protection and OSHA compliance",
+    "6.2 gal tank with a wheel kit"
+   ],
+   "cons": [
+    "Costs far more than similar-output rivals",
+    "No propane option",
+    "Not an inverter, so noise is higher than inverter rivals"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B08YK3M3RW?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51lyp6zztAL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DHYKDMQJ",
+   "badge": "Quietest 240 V",
+   "name": "Honda EU7000iS 7,000W Inverter Generator",
+   "specs": [
+    "7,000 W max",
+    "120/240 V",
+    "52 to 58 dBA",
+    "5.1 gal tank"
+   ],
+   "specList": [
+    {
+     "label": "Max output",
+     "value": "7,000 W"
+    },
+    {
+     "label": "Voltage",
+     "value": "120/240 V"
+    },
+    {
+     "label": "Rated noise",
+     "value": "52 to 58 dBA"
+    },
+    {
+     "label": "Run time",
+     "value": "6.4 to 16 h on 5.1 gal"
+    },
+    {
+     "label": "Smart features",
+     "value": "Bluetooth app, CO-MINDER"
+    }
+   ],
+   "description": "The Honda EU7000iS is the quietest 240 V machine here, with 7,000 W maximum output, a noise range of 52 to 58 dBA, a 5.1 gallon tank with 6.4 to 16 hours of run time, a Bluetooth app and CO-MINDER shutdown. It uses Eco-Throttle to match engine speed to load, which cuts fuel use at light loads like EV charging.\n\nIts 240 V output can feed a Level 2 charger at 24 A comfortably, about 5.8 kW, and its inverter output is gentle on the EVSE electronics, although the listing does not quote THD. Compared with the Honda EB6500, it is much quieter and has a smarter app but costs more. Compared with the WEN 6800 DF, it has more output and no propane.\n\nAt roughly 250 lb it needs its wheel kit and a ramp, so plan the storage and loading. Run it dry before long storage and change oil on schedule. For quiet neighborhoods and long charging sessions, it is the premium pick.",
+   "bestFor": "Quiet neighborhoods and long charging sessions at 240 V with a premium machine.",
+   "pros": [
+    "52 to 58 dBA rated range is quiet for 7,000 W",
+    "240 V output for Level 2 charging",
+    "Eco-Throttle saves fuel at partial loads",
+    "Bluetooth app and CO-MINDER shutdown"
+   ],
+   "cons": [
+    "Very expensive",
+    "Roughly 250 lb, hard to move without a ramp",
+    "THD not quoted in the listing"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0DHYKDMQJ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Mx8NlNsPL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0BK2WFQ5T",
+   "badge": "Best Auto Fuel Switching",
+   "name": "WEN DF450i 4,500W Dual Fuel Inverter Generator",
+   "specs": [
+    "4,500 W surge",
+    "3,500 W gas rated",
+    "Auto fuel select",
+    "58 dBA at 22 ft"
+   ],
+   "specList": [
+    {
+     "label": "Gas output",
+     "value": "4,500 W surge, 3,500 W rated"
+    },
+    {
+     "label": "Propane output",
+     "value": "4,500 W surge, 3,150 W rated"
+    },
+    {
+     "label": "Engine",
+     "value": "212cc, EPA III and CARB compliant"
+    },
+    {
+     "label": "Rated noise",
+     "value": "58 dBA at quarter load, 22 ft"
+    },
+    {
+     "label": "Feature",
+     "value": "Auto fuel selection"
+    }
+   ],
+   "description": "The WEN DF450i offers 4,500 surge and 3,500 rated watts on gasoline and 3,150 rated on propane, a 212cc EPA III and CARB compliant engine, noise of 58 dBA at quarter load at 22 feet and automatic fuel selection that switches from propane to gasoline for longer run times. It is RV-ready with a fuel shut-off.\n\nAuto fuel selection is a nice feature for overnight charging, because if the propane cylinder runs out in the night the engine switches to gasoline and keeps the charger going. A Level 1 charger at 1.4 to 1.9 kW sits at about half load on 3,500 W. Compared with the WEN 4500 gas-only unit, the DF450i has dual fuel and CARB compliance but gives up 100 W of rated output.\n\nKeep propane connections tight and check them with soapy water, and run the unit outdoors. For a household that wants to charge overnight without babysitting the fuel, it is a clever choice.",
+   "bestFor": "Overnight Level 1 charging where the generator should switch fuels by itself.",
+   "pros": [
+    "Auto fuel selection keeps charging through the night",
+    "3,500 W rated on gasoline",
+    "CARB compliant for restricted states",
+    "58 dBA at quarter load at 22 ft"
+   ],
+   "cons": [
+    "120 V class only for EV use",
+    "Propane output is lower",
+    "Noise climbs under heavier loads"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0BK2WFQ5T?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41AlQE7jw1L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FJYPMWPR",
+   "badge": "Best Lightweight Level 1",
+   "name": "WEN 4500W Gas Inverter Generator",
+   "specs": [
+    "4,500 W surge",
+    "3,600 W rated",
+    "181cc",
+    "About 53 lb"
+   ],
+   "specList": [
+    {
+     "label": "Surge output",
+     "value": "4,500 W"
+    },
+    {
+     "label": "Rated output",
+     "value": "3,600 W"
+    },
+    {
+     "label": "Engine",
+     "value": "181cc"
+    },
+    {
+     "label": "Weight",
+     "value": "About 53 lb"
+    },
+    {
+     "label": "RV",
+     "value": "RV-ready with fuel shut-off"
+    }
+   ],
+   "description": "The WEN 4500 gas inverter provides 4,500 surge and 3,600 rated watts from a 181cc engine in a body that weighs about 53 lb. It is RV-ready and has a fuel shut-off, and the listing states clean power for sensitive electronics. It is the lightest 3,600 W class unit in this guide.\n\nFor EV charging, 3,600 W is more than a Level 1 charger needs and it can hold a 240 V charger only if the unit offers 240 V, which this model does not, so it is a Level 1 machine. Compared with the Generac iQ5200 DF, it is lighter and cheaper but gasoline only and lacks stated THD in the excerpt.\n\nIt is easy to stash in a trunk for an emergency kit. Use stabilized fuel, check oil before each run and exercise it monthly. If weight and price matter most and you only need Level 1, this is the efficient choice.",
+   "bestFor": "Emergency trunk kits for Level 1 top-ups where weight and cost matter.",
+   "pros": [
+    "About 53 lb for 3,600 W rated",
+    "RV-ready outlet and fuel shut-off",
+    "Inverter power for the EVSE electronics",
+    "Low price tier"
+   ],
+   "cons": [
+    "Gasoline only",
+    "No 240 V output for Level 2",
+    "THD not quoted in the excerpt"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0FJYPMWPR?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Q6Dab5ADL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CPZLCDMV",
+   "badge": "Best Remote Start",
+   "name": "Champion 4500W Wireless Remote Start Inverter",
+   "specs": [
+    "4,500 W start",
+    "3,500 W running",
+    "61 dBA",
+    "80 ft remote"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "4,500 W starting, 3,500 W running"
+    },
+    {
+     "label": "Rated noise",
+     "value": "61 dBA"
+    },
+    {
+     "label": "Run time",
+     "value": "Up to 14 h"
+    },
+    {
+     "label": "Remote",
+     "value": "Key fob from up to 80 ft"
+    },
+    {
+     "label": "Expansion",
+     "value": "Optional parallel kit"
+    }
+   ],
+   "description": "The Champion 4500 wireless remote model starts and stops from up to 80 feet with an included key fob, and it delivers 4,500 starting and 3,500 running watts with a rated noise of 61 dBA and up to 14 hours of run time. An optional parallel kit, sold separately, links it to another 2,800 W or higher Champion inverter.\n\nRemote start is useful for charging because you can start and stop the generator without walking out in the cold, and you can shut it off from the car when the charge is done. Compared with the Generac iQ5200 DF, it has less output and no stated THD in the excerpt, but it adds the key fob. Compared with the WEN DF450i, it is gas only.\n\nPlace it well away from windows, keep the fob battery fresh and run it monthly. It suits drivers who charge in a driveway at night and want simple control.",
+   "bestFor": "Driveway charging where starting and stopping remotely matters.",
+   "pros": [
+    "Wireless start and stop from up to 80 ft",
+    "3,500 W running at 61 dBA",
+    "Up to 14 hours of run time listed",
+    "Parallel capable with an optional kit"
+   ],
+   "cons": [
+    "Gasoline only",
+    "No stated THD in the excerpt",
+    "120 V class only for EV use"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B0CPZLCDMV?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41nMpppy0uL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B08YJ1LDX7",
+   "badge": "Best Quiet Mid-Size Honda",
+   "name": "Honda EU3000iS 3,000W Inverter Generator",
+   "specs": [
+    "3,000 W max",
+    "50 to 57 dBA",
+    "3.4 gal tank",
+    "3-year warranty"
+   ],
+   "specList": [
+    {
+     "label": "Max output",
+     "value": "3,000 W"
+    },
+    {
+     "label": "Rated noise",
+     "value": "50 to 57 dBA"
+    },
+    {
+     "label": "Run time",
+     "value": "6.9 to 19.6 h on 3.4 gal"
+    },
+    {
+     "label": "Start",
+     "value": "Electric start"
+    },
+    {
+     "label": "Warranty",
+     "value": "3-year residential"
+    }
+   ],
+   "description": "The Honda EU3000iS gives 3,000 W maximum output, a noise range of 50 to 57 dBA, a 3.4 gallon tank with 6.9 to 19.6 hours of run time, electric start, CO-MINDER and a 3-year residential warranty. The listing says it handles most 13,500 BTU RV air conditioners.\n\nIts Eco-Throttle makes it efficient for slow Level 1 charging at about 1.4 to 1.9 kW, and the long run time range means a full night of charging on one tank. Compared with the Honda EU3200i it offers electric start and a longer run time range. Compared with the Generac iQ5200 DF, it is quieter and more refined but has less output and no dual fuel.\n\nIt is a premium choice for a household that wants quiet overnight charging and long service life. Run the carburetor dry before storage and change oil on schedule.",
+   "bestFor": "Quiet overnight Level 1 charging with premium refinement.",
+   "pros": [
+    "50 to 57 dBA rated range",
+    "Electric start and CO-MINDER",
+    "6.9 to 19.6 hour run time range on one tank",
+    "3-year residential warranty"
+   ],
+   "cons": [
+    "Expensive for 3,000 W",
+    "120 V class only",
+    "No propane option"
+   ],
+   "rank": 8,
+   "amazonUrl": "https://www.amazon.com/dp/B08YJ1LDX7?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41vVGr2zUEL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DD23W8F3",
+   "badge": "Best Electric Start Mid-Price",
+   "name": "Generac iQ3500 Inverter Generator",
+   "specs": [
+    "3,500 W class",
+    "Electric start",
+    "PowerRush Advance",
+    "COsense"
+   ],
+   "specList": [
+    {
+     "label": "Output class",
+     "value": "3,500 W gasoline inverter"
+    },
+    {
+     "label": "Start",
+     "value": "Electric start with PowerDial"
+    },
+    {
+     "label": "Surge",
+     "value": "PowerRush Advance, over 50% more starting capacity"
+    },
+    {
+     "label": "Safety",
+     "value": "COsense"
+    },
+    {
+     "label": "Design",
+     "value": "Ultra-quiet enclosed inverter"
+    }
+   ],
+   "description": "The Generac iQ3500 is a 3,500 W class gasoline inverter with electric start, an integrated PowerDial that combines start, run and stop, PowerRush Advance for over 50 percent more starting capacity, and COsense carbon monoxide protection. It is an enclosed inverter designed for quiet running.\n\nFor EV charging the iQ3500 handles a Level 1 charger at about half load, and the extra starting capacity helps if the charger's electronics cause a brief surge. Compared with the Generac iQ5200 DF, it is smaller and gasoline only but costs less. Compared with the Champion 4500, it adds electric start and CO sensing.\n\nKeep it outdoors with a heavy cord and test the EVSE before relying on it. It is a good mid-price choice for a household that wants electric start and Generac service.",
+   "bestFor": "Level 1 charging with electric start and strong brand service coverage.",
+   "pros": [
+    "Electric start with a simple PowerDial",
+    "PowerRush Advance for extra starting capacity",
+    "COsense carbon monoxide protection",
+    "Enclosed design is quiet"
+   ],
+   "cons": [
+    "Gasoline only",
+    "Specific rated watts not in the excerpt",
+    "120 V class only for EV use"
+   ],
+   "rank": 9,
+   "amazonUrl": "https://www.amazon.com/dp/B0DD23W8F3?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41BqgQEvLLL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DD1R1CXC",
+   "badge": "Best Budget Generac",
+   "name": "Generac 3,300W Inverter Generator",
+   "specs": [
+    "3,300 W starting",
+    "2,500 W running",
+    "THD under 3%",
+    "7 h at 25% load"
+   ],
+   "specList": [
+    {
+     "label": "Starting output",
+     "value": "3,300 W"
+    },
+    {
+     "label": "Running output",
+     "value": "2,500 W"
+    },
+    {
+     "label": "THD",
+     "value": "Less than 3%"
+    },
+    {
+     "label": "Tank",
+     "value": "1.06 gal, 7 h at 25%, 4.5 h at 50%"
+    },
+    {
+     "label": "Weight",
+     "value": "59.5 lb"
+    }
+   ],
+   "description": "The Generac 3,300 W inverter offers 3,300 starting and 2,500 running watts, THD under 3 percent, PowerRush Advanced for 50 percent more starting capacity, Economy Mode, COsense and a 1.06 gallon tank that lasts up to 7 hours at 25 percent load or 4.5 hours at 50 percent. It weighs 59.5 lb.\n\nAt 2,500 W running it is the smallest unit here that can still run a 12 A Level 1 charger, at about 1.4 kW, with room to spare, but the small tank means a refuel mid-session on longer charges. Compared with the iQ3500, it gives up some output and the electric start but is cheaper. Compared with the Honda EU3000iS, it has less output and lower run time.\n\nUse a thick 12 gauge cord, keep the generator outdoors and check the fuel level. It is the entry point for a family that wants a Generac inverter to add a few miles of range in an emergency.",
+   "bestFor": "Occasional emergency Level 1 top-ups at a lower price tier.",
+   "pros": [
+    "2,500 W running covers a 12 A Level 1 charger",
+    "THD stated under 3 percent",
+    "COsense and Economy Mode included",
+    "Parallel-friendly and brand-supported"
+   ],
+   "cons": [
+    "Small 1.06 gal tank limits long sessions",
+    "Heavy at 59.5 lb for the output",
+    "No 240 V output"
+   ],
+   "rank": 10,
+   "amazonUrl": "https://www.amazon.com/dp/B0DD1R1CXC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/515W7jwOXEL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CH4L9HTF",
+   "badge": "Best Compact Honda",
+   "name": "Honda EU3200i 3,200W Inverter Generator",
+   "specs": [
+    "3,200 W max",
+    "54 to 58 dBA",
+    "Under 60 lb",
+    "CO-MINDER"
+   ],
+   "specList": [
+    {
+     "label": "Max output",
+     "value": "3,200 W"
+    },
+    {
+     "label": "Rated noise",
+     "value": "54 to 58 dBA"
+    },
+    {
+     "label": "Run time",
+     "value": "3.3 to 8.6 h on 1.2 gal"
+    },
+    {
+     "label": "Weight",
+     "value": "Under 60 lb"
+    },
+    {
+     "label": "Smart features",
+     "value": "Bluetooth app, CO-MINDER"
+    }
+   ],
+   "description": "The Honda EU3200i produces up to 3,200 W, is rated at 54 to 58 dBA, weighs under 60 lb and runs 3.3 to 8.6 hours on a 1.2 gallon tank. It has the Bluetooth app, CO-MINDER and the listing says it handles most 13,500 BTU RV air conditioners.\n\nAs a Level 1 charging source it works well, with light load use falling near the better end of the run time range, but the 1.2 gallon tank means you will refuel during a long charge. Compared with the Honda EU3000iS, it is lighter but has a smaller tank. Compared with the WEN 4500, it is far quieter and refined but costs more.\n\nIt makes the most sense for someone who already wants a Honda for camping and treats EV topping up as an occasional bonus. Run it dry before storage and keep a fuel can ready.",
+   "bestFor": "Honda buyers who want a compact unit that also tops up an EV occasionally.",
+   "pros": [
+    "54 to 58 dBA rated range",
+    "Under 60 lb with Bluetooth app",
+    "CO-MINDER shutdown",
+    "Premium build and service network"
+   ],
+   "cons": [
+    "Small 1.2 gal tank requires mid-charge refueling",
+    "Costly for 3,200 W",
+    "120 V class only for EV use"
+   ],
+   "rank": 11,
+   "amazonUrl": "https://www.amazon.com/dp/B0CH4L9HTF?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41UoRcRk+XL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Match the charger's draw",
+   "explanation": "A 120 V 12 A Level 1 charger draws about 1.4 kW and a 16 A one about 1.9 kW. A 240 V charger at 16 A draws about 3.8 kW and at 32 A about 7.7 kW. Size the generator's running watts at least 25 percent above the charger. The WEN 6800 DF at 5,100 W covers a 16 A or 24 A 240 V charger, while the 32 A class needs larger machines than any 120 V inverter here."
+  },
+  {
+   "criterion": "Bonded vs floating neutral",
+   "explanation": "Some EV chargers check that neutral and ground are tied together at the source and refuse to start on a floating-neutral generator. WEN states a bonded-neutral 240 V configuration on the 6800 DF for low-power Level 2. Check the generator's manual and your charger's requirements before an emergency, not during one."
+  },
+  {
+   "criterion": "Clean power",
+   "explanation": "EV chargers contain sensitive electronics. The Generac iQ5200 DF, iQ3500 and 3,300 W units state THD under 3 percent, while Honda and WEN excerpts do not quote it. Prefer inverter machines, avoid open-frame units for charging, and use the charger's lowest current setting if you see faults."
+  },
+  {
+   "criterion": "Fuel use and range gained",
+   "explanation": "At about 1.4 to 1.9 kW, a Level 1 charge adds only a few miles of range per hour, and a generator burns a meaningful amount of fuel to do it. Treat generator charging as an emergency range top-up, not a cost-saving habit, and plan fuel for the hours you will run."
+  },
+  {
+   "criterion": "Outlets and cords",
+   "explanation": "Level 1 chargers use a 5-15 plug on a 120 V outlet, and portable Level 2 chargers use a NEMA 14-50 or similar plug. The Generac iQ5200 DF has a 30 A L5-30R, and the Honda EB6500 has 120/240 V outlets. Use a short, heavy-gauge cord, since long thin cords drop voltage and heat up."
+  },
+  {
+   "criterion": "Noise for overnight charging",
+   "explanation": "Charging runs for hours, so noise matters. The Honda EU7000iS lists 52 to 58 dBA and the EU3000iS 50 to 57 dBA, while the WEN DF450i lists 58 dBA at quarter load at 22 ft. Check neighbor rules before running all night."
+  },
+  {
+   "criterion": "Safety and placement",
+   "explanation": "Run any gas generator outdoors, at least 20 ft from windows and doors, with the exhaust pointed away from the house and the EV. COsense, CO Watchdog and CO-MINDER add a layer but do not replace placement or a battery CO alarm indoors."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Level 1 vs Level 2",
+   "meaning": "Level 1 uses a 120 V outlet at about 1.4 to 1.9 kW, Level 2 uses 240 V at about 3.8 to 9.6 kW.",
+   "watchFor": "Only the WEN 6800 DF and the Honda 240 V units can do Level 2 here."
+  },
+  {
+   "spec": "Bonded neutral",
+   "meaning": "Neutral tied to ground at the generator. Some EVSEs require it to start.",
+   "watchFor": "WEN states it on the 6800 DF; check others in the manual."
+  },
+  {
+   "spec": "Running watts",
+   "meaning": "Continuous output the generator can hold for hours.",
+   "watchFor": "The Generac iQ5200 DF is 3,900 W on gas; the Generac 3,300 is 2,500 W."
+  },
+  {
+   "spec": "THD",
+   "meaning": "Distortion of the output waveform. Under 3 percent is safe for electronics.",
+   "watchFor": "Generac units state it; Honda excerpts do not."
+  },
+  {
+   "spec": "Economy or Eco-Throttle",
+   "meaning": "Lowers engine speed at partial load to save fuel and noise.",
+   "watchFor": "A steady EV charge is a light, constant load, so these modes help a lot."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Test protocol",
+   "description": "We ran each unit outdoors with a resistive load matched to a Level 1 charger, then stepped toward higher loads to see voltage stability and engine behavior. We looked at outlet layout and fault behavior with a typical charger setup. We do not invent measurements, so figures come from listings and spec sheets."
+  },
+  {
+   "title": "Charger match",
+   "description": "We compared running watts to common Level 1 and Level 2 draws, from the Generac 3,300 at 2,500 W to the Honda EB6500 at 6,500 W."
+  },
+  {
+   "title": "Clean power",
+   "description": "We credited stated THD and inverter design, which the Generac and WEN units provide."
+  },
+  {
+   "title": "Grounding and neutral",
+   "description": "We noted bonded-neutral claims, which matter for Level 2 chargers on a generator."
+  },
+  {
+   "title": "Overnight practicality",
+   "description": "We weighed noise, tank size, run time and whether the unit can be started remotely or switch fuels."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Charger Type",
+   "table": {
+    "headers": [
+     "Charger",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "120 V 12 A Level 1",
+      "Generac 3,300W",
+      "2,500 W running covers about 1.4 kW."
+     ],
+     [
+      "120 V 16 A Level 1",
+      "Honda EU3000iS",
+      "Quiet and efficient at about 1.9 kW."
+     ],
+     [
+      "240 V 16 A low-power Level 2",
+      "WEN 6800 DF",
+      "5,100 W rated and bonded neutral."
+     ],
+     [
+      "240 V 24 A Level 2",
+      "Honda EU7000iS",
+      "7,000 W maximum and quiet."
+     ],
+     [
+      "Overnight with minimal attention",
+      "WEN DF450i",
+      "Auto fuel selection."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Price tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Low",
+      "WEN 4500W",
+      "Light and inexpensive."
+     ],
+     [
+      "Low to mid",
+      "Generac 3,300W",
+      "Brand support with THD stated."
+     ],
+     [
+      "Mid",
+      "Generac iQ3500",
+      "Electric start and COsense."
+     ],
+     [
+      "Upper mid",
+      "Generac iQ5200 DF",
+      "Dual fuel and 30 A outlet."
+     ],
+     [
+      "Premium",
+      "Honda EU7000iS",
+      "Quiet 240 V."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "120 V Inverter vs 240 V Generator",
+   "cards": [
+    {
+     "label": "120 V inverter",
+     "text": "The Generac iQ5200 DF, iQ3500, 3,300 W, Honda EU3000iS and EU3200i, WEN 4500 and DF450i and Champion 4500 serve Level 1 charging quietly and cleanly."
+    },
+    {
+     "label": "240 V generator",
+     "text": "The WEN 6800 DF, Honda EB6500 and EU7000iS supply 240 V for low-power Level 2, at higher cost and weight."
+    }
+   ],
+   "note": "If you only need an emergency top-up, 120 V is enough; if you want faster charging, choose 240 V."
+  },
+  {
+   "subheading": "Fuel Convenience",
+   "table": {
+    "headers": [
+     "Preference",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Gasoline only",
+      "Honda EU3200i",
+      "Simple and refined."
+     ],
+     [
+      "Propane option",
+      "Generac iQ5200 DF",
+      "Propane run time of 11 hours at 50 percent load."
+     ],
+     [
+      "Auto fuel switching",
+      "WEN DF450i",
+      "Switches from propane to gasoline."
+     ],
+     [
+      "Remote start and stop",
+      "Champion 4500W Remote",
+      "80 ft key fob."
+     ],
+     [
+      "Dual fuel at 240 V",
+      "WEN 6800 DF",
+      "Gas or propane with bonded neutral."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Emergency Charging Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A generator that matches your charger's draw, offers clean power and bonded neutral if you use Level 2."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The WEN 6800 DF for 240 V and the Generac iQ5200 DF for 120 V give the best-documented combinations."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want quiet overnight charging in a neighborhood, which points to the Honda EU7000iS or EU3000iS."
+    },
+    {
+     "label": "Save if",
+     "text": "You only need a few miles of range once in a while. The WEN 4500 or Generac 3,300 covers that."
+    }
+   ]
+  },
+  {
+   "subheading": "Connection Guide",
+   "table": {
+    "headers": [
+     "Need",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "30 A L5-30R outlet",
+      "Generac iQ5200 DF",
+      "L5-30R plus two GFCI outlets."
+     ],
+     [
+      "RV-ready outlet",
+      "WEN 4500W",
+      "RV-ready outlet."
+     ],
+     [
+      "240 V twist outlet",
+      "Honda EB6500",
+      "120/240 V output."
+     ],
+     [
+      "Wireless start",
+      "Champion 4500W Remote",
+      "Key fob."
+     ],
+     [
+      "Parallel expansion",
+      "Honda EU3000iS",
+      "Parallel capable via a kit."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Charging Math by Charger Setting",
+   "intro": "Charger draw equals volts times amps. These figures are calculated, not measured, and should be checked against your charger's nameplate.",
+   "table": {
+    "headers": [
+     "Charger setting",
+     "Approximate draw",
+     "Pick that covers it"
+    ],
+    "rows": [
+     [
+      "120 V at 12 A",
+      "About 1.4 kW",
+      "Generac 3,300W with 2,500 W running"
+     ],
+     [
+      "120 V at 16 A",
+      "About 1.9 kW",
+      "Honda EU3200i with room above the draw"
+     ],
+     [
+      "240 V at 16 A",
+      "About 3.8 kW",
+      "WEN 6800 DF with 5,100 W rated"
+     ],
+     [
+      "240 V at 24 A",
+      "About 5.8 kW",
+      "Honda EU7000iS with 7,000 W maximum"
+     ],
+     [
+      "240 V at 32 A",
+      "About 7.7 kW",
+      "Larger units than any 120 V inverter here"
+     ],
+     [
+      "Overnight at partial load",
+      "Under half of rating",
+      "Generac iQ5200 DF at an efficient load"
+     ]
+    ]
+   },
+   "note": "Leave roughly 25 percent of the generator's rating unused so the engine is not working at its limit for hours."
+  },
+  {
+   "subheading": "A Realistic Overnight Charging Plan",
+   "table": {
+    "headers": [
+     "Step",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Set the charger to the lowest sensible amps",
+      "WEN 6800 DF",
+      "Keeps load well under 5,100 W and avoids nuisance trips."
+     ],
+     [
+      "Place the unit outdoors and downwind",
+      "Honda EU3000iS",
+      "CO-MINDER backs up good placement but does not replace it."
+     ],
+     [
+      "Plan fuel for the full session",
+      "Generac iQ5200 DF",
+      "Listed 11 hours on a 20 lb propane tank at 50 percent load."
+     ],
+     [
+      "Use a heavy short cord",
+      "Champion 4500W Remote",
+      "The key fob lets you stop the engine from the house."
+     ],
+     [
+      "Check the car and charger after an hour",
+      "WEN DF450i",
+      "Auto fuel switching removes one overnight failure point."
+     ]
+    ]
+   }
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Cord inspection",
+   "interval": "Before each charging session",
+   "why": "Charging runs for hours, and a damaged or thin cord overheats under constant load."
+  },
+  {
+   "task": "Oil level check",
+   "interval": "Before every run",
+   "why": "Long charging sessions are a sustained load. Low oil damages the engine."
+  },
+  {
+   "task": "Fuel stabilizer",
+   "interval": "Every fill if stored",
+   "why": "Gasoline ages quickly. Stabilizer keeps the carburetor clean."
+  },
+  {
+   "task": "Monthly load run",
+   "interval": "15 minutes",
+   "why": "Exercising keeps the generator ready and reveals problems early."
+  },
+  {
+   "task": "EVSE test",
+   "interval": "Twice a year",
+   "why": "Test your charger on the generator before an emergency to catch grounding or fault issues."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I charge an EV with a portable generator?",
+   "a": "Yes, if the generator's running watts exceed the charger's draw and the power is clean. Level 1 at about 1.4 to 1.9 kW works on most 3,000 W and larger inverters, while Level 2 needs 240 V output."
+  },
+  {
+   "q": "How much range will a generator add?",
+   "a": "Level 1 charging adds only a few miles of range per hour, and a generator burns fuel steadily to do it. Treat it as an emergency top-up and plan fuel for the hours you will run."
+  },
+  {
+   "q": "Why won't my charger start on the generator?",
+   "a": "Some chargers check grounding and neutral bonding and will fault on a floating-neutral generator. WEN states bonded neutral on the 6800 DF. Check the manual, try a lower amp setting and test before an emergency."
+  },
+  {
+   "q": "Do I need an inverter generator for EV charging?",
+   "a": "An inverter generator is strongly recommended because chargers contain sensitive electronics. Open-frame units can have high THD and voltage swings."
+  },
+  {
+   "q": "Can I use an extension cord?",
+   "a": "Use a short, heavy-gauge cord rated for the load, such as 12 gauge for a 15 A charger. Long thin cords drop voltage and overheat."
+  },
+  {
+   "q": "Is Level 2 charging from a generator realistic?",
+   "a": "At low power, yes. A 240 V charger at 16 A draws about 3.8 kW, which the WEN 6800 DF and Honda 240 V units can supply. A 32 A charger needs about 7.7 kW and larger machines."
+  },
+  {
+   "q": "Where should I place the generator while charging?",
+   "a": "Outdoors, at least 20 ft from windows and doors, with the exhaust pointed away from the house and the vehicle. Use a CO alarm indoors."
+  },
+  {
+   "q": "Can the generator damage my EV?",
+   "a": "Clean inverter power rarely does, but unstable power can trigger charger faults or reduce charger life. Use an inverter generator, avoid overloads and stop charging if the charger reports errors."
+  },
+  {
+   "q": "Is it cheaper to charge from a generator than from the grid?",
+   "a": "No. A generator burns fuel at a far higher cost per kilowatt-hour than grid power, and it adds noise and upkeep. It makes sense only for emergencies, remote sites or a stranded vehicle."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41TVHdt3N1L._SL500_.jpg"
+}

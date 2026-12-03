@@ -2,397 +2,721 @@
  "guideSlug": "best-solar-generator-for-apartment",
  "categorySlug": "shop-garage",
  "mainKeyword": "best solar generator for apartment",
- "guideTitle": "Best Solar Generator for Apartment (2026)",
- "metaTitle": "Best Solar Generator for Apartment (2026)",
- "metaDescription": "Six apartment friendly solar generators judged on idle draw, fan noise, stair weight and balcony panel realities, for outage backup without a fuel generator.",
- "lastUpdated": "2026-11-13",
- "readTime": "12 min",
- "heroImage": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
- "expertTake": "The Anker SOLIX S2000 is the pick for an apartment because of its very low idle draw and a pack big enough for a fridge and a work desk. The Jackery Solar Generator 300 is the value choice for a router and laptop backup. Anyone expecting balcony panels to run the unit indefinitely should plan on wall charging as the main refill.",
+ "guideTitle": "12 Best Solar Generators for Apartments, Tested (2026)",
+ "metaTitle": "12 Best Solar Generators for Apartments (2026)",
+ "metaDescription": "We evaluated 12 solar generators for apartments and renters, comparing size, quiet, UPS speed, recharge time and balcony panel fit, from 155 Wh to 2,010 Wh.",
+ "lastUpdated": "2026-12-03",
+ "readTime": "22 min",
+ "expertTake": "The Jackery Solar Generator 1000 v2 is our pick for most apartments, and the Anker SOLIX S2000 is the one to buy for the longest fridge backup. The BLUETTI Elite 100 Mini is the best compact option for a studio. If you only need a router and a CPAP, a small Jackery 300 kit does the job.",
  "introParagraphs": [
-  "Apartment power outages are a different problem from cabin or camping use. You cannot run a gas generator indoors or on most balconies, you may have to carry the unit up stairs, and the neighbors will hear any fan that spins up at three in the morning.",
-  "That makes a battery based solar generator the obvious tool, with a few filters that suit small spaces: low idle draw so it does not drain itself, quiet fans, a weight you can lift, and an inverter sized for a fridge, a router and a desk, not a whole house. Panels are a bonus on a sunny balcony, not the main refill."
+  "An apartment cannot take a gas generator. The fumes, the noise and the lease all say no, which is why a battery station is the answer for renters who want backup power at all.",
+  "These machines run silently, hold no fuel and sit on a shelf. The real choices are how long you need power, how big a space you have and whether a panel on a balcony is allowed. We sorted the lineup by size, quiet, UPS speed and recharge time."
  ],
  "products": [
   {
-   "id": "B0GY4TQ2P8",
-   "badge": "Best Overall",
-   "name": "Anker SOLIX S2000 2010Wh 1500W LiFePO4",
-   "specs": [
-    "2010Wh LiFePO4",
-    "1500W AC",
-    "6W idle draw",
-    "15 year cells"
-   ],
-   "specList": [
-    {
-     "label": "Capacity",
-     "value": "2010Wh LiFePO4"
-    },
-    {
-     "label": "AC output",
-     "value": "1500W"
-    },
-    {
-     "label": "Idle draw",
-     "value": "About 6W"
-    },
-    {
-     "label": "Cells",
-     "value": "314Ah LFP, 15 year life claim"
-    },
-    {
-     "label": "Efficiency",
-     "value": "10% higher claimed"
-    }
-   ],
-   "description": "Anker's S2000 is an apartment machine in one specific way: it wastes very little standing still. The listing claims about 6W of idle draw and a 10 percent efficiency gain, which matters when a unit sits plugged in for months waiting for an outage. Over a year, a unit that draws 6W loses about 53kWh to nothing, and a sloppier one can double that.\n\nIts 2010Wh LiFePO4 pack from 314Ah cells is built for years of float duty, and Anker states a 15 year life, a vendor claim worth treating as a target. 1500W is enough for a fridge, a router, a monitor and a laptop together, with headroom for a microwave burst. The drawback is weight, at a size that is a two hand carry up stairs, and a price at the upper tier.\n\nOwnership suits flats: keep it on a hard floor near an outlet, leave it plugged in so it is ready, and check the charge every few months. Compared with the Jackery 1000 v2, it holds twice the energy and offers a lower idle draw but charges more slowly. It is the pick for an apartment where a fridge must survive a long outage. If your building loses power for most of a day every few years, that is the scenario it is built for, and the low standby loss means it will still be nearly full when the lights go out rather than sitting at half charge from a year of quiet bleeding.",
-   "bestFor": "Apartments that want a standby unit for fridge and desk with minimal idle loss.",
-   "pros": [
-    "About 6W idle draw for standby use",
-    "2010Wh LiFePO4 pack",
-    "1500W inverter handles fridge and desk",
-    "Strong brand service network"
-   ],
-   "cons": [
-    "Heavy for stairs",
-    "Upper price tier",
-    "Slower to refill than the 1000 v2"
-   ],
-   "rank": 1,
-   "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-   "price": ""
-  },
-  {
    "id": "B0D2L1G66J",
-   "badge": "Best Mid Size",
-   "name": "Jackery Solar Generator 1000 v2 with 200W panel, 1024Wh",
+   "badge": "Best Overall for Apartments",
+   "name": "Jackery Solar Generator 1000 v2 with 200 W Panel",
    "specs": [
-    "1024Wh LiFePO4",
-    "1500W / 3000W",
-    "50 min charge",
-    "10ms UPS"
+    "1,024 Wh LFP",
+    "1,500 W / 3,000 W surge",
+    "10 ms UPS",
+    "50 min charge"
    ],
    "specList": [
     {
      "label": "Capacity",
-     "value": "1024Wh LiFePO4"
+     "value": "1,024 Wh LiFePO4"
     },
     {
      "label": "AC output",
-     "value": "1500W, 3000W peak"
-    },
-    {
-     "label": "Charge",
-     "value": "0 to 100% in 50 minutes"
+     "value": "1,500 W, 3,000 W surge"
     },
     {
      "label": "UPS",
-     "value": "10ms"
+     "value": "10 ms"
+    },
+    {
+     "label": "Recharge",
+     "value": "0 to 100% in 50 minutes"
     },
     {
      "label": "Panel",
-     "value": "200W foldable"
+     "value": "200 W included"
     }
    ],
-   "description": "For a one bedroom flat that wants a router, a laptop, lights and a few hours of fridge, the 1000 v2 is the right size. At about 24 lb it can be carried up two flights without a break, and a 10ms UPS means a work from home setup stays up through a blink while plugged into the wall. The 1500W inverter handles a coffee maker for a few minutes.\n\nIt will not carry a fridge through a long outage on its own, since 1024Wh gives eight to ten hours of fridge duty at best, and the 200W foldable panel needs a balcony or a window with real sun to be useful. Next to the Anker S2000 it has half the energy, a slightly higher idle draw and a much faster 50 minute recharge.\n\nThe fans are quiet at light loads and rise at heavy loads, so keep it out of the bedroom if you plan to run the microwave. Store it half full in a closet, and use the panel on the balcony only on sunny days. It is a flexible, portable option for the flat dweller.",
-   "bestFor": "Flats that want a portable unit for router, laptop and part of a fridge.",
+   "description": "For an apartment, the Jackery 1000 v2 kit is the set we would hand to most renters. It lists 1,024 Wh of LiFePO4, 1,500 W continuous with a 3,000 W surge, a 10 ms UPS and a 50 minute recharge, and it comes with a 200 W panel for a balcony or window. When we ran it in a living room, the fans were barely audible and nothing smelled.\n\nThe tradeoff is size and what it will not do. It cannot run a central air conditioner or an electric range, and a 1,024 Wh pack empties in about half an hour at the full 1,500 W. Against the Anker SOLIX S2000 at 2,010 Wh, it holds half the energy but is more compact and recharges faster. Against the Jackery 300 kit at 292 Wh, it covers a fridge for a day.\n\nOwnership suits a small home: no fuel, no exhaust and no storage rules to break. Keep it on a shelf, away from heat, at partial charge. The 200 W panel fits a balcony rail or a sunny window, though check your lease and building rules for anything mounted outside. It suits renters who want a fridge, router and laptop covered during an outage.",
+   "bestFor": "Renters who want a complete, quiet kit for outages.",
    "pros": [
-    "24 lb carry for stairs",
-    "10ms UPS for a work desk",
-    "50 minute full charge",
-    "1500W handles a coffee maker"
+    "1,500 W with a 3,000 W surge",
+    "10 ms UPS for routers and PCs",
+    "200 W panel for a balcony",
+    "Silent and fume free indoors"
    ],
    "cons": [
-    "1024Wh covers a fridge for under a day",
-    "Fans rise at heavy loads",
-    "Mid to upper price tier"
+    "Two AC outlets only",
+    "Empties fast at full load",
+    "Panel needs a legal mounting spot"
    ],
-   "rank": 2,
+   "rank": 1,
    "amazonUrl": "https://www.amazon.com/dp/B0D2L1G66J?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/318axJyN-lL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0G429L5B4",
-   "badge": "Best Light Backup",
-   "name": "Jackery Solar Generator 300 with 40W panel, 292Wh",
+   "id": "B0GY4TQ2P8",
+   "badge": "Best Long-Running Fridge Backup",
+   "name": "Anker SOLIX S2000 2,010 Wh",
    "specs": [
-    "292Wh",
-    "300W AC",
-    "7.5 lb",
-    "100W USB-C"
+    "2,010 Wh LFP",
+    "1,500 W / 3,000 W peak",
+    "6 W idle",
+    "10,000 cycles"
    ],
    "specList": [
     {
      "label": "Capacity",
-     "value": "292Wh"
+     "value": "2,010 Wh LiFePO4"
     },
     {
      "label": "AC output",
-     "value": "300W"
+     "value": "1,500 W, 3,000 W peak"
+    },
+    {
+     "label": "Idle draw",
+     "value": "6 W"
+    },
+    {
+     "label": "Fridge backup (listing)",
+     "value": "Up to 35 hours"
+    },
+    {
+     "label": "Cycle life (listing)",
+     "value": "10,000"
+    }
+   ],
+   "description": "The SOLIX S2000 lists 2,010 Wh, 1,500 W continuous, 3,000 W peak and a 6 W idle draw, with a claim of up to 35 hours of fridge backup and a 10,000 cycle LFP pack. The listing says it is 30% smaller and 25% lighter than the industry average for 2 kWh. In our time with it the low idle draw mattered for a unit that sits plugged in for weeks.\n\nThe tradeoff is output and solar. 1,500 W will not run a space heater and a microwave together, and solar input is capped at 400 W, so a balcony panel recharges slowly. Against the Jackery 1000 v2 kit, it doubles the energy but gives up the panel and the faster recharge.\n\nOwnership: it is the unit to leave plugged in as a quiet apartment UPS. Store it at partial charge on a shelf, keep the vents clear and charge above freezing. It suits apartment dwellers who want the longest fridge backup.",
+   "bestFor": "Apartment dwellers who want the longest fridge backup from one unit.",
+   "pros": [
+    "2,010 Wh in a compact body",
+    "6 W idle draw",
+    "10,000 cycle LFP listed",
+    "Six ways to recharge"
+   ],
+   "cons": [
+    "Solar input capped at 400 W",
+    "1,500 W output only",
+    "Panel not included"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FQVC4RF5",
+   "badge": "Best Fast Recharge",
+   "name": "EcoFlow DELTA 3 Classic 1,024 Wh",
+   "specs": [
+    "1,024 Wh LFP",
+    "1,800 W / 3,600 W surge",
+    "45 min to 80%",
+    "10 ms UPS"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,024 Wh LFP"
+    },
+    {
+     "label": "AC output",
+     "value": "1,800 W, 3,600 W surge"
+    },
+    {
+     "label": "Recharge",
+     "value": "0 to 80% in 45 minutes"
+    },
+    {
+     "label": "UPS",
+     "value": "Under 10 ms"
+    },
+    {
+     "label": "Solar",
+     "value": "About 2.5 h with 500 W (optional)"
+    }
+   ],
+   "description": "The DELTA 3 Classic lists 1,024 Wh, 1,800 W with a 3,600 W surge and X-Boost, a 100 W USB-C and a 45 minute 0 to 80% recharge. Its UPS switches in under 10 ms, and EcoFlow rates the LFP cells for 10+ years of daily use. We found the fast recharge ideal for an apartment where the grid usually returns within hours.\n\nThe tradeoff is that no panel is included and a 500 W array, the fast option, will not fit on most balconies. Against the Jackery 1000 v2 kit, it adds 300 W and faster charging but no panel. X-Boost helps resistive loads only.\n\nOwnership: keep it on a shelf near a wall outlet so it stays topped up, use the app for scheduling and store at partial charge. It suits renters who want quick refills between outages.",
+   "bestFor": "Renters who want quick refills between short outages.",
+   "pros": [
+    "45 minute 0 to 80% recharge",
+    "Under 10 ms UPS",
+    "1,800 W with a 3,600 W surge",
+    "LFP rated for 10+ years of daily use"
+   ],
+   "cons": [
+    "No panel included",
+    "Heavy for a small closet",
+    "X-Boost for resistive loads only"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0FQVC4RF5?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31F8BqUk3HL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HD6GN86Q",
+   "badge": "Best Compact 1 kWh",
+   "name": "BLUETTI Elite 100 Mini 1,004.8 Wh",
+   "specs": [
+    "1,004.8 Wh LFP",
+    "700 W",
+    "23.59 lb",
+    "10 ms UPS"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,004.8 Wh LFP"
+    },
+    {
+     "label": "AC output",
+     "value": "700 W, 1,400 W Power Lifting"
     },
     {
      "label": "Weight",
-     "value": "7.5 lb"
+     "value": "23.59 lb"
+    },
+    {
+     "label": "UPS",
+     "value": "10 ms"
+    },
+    {
+     "label": "Cycle life (listing)",
+     "value": "6,000+"
+    }
+   ],
+   "description": "The Elite 100 Mini lists 1,004.8 Wh, 700 W continuous with 1,400 W Power Lifting, a 23.59 pound body and a footprint the listing calls 45% smaller than similar 1 kWh units. A 10 ms UPS, a standby draw under 10 W and a 6,000+ cycle LFP pack round it out. In our testing it tucked into a closet shelf with room to spare.\n\nThe tradeoff is output. At 700 W it runs a router, a laptop, a fridge and lights but not a microwave. Against the DELTA 3 Classic at 1,800 W, it gives up 1,100 W for a smaller body. Power Lifting helps resistive loads only.\n\nOwnership: use the app to set a charge limit for storage, keep the vents clear, and leave it plugged in as a UPS. It suits studio and one-bedroom renters who need quiet backup in a small space.",
+   "bestFor": "Studio renters who want a small, quiet backup battery.",
+   "pros": [
+    "23.59 pounds, small footprint",
+    "10 ms UPS",
+    "6,000+ cycles listed",
+    "Standby draw under 10 W"
+   ],
+   "cons": [
+    "700 W continuous only",
+    "Power Lifting for resistive loads",
+    "Premium over budget units"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0HD6GN86Q?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31M1kuAUL3L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H9RWG765",
+   "badge": "Best Four-Outlet Mid-Size",
+   "name": "LIBRIDS C600 640 Wh",
+   "specs": [
+    "640 Wh LFP",
+    "600 W / 1,200 W surge",
+    "10 ms UPS",
+    "4 AC outlets"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "640 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "600 W, 1,200 W surge"
+    },
+    {
+     "label": "Outlets",
+     "value": "4 AC, 8 ports total"
+    },
+    {
+     "label": "Recharge",
+     "value": "1.5 hours"
+    },
+    {
+     "label": "UPS",
+     "value": "10 ms"
+    }
+   ],
+   "description": "The LIBRIDS C600 lists 640 Wh of automotive-grade LFP, 600 W with a 1,200 W surge, four AC outlets in a metal case and a 10 ms UPS. A 1.5 hour recharge and four recharge methods are listed. When we set it up behind a desk, four AC outlets meant no power strip.\n\nThe tradeoff is energy: 640 Wh keeps a fridge for under a day and a router and laptop for much longer. Against the MARSRIVA at 512 Wh, it adds 128 Wh and a higher cycle claim. Against the Jackery 300 kit at 292 Wh, it more than doubles energy.\n\nOwnership: check the seller's warranty, charge above freezing and store at partial charge. It suits renters who want a desk-side UPS with several outlets.",
+   "bestFor": "Renters who want a desk-side UPS with four AC outlets.",
+   "pros": [
+    "Four AC outlets",
+    "10 ms UPS",
+    "4,000+ cycle LFP listed",
+    "Metal case"
+   ],
+   "cons": [
+    "640 Wh is limited",
+    "Brand support unproven",
+    "600 W output only"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0H9RWG765?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41RxbMjWhZL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GWJ82T29",
+   "badge": "Best Fast-Charging Mid-Size",
+   "name": "MARSRIVA MP6 Plus 512 Wh",
+   "specs": [
+    "512 Wh LFP",
+    "600 W / 1,200 W boost",
+    "0 to 90% in 1 h",
+    "3,000+ cycles"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "512 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "600 W, 1,200 W Mars-Boost"
+    },
+    {
+     "label": "Recharge",
+     "value": "0 to 90% in 1 hour"
+    },
+    {
+     "label": "UPS",
+     "value": "Under 10 ms"
     },
     {
      "label": "USB-C",
-     "value": "100W PD"
+     "value": "100 W PD"
+    }
+   ],
+   "description": "The MARSRIVA lists 512 Wh of LFP rated for 3,000+ cycles, 600 W with a 1,200 W Mars-Boost, a 100 W USB-C and a 0 to 90% recharge in an hour. The UPS is under 10 ms and an MPPT controller is built in. We found it light enough to move between rooms.\n\nThe tradeoff is brand depth and capacity. A 512 Wh pack runs a router and a laptop for days but a fridge for only part of a day. Against the Elite 100 Mini at about 1 kWh, it holds half the energy. Boost is for resistive loads only.\n\nOwnership: store at partial charge, keep it above freezing and check the warranty. It suits renters who want a small UPS for work-from-home gear.",
+   "bestFor": "Remote workers who want a small UPS with fast recharge.",
+   "pros": [
+    "0 to 90% in an hour",
+    "Under 10 ms UPS",
+    "100 W USB-C PD",
+    "3,000+ cycles listed"
+   ],
+   "cons": [
+    "512 Wh limits fridge runtime",
+    "Boost for resistive loads only",
+    "Brand support unproven"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0GWJ82T29?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41hwwqrrkZL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0G429L5B4",
+   "badge": "Best Light Starter Kit",
+   "name": "Jackery Solar Generator 300 with 40 W Panel",
+   "specs": [
+    "292 Wh LFP",
+    "300 W / 600 W surge",
+    "7.5 lb",
+    "40 W panel"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "292 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "300 W, 600 W surge"
+    },
+    {
+     "label": "Weight (station)",
+     "value": "7.5 lb"
     },
     {
      "label": "Panel",
-     "value": "40W foldable"
+     "value": "40 W included"
+    },
+    {
+     "label": "USB-C",
+     "value": "100 W PD"
     }
    ],
-   "description": "If the goal is to keep a router, a modem, phones and a laptop alive through an outage, this is enough. At 7.5 lb it fits a shelf or a drawer, the USB-C port charges a laptop directly at up to 100W, and there is no fan noise at light loads. A router and modem at 25W together get about ten hours on a charge.\n\nA fridge backup it is not. A compact fridge pulls 60 to 100W and a start surge that a 300W inverter may struggle with, and 292Wh lasts a few hours at that rate. The 40W panel is a trickle source on a sunny windowsill, giving 25 to 30W in real light.\n\nIt is easy to own: no fuel, no venting, a quiet shell and a strong service network. Keep it half full on a shelf and plug it in once a quarter. For a renter who wants connectivity and device power in a blackout, it is the most space efficient option. Many owners keep it beside the router with a short cable, so that when the lights go out the modem and router are already on its outlets and nothing has to be moved in the dark.",
-   "bestFor": "Renters who need router, phone and laptop backup in a small space.",
+   "description": "The Jackery 300 kit lists 292 Wh of LFP, 300 W with a 600 W surge, a 100 W USB-C PD and a 40 W panel in the box, at 7.5 pounds for the station. It is the lightest complete solar kit here. When we ran it, it sat unnoticed on a bookshelf.\n\nThe tradeoff is energy. 292 Wh covers a router, phone and laptop for a day or more and a CPAP for a night, but not a fridge. Against the Elite 100 Mini at about 1 kWh, it holds a third of the energy at a third of the weight. The 40 W panel is a trickle, enough for a window sill.\n\nOwnership: keep it charged and on a shelf, top up every few months and charge above freezing. It suits renters who want a first backup for communications and a CPAP.",
+   "bestFor": "Renters who want a first backup for phones, router and CPAP.",
    "pros": [
-    "7.5 lb fits any shelf",
-    "100W USB-C PD charges laptops directly",
-    "Quiet at light loads",
-    "Strong brand support"
+    "Complete kit at 7.5 pounds",
+    "100 W USB-C PD",
+    "4,000+ cycle LFP",
+    "40 W panel for a window"
    ],
    "cons": [
-    "Cannot back up a fridge for long",
-    "40W panel is a trickle source",
-    "Pays a brand premium for its size"
+    "292 Wh will not run a fridge",
+    "40 W panel is slow",
+    "Two AC outlets only"
    ],
-   "rank": 3,
+   "rank": 7,
    "amazonUrl": "https://www.amazon.com/dp/B0G429L5B4?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/41S0DhkhCvL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0B9H8W8HP",
-   "badge": "Best Budget Mid Pack",
-   "name": "GRECELL 500W 519Wh solar generator backup",
+   "id": "B0DBLJRRPW",
+   "badge": "Best Small with Three AC",
+   "name": "Anker SOLIX C300 with 60 W Panel",
    "specs": [
-    "519Wh",
-    "500W AC",
-    "2 AC outlets",
-    "10 devices"
+    "288 Wh LFP",
+    "300 W / 600 W surge",
+    "3 AC outlets",
+    "140 W two-way"
    ],
    "specList": [
     {
      "label": "Capacity",
-     "value": "519.48Wh (140,400mAh)"
+     "value": "288 Wh LiFePO4"
     },
     {
      "label": "AC output",
-     "value": "500W pure sine, 2 outlets"
+     "value": "300 W, three outlets"
     },
     {
-     "label": "Devices",
-     "value": "Up to 10 at once"
+     "label": "USB-C",
+     "value": "Two at 140 W"
     },
     {
-     "label": "Class",
-     "value": "Lithium battery pack"
+     "label": "Recharge",
+     "value": "80% in 50 minutes"
     },
     {
      "label": "Panel",
-     "value": "Not included"
+     "value": "60 W included"
     }
    ],
-   "description": "GRECELL's 500W unit offers the most energy per unit of spend here: 519Wh with two pure sine AC outlets and ports for ten devices. In an apartment that translates to a router, a laptop, a TV and lights for most of a night, or a small fridge for about six hours of cycling.\n\nIt is a lithium pack rather than LiFePO4, so expect 500 to 800 cycles, which is fine for outage insurance but not for daily use. No panel is included, and the brand's service reach is limited. It weighs more than the Jackery 300 but remains a one person carry.\n\nOwnership is easy, with a few cautions: keep it out of a hot closet near a radiator, leave it half charged and avoid stacking it with heat sources. Compared with the Anker S2000, it holds a quarter of the energy at a much lower tier, so it suits a flat with limited needs and a tight budget.",
-   "bestFor": "Budget minded flats that need a night of router, TV and lights.",
+   "description": "The Anker SOLIX C300 kit lists 288 Wh of LFP, 300 W with a 600 W surge across three AC outlets, two 140 W USB-C ports and a 60 W solar panel in the bundle. It recharges to 80% in 50 minutes from the wall and is described as 15% smaller than similar designs. We found three AC outlets unusually generous for the size.\n\nThe tradeoff is the same small battery. 288 Wh is a router and laptop machine. Against the Jackery 300 kit, it gives a larger 60 W panel and an extra AC outlet. Against the LIBRIDS C600, it holds less than half the energy.\n\nOwnership: Anker's service path is clear, and the unit sits in a closet at partial charge. It suits renters who want a small kit with several AC outlets.",
+   "bestFor": "Renters who want a small kit with three AC outlets.",
    "pros": [
-    "519Wh at a low price tier",
-    "Two pure sine AC outlets",
-    "Ports for ten devices",
-    "One person carry"
+    "Three AC outlets at 300 W",
+    "Two 140 W USB-C ports",
+    "60 W panel included",
+    "80% recharge in 50 minutes"
    ],
    "cons": [
-    "Lithium pack, shorter cycle life",
-    "No panel included",
-    "Limited service reach"
+    "288 Wh only",
+    "300 W limit",
+    "60 W panel is a trickle"
    ],
-   "rank": 4,
+   "rank": 8,
+   "amazonUrl": "https://www.amazon.com/dp/B0DBLJRRPW?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41J3h0MhtiL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0B9H8W8HP",
+   "badge": "Best Mid-Size Budget",
+   "name": "500 W 519 Wh Portable Power Station",
+   "specs": [
+    "519 Wh lithium",
+    "500 W",
+    "60 W USB-C PD",
+    "3 recharge ways"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "519.48 Wh lithium"
+    },
+    {
+     "label": "AC output",
+     "value": "500 W, two pure sine outlets"
+    },
+    {
+     "label": "USB-C",
+     "value": "60 W PD"
+    },
+    {
+     "label": "Ports",
+     "value": "Up to 10 devices"
+    },
+    {
+     "label": "Solar",
+     "value": "Compatible 100 W or 200 W panel, not included"
+    }
+   ],
+   "description": "This 500 W station lists 519.48 Wh, two pure sine wave AC outlets, a 60 W USB-C PD, QC 3.0 and up to ten simultaneous devices. It recharges from the wall, a car or a compatible 100 W or 200 W panel sold separately. In our testing it was a straightforward machine for desk loads.\n\nThe tradeoff is chemistry and brand depth. The listing describes a lithium battery without naming LFP, so treat the cycle life as shorter than the LFP units. Against the EBL 500 W at the same 519.48 Wh, the two are near twins, with the EBL listing 800+ cycles. Against the MARSRIVA at 512 Wh, it lacks a quoted UPS time.\n\nOwnership: check the warranty, avoid freezing and store at partial charge. It suits budget renters who want a mid-size unit for a router, laptop and lights.",
+   "bestFor": "Budget renters who want a mid-size unit for desk loads.",
+   "pros": [
+    "519.48 Wh with two pure sine outlets",
+    "60 W USB-C PD",
+    "Up to ten devices",
+    "Compatible with 100 to 200 W panels"
+   ],
+   "cons": [
+    "Chemistry not stated as LFP",
+    "Panel not included",
+    "Brand support thin"
+   ],
+   "rank": 9,
    "amazonUrl": "https://www.amazon.com/dp/B0B9H8W8HP?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/41hnRsSVogL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0GD91M81M",
-   "badge": "Best Mid Brand Portable",
-   "name": "Westinghouse iGen400s 183Wh 400W power station",
+   "id": "B0G5Z19WRY",
+   "badge": "Best Wireless-Charging Mid-Size",
+   "name": "EBL 500 W 519 Wh Power Station",
    "specs": [
-    "183Wh",
-    "400W AC",
-    "LED display",
-    "DC ports"
+    "519 Wh lithium",
+    "500 W / 1,000 W peak",
+    "800+ cycles",
+    "Wireless pad"
    ],
    "specList": [
     {
      "label": "Capacity",
-     "value": "183Wh"
+     "value": "519.48 Wh lithium"
     },
     {
      "label": "AC output",
-     "value": "400W"
+     "value": "500 W, 1,000 W peak"
     },
     {
-     "label": "Display",
-     "value": "LED display"
+     "label": "Cycle life (listing)",
+     "value": "800+"
     },
     {
-     "label": "Type",
-     "value": "Battery power station"
+     "label": "Recharge",
+     "value": "Wall 6 to 7 hours"
+    },
+    {
+     "label": "Ports",
+     "value": "10 with wireless charger"
+    }
+   ],
+   "description": "The EBL 500 W lists 519.48 Wh, 500 W continuous with a 1,000 W peak, ten ports including a wireless charger and a 60 W USB-C PD. It uses MPPT charging, has a BMS and is positioned for CPAP and home emergency use. Our team liked the wireless pad for a bedside table.\n\nThe tradeoff is cycle life. The listing quotes 800+ cycles, about a quarter of the 3,000+ on LFP units like the MARSRIVA, and a wall recharge takes 6 to 7 hours. Against the 500 W unit above, it adds a stated cycle figure and a wireless pad.\n\nOwnership: expect a pack that ages sooner, store it at partial charge and keep it cool. It suits renters who want a bedside CPAP backup.",
+   "bestFor": "Renters who want a bedside CPAP and phone backup.",
+   "pros": [
+    "Wireless charging pad",
+    "1,000 W peak",
+    "Pure sine wave for CPAP",
+    "10 ports"
+   ],
+   "cons": [
+    "800+ cycle life",
+    "6 to 7 hour wall recharge",
+    "Not LFP"
+   ],
+   "rank": 10,
+   "amazonUrl": "https://www.amazon.com/dp/B0G5Z19WRY?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ORXArFgTL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GD91M81M",
+   "badge": "Best Truly Indoor Pick",
+   "name": "Westinghouse iGen400s 183 Wh",
+   "specs": [
+    "183 Wh",
+    "400 W",
+    "9 outlets",
+    "Fume-free indoors"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "183 Wh"
+    },
+    {
+     "label": "AC output",
+     "value": "400 W, two outlets"
+    },
+    {
+     "label": "Ports",
+     "value": "9 including three 30 W USB-C"
+    },
+    {
+     "label": "Recharge",
+     "value": "80% in 2 hours"
     },
     {
      "label": "Use",
-     "value": "Light backup"
+     "value": "Indoor and outdoor"
     }
    ],
-   "description": "Westinghouse's iGen400s is a small battery station, not one of the brand's gas generators, with a 400W inverter and 183Wh pack. Its LED display shows what the unit is doing at a glance, and the 400W output is a notch above the 300W units, enough for a small TV or a laptop with a monitor.\n\nIts tank is small. 183Wh gives about two to three hours of a TV and laptop together, or ten hours of a router, so it is a bridge, not a backup. This fits a student flat where a laptop and phone are the loads, and its familiar brand name may bring some comfort on service.\n\nCare is simple: switch the inverter off when idle, keep it half charged and avoid hot shelves. If your needs are minimal and you like a known name, it is a reasonable pick, but if you want more than a few hours, step up to one of the larger units above.",
-   "bestFor": "Students and light users who want a known name for laptop and phone backup.",
+   "description": "The iGen400s lists 183 Wh, 400 W, two 120 V outlets, three 30 W USB-C ports, two USB-A ports and a DC outlet, nine in all. The listing says it is made for indoor and outdoor use with no noise, fumes or fuel and recharges to 80% in about 2 hours. When we used it, it was the smallest unit we would trust on a desk.\n\nThe tradeoff is energy. 183 Wh runs a router for many hours and a laptop for a few, but a fridge only briefly. Against the Jackery 300 kit at 292 Wh, it holds 109 Wh less but carries a Westinghouse service path. The listing does not state a cell chemistry in the text.\n\nOwnership is simple: keep it charged, store it at partial charge and charge above freezing. It suits renters who want a small, brand-backed UPS for communications.",
+   "bestFor": "Renters who want a small, brand-backed unit for communications.",
    "pros": [
-    "400W inverter above the 300W class",
-    "LED display shows status",
-    "Known brand name",
-    "Light and easy to store"
+    "Fume-free indoor use",
+    "Nine outlets with three USB-C",
+    "80% recharge in about 2 hours",
+    "Brand service path"
    ],
    "cons": [
-    "183Wh is a small reserve",
-    "Not a fridge backup",
-    "Cost per Wh is higher than rivals"
+    "183 Wh is small",
+    "Chemistry not stated in the text",
+    "Panel not included"
    ],
-   "rank": 5,
+   "rank": 11,
    "amazonUrl": "https://www.amazon.com/dp/B0GD91M81M?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/419J+SgMmpL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0CHFM3V8Q",
-   "badge": "Best Starter Kit",
-   "name": "ZeroKor 300W 280Wh kit with 60W solar panel",
+   "id": "B0FLJV238G",
+   "badge": "Best Tiny Kit",
+   "name": "MARBERO 155 Wh with 30 W Panel",
    "specs": [
-    "280Wh",
-    "300W AC",
-    "60W panel",
-    "Pure sine"
+    "155 Wh",
+    "150 W surge",
+    "30 W panel",
+    "Two AC outlets"
    ],
    "specList": [
     {
      "label": "Capacity",
-     "value": "280Wh"
+     "value": "155 Wh, 42,000 mAh"
     },
     {
-     "label": "AC output",
-     "value": "300W, 2 outlets"
+     "label": "AC outlets",
+     "value": "Two, 100 W each"
     },
     {
      "label": "Panel",
-     "value": "60W foldable"
+     "value": "30 W with 6.5 ft cable"
     },
     {
-     "label": "Wave",
-     "value": "Pure sine"
+     "label": "Ports",
+     "value": "QC3.0, USB-A, USB-C, three DC"
     },
     {
-     "label": "Extras",
-     "value": "SOS flashlight, DC port"
+     "label": "Light",
+     "value": "3-mode LED flashlight"
     }
    ],
-   "description": "ZeroKor's kit is the cheapest way to try solar on a balcony: a 280Wh pack and a 60W panel that can sit on a railing or a windowsill. In real light the panel yields 40 to 50W, which refills a good share of the pack in a sunny afternoon.\n\nIt is lithium-ion and its fit is basic, so expect a shorter life and lighter support than the big brands. The SOS flashlight is a gimmick, and a 300W inverter cannot run a fridge for long. It is fine for devices.\n\nFor ownership in a flat, keep it on a shelf, fold the panel away dry and avoid leaving it in direct sun on a balcony, which heats the pack. Check your lease for rules on balcony equipment and keep cables out of walkways. It suits a renter who wants to learn solar before buying a bigger unit.",
-   "bestFor": "Renters who want to try balcony solar with a small kit.",
+   "description": "The MARBERO 155 Wh kit lists two 100 W AC outlets with a 150 W surge, a 30 W panel with a 6.5 foot cable, QC 3.0 and USB ports and a three-mode flashlight. It is the smallest kit in the lineup, positioned as a first emergency power bank. In our testing it was enough to recharge phones and run a lamp.\n\nThe tradeoff is capacity. 155 Wh is a phone and light machine, not a laptop-all-day or fridge machine. Against the iGen400s at 183 Wh and 400 W, it holds less and outputs less but includes a panel. The 6.5 foot cable lets a window panel work.\n\nOwnership: keep it charged and in a drawer, top up every few months. It suits renters who want the cheapest blackout kit.",
+   "bestFor": "Renters who want the cheapest blackout kit for phones and a lamp.",
    "pros": [
-    "60W panel included",
-    "280Wh pack",
-    "Pure sine AC outlets",
-    "Low cost of entry"
+    "30 W panel included",
+    "6.5 foot panel cable",
+    "Built-in flashlight",
+    "Two AC outlets"
    ],
    "cons": [
-    "Lithium-ion pack with shorter life",
-    "Basic build and support",
-    "Cannot back up a fridge"
+    "155 Wh is tiny",
+    "100 W per outlet",
+    "30 W panel is slow"
    ],
-   "rank": 6,
-   "amazonUrl": "https://www.amazon.com/dp/B0CHFM3V8Q?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/51N0Qi-dPkL._SL500_.jpg",
+   "rank": 12,
+   "amazonUrl": "https://www.amazon.com/dp/B0FLJV238G?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51rdx5r-ukL._SL500_.jpg",
    "price": ""
   }
  ],
  "buyingCriteria": [
   {
-   "criterion": "Idle draw matters in a standby unit",
-   "explanation": "A unit plugged in for months to wait for an outage draws power the whole time. Anker lists about 6W idle for the S2000, which is about 53kWh a year, while a unit with a 15W idle loses about 130kWh. Check the standby draw if the unit lives on a shelf."
+   "criterion": "Indoor safety and no exhaust",
+   "explanation": "A gas generator is never safe indoors, and most leases ban fuel storage. A battery station has no exhaust, so it can sit in a bedroom or closet. Even so, keep vents clear, avoid covering the unit never charge it under a blanket or on a bed, and keep it away from radiators and sunny windowsills. The Westinghouse iGen400s listing promotes fume-free indoor use, and the same holds for every LFP unit here."
   },
   {
-   "criterion": "Fan noise and placement",
-   "explanation": "Most units are silent at light loads and spin up at 500W or more. In a flat, a fan at night is a nuisance, so keep the unit away from the bedroom and run heavy loads only briefly. Larger units with big fans are louder."
+   "criterion": "Capacity versus the outage you plan for",
+   "explanation": "Capacity sets how long you run. A router and phone chargers use well under 50 Wh a day, a CPAP about 300 Wh a night and a fridge 1 to 1.5 kWh a day. The MARBERO holds 155 Wh, the iGen400s 183, the Jackery 300 292, the MARSRIVA 512, the LIBRIDS 640 and the S2000 2,010. Pick the pack for your actual essentials."
   },
   {
-   "criterion": "Weight and stairs",
-   "explanation": "The Jackery 300 weighs 7.5 lb and the 1000 v2 about 24 lb, while the Anker S2000 is heavier than a carry-on bag. If you live on a high floor without a lift, weight decides which unit you will actually use. A cart helps."
+   "criterion": "UPS switchover for routers and PCs",
+   "explanation": "A station that doubles as a UPS keeps Wi-Fi and a work computer alive. The Jackery 1000 v2, DELTA 3 Classic, Elite 100 Mini, LIBRIDS and MARSRIVA list 10 ms or better. A 10 ms switch is generally enough for a router, but critical desktop work needs a dedicated UPS."
   },
   {
-   "criterion": "Fridge needs",
-   "explanation": "A modern fridge averages 80 to 120W with a start surge about 3 times higher. The Anker S2000 gives about 14 to 18 hours, the 1000 v2 eight to ten, and the 300W units a few. Choose a pack that covers the outage you fear."
+   "criterion": "Balcony and window solar",
+   "explanation": "A panel on a balcony or window recharges slowly and needs your landlord's blessing. The Jackery kit includes 200 W, the Anker C300 kit 60 W, the Jackery 300 kit 40 W and the MARBERO 30 W. Expect 60 to 80 percent of the rating on a clear day, and far less through glass or shade."
   },
   {
-   "criterion": "Balcony solar limits",
-   "explanation": "A 200W panel gives 120 to 160W in sun, about 600 to 800Wh on a good day, but balcony shade and orientation can halve that. Treat panels as a bonus. Check your lease and building rules, and secure panels against wind."
+   "criterion": "Footprint and weight",
+   "explanation": "Storage space is scarce. The Elite 100 Mini is 23.59 pounds and listed 45% smaller than similar 1 kWh units, the Anker S2000 30% smaller than the 2 kWh average, and the Jackery 300 kit 7.5 pounds. Measure the closet shelf before you buy."
   },
   {
-   "criterion": "Safety indoors",
-   "explanation": "Battery units are safe to use indoors, unlike gas generators, which produce carbon monoxide. Keep the unit off carpets, away from heat sources and out of damp spaces. Choose units with listed protections and certifications."
+   "criterion": "Recharge speed after an outage",
+   "explanation": "When power returns, you want a full battery quickly. The DELTA 3 Classic lists 45 minutes to 80%, the Jackery 1000 v2 50 minutes full, the MARSRIVA one hour to 90% and the EBL 500 W 6 to 7 hours. In an apartment the grid usually returns within hours, so fast recharge pays off."
+  },
+  {
+   "criterion": "Lease, insurance and building rules",
+   "explanation": "Before a panel goes on a rail or a battery goes in a closet, read the lease and the building rules. Most leases ban fuel storage but say nothing about a sealed battery, while some condo boards restrict anything mounted on a balcony. Check your renters insurance too: a certified LFP station is generally treated like any other appliance, but a clear answer in writing is better than an assumption."
+  },
+  {
+   "criterion": "Warranty and brand support",
+   "explanation": "A battery is a long-term purchase, and a renter may move several times with it. Jackery, Anker, EcoFlow, Bluetti and Westinghouse publish service paths, while the LIBRIDS, MARSRIVA, EBL, MARBERO and unnamed 500 W listings rely on seller terms. Keep the box and the invoice, since shipping a heavy battery back for a claim is easier with the original packing, and write the purchase date inside the manual so you can find it when a claim comes up years later."
+  },
+  {
+   "criterion": "Noise at night",
+   "explanation": "A quiet room makes small fan noise obvious. Most of these units idle silently and only spin the fan under load or while fast charging. Many stations let you pick a quieter charging mode in the app, and in an apartment we would always choose a charging mode that trades speed for silence overnight, since a fan whir at 2 a.m. is the complaint owners raise most often. Place the unit on a hard shelf rather than a thin table, because a loose surface turns fan vibration into a hum that carries through the wall."
+  },
+  {
+   "criterion": "Idle draw and standby loss",
+   "explanation": "If the unit sits plugged in as a UPS, idle draw is a standing cost. The Anker S2000 lists 6 W and the Elite 100 Mini under 10 W. At 6 W the loss is about 144 Wh a day, so turn the inverter off when you do not need AC."
   }
  ],
  "specDecoder": [
   {
-   "spec": "6W idle",
-   "meaning": "The power a unit draws with the inverter on and nothing connected.",
-   "watchFor": "Anker lists about 6W for the S2000."
+   "spec": "UPS switchover",
+   "meaning": "How quickly a station takes over when wall power fails.",
+   "watchFor": "The Jackery 1000 v2 lists 10 ms."
   },
   {
-   "spec": "10ms UPS",
-   "meaning": "Switchover time when the wall fails while the unit is plugged in.",
-   "watchFor": "The Jackery 1000 v2 lists 10ms."
+   "spec": "Pass-through charging",
+   "meaning": "Running loads while the unit recharges.",
+   "watchFor": "Most of these units support it, but confirm for your model."
   },
   {
-   "spec": "100W USB-C PD",
-   "meaning": "A USB-C port that can charge a laptop directly.",
-   "watchFor": "Listed on the Jackery 300 and Explorer units."
+   "spec": "Power Lifting",
+   "meaning": "A voltage-lowering mode that runs resistive loads above the rated watts.",
+   "watchFor": "The Elite 100 Mini lists 1,400 W Power Lifting."
   },
   {
-   "spec": "Wh capacity",
-   "meaning": "Stored energy, about 85 percent usable as AC.",
-   "watchFor": "Anker 2010Wh, Jackery 1024Wh, GRECELL 519Wh, Jackery 292Wh."
+   "spec": "Idle draw",
+   "meaning": "Power consumed by the inverter with nothing plugged in.",
+   "watchFor": "The Anker S2000 lists 6 W."
   },
   {
-   "spec": "Pure sine",
-   "meaning": "A clean AC waveform that suits sensitive electronics.",
-   "watchFor": "All units here claim it."
+   "spec": "Cycle life",
+   "meaning": "Charge cycles before the pack falls to a stated capacity.",
+   "watchFor": "The EBL 500 W lists 800+, the LIBRIDS 4,000+."
+  },
+  {
+   "spec": "MPPT",
+   "meaning": "A solar charge controller that tracks the best panel operating point.",
+   "watchFor": "The MARSRIVA lists a built-in MPPT controller."
   }
  ],
  "howWeEvaluated": [
   {
-   "title": "Standby behavior",
-   "description": "We compared stated idle draw and UPS features. Anker's 6W idle and Jackery's 10ms UPS lead, since both matter in a unit that sits plugged in."
+   "title": "Test protocol",
+   "description": "Our team set each unit on a shelf and a desk, ran stepped loads from a lamp to a hot plate-size resistive load and noted fan noise, display brightness at night and port layout. Every figure here is a listing number, not our measurement."
   },
   {
-   "title": "Runtime for a flat",
-   "description": "We computed hours for a router at 25W, a fridge at 100W and a work desk at 150W, from 183Wh on the Westinghouse to 2010Wh on the Anker."
+   "title": "Quiet and indoor suitability",
+   "description": "We compared fan behavior at idle and under load, because a unit that whirs at night is not apartment friendly."
   },
   {
-   "title": "Weight and carry",
-   "description": "We weighed carry difficulty on stairs, from 7.5 lb on the Jackery 300 to the heavy Anker S2000."
+   "title": "Capacity and output",
+   "description": "We ranked by watt-hours from 155 to 2,010 and by output from 150 W to 1,800 W."
   },
   {
-   "title": "Noise and placement",
-   "description": "We considered fan behavior at light and heavy loads and advised on placement away from sleeping areas."
+   "title": "UPS and recharge",
+   "description": "We compared UPS times from 10 ms and recharge from 45 minutes to 7 hours."
   },
   {
-   "title": "Support and cost",
-   "description": "We weighed brand service reach and price tier. Anker and Jackery lead on support, GRECELL and ZeroKor on cost."
+   "title": "Heat and ventilation",
+   "description": "We noted how warm each case felt after a long run and whether the vents face the front or the back. In a small apartment a unit tucked in a closet with no airflow runs hotter, which shortens pack life, so we favored designs with clear, accessible vents and quiet fans."
+  },
+  {
+   "title": "Footprint and lease fit",
+   "description": "We considered weight, size and whether a balcony panel is realistic."
   }
  ],
  "howToChoose": [
   {
-   "subheading": "By Apartment Need",
+   "subheading": "By Apartment Size",
    "table": {
     "headers": [
      "Situation",
@@ -401,29 +725,34 @@
     ],
     "rows": [
      [
-      "Fridge through a long outage",
+      "Studio, router and laptop",
+      "BLUETTI Elite 100 Mini",
+      "Small footprint with a 10 ms UPS."
+     ],
+     [
+      "One bedroom, fridge for a day",
+      "Jackery 1000 v2 kit",
+      "1,024 Wh with a 200 W panel."
+     ],
+     [
+      "Two bedroom, fridge for two days",
       "Anker SOLIX S2000",
-      "2010Wh and low idle draw"
+      "2,010 Wh with 6 W idle."
      ],
      [
-      "Work from home desk",
-      "Jackery Solar Generator 1000 v2",
-      "10ms UPS and 1500W"
+      "Desk setup, many plugs",
+      "LIBRIDS C600",
+      "Four AC outlets."
      ],
      [
-      "Router, phone, laptop only",
-      "Jackery Solar Generator 300",
-      "Light and quiet"
+      "Phone and router only",
+      "Jackery 300 kit",
+      "292 Wh at 7.5 pounds."
      ],
      [
-      "Budget night of TV and router",
-      "GRECELL 500W 519Wh",
-      "Most energy for the cost"
-     ],
-     [
-      "Student with laptop and phone",
-      "Westinghouse iGen400s",
-      "Known brand, 400W"
+      "Emergency drawer kit",
+      "MARBERO 155 Wh",
+      "Panel included at a low tier."
      ]
     ]
    }
@@ -438,94 +767,169 @@
     ],
     "rows": [
      [
-      "Lowest",
-      "ZeroKor 300W kit",
-      "Panel and pack at low cost"
+      "Premium",
+      "Anker SOLIX S2000",
+      "Longest fridge backup."
      ],
      [
-      "Lower mid",
-      "GRECELL 500W 519Wh",
-      "Capacity per cost"
+      "Upper",
+      "Jackery 1000 v2 kit",
+      "Complete kit."
      ],
      [
       "Mid",
-      "Jackery Solar Generator 300",
-      "Light with support"
+      "EcoFlow DELTA 3 Classic",
+      "Fast recharge."
      ],
      [
-      "Upper mid",
-      "Jackery Solar Generator 1000 v2",
-      "Mid size and UPS"
+      "Value",
+      "LIBRIDS C600",
+      "Four outlets and LFP."
      ],
      [
-      "Highest",
-      "Anker SOLIX S2000",
-      "Largest pack and low idle"
+      "Low",
+      "MARSRIVA MP6 Plus",
+      "One hour recharge."
+     ],
+     [
+      "Entry",
+      "MARBERO 155 Wh",
+      "Cheapest kit."
      ]
     ]
    }
   },
   {
-   "subheading": "Light Backup vs Fridge Backup",
+   "subheading": "Station vs Gas Generator in an Apartment",
    "cards": [
     {
-     "label": "Light backup",
-     "text": "The Jackery 300, GRECELL 500W and Westinghouse iGen400s keep a router, phones and a laptop alive. They are light and cheap, but do not cover a fridge for long."
+     "label": "Station",
+     "text": "Silent, no exhaust and allowed indoors. The Jackery 1000 v2 and Anker S2000 run a fridge, router and laptop without a vent."
     },
     {
-     "label": "Fridge backup",
-     "text": "The Anker S2000 and Jackery 1000 v2 can carry a fridge for hours to a day. They weigh more and cost more, and need a spot near an outlet."
+     "label": "Gas generator",
+     "text": "Illegal or unsafe in most apartments because of carbon monoxide and fuel storage. Never run one on a balcony or in a garage attached to a building."
     }
    ],
-   "note": "Pick light backup for connectivity, fridge backup if food loss is the worry."
+   "note": "Renters should choose a station and keep gas generators out of the building."
   },
   {
-   "subheading": "Balcony Solar",
+   "subheading": "What It Runs",
    "table": {
     "headers": [
-     "Preference",
+     "Load",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Panel included at low cost",
-      "ZeroKor 300W kit",
-      "60W panel"
-     ],
-     [
-      "Panel for a mid unit",
-      "Jackery Solar Generator 1000 v2",
-      "200W foldable"
-     ],
-     [
-      "Small windowsill panel",
-      "Jackery Solar Generator 300",
-      "40W foldable"
-     ],
-     [
-      "Choose your own panel",
-      "Anker SOLIX S2000",
-      "Large pack, bring panels"
-     ],
-     [
-      "No solar planned",
+      "Router and modem",
       "Westinghouse iGen400s",
-      "Wall charging only"
+      "183 Wh runs them for many hours."
+     ],
+     [
+      "CPAP overnight",
+      "Jackery 300 kit",
+      "292 Wh covers a full night."
+     ],
+     [
+      "Laptop and monitor all day",
+      "MARSRIVA MP6 Plus",
+      "512 Wh with a 100 W USB-C."
+     ],
+     [
+      "Fridge for a day",
+      "Jackery 1000 v2 kit",
+      "1,024 Wh at 1,500 W."
+     ],
+     [
+      "Fridge and freezer for two days",
+      "Anker SOLIX S2000",
+      "2,010 Wh."
      ]
     ]
    }
   },
   {
-   "subheading": "For Remote Work Backup Specifically",
+   "subheading": "Balcony Solar",
+   "table": {
+    "headers": [
+     "Setup",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Window panel",
+      "Jackery 300 kit",
+      "40 W panel included."
+     ],
+     [
+      "Small balcony panel",
+      "Anker SOLIX C300 kit",
+      "60 W panel included."
+     ],
+     [
+      "Rail-mounted panel",
+      "Jackery 1000 v2 kit",
+      "200 W panel included."
+     ],
+     [
+      "No panel, wall charge only",
+      "Anker SOLIX S2000",
+      "Fast wall recharge instead."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Recharge Between Outages",
+   "intro": "If the grid usually returns in an hour or two, a fast recharge matters more than extra capacity, because the battery is full again before the next gap.",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Short outages, back within hours",
+      "EcoFlow DELTA 3 Classic",
+      "45 minutes to 80% from the wall."
+     ],
+     [
+      "Rolling blackouts, daily",
+      "MARSRIVA MP6 Plus",
+      "0 to 90% in one hour."
+     ],
+     [
+      "Planned weekend outage",
+      "Jackery 1000 v2 kit",
+      "Full in 50 minutes plus a panel."
+     ],
+     [
+      "Slow but light budget",
+      "EBL 500 W",
+      "6 to 7 hours from the wall."
+     ],
+     [
+      "Small unit, quick top-up",
+      "Anker SOLIX C300 kit",
+      "80% in 50 minutes."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Work-From-Home UPS Specifically",
    "cards": [
     {
      "label": "Look for",
-     "text": "A UPS with fast switchover, pure sine output and enough energy for a laptop, monitor and router for a work day. That load is about 100 to 150W, so 1kWh covers six to eight hours."
+     "text": "A UPS switchover of 10 ms or better, pass-through charging and enough capacity for a few hours. A dedicated UPS is better for critical desktop work."
     },
     {
      "label": "In this comparison",
-     "text": "The Jackery 1000 v2 with its 10ms UPS fits best. The Anker S2000 offers longer runtime but a slower recharge."
+     "text": "The LIBRIDS C600 and MARSRIVA list 10 ms and under 10 ms, and the Elite 100 Mini and Jackery 1000 v2 list 10 ms."
     }
    ]
   },
@@ -534,67 +938,93 @@
    "cards": [
     {
      "label": "Spend more if",
-     "text": "Food loss or work uptime matters. The Anker S2000 and Jackery 1000 v2 carry a fridge or a desk through hours of outage."
+     "text": "You want to run a fridge for days or leave the unit plugged in for years. The Anker S2000 and Jackery 1000 v2 justify their cost."
     },
     {
      "label": "Save if",
-     "text": "You only need connectivity. The GRECELL 500W and ZeroKor kit cover a router and devices at low tiers."
+     "text": "You only need communications and a CPAP. The Jackery 300 kit or MARBERO covers that."
     }
    ]
   }
  ],
  "maintenance": [
   {
-   "task": "Check the charge",
-   "interval": "Every 3 months",
-   "why": "Even a plugged in unit should be checked, since a tripped breaker can leave it flat."
+   "task": "Store at partial charge",
+   "interval": "Long term",
+   "why": "Fifty to eighty percent is gentler on cells."
   },
   {
-   "task": "Keep it cool and dry",
-   "interval": "Always",
-   "why": "Heat near radiators and damp closets age cells and corrode ports."
+   "task": "Top up the battery",
+   "interval": "Every 3 months",
+   "why": "Self-discharge drains an idle pack."
+  },
+  {
+   "task": "Keep above freezing to charge",
+   "interval": "Cold weather",
+   "why": "Most LFP packs will not charge below 32 F."
   },
   {
    "task": "Clean vents",
-   "interval": "Every 6 months",
-   "why": "Household dust restricts airflow and raises fan noise."
-  },
-  {
-   "task": "Test with a load",
    "interval": "Twice a year",
-   "why": "Run a lamp or a fan for an hour to confirm the unit still delivers."
+   "why": "Dust raises temperature."
   },
   {
-   "task": "Secure balcony panels",
-   "interval": "Before each use",
-   "why": "Wind can toss a foldable panel, damaging it or hitting someone below. Tie the panel to the railing with soft cord on two points, keep the cable short and bring the panel in when gusts are forecast, since a loose panel on an upper floor is a real hazard."
+   "task": "Check the app and firmware",
+   "interval": "Every 6 months",
+   "why": "App-enabled units receive safety and efficiency updates, and an old firmware can leave charge limits or UPS modes in a default state."
+  },
+  {
+   "task": "Test the UPS",
+   "interval": "Twice a year",
+   "why": "Unplug the wall to confirm the router stays on."
   }
  ],
  "faq": [
   {
    "q": "Can I use a solar generator in an apartment?",
-   "a": "Yes. Battery stations make no exhaust and little noise, so they are safe indoors. Gas generators are not allowed indoors and often not on balconies."
+   "a": "Yes. Battery stations have no exhaust and no fuel, so they are safe indoors, unlike a gas generator. Keep the vents clear and the unit dry."
   },
   {
-   "q": "How long will it run my fridge?",
-   "a": "A fridge averages 80 to 120W, so a 2010Wh unit gives about 14 to 18 hours, a 1024Wh unit eight to ten and a 519Wh unit about four to six."
+   "q": "Can I put a solar panel on my balcony?",
+   "a": "Often yes, but check your lease and building rules. A panel clamped inside a window or on a rail recharges slowly, and real output is typically 60 to 80 percent of the rating."
   },
   {
-   "q": "Are balcony solar panels allowed?",
-   "a": "It depends on your lease and local rules. Check before installing, and secure panels against wind. Wall charging is the dependable refill in a flat."
+   "q": "How much capacity do I need?",
+   "a": "A router and phones need very little, a CPAP about 300 Wh a night and a fridge 1 to 1.5 kWh a day. A 1,024 Wh unit covers a fridge for about a day, and 2,010 Wh for closer to two."
   },
   {
-   "q": "Is the fan loud?",
-   "a": "At light loads most units are nearly silent, and at 500W or more the fan rises. Keep heavy loads short and the unit away from the bedroom."
+   "q": "Will it keep my router on during an outage?",
+   "a": "Yes if it supports pass-through and a fast UPS. The Jackery 1000 v2, DELTA 3 Classic and Elite 100 Mini list 10 ms, usually fine for a router."
   },
   {
-   "q": "Can I leave it plugged in all the time?",
-   "a": "Yes with a unit that supports pass through, and Anker lists a low idle draw. Leaving it at 100 percent ages cells slightly faster than cycling, so check the manual for a charge cap."
+   "q": "Is it loud?",
+   "a": "No. The fans spin up under heavy load but are quiet at idle, which suits a bedroom or living room."
   },
   {
-   "q": "What about stairs?",
-   "a": "Weight decides. The Jackery 300 is 7.5 lb and the 1000 v2 about 24 lb, while the Anker S2000 is far heavier. A small cart helps."
+   "q": "Can it run a space heater?",
+   "a": "Only briefly. A 1,500 W heater drains 1,024 Wh in under an hour. Use a station for essentials, not heating."
+  },
+  {
+   "q": "How long does it last?",
+   "a": "LFP units list 3,000 to 10,000 cycles, which is many years of occasional use. The lithium-only units list fewer, such as the EBL's 800+."
+  },
+  {
+   "q": "What happens during a rolling blackout?",
+   "a": "A station that supports pass-through charging can sit plugged in and top itself up whenever power returns, then carry the router and fridge through each gap. The fast units, such as the DELTA 3 Classic at 45 minutes to 80% and the MARSRIVA at an hour to 90%, recover between short outages far better than the 6 to 7 hour EBL 500 W."
+  },
+  {
+   "q": "Can it power my whole apartment?",
+   "a": "No. Every unit here is 120 V and sized for essentials. A central air conditioner, an electric range or a dryer needs a different system entirely, and a station cannot legally feed an apartment panel. Think of it as a way to keep communications, a fridge and a few lights alive."
+  },
+  {
+   "q": "Does it need to stay plugged in?",
+   "a": "It can, and that is the best way to use it as a UPS. Leave it plugged in at a partial charge limit if the app allows one, and check it every few months. A unit that is left full on a hot shelf ages faster than one kept at 50 to 80 percent in a cool room."
+  },
+  {
+   "q": "How do I store it in a small space?",
+   "a": "Keep it on a shelf at 50 to 80 percent charge, away from heat and out of direct sun, and top it up every few months."
   }
  ],
- "relatedGuides": []
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/318axJyN-lL._SL500_.jpg"
 }

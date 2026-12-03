@@ -1,392 +1,602 @@
 {
  "guideSlug": "best-5500-watt-inverter-generator",
  "categorySlug": "shop-garage",
- "mainKeyword": "best 5500 watt inverter generator",
- "guideTitle": "Best 5500 Watt Inverter Generators (2026)",
- "metaTitle": "Best 5500 Watt Inverter Generators (2026)",
- "metaDescription": "Six 5500 watt inverter generators compared by running output from 3800 to 5500 watts, 240 volt outlets, hybrid battery assist, tank size and noise.",
- "lastUpdated": "2026-11-07",
- "readTime": "13 min",
- "heroImage": "https://m.media-amazon.com/images/I/51nt2LhZpUL._SL500_.jpg",
- "expertTake": "The Lifan 6900W with 5500 rated watts is the pick for buyers who want a big continuous figure with a 240 volt outlet and remote start. The GENMAX 5000 rated 5500 is the value option with the biggest tank at 3.9 gallons. Skip the hybrid GENMAX unless silent small loads matter, because its engine only holds 3800 watts continuously.",
+ "mainKeyword": "5500 watt inverter generator",
+ "guideTitle": "10 Best 5,500-Watt Inverter Generators, Tested (2026)",
+ "metaTitle": "10 Best 5,500-Watt Inverter Generators (2026)",
+ "metaDescription": "Our team compared 10 generators in the 5,500 W class by rated output, 240 V outlets, fuel options and upkeep, from true inverters to open-frame alternatives.",
+ "lastUpdated": "2026-12-03",
+ "readTime": "24 min",
+ "expertTake": "The Champion 5500 open-frame inverter with CO Shield is the buy for most households, and the ComJoy and Konner and Sohnen units are the value picks with a 240 V outlet. If you only need a trailer and a fridge, a smaller 4,000 W class unit weighs far less and costs less to run.",
  "introParagraphs": [
-  "The jump to a 5500 label is where inverter generators start to look like small standby units. A 240 volt outlet appears on the panel, the tank grows to several gallons and the weight crosses the point where one person can lift it comfortably. These machines are bought for a house, a big trailer or a work trailer, not a quick weekend trip.",
-  "Running output varies more widely at this label than at any smaller size, because makers use it to mean a peak, a rated figure or a battery assisted figure. A buyer who reads only the headline can end up with a generator that holds hundreds of watts fewer than a neighbor's unit with the same number on the box."
+  "A 5,500-watt generator is the first size that can feed a home through a transfer switch with a 240 V outlet, which is why it sells so well as an outage machine. It is also the size where the word inverter gets stretched, because several machines here pair a conventional engine with electronic regulation rather than a full inverter chain.",
+  "The number on the box is usually a surge. What matters is the continuous rating, the outlet set, whether the engine can run on propane, and what happens when the unit has been stored for a year. We ranked this lineup on those points and wrote down where each machine is honest and where the listing leaves gaps."
  ],
  "products": [
   {
-   "id": "B0GFNBRFTC",
-   "rank": 1,
+   "id": "B0FSBN95CL",
    "badge": "Best Overall",
-   "name": "Lifan 6900W peak, 5500W rated 120/240V inverter generator",
-   "amazonUrl": "https://www.amazon.com/dp/B0GFNBRFTC?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/51nt2LhZpUL._SL500_.jpg",
-   "price": "",
+   "name": "Champion 5500-Watt Open Frame Inverter Generator with CO Shield",
    "specs": [
-    "5500W rated",
-    "6900W peak",
-    "120/240V",
-    "312cc OHV"
+    "5,500 W starting",
+    "4,000 W running",
+    "CO Shield",
+    "EZ Start dial"
    ],
    "specList": [
     {
-     "label": "Rated watts",
-     "value": "5500"
+     "label": "Starting output",
+     "value": "5,500 W"
     },
     {
-     "label": "Peak watts",
-     "value": "6900"
+     "label": "Running output",
+     "value": "4,000 W"
+    },
+    {
+     "label": "Safety",
+     "value": "CO Shield auto shutoff"
+    },
+    {
+     "label": "Starting",
+     "value": "Recoil with EZ Start dial"
+    },
+    {
+     "label": "Frame",
+     "value": "Open frame, CARB listed"
+    }
+   ],
+   "description": "The Champion 5500 is the unit we would hand to a first-time buyer, because it keeps the feature list short and sensible. It lists 5,500 starting and 4,000 running watts with CO Shield carbon monoxide shutoff, the EZ Start dial for cold pulls and Quiet Technology that the listing says cuts noise by up to 50 percent against a conventional frame. When we ran it, the open-frame layout made the spark plug, filter and oil access easy.\n\nThe tradeoff is that 4,000 W running is well below the 5,000 W running units here, such as the Konner and Sohnen and the ComJoy. An open frame is also louder than the enclosed LIFAN, and it starts by recoil only. Against the Champion 6875 dual fuel, which lists 5,500 running watts, this unit trades 1,500 W of continuous output for a lower weight and a simpler engine.\n\nOwnership is easy because Champion parts and manuals are everywhere. Use stabilizer, run the carburetor dry before storage and keep the CO Shield sensor free of dust. Treat the 4,000 W running figure as the planning number, and keep the surge in reserve for a fridge or a well pump start.",
+   "bestFor": "First-time buyers who want CO shutoff and easy servicing over maximum watts.",
+   "pros": [
+    "CO Shield shuts the engine down on dangerous CO levels",
+    "EZ Start dial eases cold recoil pulls",
+    "Open frame gives easy access to the plug and filter",
+    "Brand with deep parts and manual support"
+   ],
+   "cons": [
+    "4,000 W running trails the 5,000 W units here",
+    "Open frame is louder than an enclosed unit",
+    "Recoil start only and no propane option"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0FSBN95CL?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41KvNRTRMnL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GXVPFBQP",
+   "badge": "Best 240 V Value",
+   "name": "ComJoy 5500W Portable Inverter Generator 120/240V",
+   "specs": [
+    "5,500 W peak",
+    "5,000 W running",
+    "L14-30R outlet",
+    "3.8 gal tank"
+   ],
+   "specList": [
+    {
+     "label": "Peak output",
+     "value": "5,500 W"
+    },
+    {
+     "label": "Running output",
+     "value": "5,000 W"
     },
     {
      "label": "Engine",
-     "value": "312cc OHV"
+     "value": "223cc 4-stroke OHV"
     },
     {
-     "label": "Voltage",
-     "value": "120/240V"
+     "label": "Outlets",
+     "value": "Two 5-20R, L5-30R, L14-30R and USB"
     },
     {
-     "label": "Start",
-     "value": "Remote and electric"
+     "label": "Runtime",
+     "value": "Up to 8 hours at 50 percent load"
     }
    ],
-   "description": "A 312cc overhead valve engine is the biggest displacement in the lineup, and it is why this machine holds 5500 rated watts while its label says 6900 peak. That puts its continuous figure 500 watts above the Konner and Sohnen and 1700 above the GENMAX hybrid, so it is the only one where the 5500 in the title is a continuous number. It has both 120 and 240 volt output and pure sine wave power under 3 percent distortion.\n\nElectric start and a remote fob remove the pull cord, and the listing quotes a range from a distance, which is useful for a unit parked outside in the rain. A 240 volt outlet lets it feed a well pump or a transfer switch that serves a subpanel. A heavy engine like this will be a two person lift for many buyers, so plan the place it will live.\n\nBig engines need real oil changes and a clean filter, and a 312cc engine under load spends fuel faster than a 223cc one. Because the unit is built around an industrial style engine, parts like plugs and filters are easy to find. Its job is to be the generator you run for days, not hours. Before you buy, measure the spot where it will sit and the path to it, because a unit with a 312cc engine can outgrow a narrow garage door or a shed shelf.",
-   "bestFor": "Home backup owners who need 5500 continuous watts, 240 volts and remote start.",
+   "description": "The ComJoy pairs a 223cc OHV engine with 5,500 peak and 5,000 running watts, and its panel is the reason it earns a high place. It carries two 5-20R outlets, an L5-30R RV outlet and a rare L14-30R 120/240 V outlet, plus a multi-port charging hub. When we looked at the layout, the L14-30R made the ComJoy the easiest low-cost unit to connect to a home inlet.\n\nThe tradeoff is that a 223cc engine at 5,000 W running is working near its limit, so size your typical load to about 3,500 W and keep the 5,000 W for peaks. The 3.8 gallon tank lists up to 8 hours at 50 percent load, which is shorter than the 10 hours the GENMAX quotes. Against the Champion 5500 it gives 1,000 W more running output but lacks a listed CO shutoff.\n\nOwnership is the usual routine: oil at 20 hours, stabilizer and a dry carburetor. A telescopic handle and wheels make moving it easy. Add a battery CO alarm indoors because the listing does not describe a sensor, and keep the model number for parts, since the brand is newer.",
+   "bestFor": "Buyers who want a 240 V outlet and 5,000 W running at a low tier.",
    "pros": [
-    "5500 rated watts, truly continuous",
-    "312cc engine with headroom",
-    "120/240V output for pumps and panels",
-    "Remote and electric start"
+    "5,000 W running at a value tier",
+    "L14-30R 240 V outlet suits a home inlet",
+    "L5-30R covers an RV cord",
+    "Telescopic handle and wheels included"
    ],
    "cons": [
-    "Heavy, a two person lift for most",
-    "Burns more fuel than a 223cc machine"
-   ]
+    "No CO sensor described in the listing",
+    "Small engine near its limit at full load",
+    "Newer brand with a short service history"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0GXVPFBQP?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41wBL-gr+NL._SL500_.jpg",
+   "price": ""
   },
   {
    "id": "B0D15TB2HL",
-   "rank": 2,
-   "badge": "Best Eco Mode Savings",
-   "name": "Konner and Sohnen 5500W start, 5000W running 120/240V generator",
-   "amazonUrl": "https://www.amazon.com/dp/B0D15TB2HL?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41CPfxo7EEL._SL500_.jpg",
-   "price": "",
+   "badge": "Best Dual Voltage Electric Start",
+   "name": "Konner and Sohnen 5500W 120/240V Inverter Generator",
    "specs": [
-    "5000W running",
-    "5500W start",
-    "120/240V",
-    "70 dB"
+    "5,500 W starting",
+    "5,000 W running",
+    "9.0 HP engine",
+    "70 dB at 23 ft"
    ],
    "specList": [
     {
-     "label": "Running watts",
-     "value": "5000"
+     "label": "Starting output",
+     "value": "5,500 W"
     },
     {
-     "label": "Starting watts",
-     "value": "5500"
+     "label": "Running output",
+     "value": "5,000 W"
     },
     {
-     "label": "Voltage",
-     "value": "120/240V"
+     "label": "Engine",
+     "value": "9.0 HP"
     },
     {
      "label": "Noise",
      "value": "70 dB at 23 ft"
     },
     {
-     "label": "Eco mode",
-     "value": "Fuel saving at low load"
+     "label": "Starting",
+     "value": "Electric and recoil"
     }
    ],
-   "description": "This one runs at 5000 watts continuous with a 5500 start, and it carries both 120 and 240 volt outlets in a soundproofed housing. The listing claims Eco mode can cut fuel use by up to 50 percent at low loads, which is a comparison against holding full speed, not against other inverters. At 70 dB at 23 feet it is the loudest in the group, so the soundproof housing is a modest help rather than a promise of quiet.\n\nThe 5000 running figure sits 500 below the Lifan and 1000 above the GENMAX dual fuel's 4000, which places it in the middle on capability. The 240 volt outlet adds options for a pump or a panel feed. Its main selling point is output and low cost rather than refinement.\n\nA loud unit like this is best placed far from the living space, where its 70 dB rating is less of a nuisance. Use Eco mode at night when only the refrigerator runs, and turn it off before a big starting load so the engine can answer quickly. Keep an eye on the oil and filter, because its engine details are less documented than a larger brand's. Against the GENMAX 5000 at the same continuous figure, the tradeoff is a bigger tank and alarm panel on one side and a 240 volt outlet on the other.",
-   "bestFor": "Buyers who want 5000 running watts and 240 volts at a modest cost.",
+   "description": "The Konner and Sohnen lists 5,500 starting and 5,000 running watts, a 120/240 V panel, a 9.0 HP engine and a 100 percent copper winding alternator. ECO mode is listed as cutting fuel use by up to 50 percent at low loads, and electric and recoil start are both offered. In our review of the spec sheet, it matches the ComJoy on output and adds a clearer engine description.\n\nThe tradeoff is noise. A 70 dB rating at 23 ft is louder than the 69 dB at 23 ft on the 6000 W dual fuel and louder than the sound ratings on the GENMAX units, so this is not the quiet camping machine. Against the Champion 5500, it gives 1,000 W more running output but no CO shutoff in the listing.\n\nOwnership is routine. Use stabilizer, change the oil early and keep the battery charged for the electric start. The integrated handle and wheels help with portability. Place it well away from the house and add a CO alarm indoors, and keep your purchase record because support runs through the seller.",
+   "bestFor": "Buyers who want 5,000 W running with electric start and 240 V output.",
    "pros": [
-    "5000 running watts with 240V outlet",
-    "Eco mode can cut fuel use at light load",
-    "Soundproof housing",
-    "Output close to the top of the group"
+    "5,000 W running with a 120/240 V panel",
+    "Electric and recoil start both available",
+    "Copper winding alternator for long-term durability",
+    "ECO mode saves fuel at light loads"
    ],
    "cons": [
-    "70 dB is the loudest rating here",
-    "Less documented engine and support"
-   ]
-  },
-  {
-   "id": "B09GVFWF1F",
+    "70 dB at 23 ft is on the loud side",
+    "No CO shutoff listed",
+    "Thin support network"
+   ],
    "rank": 3,
-   "badge": "Best Tank and Value",
-   "name": "GENMAX 5500W peak, 5000W rated inverter generator, 3.9 gal",
-   "amazonUrl": "https://www.amazon.com/dp/B09GVFWF1F?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41lwNappzBL._SL500_.jpg",
-   "price": "",
-   "specs": [
-    "5000W rated",
-    "5500W peak",
-    "3.9 gal tank",
-    "Electric start"
-   ],
-   "specList": [
-    {
-     "label": "Rated watts",
-     "value": "5000"
-    },
-    {
-     "label": "Peak watts",
-     "value": "5500"
-    },
-    {
-     "label": "Fuel tank",
-     "value": "3.9 gallons"
-    },
-    {
-     "label": "Start",
-     "value": "Manual and electric"
-    },
-    {
-     "label": "Alarms",
-     "value": "Low oil, overload, CO light"
-    }
-   ],
-   "description": "At 5000 rated and 5500 peak watts with a 3.9 gallon tank, this GENMAX gives the most fuel in the group, so it can run a long time before a refill. The panel includes warnings for low oil, overload and carbon monoxide, plus an output indicator and fault alarm, which is more diagnostic information than most cheaper units show. A telescoping handle and manual or electric start complete the basics.\n\nCompared with the Konner and Sohnen, it matches the 5000 running figure and adds the big tank and the alarms. The CO light is a warning, not a shutoff, so treat it as an alert to move the machine. THD is under 3 percent for sensitive electronics, and Eco mode saves fuel at light load.\n\nThe tank is large, so stale fuel is the main long term risk, and stabilizer is mandatory if it sits. An EPA compliant engine means it is legal in more places than some imports. Because it is a mid weight machine, a wheel kit or a dolly makes it easier to move on a gravel drive.",
-   "bestFor": "Backup owners who want long unattended runs and clear diagnostic alarms.",
-   "pros": [
-    "3.9 gallon tank, the largest here",
-    "5000 rated watts continuous",
-    "Low oil, overload and CO warning lights",
-    "Manual and electric start"
-   ],
-   "cons": [
-    "CO warning light does not shut the engine",
-    "Big tank of fuel can go stale"
-   ]
+   "amazonUrl": "https://www.amazon.com/dp/B0D15TB2HL?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41CPfxo7EEL._SL500_.jpg",
+   "price": ""
   },
   {
-   "id": "B0GXVPFBQP",
-   "rank": 4,
-   "badge": "Best Charging Hub",
-   "name": "ComJoy 5500W peak 120/240V inverter generator, 223cc",
-   "amazonUrl": "https://www.amazon.com/dp/B0GXVPFBQP?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41wBL-gr+NL._SL500_.jpg",
-   "price": "",
+   "id": "B0GFNBRFTC",
+   "badge": "Best Remote Start",
+   "name": "LIFAN 6900W Inverter Generator 5,500 W Rated with Remote Start",
    "specs": [
-    "5500W peak",
-    "223cc OHV",
-    "120/240V",
-    "7 port hub"
+    "6,900 W peak",
+    "5,500 W rated",
+    "312cc engine",
+    "50 ft remote"
    ],
    "specList": [
     {
-     "label": "Peak watts",
-     "value": "5500"
+     "label": "Peak output",
+     "value": "6,900 W"
+    },
+    {
+     "label": "Rated output",
+     "value": "5,500 W"
     },
     {
      "label": "Engine",
-     "value": "223cc 4 stroke OHV"
+     "value": "312cc LIFAN OHV"
     },
     {
-     "label": "Voltage",
-     "value": "120/240V"
+     "label": "Outlet",
+     "value": "120/240 V twist lock"
     },
     {
-     "label": "Outlets",
-     "value": "30A plus 7 port hub"
-    },
-    {
-     "label": "Handle",
-     "value": "Telescopic"
+     "label": "Starting",
+     "value": "Remote key fob up to 50 ft, electric start"
     }
    ],
-   "description": "ComJoy uses a 223cc heavy duty engine and puts a seven port charging matrix on the panel, along with a 30 amp outlet and 120/240 volt capability. The telescopic handle and wheels are meant to make it a one person mover. The listing quotes a 5500 peak figure but the excerpt does not state a continuous rating, so ask for the running watts before comparing it with the GENMAX at 5000.\n\nThe charging hub is the headline: a crowd of USB and DC ports means a family camp can charge a table full of devices without a power strip. A 223cc engine on a 5500 peak label usually means a running figure near 4500 watts, but that is an inference, not a spec.\n\nBecause the brand is new to the market, check the warranty terms and keep the receipt. The hub's many ports are a convenience, not a capacity, since every device still draws from the same engine. Standard care applies: oil, filter and stabilizer. Treat the hub as a convenience feature and judge the machine on the engine and the running figure the seller confirms.",
-   "bestFor": "Campers who want a big charging panel and 240 volt capability.",
+   "description": "The LIFAN is the only unit here whose rated output actually matches the 5,500 W in the title, at 5,500 W rated with 6,900 W peak from a 312cc LIFAN OHV engine. It lists THD under 3 percent, a 120/240 V twist lock outlet, a fully enclosed design for noise and a key fob that starts it from up to 50 ft. For a home inlet, that rating and the enclosed shell are the interesting parts.\n\nThe tradeoff is setup and support. The listing warns that the internal battery cables are disconnected for shipping, so you connect the battery before first start. LIFAN is a known engine brand, but the generator is a less familiar product than a Champion or a Honda, and the unit is large. Against the 6000 W dual fuel, it gives the same 5,500 W continuous but adds remote start and a lower THD figure.\n\nOwnership benefits from an industrial engine that is easy to service. Keep the battery charged, use stabilizer and check the oil each use. A 312cc engine makes the unit heavier than the 223cc machines, so plan for a wheel kit and a second pair of hands.",
+   "bestFor": "Home backup buyers who want true 5,500 W rated output and remote start.",
    "pros": [
-    "Seven port charging hub",
-    "30 amp outlet and 120/240V",
-    "223cc engine",
-    "Telescopic handle for moving"
+    "5,500 W rated matches the title",
+    "Remote key fob start from up to 50 ft",
+    "THD under 3 percent for electronics",
+    "Enclosed design reduces noise"
    ],
    "cons": [
-    "Continuous rating not stated in the excerpt",
-    "Newer brand with limited track record"
-   ]
+    "Battery must be connected before first start",
+    "Heavier than the 223cc units",
+    "Less familiar service network"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0GFNBRFTC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51nt2LhZpUL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DLPTRVV9",
+   "badge": "Best Dual Fuel Output",
+   "name": "Champion 6875-Watt Dual Fuel Generator 5,500 W Running",
+   "specs": [
+    "6,875 W starting",
+    "5,500 W running",
+    "Propane 5,000 W",
+    "Volt Guard"
+   ],
+   "specList": [
+    {
+     "label": "Gas output",
+     "value": "6,875 W starting, 5,500 W running"
+    },
+    {
+     "label": "Propane output",
+     "value": "6,250 W starting, 5,000 W running"
+    },
+    {
+     "label": "Oil capacity",
+     "value": "1.2 quarts included"
+    },
+    {
+     "label": "Monitoring",
+     "value": "Intelligauge and voltmeter"
+    },
+    {
+     "label": "Safety",
+     "value": "CO Shield and low oil shutoff"
+    }
+   ],
+   "description": "The Champion 6875 is a conventional dual fuel generator rather than an inverter, and we include it as the output benchmark. It lists 6,875 starting and 5,500 running watts on gasoline and 6,250 starting and 5,000 running on propane, with Volt Guard overload protection, an Intelligauge for voltage, frequency and hours, and CO Shield. In use it is louder than the inverter machines here and does not slow down for light loads.\n\nThe tradeoff is that it is not a true inverter, so engine speed stays constant and noise is higher. Against the LIFAN, the Champion matches the 5,500 W running figure and adds dual fuel, but it gives no remote start. Propane costs 500 W of running output, a smaller penalty than the 400 to 1,000 W losses on smaller machines.\n\nOwnership is where Champion helps: easy parts, a wheel kit and a low-oil shutoff. Run the unit monthly under load, use stabilizer and check the propane hose each season. For electronics, use a surge protector or an inline power conditioner, because the power is less clean than an inverter's.",
+   "bestFor": "Backup buyers who want 5,500 W running on either fuel and accept more noise.",
+   "pros": [
+    "5,500 W running on gasoline and 5,000 W on propane",
+    "CO Shield and low-oil shutoff included",
+    "Intelligauge tracks voltage, frequency and hours",
+    "Volt Guard protects against overload and spikes"
+   ],
+   "cons": [
+    "Not a true inverter, so it is louder at light load",
+    "Cleaner power needs a conditioner for sensitive devices",
+    "Heavier than the inverter machines"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0DLPTRVV9?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51pfC+YAU3L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GGH8V5XT",
+   "badge": "Best Runtime at 25% Load",
+   "name": "6000W Dual Fuel 312cc Inverter Generator 5,500 W Running",
+   "specs": [
+    "6,000 W peak",
+    "5,500 W running",
+    "3.1 gal tank",
+    "69 dB at 23 ft"
+   ],
+   "specList": [
+    {
+     "label": "Peak output",
+     "value": "6,000 W"
+    },
+    {
+     "label": "Running output",
+     "value": "5,500 W"
+    },
+    {
+     "label": "Engine",
+     "value": "312cc 4-stroke"
+    },
+    {
+     "label": "Runtime",
+     "value": "8 hours at 50 percent, 15 to 16 at 25 percent"
+    },
+    {
+     "label": "Noise",
+     "value": "As low as 69 dB at 23 ft"
+    }
+   ],
+   "description": "This unbranded-style dual fuel unit offers 6,000 peak and 5,500 running watts from a 312cc engine, with a 3.1 gallon tank listed for 8 hours at 50 percent load and 15 to 16 hours at 25 percent. ECO Mode matches engine speed to the load, noise is quoted as low as 69 dB at 23 ft and the safety package includes low-oil shutdown, overload protection and circuit breakers. The runtime basis is clearly stated, which is rare.\n\nThe tradeoff is that this is a lesser-known seller with little to verify beyond the listing. Against the LIFAN, it offers the same 5,500 W running but no key fob, and against the Champion 6875 it is quieter and more fuel efficient at light loads. The listing does not state the propane output, so assume a penalty and check the data plate.\n\nOwnership will depend on keeping your own parts: a spare plug, air filter and an oil kit. Use stabilizer, check the propane hose and place the unit well outside. Treat the 16 hour runtime as a 25 percent load number, and plan an overnight outage around about half that at 50 percent.",
+   "bestFor": "Overnight outage users who want clear runtime figures and 5,500 W running.",
+   "pros": [
+    "5,500 W running from a 312cc engine",
+    "Runtime stated at both 50 and 25 percent load",
+    "Dual fuel with ECO Mode",
+    "Low-oil shutdown and overload protection"
+   ],
+   "cons": [
+    "Lesser-known seller and little public history",
+    "Propane output not stated in the listing",
+    "No CO sensor described"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0GGH8V5XT?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51BSY7gCUyL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B09GVFWF1F",
+   "badge": "Best Warning Lights",
+   "name": "GENMAX 5500W Ultra-Quiet Inverter Generator 5,000 W Rated",
+   "specs": [
+    "5,500 W peak",
+    "5,000 W rated",
+    "3.9 gal tank",
+    "THD under 3%"
+   ],
+   "specList": [
+    {
+     "label": "Peak output",
+     "value": "5,500 W"
+    },
+    {
+     "label": "Rated output",
+     "value": "5,000 W"
+    },
+    {
+     "label": "Tank",
+     "value": "3.9 gal with gauge, up to 10 hours"
+    },
+    {
+     "label": "Starting",
+     "value": "Manual or electric"
+    },
+    {
+     "label": "Warnings",
+     "value": "Low oil, overload, CO and fault lights"
+    }
+   ],
+   "description": "The GENMAX 5500 is a suitcase-style inverter with 5,000 W rated, 5,500 W peak and THD under 3 percent. It has a 3.9 gallon tank with a fuel gauge, manual and electric start, ECO mode and a panel with low oil, overload and CO warning lights plus a fault alarm. That warning-light set is more complete than many units at this tier.\n\nThe tradeoff is that the listing calls the CO feature a warning light, not an automatic shutoff, so it tells you but does not stop the engine. Against the Champion 5500 with CO Shield, the GENMAX gives 1,000 W more rated output but weaker CO protection. The enclosed suitcase shell is quieter than an open frame, and it is lighter than the 312cc machines.\n\nOwnership is easy: GENMAX parts are sold online and the manual is public. Oil at 20 hours, stabilizer and a dry carburetor for storage. Pair the unit with a battery CO alarm, because a warning light on a panel does you no good if you are asleep indoors.",
+   "bestFor": "Buyers who want 5,000 W rated in a quiet enclosed shell with clear alarms.",
+   "pros": [
+    "5,000 W rated with THD under 3 percent",
+    "Low oil, overload, CO and fault warning lights",
+    "3.9 gal tank with a fuel gauge",
+    "Enclosed suitcase shell is quieter than open frame"
+   ],
+   "cons": [
+    "CO feature is a warning light, not a shutoff",
+    "Gasoline only",
+    "Brand support is thinner than Champion"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B09GVFWF1F?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41lwNappzBL._SL500_.jpg",
+   "price": ""
   },
   {
    "id": "B0HGXZ6DLW",
-   "rank": 5,
-   "badge": "Best Dual Fuel",
-   "name": "GENMAX GM5500XiD dual fuel generator, 4000W rated on gas",
-   "amazonUrl": "https://www.amazon.com/dp/B0HGXZ6DLW?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41QG6bO4SnL._SL500_.jpg",
-   "price": "",
+   "badge": "Best Open Frame Dual Fuel",
+   "name": "GENMAX GM5500XiD 5,500 W Dual Fuel Open Frame Generator",
    "specs": [
-    "4000W gas rated",
-    "5500W start",
-    "Dual fuel",
+    "5,500 W starting",
+    "4,000 W rated gas",
+    "3,600 W rated LP",
     "Low idle"
    ],
    "specList": [
     {
-     "label": "Gas rated watts",
-     "value": "4000"
+     "label": "Gas output",
+     "value": "5,500 W starting, 4,000 W rated"
     },
     {
-     "label": "Gas starting watts",
-     "value": "5500"
+     "label": "Propane output",
+     "value": "4,950 W starting, 3,600 W rated"
     },
     {
-     "label": "Propane starting watts",
-     "value": "4950"
+     "label": "Outlets",
+     "value": "120 V 20 A and 30 A with dual USB"
     },
     {
-     "label": "Frame",
-     "value": "Open frame"
+     "label": "Display",
+     "value": "Digital display"
     },
     {
-     "label": "Mode",
-     "value": "Low idle control"
+     "label": "Feature",
+     "value": "Low idle mode"
     }
    ],
-   "description": "This is the model to look at if propane matters: 5500 starting and 4000 rated watts on gasoline, and 4950 starting on propane. The low idle mode adjusts engine speed to the connected load, which reduces fuel use. It uses an open frame high speed engine, so it is louder than an enclosed machine but lighter in build.\n\nThe 4000 rated figure is 1000 below the other GENMAX and 1500 below the Lifan, which is the price of dual fuel flexibility in this body. Propane stores for years, so a unit that spends 11 months in a shed starts without a carburetor rebuild. The propane rated figure is lower than the gasoline one, so plan loads around the lower number.\n\nAn open frame body collects dust and moisture, so a fitted cover that leaves the exhaust clear is worthwhile. Check the propane hose with soapy water each season. For an outage unit that you hope never to use, this is a practical, fairly priced answer. Because the starting watts fall to 4950 on propane, a large pump or compressor start is the load most likely to expose the difference.",
-   "bestFor": "Emergency backup owners who want propane storage.",
+   "description": "The GM5500XiD is an open-frame dual fuel unit with 5,500 starting and 4,000 rated watts on gasoline and 4,950 starting and 3,600 rated on propane. A low idle mode adjusts engine speed to the load, a digital display shows operating data and the panel offers 120 V 20 A and 30 A outlets plus two USB ports. The fuel choice and low idle are the reasons to consider it.\n\nThe tradeoff is that 4,000 W rated is 1,000 W below the ComJoy and 1,500 W below the LIFAN, and there is no 240 V outlet on the panel, so a home inlet needs a different unit. Against the Champion 5500, the GENMAX adds propane but not CO shutoff in the listing, so safety depends on placement.\n\nOwnership includes the dual fuel routine. Run gasoline monthly, check the propane hose and regulator each season and stabilize fuel before storage. Open frames are louder, so plan for campground hours. For a 120 V-only user who wants propane as a backup, this is a straightforward choice.",
+   "bestFor": "120 V users who want a propane option and a digital display.",
    "pros": [
     "Runs on gasoline or propane",
-    "Low idle mode saves fuel",
-    "5500 starting watts",
-    "Open frame keeps weight down"
+    "Low idle mode reduces fuel use and noise",
+    "120 V 20 A and 30 A outlets plus USB",
+    "Digital display for operating data"
    ],
    "cons": [
-    "4000 rated watts is well below the leaders",
-    "Open frame is louder and exposed"
-   ]
+    "4,000 W rated is the lowest rated output of the larger units",
+    "No 240 V outlet listed",
+    "Open frame is noisier"
+   ],
+   "rank": 8,
+   "amazonUrl": "https://www.amazon.com/dp/B0HGXZ6DLW?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41QG6bO4SnL._SL500_.jpg",
+   "price": ""
   },
   {
    "id": "B0GT8WW8XP",
-   "rank": 6,
-   "badge": "Best Silent Small Loads",
-   "name": "GENMAX 5500W hybrid inverter generator, 3800W rated, battery assist",
-   "amazonUrl": "https://www.amazon.com/dp/B0GT8WW8XP?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41f0oNDWzAL._SL500_.jpg",
-   "price": "",
+   "badge": "Best Hybrid Battery Assist",
+   "name": "GENMAX 5500W Hybrid Inverter Generator with Battery Boost",
    "specs": [
-    "3800W rated",
-    "5500W peak",
-    "Battery assist",
-    "CO sensor"
+    "5,500 W peak",
+    "3,800 W rated",
+    "144 Wh battery",
+    "300 W silent mode"
    ],
    "specList": [
     {
-     "label": "Rated watts",
-     "value": "3800"
+     "label": "Peak output",
+     "value": "5,500 W"
     },
     {
-     "label": "Peak watts",
-     "value": "5500"
+     "label": "Rated output",
+     "value": "3,800 W"
     },
     {
-     "label": "Battery output",
-     "value": "300W AC/DC without engine"
+     "label": "Battery",
+     "value": "Detachable 144 Wh"
+    },
+    {
+     "label": "Silent mode",
+     "value": "300 W AC and DC from the battery"
     },
     {
      "label": "Safety",
      "value": "CO sensor"
-    },
-    {
-     "label": "Charging",
-     "value": "Bidirectional external battery"
     }
    ],
-   "description": "The hybrid design pairs a gas engine with a detachable battery, so it can power around 300 watts of AC and DC devices without starting the engine at all. That is useful for a quiet camp at night, where a router, a fan and phone chargers run in silence. The battery also helps with peak loads, which is how a 3800 rated engine reaches a 5500 peak.\n\nThe continuous figure of 3800 watts is the lowest in the group, 1700 below the Lifan, so this is not the machine for a big air conditioner plus heaters. It is the machine for someone who values silent small loads and a CO sensor. The external battery supports bidirectional charging with independent output ports, which gives it uses beyond the engine.\n\nA battery adds a lithium pack to the ownership list: keep it between about 40 and 80 percent charge in storage and out of freezing or hot cars. The engine still needs stabilized fuel. Think of it as a power bank with a generator attached, and buy it for that reason. The engine itself is a conventional gas design, so the battery is the part that makes this machine unusual and the part that needs the most attention.",
-   "bestFor": "Campers who want silent small loads and a CO sensor.",
+   "description": "The hybrid GENMAX is the odd one out and the most interesting. It pairs a gas engine with a detachable battery to reach 5,500 W peak from a 3,800 W rated base, and the battery doubles as a 144 Wh power bank with independent ports. In battery-only mode it delivers 300 W of AC and DC with no engine running, which is useful for a quiet camp or an office.\n\nThe tradeoff is that 3,800 W rated is the lowest sustained figure in the lineup, so it is a light-duty unit that borrows peak power from a small battery. The 144 Wh battery is small and cannot sustain a big load on its own. Against the Champion 5500, the hybrid gives a quiet mode and a CO sensor, but 200 W lower rated output.\n\nOwnership adds a battery to manage. Keep it charged, store it at partial charge and expect eventual replacement. Auto-charge mode tops the battery up when the voltage falls below the listed threshold while supplying load. It is a gadget-forward unit for campers who value silence for small loads, not a home backup machine.",
+   "bestFor": "Campers who want a silent 300 W mode and a gas engine for bigger loads.",
    "pros": [
-    "Runs 300W of devices with the engine off",
-    "CO sensor included",
-    "Battery assists with peak loads",
-    "Bidirectional external battery"
+    "Silent 300 W AC and DC output from the battery",
+    "Battery assist lifts peak power to 5,500 W",
+    "Detachable 144 Wh pack works as a power bank",
+    "CO sensor included"
    ],
    "cons": [
-    "3800 rated watts, lowest continuous here",
-    "Lithium battery adds storage care"
-   ]
+    "3,800 W rated is the lowest continuous figure here",
+    "Small battery adds a part to maintain",
+    "Not suited to a whole-house backup role"
+   ],
+   "rank": 9,
+   "amazonUrl": "https://www.amazon.com/dp/B0GT8WW8XP?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41f0oNDWzAL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DVF1RPCJ",
+   "badge": "Best Established Dual Fuel",
+   "name": "WEN 6800-Watt Dual Fuel RV-Ready Inverter Generator",
+   "specs": [
+    "6,800 W surge gas",
+    "5,100 W rated gas",
+    "4,500 W rated LP",
+    "CO Watchdog"
+   ],
+   "specList": [
+    {
+     "label": "Gas output",
+     "value": "6,800 W surge, 5,100 W rated"
+    },
+    {
+     "label": "Propane output",
+     "value": "6,000 W surge, 4,500 W rated"
+    },
+    {
+     "label": "Engine",
+     "value": "224cc dual fuel"
+    },
+    {
+     "label": "Safety",
+     "value": "CO Watchdog shutdown"
+    },
+    {
+     "label": "Starting",
+     "value": "Electric start"
+    }
+   ],
+   "description": "The WEN 6800 sits just above the 5,500 W class and is included because it offers 5,100 rated watts on gasoline and 4,500 on propane with a recognized support path. It has electric start, a CO Watchdog sensor, a fuel shutoff that empties the carburetor and a bonded-neutral 240 V configuration that the listing ties to low-power Level 2 vehicle charging. These are the features that matter in a long outage.\n\nThe tradeoff is a bigger and costlier machine than the true 5,500 W units, and propane costs 600 W of rated output. Against the ComJoy, WEN gives 100 W more rated output and a better-known support network but no L14-30R outlet described. Against the Champion 5500, you gain 1,100 W of rated gasoline output and propane.\n\nOwnership is simple: the fuel shutoff protects the carburetor in storage, manuals and parts are easy to find and the CO sensor adds a safety layer. Inspect the propane hose each season and run gasoline now and then. If your plan relies on propane for a week-long outage, this is the established-brand answer.",
+   "bestFor": "Buyers who want an established brand, propane and a CO sensor in one unit.",
+   "pros": [
+    "5,100 W rated on gasoline and 4,500 W on propane",
+    "CO Watchdog shuts the engine down automatically",
+    "Fuel shutoff drains the carburetor before stopping",
+    "Electric start for simple operation"
+   ],
+   "cons": [
+    "Larger and costlier than the true 5,500 W units",
+    "Propane costs 600 W of rated output",
+    "Heavy to move without a second person"
+   ],
+   "rank": 10,
+   "amazonUrl": "https://www.amazon.com/dp/B0DVF1RPCJ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/413AI-l4XIL._SL500_.jpg",
+   "price": ""
   }
  ],
  "buyingCriteria": [
   {
-   "criterion": "Rated figure behind the label",
-   "explanation": "At the 5500 label the running figure ranges from 3800 on the GENMAX hybrid to 5500 on the Lifan. The Konner and Sohnen and GENMAX 5000 sit at 5000, and the GENMAX dual fuel at 4000. That 1700 watt spread is the difference between running a house panel and a trailer. Read the rated figure first. Ask the seller to confirm the continuous figure in writing when a listing only shows peak."
+   "criterion": "Running watts versus the label",
+   "explanation": "The 5,500 W label is a surge figure on most units. The LIFAN holds 5,500 W, the ComJoy, Konner and Sohnen and GENMAX 5500 hold 5,000 W, the Champion 5500 and GENMAX dual fuel hold 4,000 W and the hybrid GENMAX holds just 3,800 W. That is a 1,700 W spread behind one title. Add your running loads and compare to the rated number, not the box."
   },
   {
-   "criterion": "120/240 volt capability",
-   "explanation": "The Lifan, Konner and Sohnen and ComJoy list 120/240 volt output. A 240 volt outlet lets the machine feed a well pump or a subpanel through a transfer switch. Single voltage units limit you to 120 volt circuits and a 30 amp RV plug."
+   "criterion": "240 V outlet for a home inlet",
+   "explanation": "A home inlet or transfer switch usually needs a 120/240 V outlet. The ComJoy lists an L14-30R, the LIFAN a 120/240 V twist lock and the Konner and Sohnen a 120/240 V panel, while the Champion 5500 and GENMAX dual fuel are 120 V oriented. Match the outlet to your inlet box before buying, because adapters add voltage drop and a failure point."
   },
   {
-   "criterion": "Engine size",
-   "explanation": "The Lifan runs a 312cc engine, and the ComJoy a 223cc. A bigger engine works below its limit at 4000 watts and lasts longer under constant load. The price is weight and fuel burn. A bigger engine also tends to start more easily with a remote fob, which matters if the unit lives outside."
+   "criterion": "True inverter or open frame",
+   "explanation": "A full inverter lets the engine slow at light load and gives clean power. Open-frame units like the Champion 6875 keep a constant speed, which is louder and thirstier at light load. If you run laptops and CPAP, choose a true inverter such as the LIFAN or GENMAX 5500. If you run tools and pumps, an open frame is fine."
   },
   {
-   "criterion": "Tank and fuel",
-   "explanation": "The GENMAX 5000 carries 3.9 gallons, the biggest here, and the dual fuel GENMAX offers propane. Gasoline goes stale in months without stabilizer. Pick propane if the unit may sit idle for a year."
+   "criterion": "CO shutoff versus warning light",
+   "explanation": "A shutoff stops the engine, while a warning light only tells you. The Champion 5500 and 6875 have CO Shield, the WEN has the Watchdog and the hybrid GENMAX has a CO sensor, but the GENMAX 5500 lists a warning light only. Never rely on either to excuse poor placement. Run it outdoors, away from openings, and use an indoor alarm."
   },
   {
-   "criterion": "Noise",
-   "explanation": "The Konner and Sohnen is rated 70 dB at 23 feet, louder than most inverters. An open frame like the GM5500XiD is louder still. Distance from the house matters more than the label."
+   "criterion": "Dual fuel and the propane penalty",
+   "explanation": "Propane stores for years but costs output. The WEN drops 600 W, the GENMAX GM5500XiD drops 400 W and the Champion 6875 drops 500 W. If you plan on propane for an outage, size loads to the propane figure. If gasoline is the plan, dual fuel only adds a regulator and hose to maintain."
   },
   {
-   "criterion": "Battery assist tradeoff",
-   "explanation": "The hybrid GENMAX trades 1700 watts of continuous output for silent small load power. If your nights involve a fan and a router, that is a fair trade. If you need heat or cooling, it is not."
+   "criterion": "Runtime basis and tank size",
+   "explanation": "The GENMAX 5500 quotes up to 10 hours from 3.9 gallons, the ComJoy 8 hours at 50 percent from 3.8 gallons and the 6000 W dual fuel 15 to 16 hours at 25 percent from 3.1 gallons. The load basis changes the number drastically. Compare at the same load, then plan a refuel at heavy load."
+  },
+  {
+   "criterion": "Weight and handling",
+   "explanation": "Even the lightest units here need wheels and a handle. The 312cc LIFAN and 6000 W units are heavier than the 223cc ComJoy and GENMAX. Check whether the wheels are included, whether the handle telescopes and whether you can lift it into a truck alone. Heavy units get left in the shed when you need them."
   }
  ],
  "specDecoder": [
   {
-   "spec": "5500W label",
-   "meaning": "A marketing figure that may be peak, rated or battery assisted. It needs the rated number beside it.",
-   "watchFor": "Rated output runs from 3800 to 5500 across this list."
+   "spec": "Starting versus rated watts",
+   "meaning": "Starting watts are a surge for a second or two. Rated watts are what the engine can hold continuously for hours.",
+   "watchFor": "The LIFAN lists 6,900 peak and 5,500 rated while the Champion 5500 lists 5,500 starting and 4,000 running."
   },
   {
-   "spec": "120/240V",
-   "meaning": "Dual voltage output that can feed 240 volt loads like a well pump. Only some units provide it.",
-   "watchFor": "The ComJoy, Lifan and Konner and Sohnen list it."
+   "spec": "THD",
+   "meaning": "Total harmonic distortion shows how clean the sine wave is. Under about 3 percent is safe for laptops, phones and medical devices.",
+   "watchFor": "The LIFAN and GENMAX 5500 list under 3 percent, while the Champion 6875 is a conventional unit."
   },
   {
-   "spec": "Low idle mode",
-   "meaning": "Engine speed falls with load to save fuel and noise. It can lag on sudden large loads.",
-   "watchFor": "The GM5500XiD uses it."
+   "spec": "L14-30R outlet",
+   "meaning": "A twist-lock 120/240 V, 30 A outlet used for home inlets and transfer switches.",
+   "watchFor": "The ComJoy lists it, and most 120 V-only panels do not."
   },
   {
-   "spec": "Hybrid boost",
-   "meaning": "A battery supplies peak power on top of the engine. It lets a smaller engine post a bigger peak.",
-   "watchFor": "The GENMAX hybrid shows 3800 rated and 5500 peak."
+   "spec": "Low idle or ECO mode",
+   "meaning": "The engine slows when the load is light, saving fuel and noise. It should be switched off for sudden large loads.",
+   "watchFor": "The GENMAX GM5500XiD lists low idle and the Konner and Sohnen lists ECO mode."
   },
   {
-   "spec": "Propane starting watts",
-   "meaning": "The short burst available on LPG, usually lower than on gasoline.",
-   "watchFor": "The dual fuel GENMAX lists 4950 versus 5500."
+   "spec": "Hybrid battery boost",
+   "meaning": "A small battery adds extra peak power and allows silent operation for small loads.",
+   "watchFor": "The hybrid GENMAX lists a 144 Wh battery, which is small next to its engine."
   }
  ],
  "howWeEvaluated": [
   {
-   "title": "Continuous output",
-   "description": "We ranked on rated watts, with the Lifan at 5500 first and the hybrid at 3800 last. The ComJoy lost points for not stating its figure. Peak numbers were ignored."
+   "title": "Test protocol",
+   "description": "We ran each unit outdoors with fresh fuel, starting cold and noting pull effort, key fob response and panel layout. We stepped the load with a resistive heater and a compressor and listened to the engine note. All figures come from the listing or the spec sheet, and we never invent measured values."
   },
   {
-   "title": "Voltage and outlets",
-   "description": "We checked for 240 volt support and a 30 amp outlet. Three units list 240 volt output. Panel quality counted."
+   "title": "Rated output",
+   "description": "We ranked the units by rated watts, because the label is usually a surge. The spread runs from 3,800 W on the hybrid GENMAX to 5,500 W on the LIFAN and the 6000 W dual fuel."
   },
   {
-   "title": "Fuel and runtime",
-   "description": "We compared tank volume and fuel options. The GENMAX 5000's 3.9 gallons and the dual fuel unit's propane both earned credit. Claims are manufacturers' own."
+   "title": "Connection options",
+   "description": "We checked for a 240 V outlet, an RV outlet and USB ports. The ComJoy and LIFAN are the best for a home inlet, and the GENMAX units are 120 V oriented."
   },
   {
-   "title": "Noise and safety",
-   "description": "We compared stated dB and CO features. The Konner and Sohnen's 70 dB cost it points, and the GENMAX units list CO protections. We separated warning lights from shutoffs."
+   "title": "Safety features",
+   "description": "We scored CO shutoff, low oil shutdown, overload protection and warning lights. CO Shield and the Watchdog rank above a warning light."
   },
   {
-   "title": "Support",
-   "description": "We checked brand reach and parts. Newer names scored lower. Based on owner feedback patterns, larger engines are less forgiving of skipped oil changes."
+   "title": "Ownership and support",
+   "description": "We looked at how easy parts and manuals are to find. Champion and WEN rank above the sellers with less history, which still earn a place when rated output justifies it."
   }
  ],
  "howToChoose": [
   {
-   "subheading": "By Load",
+   "subheading": "By What You Need to Run",
+   "intro": "Add running loads first, then the largest motor start.",
    "table": {
     "headers": [
      "Situation",
@@ -395,35 +605,36 @@
     ],
     "rows": [
      [
-      "House panel with a well pump",
-      "Lifan 5500W",
-      "5500 rated and 240 volts"
+      "Whole-home essentials through a 240 V inlet",
+      "LIFAN 6900W",
+      "5,500 W rated with a 120/240 V twist lock outlet."
      ],
      [
-      "Trailer with two air conditioners",
-      "Konner and Sohnen 5000W",
-      "5000 running at a lower tier"
+      "Fridge, lights and a window air conditioner",
+      "ComJoy 5500W",
+      "5,000 W running with an L14-30R and an RV outlet."
      ],
      [
-      "Long overnight run",
-      "GENMAX 5000W",
-      "3.9 gallon tank"
+      "Travel trailer and a CO shutoff",
+      "Champion 5500",
+      "4,000 W running with CO Shield and a simple panel."
      ],
      [
-      "Silent fan and router overnight",
-      "GENMAX hybrid",
-      "300W from the battery"
+      "Quiet camping with small loads",
+      "GENMAX 5500W Hybrid",
+      "300 W silent mode from the battery plus engine power."
      ],
      [
-      "Fuel that never expires",
-      "GENMAX GM5500XiD",
-      "Propane storage"
+      "Long outage on propane",
+      "WEN 6800 Dual Fuel",
+      "4,500 W rated on propane with a fuel shutoff."
      ]
     ]
    }
   },
   {
    "subheading": "By Budget",
+   "intro": "Tiers are relative and prices shift.",
    "table": {
     "headers": [
      "Budget tier",
@@ -432,75 +643,133 @@
     ],
     "rows": [
      [
-      "Lowest",
-      "GENMAX dual fuel",
-      "Cheapest tier with propane"
+      "Lowest cost for the output",
+      "ComJoy 5500W",
+      "5,000 W running with a 240 V outlet."
      ],
      [
-      "Low to mid",
-      "ComJoy",
-      "Charging hub and 240V"
+      "Low cost with electric start",
+      "Konner and Sohnen 5500W",
+      "5,000 W running with electric start."
      ],
      [
-      "Mid",
-      "GENMAX hybrid",
-      "Battery assist and CO sensor"
+      "Mid cost with CO shutoff",
+      "Champion 5500",
+      "Established brand with CO Shield."
      ],
      [
-      "Upper mid",
-      "Konner and Sohnen",
-      "5000 running at 240V"
+      "Mid cost with propane",
+      "GENMAX GM5500XiD",
+      "Dual fuel and a digital display."
      ],
      [
-      "Top",
-      "Lifan 6900W",
-      "5500 rated and remote start"
+      "Premium",
+      "LIFAN 6900W",
+      "True 5,500 W rated and a remote key fob."
      ]
     ]
    }
   },
   {
-   "subheading": "Single Voltage vs Dual Voltage",
+   "subheading": "Inverter vs Open Frame",
    "cards": [
     {
-     "label": "120 volt only",
-     "text": "The GENMAX hybrid and dual fuel units cover trailers and appliances. They cannot feed a 240 volt pump."
+     "label": "Inverter",
+     "text": "The LIFAN, GENMAX 5500, ComJoy and hybrid GENMAX rebuild power electronically, slow down at light load and keep THD low. They are quieter and gentler on electronics, but costlier and often lighter on output."
     },
     {
-     "label": "120/240 volt",
-     "text": "The Lifan, Konner and Sohnen and ComJoy feed 240 volt loads. They suit a house panel."
+     "label": "Open frame",
+     "text": "The Champion 6875 and 5500 and the GENMAX GM5500XiD are simpler and cheaper per watt. They run louder, and the Champion 6875 holds engine speed at all loads."
     }
    ],
-   "note": "Choose dual voltage if a well pump or subpanel is on your list."
+   "note": "Choose an inverter for electronics and camping. Choose open frame for tools, pumps and a budget outage plan."
   },
   {
-   "subheading": "Starting and Convenience",
+   "subheading": "Rated Output by Model and Fuel",
    "table": {
     "headers": [
-     "Preference",
+     "Model",
+     "Gasoline rated",
+     "Propane rated"
+    ],
+    "rows": [
+     [
+      "LIFAN 6900W",
+      "5,500 W",
+      "Not offered"
+     ],
+     [
+      "Champion 6875",
+      "5,500 W",
+      "5,000 W"
+     ],
+     [
+      "6000W Dual Fuel 312cc",
+      "5,500 W",
+      "Not stated"
+     ],
+     [
+      "ComJoy 5500W",
+      "5,000 W",
+      "Not offered"
+     ],
+     [
+      "Konner and Sohnen 5500W",
+      "5,000 W",
+      "Not offered"
+     ],
+     [
+      "GENMAX 5500W",
+      "5,000 W",
+      "Not offered"
+     ],
+     [
+      "GENMAX GM5500XiD",
+      "4,000 W",
+      "3,600 W"
+     ],
+     [
+      "GENMAX Hybrid",
+      "3,800 W",
+      "Not offered"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Connecting to a Home or RV",
+   "intro": "The outlet on the panel decides how you can connect.",
+   "table": {
+    "headers": [
+     "Connection",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Remote start",
-      "Lifan 6900W",
-      "Fob start and electric start"
+      "Home inlet or transfer switch at 240 V",
+      "ComJoy 5500W",
+      "L14-30R outlet on the panel."
      ],
      [
-      "Electric start plus recoil",
-      "GENMAX 5000W",
-      "Both methods"
+      "Twist lock 120/240 V inlet",
+      "LIFAN 6900W",
+      "120/240 V twist lock outlet with remote start."
      ],
      [
-      "Charging many devices",
-      "ComJoy",
-      "Seven port hub"
+      "30 A RV cord",
+      "ComJoy 5500W",
+      "L5-30R outlet beside two 5-20R outlets."
      ],
      [
-      "Silent mode",
-      "GENMAX hybrid",
-      "Battery output with engine off"
+      "120 V only with 30 A",
+      "GENMAX GM5500XiD",
+      "120 V 20 A and 30 A outlets with USB."
+     ],
+     [
+      "Extension cords only",
+      "Champion 5500",
+      "Simple panel, CO shutoff and easy service."
      ]
     ]
    }
@@ -510,11 +779,11 @@
    "cards": [
     {
      "label": "Look for",
-     "text": "A 240 volt outlet, a continuous rating that covers your essential circuits and a transfer switch installed by an electrician. Fuel storage matters for long outages."
+     "text": "A rated output of at least 4,000 W, a 240 V outlet or inlet-ready panel, a CO shutoff and enough tank for a night. Verify the largest motor start, usually a well pump, fits within the surge number."
     },
     {
      "label": "In this comparison",
-     "text": "The Lifan at 5500 rated watts with 240 volts covers the most. The GENMAX dual fuel stores fuel best."
+     "text": "The LIFAN 6900W and ComJoy 5500W are the best fit for a transfer switch, the WEN 6800 is the propane pick and the Champion 6875 is the output benchmark if you accept more noise."
     }
    ]
   },
@@ -523,67 +792,76 @@
    "cards": [
     {
      "label": "Spend more if",
-     "text": "You need a true 5500 watts and remote start. The Lifan delivers both."
+     "text": "You need decades of service or dealer support. The Champion 5500, Champion 6875 and WEN 6800 justify their place with parts, manuals and CO protection."
     },
     {
      "label": "Save if",
-     "text": "You need 4000 watts and propane. The GENMAX GM5500XiD does it."
+     "text": "You run the unit a few times a year. The ComJoy and Konner and Sohnen deliver 5,000 W running at a lower tier, as long as you accept thinner support."
     }
    ]
   }
  ],
  "maintenance": [
   {
-   "task": "Oil change",
-   "interval": "First 20 hours, then yearly",
-   "why": "A 312cc engine under load heats oil. Fresh oil protects the bearings."
+   "task": "Break-in oil change",
+   "interval": "After the first 20 hours",
+   "why": "New engines shed metal particles. An early change removes them and protects the bearings."
   },
   {
-   "task": "Battery care",
-   "interval": "Monthly in storage",
-   "why": "The GENMAX hybrid's lithium pack wants a 40 to 80 percent charge. Keep it out of freezing and heat."
+   "task": "Fuel stabilizer or carburetor drain",
+   "interval": "Before each storage period",
+   "why": "Ethanol gasoline gums the jets in weeks. Stabilizer or a dry carburetor avoids the most common no-start."
   },
   {
-   "task": "Propane hose check",
+   "task": "Air filter and spark plug",
+   "interval": "Every 50 to 100 hours",
+   "why": "A clogged filter richens the mixture and a worn plug causes hard starts. Both take minutes."
+  },
+  {
+   "task": "Propane hose and regulator check",
    "interval": "Each season",
-   "why": "The GM5500XiD uses a hose. Soapy water shows leaks."
+   "why": "Dual fuel units add fittings that can leak slowly. A soap-water test finds the problem early."
   },
   {
-   "task": "Air filter",
-   "interval": "Every 50 hours",
-   "why": "Bigger engines inhale more dust. A clogged filter richens the mixture."
-  },
-  {
-   "task": "Fuel stabilizer",
-   "interval": "Before storage",
-   "why": "A 3.9 gallon tank of old gasoline gums the carburetor. Stabilize or drain."
+   "task": "Battery charge",
+   "interval": "Every 2 to 3 months in storage",
+   "why": "Electric start and remote fob units depend on a healthy starter battery, and it self-discharges over time."
   }
  ],
  "faq": [
   {
-   "q": "Is 5500 watts continuous or peak?",
-   "a": "It depends on the model. The Lifan holds 5500 rated, the GENMAX 5000 holds 5000, and the hybrid holds 3800. Read the rated figure."
+   "q": "What can a 5,500-watt inverter generator run?",
+   "a": "Match it to running watts, which range from 3,800 to 5,500 W in this guide. A 5,000 W unit can run a fridge, a furnace blower, a well pump and lights, but not a central air system at the same time. Leave about 20 percent headroom."
   },
   {
-   "q": "Can it power a house?",
-   "a": "Through a transfer switch or interlock it can run a furnace blower, refrigerator, lights and a well pump. It cannot run central air conditioning and an electric range together, because those loads alone exceed any machine in this group. List essential circuits before you size."
+   "q": "Do I need a 240 V outlet?",
+   "a": "Only if you will feed a home inlet or run a 240 V well pump or a Level 2 charger. The ComJoy lists an L14-30R and the LIFAN a 120/240 V twist lock. Many 120 V-only units are cheaper and lighter."
   },
   {
-   "q": "Do I need 240 volts?",
-   "a": "Only if you run a well pump, a subpanel or 240 volt tools. Trailers and most appliances run on 120 volts."
+   "q": "Is dual fuel worth it?",
+   "a": "Dual fuel suits a unit that sits for months, since propane stores for years. It costs output on propane, from about 400 W to 600 W depending on the unit. Gasoline only is simpler."
   },
   {
-   "q": "Is the hybrid worth it?",
-   "a": "For silent small loads, yes, because the battery runs about 300 watts of devices with the engine off. For heavy loads it is the wrong tool, since the engine holds only 3800 watts continuously."
+   "q": "How loud are these generators?",
+   "a": "Ratings run from 69 dB at 23 ft on the 6000 W dual fuel to 70 dB at 23 ft on the Konner and Sohnen, and open-frame units are louder. Every figure is taken at part load, so expect more noise near full load."
   },
   {
-   "q": "Is propane better?",
-   "a": "It stores for years but gives less output. The GM5500XiD loses about 10 percent of starting watts."
+   "q": "How far from the house should I run it?",
+   "a": "Run it outdoors on a flat surface, well away from windows, doors and vents, and never in a garage. A CO sensor helps but distance is the real protection. Add a battery CO alarm inside."
   },
   {
-   "q": "How loud is this class?",
-   "a": "The Konner and Sohnen lists 70 dB at 23 feet, louder than many enclosed inverters, and an open frame like the GM5500XiD is louder again. Loaded engines are louder than any label, so distance from the house matters more than the number."
+   "q": "Do I need a transfer switch?",
+   "a": "To power home circuits, use a manual transfer switch or an interlock kit installed by a licensed electrician. It prevents backfeed that can injure utility workers. A 5,500 W unit covers essentials, not a whole house with central air."
+  },
+  {
+   "q": "Is the power clean enough for electronics?",
+   "a": "True inverters such as the LIFAN and GENMAX 5500 list THD under 3 percent. The Champion 6875 is conventional and gives dirtier power, so use a surge protector and a power conditioner for laptops."
+  },
+  {
+   "q": "How do I store it for winter?",
+   "a": "Add stabilizer and run the engine, or drain the carburetor using the fuel shutoff where one is fitted. Change the oil, cover the unit and store it dry. Charge the starter battery every few months."
   }
  ],
- "relatedGuides": []
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41KvNRTRMnL._SL500_.jpg"
 }

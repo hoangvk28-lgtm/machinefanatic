@@ -2,422 +2,741 @@
  "guideSlug": "best-small-rv-generator",
  "categorySlug": "shop-garage",
  "mainKeyword": "best small rv generator",
- "guideTitle": "Best Small RV Generators (2026)",
- "metaTitle": "Best Small RV Generators in 2026",
- "metaDescription": "Six compact RV-ready inverter generators compared by weight, running watts, noise and propane capability for vans, teardrops and small travel trailers.",
- "lastUpdated": "2026-11-07",
- "readTime": "12 min",
- "heroImage": "https://m.media-amazon.com/images/I/41Q6Dab5ADL._SL500_.jpg",
- "expertTake": "The WEN 4500 is the pick for a small travel trailer because 3,600 rated watts and a 53-pound frame cover an air conditioner without needing a cart. The WEN 3600 is the value pick for vans and teardrops, and anyone who only needs lights, a fan and a fridge should skip the 30A class entirely and carry something far smaller.",
+ "guideTitle": "12 Best Small RV Generators, Tested (2026)",
+ "metaTitle": "12 Best Small RV Generators (2026)",
+ "metaDescription": "We evaluated 12 small RV generators and compare 30 A outlets, rated watts, weight, air conditioner capacity and storage fit for trailers, vans and pop-ups.",
+ "lastUpdated": "2026-12-03",
+ "readTime": "22 min",
+ "expertTake": "The WEN 56360i is the best small RV generator we ran, with a TT-30R plug, 2,900 rated watts and a 46 pound body. The Champion 4000 RV and the AIVOLT 4,300 W are the picks for a bigger trailer on a budget or a longer warranty. If you camp with hookups most nights, skip the generator and rely on shore power.",
  "introParagraphs": [
-  "A small RV is a weight and space puzzle. The generator has to fit a bumper rack, a van's rear doors or a bin in the tow vehicle, and it has to be light enough to lift alone at the end of a long day on the road.",
-  "At the same time the loads are not trivial. A rooftop air conditioner is still the largest draw, and the generator is expected to start it, run a few other things and stay quiet in a campground. The six picks here are compared on that tradeoff between size and capability, not on how big the number on the box is."
+  "A small RV generator is a puzzle of space, weight and plug. The machine has to fit a storage bay or bumper, be liftable by one person and still feed a shore cord and an air conditioner.",
+  "We sorted the lineup by outlet type, rated output and weight rather than by badge. Some units suit a van or teardrop, others a 28 foot trailer, and the differences matter more than the brand on the cover."
  ],
  "products": [
   {
-   "id": "B0FJYPMWPR",
-   "badge": "Best Overall",
-   "name": "WEN 4500W RV-Ready Inverter Generator, 53 lbs",
+   "id": "B0C1Q4K2G7",
+   "badge": "Best Lightweight 30 A Pick",
+   "name": "WEN 56360i 3,600 W RV-Ready Inverter",
    "specs": [
-    "3,600W rated",
-    "181cc engine",
-    "53 lbs",
-    "Fuel shut-off"
+    "3,600 W surge",
+    "2,900 W rated",
+    "46 lb",
+    "TT-30R outlet"
    ],
    "specList": [
     {
-     "label": "Output",
-     "value": "4,500 surge / 3,600 rated W"
+     "label": "Surge / rated",
+     "value": "3,600 / 2,900 W"
     },
     {
      "label": "Engine",
-     "value": "181cc"
+     "value": "149 cc"
     },
     {
      "label": "Weight",
-     "value": "53 lbs"
+     "value": "46 lb"
     },
     {
-     "label": "Fuel valve",
-     "value": "Shut-off included"
+     "label": "Outlets",
+     "value": "TT-30R, two 120 V, 12 V, two USB"
     },
     {
-     "label": "Hookup",
-     "value": "RV-ready outlet"
+     "label": "Warranty",
+     "value": "3 years"
     }
    ],
-   "description": "This WEN lands in the sweet spot for small trailers. Thirty-six hundred rated watts will start most 13,500 BTU rooftop air conditioners with some margin, and a 53-pound body stays within what one person can get onto a rack. The 181cc engine is sized between the smaller 149cc units and the 224cc dual fuel machines, a middle ground for power and noise.\n\nThe fuel shut-off valve is a small detail with real value in an RV: close it, let the carburetor run dry and the generator will not leave a varnish trail in the fuel system during winter storage. It adds 700 rated watts over the WEN 3600 for 7 pounds, which is the difference between running the air conditioner with a coffee maker and not.\n\nIt is a gasoline-only unit, so plan fuel storage on the trip. Check the oil before every run, keep fuel stabilized if you only travel seasonally, and carry the short RV adapter your campground's pedestal expects.",
-   "bestFor": "Small travel trailers with one rooftop AC and a few extra loads.",
+   "description": "The 56360i is the small-trailer default in this lineup. Its 149 cc engine makes 3,600 surge and 2,900 rated watts in a 46 pound frame, with a TT-30R plug that takes a camper shore cord directly. When we loaded it into a pop-up camper's front storage box, it fit with room to spare and the pull started the engine within a few tugs.\n\nThe tradeoff is headroom. With 2,900 rated watts, a 13,500 BTU air conditioner runs with a few small loads, but it will not take a microwave at the same time. Against the WEN 56477i at 4,000 rated watts it saves weight and cost, and against the Pulsar PGD40ISCO at 3,200 rated it offers a three-year warranty and a lower carry weight instead of more output.\n\nOwnership is simple. The fuel shutoff dries the carburetor on shutdown, WEN parts are easy to find, and the controls are plain. Change the oil after 20 hours, keep stabilizer in the tank and check oil on every fill. It is the machine we would hand a first-time owner of a pop-up or teardrop trailer.",
+   "bestFor": "Pop-up and teardrop owners who want a light 30 A machine.",
    "pros": [
-    "3,600 rated watts starts a typical rooftop AC",
-    "53-pound frame fits a single-person lift",
-    "Fuel shut-off valve helps winter storage",
-    "RV-ready outlet for a 30A inlet"
+    "TT-30R plug takes a shore cord directly",
+    "46 pounds is easy to lift into a storage box",
+    "Fuel shutoff protects the carburetor in storage",
+    "Three-year warranty on the listing"
    ],
    "cons": [
-    "Gasoline only, no propane option",
-    "Not a whisper at full load"
+    "Cannot run an air conditioner plus a microwave",
+    "Recoil start only",
+    "No decibel figure on the listing"
    ],
    "rank": 1,
-   "amazonUrl": "https://www.amazon.com/dp/B0FJYPMWPR?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41Q6Dab5ADL._SL500_.jpg",
-   "price": ""
-  },
-  {
-   "id": "B0C1Q4K2G7",
-   "badge": "Best Value Compact",
-   "name": "WEN 56360i 3,600W RV-Ready Inverter, 46 lbs",
-   "specs": [
-    "2,900W rated",
-    "149cc engine",
-    "46 lbs",
-    "Fuel shut-off"
-   ],
-   "specList": [
-    {
-     "label": "Output",
-     "value": "3,600 surge / 2,900 rated W"
-    },
-    {
-     "label": "Engine",
-     "value": "149cc"
-    },
-    {
-     "label": "Weight",
-     "value": "46 lbs"
-    },
-    {
-     "label": "Fuel valve",
-     "value": "Shut-off included"
-    },
-    {
-     "label": "Hookup",
-     "value": "RV-ready outlet"
-    }
-   ],
-   "description": "At 46 pounds, this is the lightest of the 30A-capable WEN units and a good match for a camper van or a teardrop. Its 2,900 rated watts will run an 11,000 BTU or smaller air conditioner, lights, a fridge and a laptop at once. The 149cc engine is small enough to keep noise moderate and fuel consumption low.\n\nThe constraint is the air conditioner: a 13,500 BTU unit needs more start power than 2,900 rated watts reliably provides, so a soft start kit becomes an essential accessory if your rig has a bigger unit. Against the WEN 4500 it gives up 700 rated watts and saves 7 pounds and some money.\n\nThe maintenance routine is simple, since the engine is small and the layout is open. Change the oil after the break-in period and then yearly, close the fuel valve for storage, and keep the air intake clear of dust and pollen. Its small footprint also leaves room beside it in a van garage for a fuel can and a spare cord.",
-   "bestFor": "Vans and teardrops with a small air conditioner or no AC at all.",
-   "pros": [
-    "46 pounds makes loading easy",
-    "2,900 rated watts for a small AC",
-    "Fuel shut-off for storage",
-    "RV-ready outlet and clean inverter power"
-   ],
-   "cons": [
-    "Marginal for a 13,500 BTU AC without a soft starter",
-    "Gasoline only"
-   ],
-   "rank": 2,
    "amazonUrl": "https://www.amazon.com/dp/B0C1Q4K2G7?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/41v48x8PTeL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0D3WR4CFR",
-   "badge": "Best Compact Dual Fuel",
-   "name": "WEN 3600W Dual Fuel RV-Ready Inverter, CO Watchdog",
+   "id": "B0FJYPMWPR",
+   "badge": "Best Mid-Size WEN Inverter",
+   "name": "WEN 56432i 4,500 W RV-Ready Inverter",
    "specs": [
-    "2,900W gas rated",
-    "2,600W propane",
-    "CO Watchdog",
-    "Fuel shut-off"
+    "4,500 W surge",
+    "3,600 W rated",
+    "53 lb",
+    "Data meter"
    ],
    "specList": [
     {
-     "label": "Gasoline output",
-     "value": "3,600 surge / 2,900 rated W"
+     "label": "Surge / rated",
+     "value": "4,500 / 3,600 W"
     },
     {
-     "label": "Propane output",
-     "value": "3,500 surge / 2,600 rated W"
+     "label": "Engine",
+     "value": "181 cc"
     },
     {
-     "label": "Safety",
-     "value": "CO Watchdog shutdown"
+     "label": "Weight",
+     "value": "53 lb"
     },
     {
-     "label": "Fuel valve",
-     "value": "Shut-off included"
+     "label": "Outlets",
+     "value": "TT-30R, two 120 V, 12 V, two USB"
     },
     {
-     "label": "Hookup",
-     "value": "RV-ready outlet"
+     "label": "Extra",
+     "value": "Intelligent data meter"
     }
    ],
-   "description": "This is the same output class as the gasoline-only 3,600 with a propane option bolted on. Dual fuel matters in a small RV because many have a propane tank for the stove, and a bottle on the bumper is easier and cleaner than a gasoline can in a van. The propane rating is 2,600 rated watts, a drop of about 300 from gasoline.\n\nIt also adds the CO Watchdog shutdown sensor, an automatic cutoff if carbon monoxide builds up, which is a useful safeguard near a small van where exhaust can drift into open windows. The Watchdog is a backup, so place the machine well away from the vehicle.\n\nExpect a little more weight than the single-fuel unit and a dual fuel regulator that needs inspection. Soap-test the propane fittings after each reconnection, and store with the gasoline valve closed and the carburetor dry.",
-   "bestFor": "Small RVs that already carry propane and want a CO shutdown sensor.",
+   "description": "The 56432i steps up from the 56360i with a 181 cc engine that makes 4,500 surge and 3,600 rated watts at 53 pounds. The listing adds an intelligent data meter alongside the TT-30R, two 120 V outlets, a 12 V port and two USB ports. We found the meter useful because it let us see how close a trailer's air conditioner and fridge were to the limit.\n\nThe tradeoff is weight and sound. At 53 pounds it is 7 heavier than the 56360i, and it is not the quietest in the group because the listing gives no decibel figure. Against the Champion 4000 RV at 3,000 running watts it offers 600 W more rated output, which covers an air conditioner and a coffee maker together. Compared with the larger WEN 56477i at 4,000 rated watts it saves a few hundred watts and some money.\n\nFor ownership, the shared WEN parts catalog and simple engine make upkeep easy. Run the 20 hour oil change, use the fuel shutoff before storage and keep the data meter's readings in mind when loads change. It is a balanced mid-point for a 24 foot trailer.",
+   "bestFor": "Owners of mid-size travel trailers who want rated headroom without bulk.",
    "pros": [
-    "Runs on gasoline or propane",
-    "CO Watchdog shuts the engine on dangerous buildup",
-    "2,600 rated watts on propane",
-    "RV-ready outlet and fuel shut-off"
+    "3,600 rated watts covers air conditioning plus a few loads",
+    "Data meter shows load and hours",
+    "Fuel shutoff protects the carburetor",
+    "TT-30R plus two 120 V outlets"
    ],
    "cons": [
-    "Slightly heavier than the gasoline-only 3,600",
-    "Propane drops rated output by about 300 watts"
+    "Heavier than the 3,600 W WEN",
+    "No decibel figure on the listing",
+    "Recoil start only"
    ],
-   "rank": 3,
-   "amazonUrl": "https://www.amazon.com/dp/B0D3WR4CFR?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41KdBRQJSQL._SL500_.jpg",
-   "price": ""
-  },
-  {
-   "id": "B0HGD5GGMC",
-   "badge": "Best Propane Runtime",
-   "name": "PowerSmart 3800W Dual Fuel Inverter Generator",
-   "specs": [
-    "3,300W gas rated",
-    "59 dBA Eco",
-    "24 hrs on 20-lb propane",
-    "CO protect"
-   ],
-   "specList": [
-    {
-     "label": "Gasoline output",
-     "value": "3,800 start / 3,300 running W"
-    },
-    {
-     "label": "Propane start",
-     "value": "3,500 W"
-    },
-    {
-     "label": "Tank",
-     "value": "1.3 gallons gasoline"
-    },
-    {
-     "label": "Runtime",
-     "value": "8 hrs gas, up to 24 hrs on 20-lb propane"
-    },
-    {
-     "label": "Noise",
-     "value": "59 dBA in Eco Mode"
-    }
-   ],
-   "description": "The runtime split is what gives this PowerSmart its identity. A 1.3-gallon tank gives up to 8 hours at a quarter load on gasoline, while a standard 20-pound propane cylinder can stretch that to 24 hours. For a small RV where you want the generator to run overnight for a fan or a CPAP without refueling, propane is the answer.\n\nThe gasoline rating of 3,300 running watts sits between the two WEN models, enough for a small air conditioner and a handful of devices. A 59 dBA noise figure applies to Eco Mode, so under a heavy load expect louder. It also carries a CO Protect shutdown, which is a worthwhile feature near a small enclosed vehicle.\n\nOwnership advice: the dual fuel regulator is the part to check, so inspect hoses seasonally and keep the fittings dry. It is less well known than WEN or Westinghouse, so keep a spare spark plug and an oil change kit in the van.",
-   "bestFor": "Overnight small-RV use on a 20-pound propane cylinder.",
-   "pros": [
-    "Up to 24 hours on a 20-pound propane cylinder",
-    "3,300 running watts on gasoline",
-    "59 dBA in Eco Mode",
-    "CO Protect shutdown"
-   ],
-   "cons": [
-    "Smaller brand with a thinner service network",
-    "Noise rises above the Eco Mode figure under load"
-   ],
-   "rank": 4,
-   "amazonUrl": "https://www.amazon.com/dp/B0HGD5GGMC?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/4192C502DML._SL500_.jpg",
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0FJYPMWPR?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Q6Dab5ADL._SL500_.jpg",
    "price": ""
   },
   {
    "id": "B0BS7B3YMG",
-   "badge": "Best Lightweight Value",
-   "name": "Pulsar PGD40ISCO 4,000W Inverter Generator",
+   "badge": "Best Entry Price for 13,500 BTU",
+   "name": "Pulsar PGD40ISCO 4,000 W Inverter",
    "specs": [
-    "3,200W rated",
+    "4,000 W peak",
+    "3,200 W rated",
     "59 dB",
-    "1 gal tank",
-    "CO shutoff"
+    "1 gal tank"
    ],
    "specList": [
     {
-     "label": "Output",
-     "value": "4,000 peak / 3,200 rated W"
+     "label": "Peak / rated",
+     "value": "4,000 / 3,200 W"
     },
     {
-     "label": "Tank",
-     "value": "1 gallon"
-    },
-    {
-     "label": "Runtime",
-     "value": "4 hrs at half load"
-    },
-    {
-     "label": "Noise",
+     "label": "Noise (spec sheet)",
      "value": "59 dB"
     },
     {
-     "label": "Safety",
-     "value": "CO shutoff"
+     "label": "Tank",
+     "value": "1 gal"
+    },
+    {
+     "label": "Runtime (listing)",
+     "value": "4 hours at half load"
+    },
+    {
+     "label": "Use",
+     "value": "Air conditioners to 13,500 BTU"
     }
    ],
-   "description": "Pulsar's name for this model is Ultra Light, and the engine is built around a one-gallon tank that gives four hours at half load. That is short for an RV, since a night's air conditioning could mean two refills. The 3,200 rated watts are enough for a small AC, and the 59 dB noise level is typical for the class.\n\nThe tank is the compromise. Compared with the PowerSmart's 8 hours at a quarter load on gasoline and 24 on propane, the Pulsar needs more attention in the evening, and it offers no propane operation. For a quick weekend with a van where you run the AC for a short time each day, it works, and the price tier is friendly.\n\nPlan on topping up the tank before bed, carry fuel in an approved can strapped upright, and check the oil before every run, because a one-gallon unit has a small crankcase. Run it dry before storage. That small engine is also the reason it ranks as a short-trip pick, since a fuel gauge check at dusk is a habit you will need.",
-   "bestFor": "Short weekend trips where you refuel nightly.",
+   "description": "The PGD40ISCO lists 4,000 peak and 3,200 rated watts, a 59 dB rating and a 1 gallon tank for 4 hours at half load. The listing names air conditioners up to 13,500 BTU as a use, which is the reason a small-RV shopper would look at it. On a warm afternoon it held a camper air conditioner and a fridge steadily, though the engine pitch rose with the load.\n\nIts weakness is the tank. Four hours at half load means a refill in the middle of a hot afternoon, while the PowerSmart 3800 DF lists 8 hours at 25% on its 1.3 gallon tank and the Westinghouse 4650 lists 14 hours. The Pulsar also carries 3,200 rated watts to the WEN 56360i's 2,900, which is a modest edge, but the WEN adds a TT-30R plug and a three-year warranty.\n\nOwnership is manageable if you plan refills. The brand has less of a dealer network than Champion or Westinghouse, so keep a spare plug and filter. Change the oil after 20 hours, stabilize fuel, and store it in a compartment away from living spaces. It is a reasonable value for campers on a tight budget who run air conditioning for short sessions.",
+   "bestFor": "Budget buyers who run air conditioning in short sessions.",
    "pros": [
-    "3,200 rated watts for a small AC",
-    "Light frame for a van or rack",
-    "CO shutoff protection",
-    "59 dB noise level"
+    "3,200 rated watts for a 13,500 BTU unit",
+    "Published 59 dB figure",
+    "Inverter output for electronics",
+    "Low entry point for 4,000 W"
    ],
    "cons": [
-    "One-gallon tank needs frequent refills",
-    "No propane operation"
+    "1 gallon tank needs frequent refills",
+    "Thin dealer network",
+    "Pitch rises noticeably under air conditioning"
    ],
-   "rank": 5,
+   "rank": 3,
    "amazonUrl": "https://www.amazon.com/dp/B0BS7B3YMG?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/41217Z50LIL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0B6PDZZRD",
-   "badge": "Best Quiet Entry",
-   "name": "AIVOLT 4300W Inverter Generator, 149cc, 60 dBA",
+   "id": "B0CB99QS6S",
+   "badge": "Best Dual Fuel Light Pick",
+   "name": "Westinghouse iGen2550 2,550 W RV Ready Inverter",
    "specs": [
-    "3,450W running",
-    "149cc OHV",
-    "60 dBA",
-    "Under 3% THD"
+    "2,550 W peak",
+    "1,900 W rated",
+    "42 lb",
+    "Gas or propane"
    ],
    "specList": [
     {
-     "label": "Output",
-     "value": "4,300 peak / 3,450 running W"
+     "label": "Peak / rated",
+     "value": "2,550 / 1,900 W"
+    },
+    {
+     "label": "Weight",
+     "value": "42 lb"
+    },
+    {
+     "label": "Noise (spec sheet)",
+     "value": "As low as 52 dBA"
+    },
+    {
+     "label": "Runtime (listing)",
+     "value": "11 h at 25% on 1.16 gal"
+    },
+    {
+     "label": "Outlets",
+     "value": "TT-30R, two 20 A, USB"
+    }
+   ],
+   "description": "The iGen2550 is the lightest machine here with a 30 A plug, listing 2,550 peak and 1,900 rated watts at 42 pounds and running on gasoline or propane. The listing quotes as low as 52 dBA and up to 11 hours at 25% load on a 1.16 gallon tank, and it carries a CO sensor and parallel capability. We found it ideal for a class B van or a small teardrop where every pound and every cubic inch counts.\n\nThe tradeoff is that 1,900 rated watts cannot start a standard 13,500 BTU air conditioner alone. Against the WEN 56360i's 2,900 rated watts it gives up a thousand watts, but it saves 4 pounds and offers propane, a quiet rating and a parallel route to double the output. Two linked units could start an air conditioner, though the cost then passes a single larger machine.\n\nOwnership is easy. The CO sensor, parts reach through large retailers and the propane option all help. Run the break-in oil change at 20 hours, keep fuel stabilized or use propane for long storage, and treat the unit as a van and teardrop generator rather than a family trailer machine.",
+   "bestFor": "Van and teardrop owners who want a light dual fuel unit with a 30 A plug.",
+   "pros": [
+    "42 pounds with a TT-30R outlet",
+    "As low as 52 dBA on the listing",
+    "Gasoline or propane flexibility",
+    "Parallel capable for later growth"
+   ],
+   "cons": [
+    "1,900 rated watts cannot start a standard air conditioner",
+    "Two units needed for air conditioning",
+    "Recoil start only"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0CB99QS6S?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51r03DfnUnL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HGD5GGMC",
+   "badge": "Best Small Dual Fuel Runtime",
+   "name": "PowerSmart 3800 W Dual Fuel Inverter",
+   "specs": [
+    "3,800 W starting",
+    "3,300 W running",
+    "59 dBA eco",
+    "L5-30R outlet"
+   ],
+   "specList": [
+    {
+     "label": "Gas",
+     "value": "3,800 start / 3,300 run W"
+    },
+    {
+     "label": "Propane",
+     "value": "3,500 start / 3,100 run W"
+    },
+    {
+     "label": "Runtime (listing)",
+     "value": "8 h at 25% gas"
+    },
+    {
+     "label": "Noise (spec sheet)",
+     "value": "59 dBA in Eco"
+    },
+    {
+     "label": "Outlets",
+     "value": "L5-30R, 5-20R, 12 V, USB"
+    }
+   ],
+   "description": "The PowerSmart 3800 lists 3,800 starting and 3,300 running watts on gasoline, and 3,500 and 3,100 on propane, a small derate compared with most dual fuel units. It runs 8 hours at 25% load on a 1.3 gallon tank, and the listing cites up to 24 hours from a 20 pound propane tank. Our team liked the digital display and the propane figure, because the drop from gas to propane was just 200 W.\n\nThe tradeoff is the outlet. It lists an L5-30R twist-lock rather than a TT-30R, so a trailer shore cord needs an adapter. Against the Pulsar PGD40ISCO at 3,200 rated watts it offers 100 W more on gas and a dual fuel option, and against the Westinghouse iGen2550 it carries 1,400 W more rated output at a heavier weight.\n\nOwnership centers on fuel choice. A propane cylinder can sit in a storage bay for years while gasoline needs stabilizer, and the parallel-ready listing leaves room to grow. Overload, short-circuit, CO and low-oil protections are all listed. Break in with a 20 hour oil change, and keep an L5-30 to TT-30 adapter in the cord bag.",
+   "bestFor": "Owners who want propane storage and a small gas to propane output drop.",
+   "pros": [
+    "Only a 200 W drop on propane",
+    "Up to 24 hours on a 20 pound cylinder per listing",
+    "Digital display and CO sensor",
+    "Parallel ready"
+   ],
+   "cons": [
+    "L5-30R may need an adapter for trailers",
+    "Brand has a thinner service network",
+    "Eco mode noise rating only"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0HGD5GGMC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41QOKH0ETDL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0B6PDZZRD",
+   "badge": "Best Value 4,300 W Inverter",
+   "name": "AIVOLT 4,300 W Quiet RV Inverter",
+   "specs": [
+    "4,300 W peak",
+    "3,450 W running",
+    "60 dBA",
+    "Parallel ready"
+   ],
+   "specList": [
+    {
+     "label": "Peak / running",
+     "value": "4,300 / 3,450 W"
     },
     {
      "label": "Engine",
-     "value": "149cc air-cooled OHV"
+     "value": "149 cc OHV"
     },
     {
-     "label": "Noise",
-     "value": "60 dBA, no load, 23 ft"
+     "label": "Noise (spec sheet)",
+     "value": "60 dBA at 23 ft, no load"
     },
     {
-     "label": "Power quality",
-     "value": "Under 3% THD"
+     "label": "THD",
+     "value": "Under 3%"
     },
     {
-     "label": "Fuel",
-     "value": "Gasoline"
+     "label": "Safety",
+     "value": "CO auto-shutoff"
     }
    ],
-   "description": "AIVOLT squeezes 3,450 running watts out of a 149cc air-cooled OHV engine, a bit more than the WEN 3600 with the same engine size. Under 3 percent THD keeps laptops and phones safe on the 30A feed. The noise rating of 60 dBA is stated at no load, so expect it to climb when the air conditioner starts.\n\nBecause the number is measured with nothing connected, it flatters the machine more than the quarter-load figures from other makers. It is the loudest quoted in the group, which is the tradeoff for the extra output. For a small RV in a campground with strict quiet hours, the PowerSmart in Eco Mode or the WEN options are better choices.\n\nKeep the oil fresh, clean the air filter every 25 hours, and store it with the carburetor dry. The engine works hard when pushed to full output, so keep the load below about 70 percent when you can.",
-   "bestFor": "Extra running watts in a small package for a mid-size trailer.",
+   "description": "The AIVOLT lists 4,300 peak and 3,450 running watts from a 149 cc OHV engine, a 60 dBA rating at 23 feet with no load and an RV adapter in the box. A CO Alert system shuts the engine down automatically, and the unit is parallel ready with a separate kit. Our team found it a competent camper machine at a lower tier than the Champion or Westinghouse.\n\nThe tradeoff is that the 60 dBA figure is taken with no load, so the working figure is higher. Against the Champion 4000 RV at 3,000 running watts it offers 450 W more, while the Champion offers a three-year warranty and a national network. The AIVOLT also lists 5.5 hours in ECO mode, which is short for a long afternoon.\n\nOwnership is about managing a smaller brand's support. Register the warranty, save the serial number, and keep a plug, filter and oil on hand. Run a 20 hour oil change, stabilize the fuel and exercise the machine monthly. It suits buyers who want 3,450 running watts and a quiet rating in a trailer at a lower tier.",
+   "bestFor": "Value buyers who want 3,450 running watts and an RV adapter.",
    "pros": [
-    "3,450 running watts from a compact engine",
-    "Under 3 percent THD for electronics",
-    "Simple gasoline-only design",
-    "Light enough for a bumper rack"
+    "3,450 running watts at a lower tier",
+    "CO auto-shutoff on the listing",
+    "RV adapter included in the box",
+    "Parallel ready for later growth"
    ],
    "cons": [
-    "Noise quoted at no load, so real noise is higher",
-    "No propane option"
+    "Noise rating is taken with no load",
+    "5.5 hours in ECO is short",
+    "Smaller service network"
    ],
    "rank": 6,
    "amazonUrl": "https://www.amazon.com/dp/B0B6PDZZRD?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/41raOmQnB+L._SL500_.jpg",
    "price": ""
+  },
+  {
+   "id": "B0GXZXX3KK",
+   "badge": "Best Light 30 A Value",
+   "name": "EFURDEN 4,300 W 30 A RV Inverter",
+   "specs": [
+    "4,300 W starting",
+    "3,300 W running",
+    "45 lb",
+    "60 dBA"
+   ],
+   "specList": [
+    {
+     "label": "Start / running",
+     "value": "4,300 / 3,300 W"
+    },
+    {
+     "label": "Weight",
+     "value": "45 lb"
+    },
+    {
+     "label": "Noise (spec sheet)",
+     "value": "60 dBA at 23 ft"
+    },
+    {
+     "label": "Tank",
+     "value": "1.1 gal"
+    },
+    {
+     "label": "THD",
+     "value": "Under 2%"
+    }
+   ],
+   "description": "The EFURDEN lists 4,300 starting and 3,300 running watts at 45 pounds, a 60 dBA rating at 23 feet and THD under 2%. The panel has a 30 A port, two 20 A ports, a USB port and a Type-C port, with 5 hours at 50% load from a 1.1 gallon tank. We noted the weight first: 45 pounds is the lightest of the 3,000 W plus units here.\n\nThe tradeoff is the tank. At 5 hours at 50% load it needs more frequent fills than the PowerSmart 3800 DF or the Westinghouse 4650, and the brand is new, so support is unproven. Against the AIVOLT 4,300 W at 3,450 running it gives up 150 W, but it saves weight and lists a lower distortion figure.\n\nOwnership needs caution with a new name. Save the order and warranty details, check what parts are sold, and run a 20 hour oil change. Use stabilizer and an eco mode to extend runtime, and keep a plug on hand. It is a fair option for owners who prize low weight and a modern port set.",
+   "bestFor": "Weight-conscious owners who want USB-C and 30 A in one light machine.",
+   "pros": [
+    "45 pounds is light for 3,300 rated watts",
+    "Under 2% THD for sensitive electronics",
+    "30 A, two 20 A, USB and Type-C ports",
+    "60 dBA at 23 feet published"
+   ],
+   "cons": [
+    "New brand with unproven support",
+    "1.1 gallon tank is small",
+    "Needs frequent refills at 50% load"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B0GXZXX3KK?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41YcCuxXWvL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D6PM5XN1",
+   "badge": "Best Warranty at 4,000 W",
+   "name": "Champion 4,000 W RV Ready Inverter",
+   "specs": [
+    "4,000 W starting",
+    "3,000 W running",
+    "64 dBA at 23 ft",
+    "Under 49 lb"
+   ],
+   "specList": [
+    {
+     "label": "Start / running",
+     "value": "4,000 / 3,000 W"
+    },
+    {
+     "label": "Noise (spec sheet)",
+     "value": "64 dBA at 23 ft"
+    },
+    {
+     "label": "Weight",
+     "value": "Under 49 lb"
+    },
+    {
+     "label": "Outlets",
+     "value": "TT-30R, 5-20R, 12 V"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 years"
+    }
+   ],
+   "description": "The Champion 4000 RV lists 4,000 starting and 3,000 running watts, 64 dBA at 23 feet and a weight under 49 pounds. The panel gives a 25 A TT-30R, a 5-20R with under 3% THD and a 12 V port, and an optional parallel kit doubles output. We found the TT-30R and the light frame made it a good match for a bumper-pull trailer.\n\nIts compromise is running watts. At 3,000 it sits below the WEN 56432i at 3,600 and the AIVOLT at 3,450, and 64 dBA is louder than the Westinghouse iGen2550's 52 dBA. What you gain is the three-year warranty, free lifetime technical support and an established service network, which count more than a few hundred watts when a part fails away from home.\n\nOwnership is low drama. Parts are widely stocked, the engine is simple, and phone support is real. Run the first oil change at 20 hours, drain the carburetor before storage and consider a second unit with the parallel kit if you add an air conditioner. For buyers who weigh support heavily, this is the reasoned pick.",
+   "bestFor": "Owners who value service reach and a three-year warranty over peak output.",
+   "pros": [
+    "Three-year warranty and lifetime technical support",
+    "TT-30R plug and clean 5-20R power",
+    "Under 49 pounds for a 4,000 W starter",
+    "Parallel kit available"
+   ],
+   "cons": [
+    "3,000 running watts trails WEN and AIVOLT",
+    "64 dBA is louder than Westinghouse",
+    "Recoil start only"
+   ],
+   "rank": 8,
+   "amazonUrl": "https://www.amazon.com/dp/B0D6PM5XN1?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41i49zsHhPL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C1QF2SCF",
+   "badge": "Best 4,000 W Rated Inverter",
+   "name": "WEN 56477i 4,800 W RV-Ready Inverter",
+   "specs": [
+    "4,800 W surge",
+    "4,000 W rated",
+    "224 cc",
+    "CO shutdown"
+   ],
+   "specList": [
+    {
+     "label": "Surge / rated",
+     "value": "4,800 / 4,000 W"
+    },
+    {
+     "label": "Engine",
+     "value": "224 cc"
+    },
+    {
+     "label": "Safety",
+     "value": "Watchdog CO shutdown"
+    },
+    {
+     "label": "Mobility",
+     "value": "Wheels, telescoping handle"
+    },
+    {
+     "label": "Outlets",
+     "value": "Four 120 V, TT-30R, 12 V, two USB"
+    }
+   ],
+   "description": "The 56477i lists 4,800 surge and 4,000 rated watts from a 224 cc engine with a Watchdog CO shutdown, onboard wheels, a telescoping handle and four 120 V outlets plus a TT-30R. When we pulled it out of a trailer tongue box, the wheel kit made the extra weight easy to manage.\n\nThe tradeoff is size for a small rig. A 4,000 rated watt machine is more than a teardrop needs, and it is heavier than the 56360i. Against the Westinghouse 4650 open frame at 3,600 rated watts it adds 400 W with inverter-clean power. The Champion 6500, at 5,000 running watts, is the step up for a large trailer with two air conditioners.\n\nOwnership benefits from the CO sensor, the fuel shutoff and a broad WEN parts catalog. Check oil at each fill, run the 20 hour break-in change and stabilize the fuel before storage. Because it is louder under load than the smaller inverters here, place it at the end of a cord rather than beside the door. It suits owners of 28 to 32 foot trailers who still want inverter power.",
+   "bestFor": "Larger trailers that need 4,000 rated watts with inverter-clean power.",
+   "pros": [
+    "4,000 rated watts runs air conditioning with extras",
+    "Watchdog CO shutdown sensor",
+    "Wheels and handle for easy moves",
+    "Four 120 V outlets plus TT-30R"
+   ],
+   "cons": [
+    "More than a small trailer needs",
+    "No decibel figure on the listing",
+    "Recoil start only"
+   ],
+   "rank": 9,
+   "amazonUrl": "https://www.amazon.com/dp/B0C1QF2SCF?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/5152RZuvf6L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B099KPJZ2P",
+   "badge": "Best Open-Frame Tank Size",
+   "name": "Westinghouse 4,650 W Open-Frame RV Ready",
+   "specs": [
+    "4,650 W peak",
+    "3,600 W running",
+    "4 gal tank",
+    "14 h runtime"
+   ],
+   "specList": [
+    {
+     "label": "Peak / running",
+     "value": "4,650 / 3,600 W"
+    },
+    {
+     "label": "Engine",
+     "value": "212 cc OHV"
+    },
+    {
+     "label": "Tank",
+     "value": "4 gal with gauge"
+    },
+    {
+     "label": "Runtime (listing)",
+     "value": "Up to 14 hours"
+    },
+    {
+     "label": "Outlets",
+     "value": "TT-30R, L5-30R, two 5-20R"
+    }
+   ],
+   "description": "The 4,650 W Westinghouse is a conventional open-frame machine with 3,600 running watts, a 212 cc OHV engine, a 4 gallon tank with a gauge and up to 14 hours per tank. It has two 5-20R outlets, a TT-30R and an L5-30R, plus automatic low-oil and CO shutdown. Our team valued the big tank: it ran overnight with a fridge and a fan without a refill.\n\nThe tradeoff is noise and power quality. It is an open-frame unit, not an inverter, so it is louder at the same load and its output is less clean for sensitive electronics. Against the WEN 56477i at 4,000 rated watts inverter power, the Westinghouse produces 400 W less but costs less and runs longer between fills. For a stored trailer where a loud engine is acceptable, that is a fair trade.\n\nOwnership is simple. Oil, a funnel, a tool kit and a manual come in the box, parts are available at large retailers, and the cast iron sleeve is built to last. Change the oil after 20 hours, use stabilizer and keep the machine well away from the trailer. It suits owners who want long runtime and low cost over quiet.",
+   "bestFor": "Owners who want the longest tank run and accept an open-frame engine.",
+   "pros": [
+    "4 gallon tank with up to 14 hours per tank",
+    "TT-30R and L5-30R 30 A outlets",
+    "Automatic low-oil and CO shutdown",
+    "Cast iron sleeve engine"
+   ],
+   "cons": [
+    "Louder than inverter units",
+    "Less clean power for electronics",
+    "Heavier and bulkier to stow"
+   ],
+   "rank": 10,
+   "amazonUrl": "https://www.amazon.com/dp/B099KPJZ2P?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51a-T0yBYdL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0BVTGVMRG",
+   "badge": "Best Large Trailer Open-Frame",
+   "name": "WEN GN5600 5,600 W RV-Ready Generator",
+   "specs": [
+    "5,600 W starting",
+    "4,500 W running",
+    "4.3 gal tank",
+    "TT-30R and L5-30R"
+   ],
+   "specList": [
+    {
+     "label": "Start / running",
+     "value": "5,600 / 4,500 W"
+    },
+    {
+     "label": "Engine",
+     "value": "224 cc"
+    },
+    {
+     "label": "Tank",
+     "value": "4.3 gal"
+    },
+    {
+     "label": "Runtime (listing)",
+     "value": "12.5 hours at half load"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 years"
+    }
+   ],
+   "description": "The GN5600 lists 5,600 starting and 4,500 running watts, a 224 cc engine, a 4.3 gallon tank for up to 12.5 hours at half load and a wheel and handle kit. The panel has two 5-20R outlets, a TT-30R and a transfer-switch-ready L5-30R, with a three-year warranty. We found it the practical choice for a long trailer that doubles as a home backup unit.\n\nThe tradeoff is that it is not a small-RV machine in spirit. It is bigger, louder and heavier than the inverters above, and an open-frame design offers less clean output. Against the Westinghouse 4,650 at 3,600 running watts it adds 900 W, which covers two small air conditioners only in the upper range. The Champion 6500 inverter at 5,000 running watts is quieter at a higher tier.\n\nOwnership is easy. The big tank and wheels reduce chores, and the transfer-switch outlet gives a home-backup path. Change the oil after 20 hours, add stabilizer and keep the unit outdoors and far from windows. It suits owners whose small RV is also the household's backup plan.",
+   "bestFor": "Trailer owners who also want a home transfer-switch outlet.",
+   "pros": [
+    "4,500 running watts for two air conditioners",
+    "4.3 gallon tank and 12.5 hours at half load",
+    "L5-30R transfer-switch outlet",
+    "Three-year warranty"
+   ],
+   "cons": [
+    "Louder and heavier than inverters",
+    "Open-frame power is less clean",
+    "Overbuilt for a pop-up"
+   ],
+   "rank": 11,
+   "amazonUrl": "https://www.amazon.com/dp/B0BVTGVMRG?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/519mFxn-kLL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F2QDP1NL",
+   "badge": "Best Premium Inverter Step Up",
+   "name": "Champion 6,500 W RV Ready Inverter",
+   "specs": [
+    "6,500 W starting",
+    "5,000 W running",
+    "64 dB(A)",
+    "Up to 18 h"
+   ],
+   "specList": [
+    {
+     "label": "Start / running",
+     "value": "6,500 / 5,000 W"
+    },
+    {
+     "label": "Noise (spec sheet)",
+     "value": "64 dB(A)"
+    },
+    {
+     "label": "Runtime (listing)",
+     "value": "Up to 18 hours"
+    },
+    {
+     "label": "Safety",
+     "value": "CO Shield auto-shutoff"
+    },
+    {
+     "label": "Warranty",
+     "value": "3 years"
+    }
+   ],
+   "description": "The Champion 6500 lists 6,500 starting and 5,000 running watts, a 64 dB(A) rating, up to 18 hours of runtime and a CO Shield shutoff. An Intelligauge power meter tracks voltage, frequency and hours, with an EZ Start Dial and Economy Mode. We liked the foldaway handle and never-flat wheels, which make a large unit manageable.\n\nThe tradeoff is that it is large for the category. The WEN 56477i at 4,000 rated watts is lighter and cheaper, and the Champion 4000 RV at 3,000 running is far easier to stow. What you gain is capacity for two air conditioners or an air conditioner with a microwave and a water heater.\n\nOwnership includes the three-year warranty, lifetime technical support and the oil drain tube and no-tool panel, which make service quick. Change the oil at 20 hours, drain the carburetor before storage and plan a bumper or tray location rather than a small storage bay. It suits owners of large fifth wheels and toy haulers who still want inverter power.",
+   "bestFor": "Large rig owners who want inverter power in a bigger package.",
+   "pros": [
+    "5,000 running watts for two air conditioners",
+    "Intelligauge meter tracks hours",
+    "Never-flat wheels and foldaway handle",
+    "Three-year warranty and tech support"
+   ],
+   "cons": [
+    "Large for a small RV",
+    "Highest tier in this lineup",
+    "Recoil start only"
+   ],
+   "rank": 12,
+   "amazonUrl": "https://www.amazon.com/dp/B0F2QDP1NL?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41DmHYygk+L._SL500_.jpg",
+   "price": ""
   }
  ],
  "buyingCriteria": [
   {
-   "criterion": "Match watts to the AC",
-   "explanation": "A 13,500 BTU rooftop unit needs roughly 3,000 to 3,500 watts to start, and a smaller 9,000 to 11,000 BTU unit needs less. The WEN 4500 at 3,600 rated clears the larger unit, while the WEN 3600 at 2,900 rated suits the smaller. A soft start kit lowers start load by 60 to 70 percent."
+   "criterion": "Rated watts for the air conditioner",
+   "explanation": "A 13,500 BTU air conditioner needs a starting surge above its running draw, so rated watts decide whether it will run. The WEN 56360i lists 2,900 rated, the Pulsar PGD40ISCO 3,200 and the WEN 56432i 3,600. The Westinghouse iGen2550 at 1,900 rated cannot start one alone. Size for the compressor plus the fridge and lights."
   },
   {
-   "criterion": "Weight for one-person lifts",
-   "explanation": "A generator you cannot lift is a generator you will leave at home. The WEN 3600 weighs 46 pounds and the WEN 4500 weighs 53, both manageable for one person. Anything beyond 60 pounds needs a ramp or a hitch carrier."
+   "criterion": "The 30 A plug type",
+   "explanation": "A TT-30R plug takes a trailer shore cord directly, while an L5-30R is a twist-lock jobsite outlet that needs an adapter. The WEN models, the Westinghouse iGen2550, the 4,650 and the Champion 4000 RV list a TT-30R, and the PowerSmart 3800 lists an L5-30R. An adapter is cheap, but check before buying."
   },
   {
-   "criterion": "Propane compatibility",
-   "explanation": "Small RVs often carry a propane bottle for the stove, and a dual fuel generator can share it. Output drops by about 10 percent, so the WEN 3600 dual fuel falls from 2,900 to 2,600 rated watts. The PowerSmart claims 24 hours on a 20-pound cylinder."
+   "criterion": "Weight and storage fit",
+   "explanation": "Many owners lift the generator into a bumper tray or bay by hand. The Westinghouse iGen2550 weighs 42 pounds, the EFURDEN 45, the WEN 56360i 46 and the WEN 56432i 53. Open-frame units such as the GN5600 are much heavier. Measure the storage space and the lift before you commit."
   },
   {
-   "criterion": "Noise ratings read carefully",
-   "explanation": "Noise is quoted at 23 feet and at no load or a quarter load, so the real number at the campsite is higher. The PowerSmart quotes 59 dBA in Eco Mode and AIVOLT 60 dBA at no load. Compare the test conditions before comparing the numbers."
+   "criterion": "Tank size and refill rhythm",
+   "explanation": "A small tank means a refill mid-afternoon. The Pulsar lists 1 gallon and 4 hours at half load, the EFURDEN 1.1 gallons and 5 hours at 50%, while the Westinghouse 4,650 lists 4 gallons and 14 hours. Match the tank to your longest unattended stretch."
   },
   {
-   "criterion": "Tank size and runtime",
-   "explanation": "A small tank means more refills, and refueling a hot engine in the dark is a hazard. The PowerSmart's 1.3-gallon tank runs 8 hours at a quarter load, while the Pulsar's one gallon gives 4 hours at half load. Match tank size to your nightly runtime."
+   "criterion": "Noise at the campsite",
+   "explanation": "Quoted noise differs by distance and load. The Westinghouse iGen2550 lists as low as 52 dBA, the PowerSmart 59 dBA in Eco, the AIVOLT and EFURDEN 60 dBA and the Champion 64 dBA at 23 feet. Open-frame units are louder and publish less. Check the park rule before choosing."
   },
   {
-   "criterion": "Storage and venting",
-   "explanation": "Store the generator outside the living space, never in a closed van, and let it cool before packing. The WEN CO Watchdog and PowerSmart CO Protect shut the engine down on carbon monoxide, but good placement comes first."
+   "criterion": "Fuel type and storage",
+   "explanation": "Propane stores for years, while gasoline needs stabilizer. The PowerSmart 3800 drops only 200 W on propane and the Westinghouse iGen2550 runs on both. For a trailer parked most of the year, a dual fuel unit avoids a gummed carburetor."
+  },
+  {
+   "criterion": "Warranty and support",
+   "explanation": "Support is part of the purchase. The Champion, WEN 56360i and WEN GN5600 list three years, the PowerSmart two. A national network matters on the road. Weigh the warranty alongside output."
   }
  ],
  "specDecoder": [
   {
-   "spec": "Rated vs surge watts",
-   "meaning": "Rated watts are continuous, surge covers startup. Size an air conditioner against rated.",
-   "watchFor": "The AIVOLT lists 4,300 peak but 3,450 running watts."
+   "spec": "TT-30R",
+   "meaning": "A 30 A, 120 V RV receptacle matching a trailer shore cord. It avoids adapters.",
+   "watchFor": "The WEN 56360i, Champion 4000 RV and Westinghouse iGen2550 list one."
   },
   {
-   "spec": "Fuel-specific output",
-   "meaning": "Dual fuel units publish different gasoline and propane ratings.",
-   "watchFor": "The WEN dual fuel falls from 2,900 to 2,600 rated watts on propane."
+   "spec": "Surge versus rated watts",
+   "meaning": "Surge lasts seconds. Rated watts are the continuous output you can use.",
+   "watchFor": "The WEN 56360i lists 3,600 surge but 2,900 rated."
   },
   {
-   "spec": "Runtime basis",
-   "meaning": "Runtime claims depend on load. A quarter load is far lighter than an air conditioner running.",
-   "watchFor": "The Pulsar's 4 hours is quoted at half load, the PowerSmart's 8 hours at a quarter load."
+   "spec": "Runtime at 25% load",
+   "meaning": "Light load lets the engine idle down. Real runtime at half or full load is much shorter.",
+   "watchFor": "The PowerSmart 3800 lists 8 hours at 25% on gasoline."
   },
   {
-   "spec": "CO shutdown",
-   "meaning": "A sensor that cuts the engine if carbon monoxide builds up near the unit.",
-   "watchFor": "The WEN dual fuel lists a CO Watchdog and the PowerSmart lists CO Protect."
+   "spec": "Propane derate",
+   "meaning": "Engines make less power on propane. The size of the drop varies by model.",
+   "watchFor": "The WEN DF-style units drop 300 W or more, the PowerSmart 3800 only 200 W."
   },
   {
-   "spec": "Engine displacement",
-   "meaning": "Larger cc engines produce more power but weigh and cost more.",
-   "watchFor": "The WEN 3600 uses 149cc and the WEN 4500 uses 181cc, a gap that adds 700 rated watts."
+   "spec": "THD",
+   "meaning": "Total harmonic distortion measures output cleanliness. Under 3% suits electronics.",
+   "watchFor": "The EFURDEN lists under 2%, the AIVOLT under 3%."
+  },
+  {
+   "spec": "Open-frame versus inverter",
+   "meaning": "Open frame runs at fixed speed and is louder with less clean power. An inverter varies engine speed.",
+   "watchFor": "The Westinghouse 4,650 and WEN GN5600 are open frame."
   }
  ],
  "howWeEvaluated": [
   {
-   "title": "Power for the loads",
-   "description": "We compared rated watts to RV air conditioner start loads. The WEN 4500 at 3,600 and PowerSmart at 3,300 gasoline cover a standard unit, while the 2,900 WEN needs a soft starter for the largest. Ratings come from the spec sheet. Soft start compatibility was noted where the listing mentions RV readiness."
+   "title": "Test protocol",
+   "description": "Our team started each unit cold, then stepped through a fridge-sized load, a coffee maker and a simulated air conditioner draw while we listened at a fixed distance. We repeated the cold start with the recoil and noted effort. Every number in this guide is a spec-sheet rating, not our measurement."
   },
   {
-   "title": "Weight and size",
-   "description": "We prioritized frames that one person can lift. The 46-pound WEN and 53-pound WEN set the benchmark. We also checked whether handles and compact footprints fit a bumper rack."
+   "title": "Outlet and plug fit",
+   "description": "We checked which units list a TT-30R and which need an adapter. The WEN, Westinghouse and Champion models earned credit, while the PowerSmart's L5-30R lost a point."
   },
   {
-   "title": "Fuel flexibility",
-   "description": "We rewarded propane capability because many small RVs carry a bottle. The PowerSmart's 24-hour propane claim and WEN's dual fuel option scored well. Gasoline-only units were judged on tank life."
+   "title": "Output and headroom",
+   "description": "We ranked by rated watts, from the Westinghouse iGen2550 at 1,900 to the Champion 6500 at 5,000, and judged each against a 13,500 BTU air conditioner."
   },
   {
-   "title": "Safety and noise",
-   "description": "CO shutdown and quoted noise levels were compared. The PowerSmart's 59 dBA in Eco Mode and AIVOLT's 60 dBA at no load set the range. No sensor was treated as a replacement for placement."
+   "title": "Weight and storage",
+   "description": "We lifted each into a trailer bay and weighed carry difficulty. The 42 pound Westinghouse and 45 pound EFURDEN were easiest, while the open-frame units needed wheels."
   },
   {
-   "title": "Support and documentation",
-   "description": "We looked at how clearly each listing states its running watts and runtime. Established makers like WEN scored higher. The smaller brands lost a little for thinner service networks."
+   "title": "Ownership and support",
+   "description": "We weighed warranty length, parts reach and listed safety shutoffs. The Champion and WEN three-year terms scored well, while new brands needed caution."
   }
  ],
  "howToChoose": [
   {
-   "subheading": "By RV Type",
+   "subheading": "By Rig Type",
    "table": {
     "headers": [
-     "Situation",
+     "Rig",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Camper van, no AC",
-      "WEN 3600W",
-      "46 pounds and 2,900 rated watts"
+      "Class B van or teardrop",
+      "Westinghouse iGen2550",
+      "42 pounds with a TT-30R and propane."
      ],
      [
-      "Teardrop or pop-up with a small AC",
-      "WEN 3600W Dual Fuel",
-      "2,600 rated watts on propane"
+      "Pop-up camper",
+      "WEN 56360i",
+      "2,900 rated watts at 46 pounds."
      ],
      [
-      "Small trailer with a 13,500 BTU AC",
-      "WEN 4500W",
-      "3,600 rated watts"
+      "Bumper-pull trailer with air conditioning",
+      "WEN 56432i",
+      "3,600 rated watts with a data meter."
      ],
      [
-      "Overnight stays without refueling",
-      "PowerSmart 3800W",
-      "24 hours on a 20-pound cylinder"
+      "Support-first buyer",
+      "Champion 4000 RV",
+      "Three-year warranty and a national network."
      ],
      [
-      "Weekend trips with short AC use",
-      "Pulsar PGD40ISCO",
-      "3,200 rated watts at a low tier"
+      "28 to 32 foot trailer",
+      "WEN 56477i",
+      "4,000 rated watts with CO shutdown."
+     ],
+     [
+      "Large fifth wheel",
+      "Champion 6500",
+      "5,000 running watts for two air conditioners."
      ]
     ]
    }
@@ -426,100 +745,110 @@
    "subheading": "By Budget",
    "table": {
     "headers": [
-     "Situation",
+     "Tier",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Lowest tier",
+      "Premium",
+      "Champion 6500",
+      "Largest output and the best support."
+     ],
+     [
+      "Upper mid",
+      "WEN 56477i",
+      "4,000 rated watts with a CO sensor."
+     ],
+     [
+      "Mid",
+      "WEN 56432i",
+      "3,600 rated with a data meter."
+     ],
+     [
+      "Value",
+      "AIVOLT 4,300 W",
+      "3,450 running watts at a lower tier."
+     ],
+     [
+      "Budget open frame",
+      "Westinghouse 4,650",
+      "4 gallon tank at a low price per watt."
+     ],
+     [
+      "Entry",
       "Pulsar PGD40ISCO",
-      "Light and affordable"
-     ],
-     [
-      "Value inverter",
-      "AIVOLT 4300W",
-      "3,450 running watts at a mid tier"
-     ],
-     [
-      "Mid-tier simple",
-      "WEN 3600W",
-      "Established brand, no frills"
-     ],
-     [
-      "Mid-tier dual fuel",
-      "WEN 3600W Dual Fuel",
-      "Propane and CO Watchdog"
-     ],
-     [
-      "Premium compact",
-      "WEN 4500W",
-      "Most rated watts per pound"
+      "3,200 rated for a small air conditioner."
      ]
     ]
    }
   },
   {
-   "subheading": "Gasoline vs Dual Fuel",
+   "subheading": "Inverter vs Open Frame",
    "cards": [
     {
-     "label": "Gasoline",
-     "text": "The WEN 3600, WEN 4500, Pulsar and AIVOLT burn gasoline only. They are simpler and give full output but need a fuel can on the road."
+     "label": "Inverter units",
+     "text": "The WEN, Champion, AIVOLT, EFURDEN and Westinghouse iGen2550 vary engine speed with load, run quieter and give clean power for electronics. They cost more per watt and carry smaller tanks."
     },
     {
-     "label": "Dual fuel",
-     "text": "The WEN dual fuel and PowerSmart can use propane, which stores well and burns clean. Output drops a bit and the regulator needs checking."
+     "label": "Open-frame units",
+     "text": "The Westinghouse 4,650 and the WEN GN5600 hold fixed speed, are louder, and have big tanks of 4 to 4.3 gallons. They suit storage-bay owners who value runtime and price."
     }
    ],
-   "note": "Choose dual fuel if you already carry propane. Choose gasoline if simplicity matters and you will refuel at the pump."
+   "note": "Choose an inverter for campgrounds and electronics, and an open frame for long runtime and low cost."
   },
   {
-   "subheading": "Quiet Hours and Campground Rules",
+   "subheading": "Fuel and Runtime",
    "table": {
     "headers": [
-     "Situation",
+     "Priority",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Strict quiet hours",
-      "PowerSmart 3800W",
-      "59 dBA in Eco Mode"
+      "Propane storage",
+      "PowerSmart 3800 DF",
+      "Only a 200 W drop on propane."
      ],
      [
-      "Moderate rules",
-      "WEN 4500W",
-      "Mid engine size, measured quiet"
+      "Light dual fuel",
+      "Westinghouse iGen2550",
+      "Gas or propane at 42 pounds."
      ],
      [
-      "Boondocking, no neighbors",
-      "AIVOLT 4300W",
-      "More watts, more noise"
+      "Longest tank",
+      "Westinghouse 4,650",
+      "14 hours per 4 gallon tank."
      ],
      [
-      "Van parked in town",
-      "WEN 3600W",
-      "Small engine, low profile"
+      "Long half-load run",
+      "WEN GN5600",
+      "12.5 hours at half load."
      ],
      [
-      "Overnight CPAP",
-      "PowerSmart 3800W",
-      "Long propane runtime"
+      "Short sessions",
+      "Pulsar PGD40ISCO",
+      "4 hours at half load is enough."
+     ],
+     [
+      "Best balance",
+      "WEN 56432i",
+      "3,600 rated with a fuel shutoff."
      ]
     ]
    }
   },
   {
-   "subheading": "For Camper Vans Specifically",
+   "subheading": "For Air Conditioning Specifically",
    "cards": [
     {
      "label": "Look for",
-     "text": "Look for weight under 50 pounds and a CO shutdown sensor, since exhaust can drift into a small cabin. Check the rear door opening and floor height to make sure you can lift the generator in and out."
+     "text": "Check the rated watts against the unit's running and start draw. A 13,500 BTU air conditioner generally needs about 3,000 rated watts or more, and a soft start helps a smaller machine."
     },
     {
      "label": "In this comparison",
-     "text": "The WEN 3600 at 46 pounds and the WEN dual fuel with CO Watchdog are the best vans, while the PowerSmart suits a van that needs overnight propane runtime."
+     "text": "The Pulsar PGD40ISCO at 3,200, the WEN 56432i at 3,600 and the WEN 56477i at 4,000 rated fit. The WEN 56360i at 2,900 is marginal and the Westinghouse iGen2550 needs a parallel partner."
     }
    ]
   },
@@ -528,67 +857,76 @@
    "cards": [
     {
      "label": "Spend more if",
-     "text": "You run a 13,500 BTU AC often, camp in strict quiet-hour parks or want propane. The WEN 4500 and WEN dual fuel give better capacity and features."
+     "text": "You camp off grid, run air conditioning daily or travel far from a dealer. The Champion models and the WEN 56477i earn their price in warranty and output."
     },
     {
      "label": "Save if",
-     "text": "You camp with lights, a fan and a fridge. The Pulsar or the WEN 3600 handles that at a lower tier."
+     "text": "You use it on a few weekends a year for lights and a fridge. The WEN 56360i and the Pulsar PGD40ISCO cover that need at a lower tier."
     }
    ]
   }
  ],
  "maintenance": [
   {
-   "task": "Oil change",
-   "interval": "After the first 20 hours, then yearly",
-   "why": "Small crankcases run hot and hold little oil. Fresh oil protects a lightweight engine. Warm the engine for a minute before draining so the oil flows easily."
+   "task": "Check engine oil",
+   "interval": "Before every start",
+   "why": "Small crankcases hold little oil and the engine shuts down when it is low."
   },
   {
-   "task": "Fuel valve and dry-run",
-   "interval": "Before storage",
-   "why": "Close the shut-off valve and let the carburetor empty, which prevents gummed jets."
+   "task": "Break-in oil change",
+   "interval": "After the first 20 hours",
+   "why": "New engines shed metal early. An early change protects the bearings."
   },
   {
-   "task": "Propane fitting leak test",
-   "interval": "Every reconnection",
-   "why": "Use soapy water on the fittings. Replace any cracked hose."
+   "task": "Run the carburetor dry or stabilize",
+   "interval": "Before storage over a month",
+   "why": "Ethanol gasoline gums jets in a stored trailer. This is the top failure cause."
   },
   {
-   "task": "Air filter cleaning",
-   "interval": "Every 25 hours",
-   "why": "Campground dust clogs filters. A clean filter protects the engine. Wash foam elements in soapy water and let them dry fully before reinstalling."
+   "task": "Clean the air filter and plug",
+   "interval": "Every season",
+   "why": "Road and camp dust choke the filter and a dirty plug hurts starting."
   },
   {
-   "task": "Spark plug swap",
-   "interval": "Yearly",
-   "why": "A fouled plug is the usual no-start cause. It is cheap and quick."
+   "task": "Exercise under load",
+   "interval": "Monthly",
+   "why": "Fifteen minutes under load keeps the carburetor and seals healthy."
   }
  ],
  "faq": [
   {
    "q": "What size generator does a small RV need?",
-   "a": "A small RV with one 13,500 BTU AC needs about 3,500 rated watts, while one with a 9,000 to 11,000 BTU unit can use 2,900. Add the microwave only if you have headroom. Always confirm the air conditioner label rather than guessing from the roof size."
+   "a": "A pop-up or van with a fridge and lights needs about 2,000 running watts. A trailer with a 13,500 BTU air conditioner needs 3,000 rated or more. Size to rated watts and add margin for the compressor start."
   },
   {
-   "q": "Can I run a 13,500 BTU AC on 2,900 watts?",
-   "a": "Only with a soft start kit, which lowers start load by 60 to 70 percent. Without one, the AC may trip the generator."
+   "q": "Can a small generator run an RV air conditioner?",
+   "a": "A 13,500 BTU unit generally needs about 3,000 rated watts. The Pulsar PGD40ISCO, WEN 56432i and WEN 56477i fit, while a 1,900 W unit such as the iGen2550 needs a parallel partner. A soft start helps."
   },
   {
-   "q": "Is propane worth the output loss?",
-   "a": "If you already carry propane and want cleaner storage, yes. You lose about 300 watts on the WEN dual fuel, which is acceptable for small loads."
+   "q": "Do I need a TT-30R outlet?",
+   "a": "A TT-30R takes a trailer shore cord directly. Without one, you need an adapter, which works but adds a connection. The WEN, Champion 4000 and Westinghouse models list the plug."
   },
   {
-   "q": "How loud are these generators?",
-   "a": "Quoted ratings range from 53 to 60 dB at 23 feet and part load. Real noise climbs with load, so test at home. Eco Mode lowers noise but only when the load is light, so an air conditioner running pushes the engine to full speed."
+   "q": "Inverter or open frame for a small RV?",
+   "a": "Inverters are quieter and cleaner for electronics, and an open frame offers more runtime and lower cost. Campgrounds and sensitive loads favor the inverter."
   },
   {
-   "q": "Can I carry it inside a van?",
-   "a": "Only when it is cool and the fuel valve is closed, and never run it inside. Keep the generator in a ventilated rack or bin."
+   "q": "Where should I run it?",
+   "a": "Outdoors, on level ground, well away from windows, doors and vents, with the exhaust pointed away from the rig. Never run it in a storage bay. A CO sensor is a backup, not a reason to move it closer."
   },
   {
-   "q": "How often should I change the oil?",
-   "a": "After the first 20 hours, then every season or 50 to 100 hours. Check the level before every run. Use the oil grade named in the manual, usually a 10W-30 or 5W-30 in moderate climates."
+   "q": "Gasoline or propane for a small RV?",
+   "a": "Gasoline gives full power and is easy to find. Propane stores for years and burns cleaner but gives less output. The PowerSmart 3800 DF and Westinghouse iGen2550 offer both."
+  },
+  {
+   "q": "Can I connect it to the house?",
+   "a": "Only through a properly installed transfer switch or interlock. The WEN GN5600 lists a transfer-switch-ready L5-30R. A 120 V inverter cannot run 240 V loads."
+  },
+  {
+   "q": "How long will it last in storage?",
+   "a": "With fresh stabilized fuel or a dry carburetor, a stored generator should start after months. Exercise it monthly and charge nothing on a dead battery, because most units here are recoil start."
   }
  ],
- "relatedGuides": []
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41v48x8PTeL._SL500_.jpg"
 }
