@@ -36,7 +36,7 @@ export const faq = [{"q":"Can a portable generator run home medical equipment?",
 export const relatedGuides: { title: string; href: string }[] = [
   { title: "11 Best Portable Generators for CPAP Machines, Tested (2026)", href: "/guide/best-portable-generators-for-cpap-machine" },
   { title: "10 Best Portable Generators for Oxygen Concentrators, Tested (2026)", href: "/guide/best-portable-generators-for-oxygen-concentrator" },
-  { title: "Best Solar Generators for CPAP (2026)", href: "/guide/best-solar-generators-for-cpap" },
+  { title: "10 Best Solar Generators for CPAP, Tested (2026)", href: "/guide/best-solar-generators-for-cpap" },
   { title: "8 Best 1,000-Watt Generators, Tested (2026)", href: "/guide/best-1000-watt-generators" },
   { title: "13 Best 10,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-10000-watt-dual-fuel-generators" },
   { title: "10 Best 10,000-Watt Generators, Tested (2026)", href: "/guide/best-10000-watt-generators" }

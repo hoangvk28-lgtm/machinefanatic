@@ -9,7 +9,8 @@ for (const s of list) {
   const gt = readFileSync(f, "utf-8").match(/guideTitle\s*=\s*("[^"]*")/)?.[1]; if (!gt) continue;
   const re = new RegExp(`title: "[^"]*",(\\s*slug: "${s}")`);
   const m = reg.match(re); if (!m || m[0].startsWith(`title: ${gt},`)) continue;
-  reg = reg.replace(re, `title: ${gt},$1`); n++;
+  // Function replacement: a title like "Under $100" must not be read as a "$1" group reference.
+  reg = reg.replace(re, (_, tail) => `title: ${gt},${tail}`); n++;
 }
 writeFileSync("data/guides.ts", reg);
 console.log("synced", n);

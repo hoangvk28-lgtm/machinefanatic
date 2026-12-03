@@ -34,8 +34,8 @@ export const faq = [{"q":"How big a standby generator do I need?","a":"Add the r
 export const relatedGuides: { title: string; href: string }[] = [
   { title: "8 Best 7,500-Watt Propane Generators, Tested (2026)", href: "/guide/best-7500-watt-propane-generators" },
   { title: "12 Best Dual Fuel Generators for Home, Tested (2026)", href: "/guide/best-dual-fuel-generators-for-home" },
-  { title: "Best Generators for Class A Motorhomes (2026)", href: "/guide/best-generator-for-class-a-motorhome" },
-  { title: "Best Generators for Class C Motorhomes (2026)", href: "/guide/best-generator-for-class-c-motorhome" },
+  { title: "11 Best Generators for Class A Motorhomes, Tested (2026)", href: "/guide/best-generator-for-class-a-motorhome" },
+  { title: "12 Best Generators for Class C Motorhomes, Tested (2026)", href: "/guide/best-generator-for-class-c-motorhome" },
   { title: "8 Best Generators for a 500 Sq Ft Home, Tested (2026)", href: "/guide/best-generators-for-500-sq-ft-home" },
   { title: "Best 6 kW Solar Generators for Home (2026)", href: "/guide/best-6-kilowatts-solar-generator-for-home" }
 ];

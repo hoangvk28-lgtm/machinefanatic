@@ -273,3 +273,8 @@ fs.readFileSync(process.env.LIST,'utf8').split(/\r?\n/).filter(Boolean).forEach(
 - Writers (Sonnet): A = scripts/clone/work/r59a.txt (20, skip-a.txt), B = r59b.txt (21, skip-b.txt).
 - Unfinished: `for s in $(cat scripts/clone/work/r59[ab].txt); do [ -f data/guides/$s.ts ] || grep -q "^$s:" scripts/clone/skip-?.txt || echo $s; done`
 - IndexNow needs a base ref: `node scripts/indexnow.mjs --diff 63956b3`.
+
+## RESUME (2026-12-04, early morning)
+- Done and pushed (if build passed): rounds 60-61 (115 new deep generator guides), 19 + 90 published generator guides deepened, generator internal links. See docs/clone-log.md entries for round 60, round 61 and "Generator deepen waves 1-2".
+- Deep guide rules: docs/BEST-GUIDE-DEEP-GENERATORS.md, slugs in scripts/clone/deep-slugs.txt, gates finish.mjs + repeat.mjs (max 8%).
+- Next options: user review of the 4 flagged guides in the clone-log; GSC/Bing check in 2 to 4 weeks; same competitor-research workflow for another niche (pressure washers, snow blowers, mowers). Writers: max ~14 to 16 deep guides per agent, hand-written only.

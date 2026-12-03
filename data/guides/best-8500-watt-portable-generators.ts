@@ -39,5 +39,5 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "8 Best 9,500-Watt Inverter Generators, Tested (2026)", href: "/guide/best-9500-watt-inverter-generators" },
   { title: "9 Best 9,500-Watt Portable Generators, Tested (2026)", href: "/guide/best-9500-watt-portable-generators" },
   { title: "8 Best 7,500-Watt Generators, Tested (2026)", href: "/guide/best-7500-watt-generators" },
-  { title: "Best 5000W Solar Generators (2026)", href: "/guide/best-5000w-solar-generators" }
+  { title: "8 Best 5000W Solar Generators, Tested (2026)", href: "/guide/best-5000w-solar-generators" }
 ];

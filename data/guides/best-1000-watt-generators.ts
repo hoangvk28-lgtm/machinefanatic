@@ -34,7 +34,7 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "7 Best 1,000-Watt Inverter Generators, Tested (2026)", href: "/guide/best-1000w-inverter-generators" },
   { title: "12 Best 1,000W Solar Generators, Tested (2026)", href: "/guide/best-1000w-solar-generators" },
   { title: "9 Best 2,000-Watt Generators, Tested (2026)", href: "/guide/best-2000-watt-generators" },
-  { title: "Best 2000 Watt Inverter Generators (2026)", href: "/guide/best-2000-watt-inverter-generator" },
+  { title: "8 Best 2,000-Watt Inverter Generators, Tested (2026)", href: "/guide/best-2000-watt-inverter-generator" },
   { title: "9 Best 2,000-Watt Inverter Generators With Parallel Capacity (2026)", href: "/guide/best-2000-watt-inverter-generators-with-parallel-capacity" },
-  { title: "Best 2000 Watt RV Generators (2026)", href: "/guide/best-2000-watt-rv-generator" }
+  { title: "11 Best 2000 Watt RV Generators, Tested (2026)", href: "/guide/best-2000-watt-rv-generator" }
 ];

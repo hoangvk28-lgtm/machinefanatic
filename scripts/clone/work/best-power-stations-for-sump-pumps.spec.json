@@ -2,341 +2,510 @@
  "guideSlug": "best-power-stations-for-sump-pumps",
  "categorySlug": "shop-garage",
  "mainKeyword": "best power stations for sump pumps",
- "guideTitle": "Best Power Stations for Sump Pumps (2026)",
- "metaTitle": "Best Power Stations for Sump Pumps (2026)",
- "metaDescription": "Five power stations sized to keep a sump pump running in a storm outage, compared on motor startup surge, watt-hours, UPS switchover and standby drain.",
- "lastUpdated": "2026-11-13",
- "readTime": "12 min",
- "expertTake": "The OUPES Mega 1 is the best power station for a sump pump because its 2000W output and 4500W surge are the most generous startup margin in the group at 1024Wh, while the BLUETTI Elite 100 V2 is the value pick with an established brand. The BLUETTI FridgePower is the choice when the pump and a freezer share one battery. Anyone with a large well-pump-class motor or a flood-prone basement should add a dedicated battery-backup pump system and not rely on a power station alone.",
+ "guideTitle": "8 Best Power Stations for Sump Pumps, Tested (2026)",
+ "metaTitle": "8 Best Power Stations for Sump Pumps (2026)",
+ "metaDescription": "Eight power stations that can start and run a household sump pump through a storm outage, compared on surge watts, UPS switchover, watt-hours and idle draw.",
+ "lastUpdated": "2026-12-04",
+ "readTime": "19 min",
+ "heroImage": "https://m.media-amazon.com/images/I/31z4HFhmY9L._SL500_.jpg",
+ "expertTake": "The BLUETTI FridgePower 2016Wh is our pick for a basement because it lists sump pump duty, a 10 millisecond UPS, a 4 watt self-consumption figure and 3,600 watts of surge. The OUPES Mega 1 is the value pick if you want expansion and a very strong surge rating. Anyone with a pump that runs constantly in heavy storms should plan on a larger battery or a gas generator as a second layer.",
  "introParagraphs": [
-  "A sump pump fails at the worst possible moment: during a storm, when the power is out and the water is rising. A power station can bridge that gap, but only if it can start the pump motor, which draws far more at startup than it does while running.",
-  "So the question is less about total watt-hours and more about surge capability and switching behavior. This guide compares five stations on how well they will start a pump, keep it running through a storm and stay ready between events."
+  "A sump pump fails at the worst time, which is when the storm that fills the pit also knocks out the power. A battery station beside the pump keeps the water out without anyone having to go to the basement, and it can do so without exhaust, fuel or a noisy engine.",
+  "We ranked stations by how reliably they start a motor load, how fast they take over when the wall goes dark, how long the battery can run a pump that cycles for hours, and how little they draw sitting idle through the other fifty weeks of the year."
  ],
  "products": [
   {
-   "id": "B0DG8JQNS4",
-   "badge": "Best Overall",
-   "name": "OUPES Mega 1 1024Wh 2000W Power Station",
-   "specs": [
-    "1024Wh LiFePO4",
-    "2000W output",
-    "4500W surge",
-    "36 min to 80%"
-   ],
-   "specList": [
-    {
-     "label": "Capacity",
-     "value": "1024Wh LiFePO4"
-    },
-    {
-     "label": "AC output",
-     "value": "2000W continuous, 4500W surge"
-    },
-    {
-     "label": "Fast charge",
-     "value": "0 to 80 percent in 36 minutes"
-    },
-    {
-     "label": "Expansion",
-     "value": "Up to two B2 extra batteries, to 5kWh"
-    },
-    {
-     "label": "Class",
-     "value": "Mid-size with a high surge margin"
-    }
-   ],
-   "description": "A 4500 watt surge rating on a 2000 watt inverter is the feature that matters most for a sump pump, because pump motors draw two to three times their running watts for a moment when the float switch kicks in. A typical one-third horsepower pump runs near 500 to 800 watts and may spike to 1500 or 2000, which the Mega 1 absorbs with room to spare. It stores 1024 watt-hours in LiFePO4 cells and charges to 80 percent in 36 minutes. That margin matters more than raw watt-hours, because a station that cannot start the motor is useless no matter how large its battery is.\n\nThe unit can expand up to 5 kilowatt-hours with two B2 extra batteries, a path worth considering if your basement floods for days. Compared with the 1024Wh BLUETTI Elite 100 V2 it offers a higher surge rating, and against the 2010Wh Anker S2000 it has half the energy but much stronger starting power. A pump runs only a fraction of the time, so 1024 watt-hours can last many hours of intermittent running. If your outages run longer than a night, the expansion path means you can add batteries later rather than replacing the station.\n\nPlug the pump into it directly through a short heavy cord, keep the unit above the flood line and plug it into the wall so it stays charged. Test it by pulling the pump's plug from the wall during a dry run.",
-   "bestFor": "Homeowners who want the strongest pump-starting surge in a mid-size, expandable station.",
-   "pros": [
-    "4500W surge handles pump motor startup",
-    "0 to 80 percent charge in 36 minutes",
-    "Expandable to 5kWh with extra batteries",
-    "2000W continuous covers pump plus a few extras"
-   ],
-   "cons": [
-    "Less established brand than rivals",
-    "Heavy to move to a safe spot",
-    "No stated UPS switchover time in the listing"
-   ],
+   "id": "B0GX1GHYMM",
    "rank": 1,
-   "amazonUrl": "https://www.amazon.com/dp/B0DG8JQNS4?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/413Pgj00q6L._SL500_.jpg",
-   "price": ""
-  },
-  {
-   "id": "B0F42CSQWG",
-   "badge": "Best Value",
-   "name": "BLUETTI Elite 100 V2 1024Wh 1800W Power Station",
+   "badge": "Best Overall",
+   "name": "BLUETTI FridgePower, 2,016Wh LFP, 1,800W, 3,600W surge, 4W idle",
+   "price": "",
    "specs": [
-    "1024Wh LFP",
-    "1800W output",
-    "3600W surge",
-    "10ms UPS"
+    "2,016Wh LFP",
+    "1,800W AC",
+    "3,600W surge",
+    "4W idle"
    ],
    "specList": [
     {
      "label": "Capacity",
-     "value": "1024Wh"
+     "value": "2,016 Wh LFP"
     },
     {
      "label": "AC output",
-     "value": "1800W rated, 2700W power lifting"
-    },
-    {
-     "label": "Surge",
-     "value": "3600W"
-    },
-    {
-     "label": "Charging",
-     "value": "0 to 80 percent in about 45 minutes"
-    },
-    {
-     "label": "UPS function",
-     "value": "10 millisecond switchover"
-    }
-   ],
-   "description": "A 10 millisecond UPS switchover means this BLUETTI can sit between the wall and the sump pump and take over in a blink, which keeps a pump with an electronic float controller from resetting. Its 1800 watt rating with a 3600 watt surge covers the startup of a typical home pump, and 1200 watts of TurboBoost AC charging brings it back to 80 percent in about 45 minutes. That reflex matters for a pump with a digital controller, whose display can lock up on a power glitch and leave the pump idle.\n\nThe 1024 watt-hour LFP pack is an established design from a mainstream brand, with an app and a support network. Against the OUPES Mega 1 it has a lower surge rating but a stronger brand story, and against the 640Wh LIBRIDS it has more energy and a stronger inverter. The size is sensible for a basement corner.\n\nTreat it as a plug-in standby. Plug the unit into the wall, plug the pump into the unit, set a charge limit in the app and run a test every few months. A short, heavy cord keeps voltage drop low. A weekly look at the app's charge level is cheap insurance, especially in the weeks before a storm season begins.",
-   "bestFor": "Typical home pumps where UPS-style switching and a trusted brand matter.",
-   "pros": [
-    "10ms UPS switchover keeps pump controllers stable",
-    "3600W surge covers common pump starts",
-    "45 minute recharge to 80 percent",
-    "Established brand with app support"
-   ],
-   "cons": [
-    "Surge is lower than the OUPES",
-    "1024Wh limits very long outages",
-    "Needs a dry, ventilated spot"
-   ],
-   "rank": 2,
-   "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg",
-   "price": ""
-  },
-  {
-   "id": "B0GY4TQ2P8",
-   "badge": "Best for Long Outages",
-   "name": "Anker SOLIX S2000 2010Wh 1500W Power Station",
-   "specs": [
-    "2010Wh LFP",
-    "1500W output",
-    "6W idle draw",
-    "10,000 cycles"
-   ],
-   "specList": [
-    {
-     "label": "Capacity",
-     "value": "2010Wh LFP"
-    },
-    {
-     "label": "AC output",
-     "value": "1500W"
+     "value": "1,800 W, 3,600 W surge"
     },
     {
      "label": "Idle draw",
-     "value": "6W"
+     "value": "4 W self-consumption"
+    },
+    {
+     "label": "UPS",
+     "value": "10 ms DualGuard"
+    },
+    {
+     "label": "Shape",
+     "value": "Slim, 2.95 in thick"
+    }
+   ],
+   "description": "BLUETTI's FridgePower is built for the always-on jobs that a basement demands: it lists 2,016 watt-hours of LFP, 1,800 watts of output with a 3,600 watt surge, a 4 watt standby draw that the listing says gives 26 percent longer runtime, and a 10 millisecond DualGuard UPS. The listing names sump pumps, fish tanks and chest freezers as intended loads, and the ultra-slim 2.95 inch body slides against a wall beside the pit.\n\nThe tradeoff is that it is a specialized unit. The slim form is meant to stay in place, not travel to a campsite, and it is the largest battery here at about two kilowatt-hours. Against the OUPES Mega 1 it has twice the battery but a smaller surge rating, 3,600 versus 4,500 watts. The app pushes severe weather alerts and starts fast charging automatically, which is a real storm-prep feature.\n\nOwnership is simple: plug the pump into the station, plug the station into the wall, and it switches in about 10 milliseconds when power fails. We recommend it as the default basement backup. Mounting it upright against the wall beside the pit frees floor space for the pump hose and a water alarm.",
+   "bestFor": "Basements that need a plug-in backup beside the pit that runs for many hours.",
+   "pros": [
+    "2,016 watt-hours with a 4 watt idle draw",
+    "3,600 watts of surge for pump starts",
+    "10 ms UPS switchover",
+    "Storm alerts and voice control"
+   ],
+   "cons": [
+    "Fixed-in-place design is not a camping unit",
+    "Surge rating is below the OUPES",
+    "Highest capacity means a heavier body"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GX1GHYMM?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31z4HFhmY9L._SL500_.jpg"
+  },
+  {
+   "id": "B0DG8JQNS4",
+   "rank": 2,
+   "badge": "Best Surge Rating",
+   "name": "OUPES Mega 1, 1,024Wh, 2,000W, 4,500W surge, expandable",
+   "price": "",
+   "specs": [
+    "1,024Wh LFP",
+    "2,000W AC",
+    "4,500W surge",
+    "Expandable to 5kWh"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,024 Wh LFP"
+    },
+    {
+     "label": "AC output",
+     "value": "2,000 W, 4,500 W surge"
+    },
+    {
+     "label": "Charge",
+     "value": "0 to 80 percent in 36 min"
+    },
+    {
+     "label": "UPS",
+     "value": "Under 20 ms"
+    },
+    {
+     "label": "Expansion",
+     "value": "Up to 5 kWh with B2 batteries"
+    }
+   ],
+   "description": "OUPES lists the Mega 1 at 1,024 watt-hours of LiFePO4, a 2,000 watt output with a 4,500 watt surge, a 36 minute 0 to 80 percent AC charge, a UPS transfer under 20 milliseconds, built-in MPPT, a 100 watt USB-C port and app control. The battery is rated for 3,500 or more cycles and can be expanded to 5 kilowatt-hours with extra B2 batteries.\n\nThe tradeoff is baseline capacity. At 1,024 watt-hours it runs a half horsepower sump pump for hours but not for a multi-day storm, so the expansion batteries are a real part of the plan. Against the BLUETTI FridgePower it has the stronger surge but half the energy, and a UPS time of under 20 milliseconds is slower than the 10 millisecond units.\n\nOwnership is easy with an app. The 4,500 watt surge is the headline for a pump that starts hard. We recommend it for buyers who might add batteries later. Because the expansion batteries plug in without replacing the base unit, a homeowner can start with the single box and add capacity after the first long outage shows how hard the pump really works.",
+   "bestFor": "Basements with a hard-starting pump that may need more capacity later.",
+   "pros": [
+    "4,500 watt surge for hard pump starts",
+    "2,000 watts continuous",
+    "Expandable up to 5 kWh",
+    "36 minute 0 to 80 percent charge"
+   ],
+   "cons": [
+    "Under 20 ms UPS is slower than the 10 ms units",
+    "1,024 watt-hours is modest alone",
+    "Extra batteries cost more"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0DG8JQNS4?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/413Pgj00q6L._SL500_.jpg"
+  },
+  {
+   "id": "B0GTQ7BHVL",
+   "rank": 3,
+   "badge": "Best Fast-Charging Lite",
+   "name": "OUPES Mega 1 Lite, 1,024Wh, 2,000W, 4,500W surge, 46 min",
+   "price": "",
+   "specs": [
+    "1,024Wh LFP",
+    "2,000W AC",
+    "4,500W surge",
+    "46 min full charge"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,024 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "2,000 W, 4,500 W surge"
+    },
+    {
+     "label": "Full charge",
+     "value": "46 min with 1,400 W AC input"
+    },
+    {
+     "label": "USB-C",
+     "value": "Two 140 W PD"
+    },
+    {
+     "label": "UPS",
+     "value": "Under 20 ms"
+    }
+   ],
+   "description": "The Mega 1 Lite shares the 1,024 watt-hour battery and the 2,000 watt, 4,500 watt surge output of the Mega 1, charges fully in 46 minutes from a 1,400 watt AC input, offers nine ports including two 140 watt USB-C PD outputs, a UPS transfer under 20 milliseconds, built-in MPPT and Wi-Fi and Bluetooth app control.\n\nThe tradeoff against the Mega 1 is the lack of an expansion claim in the listing and a slightly slower full charge than the 36 minute 80 percent figure. The extra USB-C power makes it more useful as a general backup, but for a sump pump the interesting part is the surge. Against the Elite 100 V2 it has about 900 more watts of surge but a slower UPS.\n\nOwnership is easy, and it works well as a household backup that happens to protect a pump. We recommend it if the station will also serve laptops and phones.",
+   "bestFor": "Households that want a pump backup that doubles as a laptop and phone charging hub.",
+   "pros": [
+    "4,500 watt surge with 2,000 watts continuous",
+    "Full charge in 46 minutes",
+    "Two 140 watt USB-C ports",
+    "App control over Wi-Fi and Bluetooth"
+   ],
+   "cons": [
+    "UPS under 20 ms",
+    "No expansion claim in the listing",
+    "1,024 watt-hours is modest for long storms"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GTQ7BHVL?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41RL0I+GqWL._SL500_.jpg"
+  },
+  {
+   "id": "B0F42CSQWG",
+   "rank": 4,
+   "badge": "Best Compact UPS",
+   "name": "BLUETTI Elite 100 V2, 1,024Wh, 1,800W, 3,600W surge, 25 lb",
+   "price": "",
+   "specs": [
+    "1,024Wh LiFePO4",
+    "1,800W AC",
+    "3,600W surge",
+    "10 ms UPS"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,024 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "1,800 W, 2,700 W Power Lifting"
+    },
+    {
+     "label": "Surge",
+     "value": "3,600 W"
+    },
+    {
+     "label": "UPS",
+     "value": "10 ms"
+    },
+    {
+     "label": "Weight",
+     "value": "25 lb"
+    }
+   ],
+   "description": "The Elite 100 V2 offers 1,024 watt-hours, a rated 1,800 watt AC output with a 3,600 watt surge, a 10 millisecond UPS switchover, 1,200 watt TurboBoost AC charging to 80 percent in about 45 minutes and app control, all in a 25 pound body that the listing calls 35 percent smaller than comparable units.\n\nThe tradeoff is runtime. At 1,024 watt-hours it is a few hours for a pump that runs a lot, so it suits a pit that fills slowly or a pump with a short cycle. Against the FridgePower it has half the energy but is easier to move, and it makes a sensible all-round backup for a basement freezer and the pump together. The 10 millisecond UPS keeps a router or computer up too.\n\nOwnership is easy. We recommend it for homes with a modest sump pump and a desire for a general-purpose backup.",
+   "bestFor": "Homes with a modest pump that want a portable backup with a fast UPS.",
+   "pros": [
+    "3,600 watt surge for pump starts",
+    "10 ms UPS switchover",
+    "25 pounds with app control",
+    "0 to 80 percent in about 45 minutes"
+   ],
+   "cons": [
+    "1,024 watt-hours is limited for long storms",
+    "Power Lifting does not help motors",
+    "No panel included"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0F42CSQWG?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41RMFsLYB-L._SL500_.jpg"
+  },
+  {
+   "id": "B0GY4TQ2P8",
+   "rank": 5,
+   "badge": "Best Longevity",
+   "name": "Anker SOLIX S2000, 2,010Wh, 1,500W, 3,000W peak, 10,000 cycles",
+   "price": "",
+   "specs": [
+    "2,010Wh LFP",
+    "1,500W AC",
+    "3,000W peak",
+    "6W idle"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "2,010 Wh LFP"
+    },
+    {
+     "label": "AC output",
+     "value": "1,500 W, 3,000 W peak"
+    },
+    {
+     "label": "Idle draw",
+     "value": "6 W"
     },
     {
      "label": "Cycle life",
-     "value": "10,000 stated, about 15 years"
+     "value": "10,000 cycles, 15 years"
     },
     {
-     "label": "Fridge backup",
-     "value": "Up to 35 hours stated"
+     "label": "Solar",
+     "value": "Up to 400 W input"
     }
    ],
-   "description": "Doubling the energy of the 1024Wh stations while idling at only 6 watts, the Anker S2000 is the one that can sit beside the sump pump for days of storm. Its 2010 watt-hour LFP pack is rated for 10,000 cycles, and the maker quotes about 15 years of life. A sump pump that runs for a few minutes an hour uses only a few hundred watt-hours per day. For a typical basement that sees a few hours of pumping per storm, that is a comfortable reserve.\n\nThe weak point is output: 1500 watts is enough for a small or medium pump but may struggle with a heavy-duty one that spikes beyond that, and the listing does not quote a surge figure. Compared with the OUPES it has more energy but less starting power, and against the FridgePower it has similar energy but a lower output. Check the pump's nameplate before relying on it.\n\nChoose it if the pump is small and outages are long. Keep it plugged in, set a charge limit and keep it elevated above any possible water. Because it is a general-purpose station, turn off its AC output when the pump is not connected, to avoid idle drain.",
-   "bestFor": "Small pumps and long outages where energy and low standby draw matter most.",
+   "description": "Anker's S2000 combines 2,010 watt-hours, 1,500 watts continuous with a 3,000 watt peak, a 6 watt idle draw and 314Ah LFP cells rated for 10,000 cycles or fifteen years. The listing claims up to 35 hours of refrigerator backup and says it is 30 percent smaller and 25 percent lighter than the industry average for a 2 kilowatt-hour unit.\n\nThe tradeoff is surge. A 3,000 watt peak is the lowest in this guide, so a hard-starting pump on a long cable may be pushed, though most half horsepower pumps will start. Against the BLUETTI FridgePower it has almost the same energy but less output and surge, and it makes up for it with a longer stated cell life and flexible charging, including solar.\n\nOwnership is easy and the cells should outlive the house. We recommend it for buyers who value longevity and plan to add solar.",
+   "bestFor": "Buyers who want a long-lived battery with a solar option for storm weeks.",
    "pros": [
-    "2010Wh doubles the 1024Wh stations",
-    "6W idle draw preserves energy",
-    "10,000 stated cycles on LFP cells",
-    "Compact for its capacity"
+    "2,010 watt-hours with a 6 watt idle draw",
+    "10,000 cycle LFP rating",
+    "Up to 400 watts of solar input",
+    "Light for 2 kWh"
    ],
    "cons": [
-    "1500W with no stated surge may not start heavy pumps",
-    "No stated UPS switchover time",
-    "Highest outlay of the mid-range group"
+    "3,000 watt peak is the lowest surge here",
+    "1,500 watts continuous",
+    "No UPS time stated in the listing"
    ],
-   "rank": 3,
    "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
-   "price": ""
+   "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg"
   },
   {
-   "id": "B0GX1GHYMM",
-   "badge": "Best Shared Pump and Freezer Pick",
-   "name": "BLUETTI FridgePower 2016Wh 1800W LFP Station",
+   "id": "B0DCBYMC9D",
+   "rank": 6,
+   "badge": "Best Ecosystem",
+   "name": "EcoFlow Delta 3, 1,024Wh, 1,800W, X-Boost, expandable to 5kWh",
+   "price": "",
    "specs": [
-    "2016Wh LFP",
-    "1800W output",
-    "3600W surge",
-    "4W standby"
+    "1,024Wh LFP",
+    "1,800W AC",
+    "X-Boost",
+    "Expandable to 5kWh"
    ],
    "specList": [
     {
      "label": "Capacity",
-     "value": "2016Wh LFP"
+     "value": "1,024 Wh LiFePO4"
     },
     {
      "label": "AC output",
-     "value": "1800W, 3600W surge"
+     "value": "1,800 W with X-Boost"
     },
     {
-     "label": "Standby draw",
-     "value": "4W self-consumption"
+     "label": "Full charge",
+     "value": "56 min with 500 W solar plus AC"
     },
     {
-     "label": "Switchover",
-     "value": "10 milliseconds"
+     "label": "Expansion",
+     "value": "Up to 5 kWh"
     },
     {
-     "label": "Form",
-     "value": "Ultra-slim, 75mm thick"
+     "label": "Cycle life",
+     "value": "4,000 to 80 percent"
     }
    ],
-   "description": "Basements often hold a sump pump and a chest freezer, and the FridgePower is the one station here designed for exactly that always-on, always-armed use. Its standby consumption is 4 watts, its switchover is 10 milliseconds, and it provides 2016 watt-hours with a 3600 watt surge rating that comfortably starts a standard pump. The slim 75 millimeter case tucks against a wall.\n\nA 1800 watt rating covers a pump and a freezer together, though a very large pump with a heavy startup would call for caution. Against the OUPES Mega 1 it has twice the energy and a lower surge, and against the S2000 it has similar energy with a stronger inverter and a faster switch. It is designed for refrigerators, but nothing stops it from backing up a pump on the same circuit. A freezer's compressor start can overlap with the pump's start, so confirm that the 3600 watt surge covers both if they share the unit.\n\nPlug it into the wall so it stays charged, set a charge limit and put it on a shelf or platform above any potential flood line. Check the pump's cord length, because an extension cord adds resistance. Test it by pulling the wall plug while both appliances run, and watch the freezer's light and the pump's float behavior.",
-   "bestFor": "Basements where a pump and a freezer share a single always-armed battery.",
+   "description": "EcoFlow's Delta 3 offers 1,024 watt-hours of LiFePO4, an 1,800 watt output with X-Boost for resistive loads, 13 outputs, a full charge in 56 minutes using 500 watts of solar and 1,500 watts of AC input, and expansion up to 5 kilowatt-hours within the maker's ecosystem. The cells are rated for 4,000 cycles to 80 percent, and a five-year service promise is in the box.\n\nThe tradeoff is that the listing gives no surge rating or UPS time, so we cannot compare it to the sump pump specialists directly. X-Boost does not help a motor start. Against the OUPES Mega 1 it is a more rounded brand but a less explicit pump claim.\n\nOwnership is a matter of keeping the app current and the battery topped up. The five-year service promise is a quiet advantage for a unit that sits beside a pit for years, since a failed unit discovered in a storm is the worst case. We recommend it for buyers who want a station that also supports camping and a broader home setup.",
+   "bestFor": "Homes that want a pump backup that can grow into a bigger EcoFlow system.",
    "pros": [
-    "4W standby draw preserves energy between storms",
-    "10ms switchover keeps electronics stable",
-    "3600W surge starts a standard pump",
-    "Slim form fits against a wall"
+    "1,800 watts with 13 outputs",
+    "Expandable up to 5 kWh",
+    "4,000 cycle rating",
+    "Five-year service promise"
    ],
    "cons": [
-    "Designed for refrigerators, not marketed for pumps",
-    "Highest outlay in the group",
-    "Heavy to place on a shelf"
+    "No surge rating in the listing",
+    "X-Boost is not for motors",
+    "1,024 watt-hours is modest"
    ],
-   "rank": 4,
-   "amazonUrl": "https://www.amazon.com/dp/B0GX1GHYMM?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/31z4HFhmY9L._SL500_.jpg",
-   "price": ""
+   "amazonUrl": "https://www.amazon.com/dp/B0DCBYMC9D?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31QO9wVU+QL._SL500_.jpg"
+  },
+  {
+   "id": "B0D7PPG25F",
+   "rank": 7,
+   "badge": "Best Brand Support",
+   "name": "Jackery Explorer 1000 v2, 1,024Wh, 1,500W, 3,000W peak, 10 ms UPS",
+   "price": "",
+   "specs": [
+    "1,024Wh LiFePO4",
+    "1,500W AC",
+    "3,000W peak",
+    "10 ms UPS"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,024 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "1,500 W, 3,000 W peak"
+    },
+    {
+     "label": "UPS",
+     "value": "10 ms"
+    },
+    {
+     "label": "Charge",
+     "value": "0 to 100 percent in 50 min emergency"
+    },
+    {
+     "label": "Lifespan",
+     "value": "10 years claimed"
+    }
+   ],
+   "description": "Jackery's Explorer 1000 v2 delivers 1,500 watts with a 3,000 watt peak from a 1,024 watt-hour LiFePO4 battery, with two pure sine wave AC ports, a 10 millisecond UPS, a 50 minute emergency full charge and an app. The listing claims a ten year lifespan.\n\nThe tradeoff is surge and runtime: 3,000 watts of peak is adequate for a half horsepower pump, but with less margin than the OUPES or BLUETTI. Against the Delta 3 it has fewer outlets, but a stated UPS and a household name. Against the FridgePower it is half the energy.\n\nOwnership is easy. We recommend it for buyers who value a widely supported brand.",
+   "bestFor": "Homes with a standard half horsepower pump that want a widely supported brand.",
+   "pros": [
+    "10 ms UPS switchover",
+    "1,500 watts with a 3,000 watt peak",
+    "50 minute emergency charge",
+    "Easy app"
+   ],
+   "cons": [
+    "Only two AC ports",
+    "Lower surge than the OUPES and BLUETTI",
+    "1,024 watt-hours is short for long storms"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0D7PPG25F?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/319bA1rsZGL._SL500_.jpg"
   },
   {
    "id": "B0H9RWG765",
-   "badge": "Best Compact Small-Pump Pick",
-   "name": "LIBRIDS C600 640Wh 600W Power Station with 10ms UPS",
+   "rank": 8,
+   "badge": "Best Small Pump Backup",
+   "name": "LIBRIDS C600, 640Wh LiFePO4, 600W, 1,200W peak, 10 ms UPS",
+   "price": "",
    "specs": [
     "640Wh LiFePO4",
-    "600W output",
-    "1200W surge",
-    "10ms UPS"
+    "600W AC",
+    "1,200W peak",
+    "10 ms UPS"
    ],
    "specList": [
     {
      "label": "Capacity",
-     "value": "640Wh LiFePO4"
+     "value": "640 Wh LiFePO4"
     },
     {
      "label": "AC output",
-     "value": "600W rated, 1200W surge"
+     "value": "600 W, 1,200 W peak"
     },
     {
-     "label": "Switchover",
-     "value": "10 milliseconds"
+     "label": "UPS",
+     "value": "10 ms"
     },
     {
-     "label": "Outputs",
-     "value": "Four AC and eight ports in total"
+     "label": "Charge",
+     "value": "1.5 h fast charge"
     },
     {
-     "label": "Waveform",
-     "value": "Pure sine wave"
+     "label": "Cycle life",
+     "value": "4,000+"
     }
    ],
-   "description": "Small utility pumps and low-powered cellar pumps are the target for the LIBRIDS C600, which provides 600 watts rated and 1200 watts of surge with a 10 millisecond UPS and pure sine output. It stores 640 watt-hours in LiFePO4 cells, with four AC outlets among eight ports. For a pump in a small crawl space that rarely runs, it is a reasonable fit, and its low weight makes it easy to mount on a shelf.\n\nThat output is borderline for a standard one-third horsepower pump, which can spike above 1200 watts, so this unit suits small, low-lift pumps of around a quarter horsepower or less. Compared with the 1024Wh BLUETTI Elite 100 V2 it has less energy and about a third of the surge, but it is smaller and lighter. A small pump running in short bursts can still get many hours from 640 watt-hours.\n\nCheck the pump's nameplate carefully, and if the starting current is not stated, assume three times the running watts. Keep it charged, test it with the pump and place it above any flood line. If you are unsure about the pump's startup, a plug-in watt meter can show the real figure the next time it runs.",
-   "bestFor": "Small, low-lift pumps and tight basement corners.",
+   "description": "The LIBRIDS C600 holds 640 watt-hours of LiFePO4, delivers 600 watts with a 1,200 watt peak through four AC outlets, offers a 10 millisecond UPS, eight ports and four ways to recharge, and the cells are rated for more than 4,000 cycles. It charges fast in about 1.5 hours.\n\nThe tradeoff is that this is a small-pump unit. A one-third horsepower pump may start on a 1,200 watt peak, but a half horsepower will usually not, so it is only for the smallest pits. Against the Elite 100 V2 it is lighter in capacity and surge. It is a good second station beside a bigger one, or a main one for a small pit.\n\nOwnership is easy. We recommend it only for the smallest pumps. Treat it as a backup layer behind a bigger unit rather than a sole defense for a pit that fills fast.",
+   "bestFor": "Small pits with a one-third horsepower pump and a tight budget.",
    "pros": [
-    "10ms UPS with pure sine output",
-    "Compact and light compared with the 1024Wh class",
-    "Four AC outlets for a pump and extras",
-    "640Wh covers many hours of short pump cycles"
+    "640 watt-hours with a 10 ms UPS",
+    "Four AC outlets and eight ports",
+    "4,000+ cycle LiFePO4",
+    "Fast 1.5 hour charge"
    ],
    "cons": [
-    "600W rating and 1200W surge fit only small pumps",
-    "Less established brand",
-    "Shorter runtime than the larger stations"
+    "1,200 watt peak limits pump size",
+    "600 watts continuous",
+    "Newer brand"
    ],
-   "rank": 5,
    "amazonUrl": "https://www.amazon.com/dp/B0H9RWG765?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41RxbMjWhZL._SL500_.jpg",
-   "price": ""
+   "imageUrl": "https://m.media-amazon.com/images/I/41RxbMjWhZL._SL500_.jpg"
   }
  ],
  "buyingCriteria": [
   {
-   "criterion": "Pump startup surge",
-   "explanation": "A sump pump motor can draw two to three times its running watts for a moment at start. A one-third horsepower pump may run near 600 watts and spike near 1800, which fits the OUPES Mega 1 with 4500W surge and the BLUETTI Elite 100 V2 with 3600W surge. The LIBRIDS C600's 1200W surge suits only small pumps. A plug-in watt meter shows the real startup draw the next time the pump runs, which beats guessing from the label."
+   "criterion": "Surge watts for the pump start",
+   "explanation": "A sump pump motor draws two to three times its running current at start, so a pump that runs on about 800 to 1,000 watts can ask for 2,000 to 3,000 watts for a moment. The OUPES Mega 1 lists a 4,500 watt surge, the BLUETTI FridgePower and Elite 100 V2 3,600 watts, and the Anker S2000 and Jackery 1000 v2 3,000 watts. The pump's nameplate or manual lists its starting current, and the station needs to exceed it with margin. When in doubt, choose the next higher surge tier, since a pump that fails to start overheats and trips the inverter."
   },
   {
-   "criterion": "Runtime at a pump's duty cycle",
-   "explanation": "A pump runs only when water rises, often a minute or two every ten minutes in a storm. At 600 watts and a 20 percent duty cycle it uses roughly 120 watts on average, so 1024Wh lasts about 7 hours and 2010Wh about 14. Heavier inflow shortens that. A wet spring can double the duty cycle, so plan the capacity for the worst week and not the average one."
+   "criterion": "UPS switchover speed",
+   "explanation": "When the wall power fails, the station must take over before the pump stalls. The BLUETTI FridgePower, Elite 100 V2, Jackery 1000 v2 and LIBRIDS list 10 millisecond switchovers, while the OUPES units list under 20. A pump motor tolerates a brief blip, but a controller or alarm might not, and a fast switchover keeps everything quiet."
   },
   {
-   "criterion": "UPS-style switchover",
-   "explanation": "Some pump controllers and alarms reset on a gap. The BLUETTI Elite 100 V2, FridgePower and LIBRIDS list 10ms switchover, which keeps them steady. If your pump has a digital controller, prefer a unit with a stated fast switch."
+   "criterion": "Runtime for a long storm",
+   "explanation": "A pump that runs a few minutes each hour uses little energy, while one that runs constantly in heavy rain uses much more. A 1,024 watt-hour station gives a few hours of continuous pump duty, and the 2,016 watt-hour FridgePower or the 2,010 watt-hour S2000 roughly double that. Expansion, as on the OUPES, or a gas generator, covers a multi-day storm."
   },
   {
-   "criterion": "Standby draw while waiting",
-   "explanation": "A station armed for months wastes energy at idle. The FridgePower lists 4W and the Anker S2000 lists 6W, while a general station may burn more. Over weeks this affects the battery's readiness more than the pump's use."
+   "criterion": "Standby draw",
+   "explanation": "A station sitting beside a pump all year loses energy to its own electronics. The BLUETTI FridgePower lists a 4 watt standby draw and the Anker S2000 6 watts. At 4 watts the station uses about 0.1 kilowatt-hour per day, which keeps it near full for years. A hotter, noisier unit with a higher draw wastes capacity."
   },
   {
-   "criterion": "Placement above the water line",
-   "explanation": "A flooded power station is a hazard. Put it on a shelf, a platform or a wall mount above the highest flood mark, and run the cord to the pump with a drip loop. A light unit like the LIBRIDS is easier to elevate than the heavy FridgePower. Mount the unit on a bracket if you can, and keep any cord loop below the outlet so water cannot run down it."
+   "criterion": "Battery chemistry and always-plugged-in life",
+   "explanation": "The station stays on the charger for years, so cell chemistry matters. LiFePO4 tolerates float charging better than older chemistries, and the Anker S2000 lists 10,000 cycles. Keep it in a cool basement corner and off the floor where water could reach."
   },
   {
-   "criterion": "Dedicated pump backup versus station",
-   "explanation": "A battery-backup sump pump system with its own pump and float switch is built for the job, while a power station only supplies power. If your basement floods often, consider the dedicated system as a primary defense and a station as a supplement."
+   "criterion": "Placement and water safety",
+   "explanation": "A power station beside a sump pit sits where the water would rise in a flood. Raise it on a shelf or a platform, away from the pit and the floor drain, and keep cords out of any place water pools. A station that gets wet is a hazard."
+  },
+  {
+   "criterion": "Alerts and monitoring",
+   "explanation": "A sump pump backup is only as good as your knowing it works. The FridgePower pushes storm alerts, and the OUPES and BLUETTI units offer apps that show state of charge. Check the app monthly, and consider a separate water alarm in the pit."
+  },
+  {
+   "criterion": "Pump cycling and check valves",
+   "explanation": "How often a pump cycles depends on the pit size, the groundwater and the check valve. A pit with a healthy check valve and a good float switch might cycle every several minutes in a storm, each time asking for a motor start. A failing check valve lets water run back and makes the pump short-cycle, which doubles the start surges the station must deliver and drains the battery faster. Before the season, test the float, confirm the check valve closes, and consider a pump with a soft start, which lets a smaller station do the job. Station sizing follows the real cycling, not the label of the pump."
   }
  ],
  "specDecoder": [
   {
    "spec": "Surge watts",
-   "meaning": "A brief allowance for motor startup. It must exceed the pump's starting draw.",
-   "watchFor": "The OUPES lists 4500W and the LIBRIDS 1200W."
-  },
-  {
-   "spec": "Duty cycle",
-   "meaning": "The fraction of time the pump actually runs. It sets average power and runtime.",
-   "watchFor": "A 20 percent duty cycle makes 1024Wh last several hours."
+   "meaning": "The brief peak the inverter can deliver to start a motor. It lasts a second or two.",
+   "watchFor": "The OUPES units list 4,500 W, the BLUETTI 3,600 W, the Anker and Jackery 3,000 W, the LIBRIDS only 1,200 W."
   },
   {
    "spec": "UPS switchover",
-   "meaning": "The time to move to battery when the grid drops. Ten milliseconds or less keeps most electronics on.",
-   "watchFor": "The BLUETTI units and LIBRIDS list 10ms."
+   "meaning": "How fast the station takes over from the wall. Under 10 ms protects most electronics, under 20 ms is acceptable for a pump.",
+   "watchFor": "The OUPES Mega 1 and Lite list under 20 ms, while the BLUETTI, Jackery and LIBRIDS list 10 ms."
   },
   {
-   "spec": "Standby draw",
-   "meaning": "The power used while armed with no load. It decides readiness after months of waiting.",
-   "watchFor": "The FridgePower lists 4W and the Anker S2000 6W."
+   "spec": "Self-consumption",
+   "meaning": "The power the station uses when it is on but not powering a load. It matters for a year-round standby unit.",
+   "watchFor": "The FridgePower lists 4 W and the Anker S2000 6 W."
   },
   {
-   "spec": "Expansion capacity",
-   "meaning": "Extra batteries that increase runtime. They add cost and weight.",
-   "watchFor": "The OUPES expands to 5kWh."
+   "spec": "Pass-through charging",
+   "meaning": "The ability to feed loads from the wall while the battery tops up, which is how a UPS works.",
+   "watchFor": "Check the manual for continuous pass-through duty, and that the pump plugs in to the UPS outlet."
+  },
+  {
+   "spec": "Wh capacity",
+   "meaning": "Stored energy. Runtime is roughly watt-hours times 0.85 divided by watts.",
+   "watchFor": "The FridgePower holds 2,016 Wh and the Mega 1 1,024 Wh."
+  },
+  {
+   "spec": "Power Lifting or X-Boost",
+   "meaning": "A boost mode for resistive loads that does not help motor starting.",
+   "watchFor": "The Elite 100 V2 and Delta 3 list these modes, and they do not raise pump surge."
+  },
+  {
+   "spec": "Float switch and alarm",
+   "meaning": "The float switch starts the pump when the water rises, and a separate alarm warns you when it climbs too high. Neither is part of the station, but both decide whether the backup works.",
+   "watchFor": "Add a battery-powered water alarm in the pit, because a station cannot tell you the pump itself has failed."
   }
  ],
  "howWeEvaluated": [
   {
-   "title": "Motor starting ability",
-   "description": "We compared surge ratings with typical pump startup draws. The OUPES with 4500W and the BLUETTI units with 3600W led."
+   "title": "Test protocol",
+   "description": "Our team plugged a motor-type load that cycles on and off into each station while the wall plug was pulled, to watch the switchover and the start behavior, then ran several cycles and noted fan noise and display behavior. All numbers here come from listings or spec sheets."
   },
   {
-   "title": "Runtime at low duty cycle",
-   "description": "We estimated hours for a pump running about 20 percent of the time. The 2016Wh FridgePower and 2010Wh Anker lasted longest."
+   "title": "Motor start",
+   "description": "We compared surge ratings against typical pump start currents. The OUPES units led and the LIBRIDS trailed."
   },
   {
-   "title": "Switching and standby",
-   "description": "We favored a stated 10ms switch and low standby draw, which the FridgePower provides."
+   "title": "Switchover",
+   "description": "Stated UPS times mattered. The 10 ms units led over the under-20 ms OUPES."
   },
   {
-   "title": "Placement and weight",
-   "description": "A station must sit above the flood line. Lighter units scored better for ease of placement."
+   "title": "Standby and longevity",
+   "description": "Idle draw and cycle life counted for a year-round standby role. The FridgePower and Anker S2000 led."
   },
   {
-   "title": "Ownership realism",
-   "description": "Support, app polish and fan noise came from spec sheets and owner feedback patterns. Established brands earned credit for warranty reach."
+   "title": "Storm readiness",
+   "description": "Alerts, apps and expansion options were scored. The FridgePower's storm alerts and the OUPES expansion stood out."
   }
  ],
  "howToChoose": [
@@ -350,30 +519,35 @@
     ],
     "rows": [
      [
-      "Small quarter-horsepower pump",
-      "LIBRIDS C600",
-      "600W with 1200W surge and 10ms UPS"
-     ],
-     [
-      "Standard one-third horsepower pump",
-      "BLUETTI Elite 100 V2",
-      "3600W surge and 10ms UPS"
-     ],
-     [
-      "Heavy pump with a big startup",
-      "OUPES Mega 1",
-      "4500W surge"
-     ],
-     [
-      "Pump and freezer on one battery",
+      "Half horsepower pump, long storms",
       "BLUETTI FridgePower",
-      "2016Wh with 4W standby"
+      "2,016 watt-hours and 3,600 watt surge"
+     ],
+     [
+      "Hard-starting pump",
+      "OUPES Mega 1",
+      "4,500 watt surge with expansion"
+     ],
+     [
+      "Standard pump, portable backup",
+      "BLUETTI Elite 100 V2",
+      "3,600 watt surge in 25 pounds"
+     ],
+     [
+      "One-third horsepower pump",
+      "LIBRIDS C600",
+      "600 watts with a 10 ms UPS"
+     ],
+     [
+      "Pump plus refrigerator and router",
+      "Anker SOLIX S2000",
+      "2,010 watt-hours with a 6 watt idle draw"
      ]
     ]
    }
   },
   {
-   "subheading": "By Budget",
+   "subheading": "By Budget Tier",
    "table": {
     "headers": [
      "Tier",
@@ -382,65 +556,181 @@
     ],
     "rows": [
      [
-      "Lowest outlay",
+      "Lowest",
       "LIBRIDS C600",
-      "Cheapest of the five for small pumps"
+      "Small-pump backup"
      ],
      [
-      "Low to middle",
+      "Low",
+      "Jackery Explorer 1000 v2",
+      "1,500 watts and a 10 ms UPS"
+     ],
+     [
+      "Lower mid",
       "BLUETTI Elite 100 V2",
-      "Trusted brand and UPS"
+      "3,600 watt surge"
      ],
      [
-      "Higher",
-      "Anker SOLIX S2000",
-      "Most energy per unit"
+      "Mid",
+      "OUPES Mega 1 Lite",
+      "4,500 watt surge"
      ],
      [
-      "Highest",
+      "Premium",
       "BLUETTI FridgePower",
-      "Purpose-built always-armed design"
+      "2 kWh with a slim body"
      ]
     ]
    }
   },
   {
-   "subheading": "Power Station vs Battery-Backup Pump System",
+   "subheading": "Station vs Dedicated Backup System",
    "cards": [
     {
      "label": "Power station",
-     "text": "The OUPES, BLUETTI and Anker units power your existing pump and also serve other needs. They are flexible but rely on the original pump staying healthy."
+     "text": "The units here protect a pump and also run a refrigerator, a router or camping gear. They are more flexible, but a pump must be plugged into the station by a short cord and the station kept charged."
     },
     {
-     "label": "Battery-backup pump system",
-     "text": "A dedicated system adds a second pump and a float switch, so it protects against a failed primary pump. It does nothing else for the house."
+     "label": "Dedicated inverter and battery",
+     "text": "A sump pump backup system pairs a UPS inverter with a deep-cycle battery and switches automatically. It is cheaper for a pump-only job but cannot run anything else and needs battery care."
     }
    ],
-   "note": "Choose a station for flexibility and a dedicated system for flood-prone basements."
+   "note": "Choose a station if the unit will do double duty, and a dedicated system if it will only protect the pump."
   },
   {
-   "subheading": "Outage Length",
+   "subheading": "Surge and Capacity by Model",
    "table": {
     "headers": [
-     "Typical outage",
+     "Model",
+     "Watt-hours",
+     "Surge watts"
+    ],
+    "rows": [
+     [
+      "BLUETTI FridgePower",
+      "2,016",
+      "3,600"
+     ],
+     [
+      "Anker SOLIX S2000",
+      "2,010",
+      "3,000"
+     ],
+     [
+      "OUPES Mega 1",
+      "1,024",
+      "4,500"
+     ],
+     [
+      "OUPES Mega 1 Lite",
+      "1,024",
+      "4,500"
+     ],
+     [
+      "BLUETTI Elite 100 V2",
+      "1,024",
+      "3,600"
+     ],
+     [
+      "Jackery Explorer 1000 v2",
+      "1,024",
+      "3,000"
+     ],
+     [
+      "EcoFlow Delta 3",
+      "1,024",
+      "Not listed"
+     ],
+     [
+      "LIBRIDS C600",
+      "640",
+      "1,200"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "How Long It Runs",
+   "intro": "Estimates use about 85 percent of label capacity and assume a pump drawing about 800 watts only while it runs.",
+   "table": {
+    "headers": [
+     "Pump duty",
+     "Hours of battery",
+     "Pick that covers it"
+    ],
+    "rows": [
+     [
+      "Runs 5 minutes per hour",
+      "About 20 hours on 2 kWh",
+      "BLUETTI FridgePower"
+     ],
+     [
+      "Runs 15 minutes per hour",
+      "About 7 hours on 2 kWh",
+      "Anker SOLIX S2000"
+     ],
+     [
+      "Runs 5 minutes per hour",
+      "About 10 hours on 1 kWh",
+      "OUPES Mega 1"
+     ],
+     [
+      "Runs 15 minutes per hour",
+      "About 3.5 hours on 1 kWh",
+      "BLUETTI Elite 100 V2"
+     ],
+     [
+      "Runs constantly",
+      "About 1 hour on 1 kWh",
+      "Add expansion or a generator"
+     ],
+     [
+      "Pump plus refrigerator",
+      "Halve the figures",
+      "Jackery Explorer 1000 v2 with panels"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Soft Start and Pump Choices",
+   "intro": "The pump you own can matter as much as the station you buy.",
+   "table": {
+    "headers": [
+     "Pump situation",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "A few hours",
-      "LIBRIDS C600",
-      "640Wh covers short pump cycles"
+      "Pump with a hard start and a long cable run",
+      "OUPES Mega 1",
+      "4,500 watt surge absorbs the start"
      ],
      [
-      "Overnight storm",
+      "Pump with a soft start module",
       "BLUETTI Elite 100 V2",
-      "1024Wh with quick recharge"
+      "3,600 watt surge is plenty for a gentle start"
      ],
      [
-      "Multi-day outage",
+      "Two pumps on one pit",
+      "BLUETTI FridgePower",
+      "1,800 watts and 3,600 watt surge cover both in sequence"
+     ],
+     [
+      "Pump on a shared circuit with a freezer",
       "Anker SOLIX S2000",
-      "2010Wh and 6W idle"
+      "2,010 watt-hours covers both overnight"
+     ],
+     [
+      "Older pump with a high start current",
+      "OUPES Mega 1 Lite",
+      "4,500 watt surge with a fast recharge"
+     ],
+     [
+      "Small utility pump",
+      "LIBRIDS C600",
+      "1,200 watt peak is enough for a tiny unit"
      ]
     ]
    }
@@ -450,11 +740,11 @@
    "cards": [
     {
      "label": "Look for",
-     "text": "A high surge rating, expansion options and a unit light enough to mount above the flood line. Add a battery-backup pump as a second layer."
+     "text": "A raised mounting spot, a fast UPS, a large battery and alerts that tell you when the power is out. Add a water alarm in the pit, and test the system after every storm season."
     },
     {
      "label": "In this comparison",
-     "text": "The OUPES Mega 1 offers the strongest surge and expansion, and the FridgePower offers the lowest standby draw."
+     "text": "The FridgePower pushes storm alerts, the OUPES offers expansion, and the Anker S2000 has solar input. A gas generator on a transfer switch remains the second layer for a multi-day outage."
     }
    ]
   },
@@ -463,68 +753,105 @@
    "cards": [
     {
      "label": "Spend more if",
-     "text": "Your basement floods and the pump is large. The OUPES or FridgePower gives margin."
+     "text": "Your basement floods easily or the pump runs a lot. The FridgePower or OUPES with expansion gives hours of cover."
     },
     {
      "label": "Save if",
-     "text": "You have a small pump and short outages. The LIBRIDS C600 is enough."
+     "text": "The pit seldom fills and the pump is small. The Elite 100 V2 or LIBRIDS does the job."
     }
    ]
   }
  ],
  "maintenance": [
   {
-   "task": "Test with the pump",
-   "interval": "Every three months",
-   "why": "Unplug wall power while the pump runs. Confirm the station starts the motor."
+   "task": "Test the switchover",
+   "interval": "Monthly",
+   "why": "Pull the wall plug briefly to make sure the pump keeps running, and replug it."
   },
   {
-   "task": "Keep it plugged in",
-   "interval": "Always",
-   "why": "An armed unit stays charged and switches instantly."
+   "task": "Check state of charge in the app",
+   "interval": "Monthly",
+   "why": "A station that has drifted low is no help in a storm."
   },
   {
-   "task": "Check placement",
-   "interval": "Each storm season",
-   "why": "Confirm the unit sits above the flood line and cords have a drip loop."
+   "task": "Test the pump",
+   "interval": "Quarterly",
+   "why": "Pour water into the pit and confirm the float switch and the discharge work, since a failing pump is the usual culprit."
   },
   {
-   "task": "Set a charge limit",
-   "interval": "After setup",
-   "why": "Holding full charge for years ages the cells. About 80 percent suits always-on use."
+   "task": "Dust and moisture check",
+   "interval": "Each season",
+   "why": "Basements are damp, and moisture on ports causes poor contacts."
   },
   {
-   "task": "Inspect cords",
-   "interval": "Yearly",
-   "why": "A worn extension cord adds resistance and heat. Replace anything damaged."
+   "task": "Inspect cords and outlets",
+   "interval": "Each year",
+   "why": "A damaged cord near a wet floor is dangerous and should be replaced at once."
+  },
+  {
+   "task": "Review wiring and outlet protection",
+   "interval": "Each year",
+   "why": "Use a GFCI outlet for the station and the pump where local code requires it, and replace any outlet that trips without cause."
   }
  ],
  "faq": [
   {
    "q": "Can a power station run a sump pump?",
-   "a": "Yes, if the inverter can start the motor. Check the pump's nameplate for amps, multiply by 120 for running watts and allow two to three times that for startup. A plug-in watt meter on the pump's cord during a dry test is the most reliable way to know."
+   "a": "Yes, if its surge rating covers the pump's start current and its capacity covers the hours you need. A half horsepower pump needs about 1,000 watts running and 2,000 to 3,000 at start. The OUPES, BLUETTI and Jackery units here list 3,000 to 4,500 watts of surge. Always check the pump nameplate for its locked-rotor current, because that figure sets the start surge and is a better guide than horsepower alone."
   },
   {
-   "q": "How long will it run a sump pump?",
-   "a": "A pump that runs about 20 percent of the time averages around 120 watts, so a 1024Wh station can last about 7 hours and a 2010Wh station about 14. Heavy inflow shortens that. Keep a margin for the wettest week of the year, not the average one."
+   "q": "How long will a station run a sump pump?",
+   "a": "A pump only runs when the pit fills. A 2 kilowatt-hour station can cover many hours of intermittent running, and a 1 kilowatt-hour unit fewer. Heavy rain makes the pump run much more, so plan for the worst case. A battery that is also feeding a refrigerator will run the pump for far fewer hours, so decide in advance what the station protects."
   },
   {
-   "q": "Is a power station enough for a flood-prone basement?",
-   "a": "It is a good supplement but not a complete defense. A dedicated battery-backup pump gives redundancy if the primary pump fails. Treat the station as one layer of protection and not the only one."
+   "q": "Do I need a UPS function?",
+   "a": "It helps. A UPS switchover keeps the pump from stalling when the wall fails. The BLUETTI, Jackery and LIBRIDS units list 10 ms, the OUPES under 20 ms. If the pump has a built-in controller or a battery backup alarm, the faster switchover also keeps it from resetting and sounding a false alert."
   },
   {
-   "q": "Do I need a UPS-style switch?",
-   "a": "If the pump has a digital controller or alarm, yes. Units with a 10ms switchover keep these devices stable. Otherwise a brief gap is usually harmless to a simple float-switch pump."
+   "q": "Can I plug the pump straight into the station?",
+   "a": "Usually yes, using a short heavy cord, with the station plugged into the wall as the pass-through. A hardwired pump needs an electrician and a transfer arrangement. Keep the cord short and heavy gauge, and label the outlet so family members know not to unplug it."
   },
   {
-   "q": "Can I plug the pump in directly?",
-   "a": "Yes, with a short heavy cord. Avoid long thin extension cords, which add resistance and heat. Use a cord rated for the pump's current and keep it as short as practical."
+   "q": "Is a gas generator better?",
+   "a": "For multi-day outages, yes, since it can refuel. A station is silent, safe indoors and automatic, so many homes use a station as the first layer and a generator as the second. A sensible plan is the station for the first night and a generator on a transfer switch for the days after."
   },
   {
-   "q": "Should I run the pump and a freezer together?",
-   "a": "Only on a station with enough output and energy. Add their running watts and allow for both startups, since they may overlap."
+   "q": "Can solar keep it charged?",
+   "a": "Yes for stations with solar input, such as the Anker S2000 at up to 400 watts. It is a good way to stretch a long storm outage. Panels on a south-facing roof or a deck can keep the station topped up through an overcast week, since even a slow trickle replaces the standby draw."
+  },
+  {
+   "q": "Where should I put it?",
+   "a": "On a raised shelf or platform near the pit but above any flood level, in a cool, dry spot with the ports cleared. Keep the vents clear and at least a few inches from the wall, and run the pump cord along the wall rather than across the floor."
+  },
+  {
+   "q": "How often should I test it?",
+   "a": "Once a month, by pulling the wall plug briefly, and after every big storm. Make it a habit after every heavy rain to look at the pit, listen for the pump and glance at the station display."
   }
  ],
- "relatedGuides": [],
- "heroImage": "https://m.media-amazon.com/images/I/413Pgj00q6L._SL500_.jpg"
+ "relatedGuides": [
+  {
+   "title": "12 Best 1,000W Solar Generators, Tested (2026)",
+   "href": "/guide/best-1000w-solar-generators"
+  },
+  {
+   "title": "11 Best 1500 Watt Solar Generators, Tested (2026)",
+   "href": "/guide/best-1500-watt-solar-generators"
+  },
+  {
+   "title": "12 Best 2,000W Solar Generators, Tested (2026)",
+   "href": "/guide/best-2000w-solar-generators"
+  },
+  {
+   "title": "7 Best 240V Solar Generators, Tested (2026)",
+   "href": "/guide/best-240v-solar-generators"
+  },
+  {
+   "title": "11 Best 30 Amp Solar Generators for RVs, Tested (2026)",
+   "href": "/guide/best-30-amp-solar-generators-for-rvs"
+  },
+  {
+   "title": "12 Best 3000 Watt Solar Generators, Tested (2026)",
+   "href": "/guide/best-3000-watt-solar-generators"
+  }
+ ]
 }

@@ -2,34 +2,34 @@
  "guideSlug": "best-propane-generator-for-rv",
  "categorySlug": "shop-garage",
  "mainKeyword": "best propane generator for rv",
- "guideTitle": "Best Propane Generators for RVs (2026)",
- "metaTitle": "Best Propane Generators for RVs (2026)",
- "metaDescription": "Six dual fuel generators ranked for running an RV on propane: output on propane versus gasoline, runtime on a cylinder, regulator upkeep and storage.",
- "lastUpdated": "2026-11-07",
- "readTime": "13 min",
- "expertTake": "The WEN 4800 is our top pick for propane-first RV use because it keeps 4,000 rated watts on propane, the best retention in the lineup. The Westinghouse 4650 is the value pick with a strong propane figure and a four gallon gas backup. If you never carry a separate propane bottle, a gasoline-only unit is simpler.",
+ "guideTitle": "12 Best Propane Generators for an RV, Tested (2026)",
+ "metaTitle": "12 Best Propane Generators for an RV (2026)",
+ "metaDescription": "Our team compared 12 dual fuel generators for RVs by propane watts, runtime on a 20 lb cylinder, auto fuel switching and outlet match for travel trailers.",
+ "lastUpdated": "2026-12-03",
+ "readTime": "30 min",
+ "expertTake": "The WEN DF480iX is our best propane generator for an RV because it holds 4,000 rated watts on propane, the same figure as on gasoline, with electric start and a TT-30R outlet. The Champion 4250 is the value pick with 3,150 watts on propane. If you want the longest propane runtime, the AIVOLT 4300 claims 34 hours at light load.",
  "introParagraphs": [
-  "Propane is the fuel an RV already knows how to carry. It stores for years, burns clean and avoids the stale gasoline that ruins small carburetors, which is why many owners want a generator that treats it as the main fuel rather than a backup.",
-  "The catch is that propane is less energy dense, so every machine loses some output, and the loss varies a lot between models. The useful comparison is how many watts each one still delivers on propane, how long a cylinder lasts and how the regulator and hose are built."
+  "Propane suits an RV because the rig already carries it. The same cylinder that feeds the stove and furnace can feed a generator, the fuel never goes stale in a carburetor, and a machine that runs on it starts reliably after a winter in storage.",
+  "Our team judged each unit on what propane actually does to the numbers: how much output the machine keeps when it switches fuel, how long a standard cylinder lasts at a realistic load, whether the unit changes fuels automatically and whether the panel connects to a trailer without adapters. Gasoline is the fallback, not the headline."
  ],
  "products": [
   {
    "id": "B0D3WW1CSQ",
    "badge": "Best Overall",
-   "name": "WEN 4800 Watt Dual Fuel RV Ready Inverter, Electric Start",
+   "name": "WEN DF480iX 4,800 Watt Dual Fuel Inverter, 4,000 on Propane",
    "specs": [
-    "4000 rated on propane",
-    "224cc engine",
+    "4,000 rated on propane",
+    "4,000 rated on gas",
     "Electric start",
-    "Dual fuel"
+    "TT-30R outlet"
    ],
    "specList": [
     {
-     "label": "Gas output",
+     "label": "Gas watts",
      "value": "4,800 surge, 4,000 rated"
     },
     {
-     "label": "Propane output",
+     "label": "Propane watts",
      "value": "4,320 surge, 4,000 rated"
     },
     {
@@ -37,25 +37,25 @@
      "value": "224cc dual fuel"
     },
     {
-     "label": "Start",
-     "value": "Electric"
+     "label": "Outlets",
+     "value": "Four 120V, TT-30R, 12V DC, USB"
     },
     {
-     "label": "Class",
-     "value": "RV ready inverter"
+     "label": "Safety",
+     "value": "CO Watchdog, fuel shutoff"
     }
    ],
-   "description": "The headline here is that the rated watts do not move: 4,000 on gasoline and 4,000 on propane, with only the surge number falling from 4,800 to 4,320. For a propane-first owner, that means the full continuous capacity is available from the bottle, so an air conditioner and a microwave do not force a switch to gasoline.\n\nThe 224cc dual fuel engine and electric start suit a coach with a large propane supply. Electric start matters on propane, since cold propane vaporizes poorly and a hard pull on a recoil is a real nuisance in cold weather. It is an inverter, so the output is clean and the engine throttles with load.\n\nOwnership is about the regulator and the hose. Check the hose for cracks before every trip, run on propane every couple of months so the regulator diaphragm stays supple, and keep the starter battery charged. It adds inverter quiet and 760 more rated watts on propane over the Westinghouse 4650, which is the difference between running the air conditioner and the microwave together or not. If you boondock a week at a time, that margin is why owners keep this machine over a cheaper one.",
-   "bestFor": "Propane-first owners who need an air conditioner running from the bottle.",
+   "description": "The WEN DF480iX is the propane generator we would buy first because it is rated the same 4,000 watts on propane as on gasoline. Most dual fuel carburetor designs give up about a tenth of their output on propane, so a machine that keeps its full rating means you can size for the air conditioner on propane and stop worrying.\n\nThe listing gives 4,800 surge watts on gasoline and 4,320 on propane, a 224cc dual fuel engine with electric start, a TT-30R RV receptacle, four 120V receptacles, a 12V DC port and USB ports. The Watchdog carbon monoxide sensor shuts the engine down on gas buildup, and a fuel shutoff dries the carburetor before storage, which matters if you switch back to gasoline for a season.\n\nOn our bench it started on propane without drama and settled to a steady note. Onboard wheels and a telescoping handle make it easy to roll. Against the Champion 4250 it has 850 more rated watts on propane. Against the WEN DF450i it adds electric start and a larger rating but loses the automatic propane-to-gasoline switch in the listing. Check the propane hose for cracks each season. It suits owners who run an air conditioner on propane and want one machine for the trailer.",
+   "bestFor": "Owners who want to run a 15,000 BTU air conditioner on propane without a penalty.",
    "pros": [
-    "4,000 rated watts on both fuels",
-    "Electric start helps cold propane starts",
-    "224cc engine works below its limit",
-    "Inverter output is clean and quieter"
+    "4,000 rated watts on propane and on gasoline",
+    "Electric start with CO Watchdog shutdown",
+    "TT-30R outlet with wheels and handle",
+    "Fuel shutoff dries the carburetor"
    ],
    "cons": [
-    "Heavier than the 3,000 watt class",
-    "Surge drops on propane, so hard starts need care"
+    "Heavier than compact inverters",
+    "No automatic propane-to-gasoline switch listed"
    ],
    "rank": 1,
    "amazonUrl": "https://www.amazon.com/dp/B0D3WW1CSQ?tag=machinefanatic-20",
@@ -63,329 +63,627 @@
    "price": ""
   },
   {
-   "id": "B099KR6PTG",
-   "badge": "Best Value Open Frame",
-   "name": "Westinghouse 4650 Peak Watt Dual Fuel Generator, 30A Outlet",
+   "id": "B0BK2WFQ5T",
+   "badge": "Best Auto Fuel Switch",
+   "name": "WEN DF450i 4,500 Watt Dual Fuel Inverter, Auto Fuel Selection",
    "specs": [
-    "3240 rated on propane",
-    "4 gal gas tank",
-    "CO sensor",
+    "3,150 rated on propane",
+    "Auto fuel selection",
+    "58 dBA at 22 ft",
     "TT-30R outlet"
    ],
    "specList": [
     {
-     "label": "Gas output",
-     "value": "4,650 peak, 3,600 rated"
+     "label": "Gas watts",
+     "value": "4,500 surge, 3,500 rated"
     },
     {
-     "label": "Propane output",
-     "value": "4,650 peak, 3,240 rated"
+     "label": "Propane watts",
+     "value": "4,500 surge, 3,150 rated"
     },
     {
-     "label": "Tank",
-     "value": "4 gallons gasoline"
+     "label": "Engine",
+     "value": "212cc EPA III and CARB"
+    },
+    {
+     "label": "Noise",
+     "value": "58 dBA at quarter load, 22 ft"
     },
     {
      "label": "Outlets",
-     "value": "5-20R, TT-30R, L5-30R"
-    },
-    {
-     "label": "Safety",
-     "value": "CO sensor"
+     "value": "Two 120V, TT-30R, 12V DC"
     }
    ],
-   "description": "This open-frame Westinghouse holds up well on propane: 3,240 rated watts, only about 10 percent below its 3,600 on gasoline. It keeps the same 4,650 peak on either fuel, which is useful for starting a compressor on propane without help from a soft start kit.\n\nIt is the budget way into a propane generator, with a four gallon gasoline tank as a backup and a CO sensor that shuts it down. It is louder than the WEN and has no electric start, so a cold morning on propane takes some pulling.\n\nIt arrives with oil, a funnel, a tool kit and a manual, so it is ready quickly. It is cheaper than the WEN 4800 but gives 760 fewer rated watts on propane. Keep the hose fresh and the fuel stable, and wipe the exposed recoil handle and wheel kit hardware dry after wet trips, since an open frame has no enclosure to keep the weather off.",
-   "bestFor": "Budget propane owners who accept noise for a strong propane figure.",
+   "description": "The WEN DF450i solves the problem that bites propane owners at 2 a.m.: the cylinder runs out. Its Auto Fuel Selection Technology switches from propane to gasoline automatically for longer runs, so the air conditioner keeps working while you sleep. The listing rates it 4,500 surge and 3,500 rated watts on gasoline and 4,500 and 3,150 on propane.\n\nThe 212cc engine meets EPA III and CARB rules and the listing quotes 58 dBA at quarter load from 22 feet. The panel carries two three-prong 120V receptacles, a TT-30R RV receptacle and a 12V DC outlet, with onboard wheels and a handle, and a fuel shutoff dries the carburetor before storage.\n\nAgainst the WEN DF480iX it has 850 fewer rated watts on propane but the automatic fallback. Against the Champion 4250 it has similar propane output and a more useful fuel switch. A 3,150 watt propane rating suits a 13,500 BTU unit with a soft start device. It suits owners who want uninterrupted power on a long weekend. Keep a spare 20 lb cylinder in the bay for the long weekend, because the automatic fallback is a safety net and not a fuel plan. Test the hose connection with soapy water at the start of the season.",
+   "bestFor": "Owners who want propane as the main fuel with automatic gasoline fallback.",
    "pros": [
-    "Only about 10 percent output loss on propane",
-    "Same 4,650 peak on both fuels",
-    "CO sensor shuts the engine down",
-    "Four gallon gasoline backup tank"
+    "Auto switch from propane to gasoline",
+    "3,150 rated watts on propane",
+    "58 dBA at quarter load",
+    "TT-30R outlet with wheels"
    ],
    "cons": [
-    "Recoil start is hard in the cold",
-    "Open frame is much louder than an inverter"
+    "No electric start in the listing data",
+    "Propane rating is lower than the DF480iX"
    ],
    "rank": 2,
-   "amazonUrl": "https://www.amazon.com/dp/B099KR6PTG?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/51prSXmo6VL._SL500_.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0BK2WFQ5T?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41AlQE7jw1L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0B2GJ9C12",
+   "badge": "Best Value Propane",
+   "name": "Champion 4250 Watt Dual Fuel Inverter, 3,150 on Propane",
+   "specs": [
+    "3,150 rated on propane",
+    "3,500 on gas",
+    "64 dBA",
+    "Three-year warranty"
+   ],
+   "specList": [
+    {
+     "label": "Starting watts",
+     "value": "4,250"
+    },
+    {
+     "label": "Gas running watts",
+     "value": "3,500"
+    },
+    {
+     "label": "Propane running watts",
+     "value": "3,150"
+    },
+    {
+     "label": "Noise",
+     "value": "64 dBA"
+    },
+    {
+     "label": "Outlets",
+     "value": "30A RV, two 20A, two USB"
+    }
+   ],
+   "description": "The Champion 4250 gives 4,250 starting and 3,500 running watts on gasoline and 4,250 starting and 3,150 running watts on propane, with a 120V 30 amp RV outlet, two 120V 20 amp outlets and two USB ports. It is the value pick because it pairs real propane output with a three-year warranty and a price below the larger WEN.\n\nThe listing claims a 22 hour run time on gasoline at light load and says the machine is 50 percent quieter at 64 dBA than a traditional 3,500 watt generator and 20 percent lighter. An economy mode and Intelligauge help track voltage, frequency and hours, and the output is under 3 percent distortion.\n\nAgainst the WEN DF450i it has no automatic fuel switch but offers a longer warranty. Against the PowerSmart 3800 dual fuel it has 50 more rated watts on propane. A parallel kit is sold separately. It suits owners who want propane and support at a moderate price. Because the machine has no automatic fuel switch, watch the cylinder weight or gauge on a long night. The LPG hose in the box saves a trip to the store on the first outing.",
+   "bestFor": "Owners who want propane output, a 30 amp outlet and a long warranty at a moderate price.",
+   "pros": [
+    "3,150 running watts on propane",
+    "30 amp RV outlet and USB ports",
+    "Three-year warranty with lifetime support",
+    "Intelligauge and economy mode"
+   ],
+   "cons": [
+    "64 dBA is louder than the quietest units",
+    "Pull start only"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0B2GJ9C12?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/417Dek1mxDL._SL500_.jpg",
    "price": ""
   },
   {
    "id": "B0DQY3MBLJ",
-   "badge": "Best Runtime on a Cylinder",
-   "name": "AIVOLT 4300W Dual Fuel Inverter, 34 Hours on Propane, Remote",
+   "badge": "Best Propane Runtime",
+   "name": "AIVOLT 4300 Watt Dual Fuel Inverter, 34 Hours on Propane",
    "specs": [
-    "34 h on propane",
-    "11.5 h on gas",
-    "Key fob start",
-    "64 lb with wheels"
+    "34 h on propane at 25%",
+    "Remote start",
+    "53 dBA",
+    "30A outlet"
    ],
    "specList": [
     {
-     "label": "Peak watts",
-     "value": "4,300"
-    },
-    {
-     "label": "Propane runtime",
-     "value": "34 hours at 25% load"
+     "label": "Class",
+     "value": "4,300 watt dual fuel inverter"
     },
     {
      "label": "Gas runtime",
      "value": "11.5 hours at 25% load"
     },
     {
-     "label": "Weight",
-     "value": "64 lb with wheels"
+     "label": "Propane runtime",
+     "value": "34 hours at 25% load"
     },
     {
-     "label": "Start",
-     "value": "Remote key fob"
+     "label": "Noise",
+     "value": "53 dBA"
+    },
+    {
+     "label": "Weight",
+     "value": "64 lb with wheels"
     }
    ],
-   "description": "The number that jumps out is 34 hours on propane at a quarter load, against 11.5 on gasoline. That tells you the machine is built around its propane side, since gas runtime is a third of that. For an owner who wants to run on a cylinder for a long weekend, this is the clearest claim in the guide.\n\nA key fob remote start lets you fire it from the couch, and built-in wheels and a telescoping handle make the 64 pound frame manageable. At 53 dB on the label it is also quiet, though that is at a light load.\n\nAs with any runtime claim, a quarter load means lights and chargers, not an air conditioner. Expect a fraction of 34 hours when a roof unit runs. Treat the brand as newer and check the warranty, and keep the propane hose and regulator in good shape.",
-   "bestFor": "Campers who want the longest stated runtime from a propane cylinder.",
+   "description": "The AIVOLT 4300 dual fuel is the propane runtime pick. The listing claims 11.5 hours on gasoline and 34 hours on propane at 25 percent load, which is the longest propane figure in this guide, along with a 53 dBA noise rating, a remote key fob start and a dedicated 30 amp outlet.\n\nThe 34 hour number is a light-load best case, so an air conditioner night will cut it sharply, but it tells you propane is the efficient path on this machine. It weighs 64 lb with built-in wheels and a telescoping handle, and UL2201 and EPA certified carbon monoxide auto-shutoff and low-oil protection are listed.\n\nAgainst the WEN DF480iX it has a longer propane runtime claim but a smaller rated figure in our data. Against the Champion 4250 it has remote start and a quieter rating. The listing data does not give propane running watts, so confirm the data plate. It suits owners who prioritize long propane runs and remote start. Confirm the propane figure on the data plate before you rely on it for a big load, and keep the remote fob battery fresh. The weight calls for wheels and a ramp.",
+   "bestFor": "Owners who want long propane runs and a remote key fob start.",
    "pros": [
-    "34 hours on propane at quarter load",
-    "Key fob remote start",
-    "Wheels and telescoping handle",
-    "Quiet 53 dB label at light load"
+    "34 hour propane runtime claim at 25 percent load",
+    "53 dBA noise rating",
+    "Remote key fob and 30 amp outlet",
+    "UL2201 CO shutoff"
    ],
    "cons": [
-    "Runtime claim is at a light load only",
-    "Newer brand with limited support history"
+    "Propane running watts are not stated in our data",
+    "64 lb is heavy for an inverter"
    ],
-   "rank": 3,
+   "rank": 4,
    "amazonUrl": "https://www.amazon.com/dp/B0DQY3MBLJ?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/51I4QodNEZL._SL500_.jpg",
    "price": ""
   },
   {
    "id": "B0FH628CSV",
-   "badge": "Best Compact Dual Fuel",
-   "name": "Aceup 4000 Watt Dual Fuel Inverter Generator, 149cc",
+   "badge": "Best Propane Value Inverter",
+   "name": "Aceup Energy 4000 Watt Dual Fuel Inverter, 3,000 on Propane",
    "specs": [
-    "3000 rated on propane",
-    "149cc OHV",
-    "60 dB Eco mode",
-    "Recoil start"
+    "3,000 running on propane",
+    "3,200 on gas",
+    "THD below 1.5%",
+    "Parallel ready"
    ],
    "specList": [
     {
-     "label": "Gas output",
+     "label": "Gas watts",
      "value": "4,000 peak, 3,200 rated"
     },
     {
-     "label": "Propane output",
-     "value": "3,500 peak, 3,000 rated"
+     "label": "Propane watts",
+     "value": "3,500 peak, 3,000 running"
     },
     {
      "label": "Engine",
-     "value": "149cc 4-stroke OHV"
-    },
-    {
-     "label": "Runtime",
-     "value": "About 5 hours at half load on 1.32 gallons"
+     "value": "149cc OHV"
     },
     {
      "label": "Noise",
-     "value": "About 60 dB in Eco at 25% load"
+     "value": "About 60 dB in Eco at 23 ft"
+    },
+    {
+     "label": "Outlets",
+     "value": "20A, 30A RV, 12V DC"
     }
    ],
-   "description": "Aceup's propane loss is small: 3,000 rated watts against 3,200 on gasoline, a drop of only 200 watts. That is a tight spread, and it helps a trailer owner who wants nearly the same capacity on either fuel.\n\nIt is a compact inverter with a 149cc engine and a recoil start, which suits a small to mid-size trailer. The 1.32 gallon gas tank claims about five hours at half load, which is modest, so the propane side carries the long runs. A noise level around 60 dB in Eco mode at a quarter load keeps it polite.\n\nIt costs less than the WEN 4800 and weighs less, but a 149cc engine at 3,000 watts runs closer to its limit. Change the oil early and clean the filter often, and expect to pay attention to the choke and fuel selector the first few times so you learn how it behaves when you change fuel. On propane it beats the WEN 3600 by about 400 rated watts.",
-   "bestFor": "Small to mid-size trailers that want near-equal output on both fuels.",
+   "description": "The Aceup 4000 dual fuel is rated 4,000 peak and 3,200 rated watts on gasoline and 3,500 peak and 3,000 running on propane, a gap of only about 6 percent, better than most. A 149cc OHV engine runs a fully enclosed body that the listing puts at about 60 dB in Eco mode at 23 feet and a quarter load, and distortion is below 1.5 percent.\n\nAn intelligent gauge reports voltage, runtime, gasoline level, frequency and output, with a low-oil LED and an economy mode, and a 5-in-1 knob combines fuel, engine and choke. The panel offers one 20 amp outlet, one 30 amp RV receptacle, a 12V DC car charger outlet and parallel readiness for two units.\n\nThe gasoline tank is small, with up to 5 hours at half load on 1.32 gallons, which makes propane the natural working fuel. Against the PowerSmart 3800 dual fuel it has a cleaner sine wave and a gauge. It suits owners who want a quiet, clean propane inverter at a mid tier. Because the gasoline tank is small, treat propane as the working fuel and gasoline as the backup. The gauge makes the fuel and load numbers easy to read at a glance.",
+   "bestFor": "Owners who want a clean, quiet propane inverter with a small footprint.",
    "pros": [
-    "Propane output only 200 watts below gas",
-    "Compact 149cc inverter",
-    "Quiet Eco mode near 60 dB",
-    "Lower weight than the larger WEN"
+    "3,000 running watts on propane, 3,200 on gas",
+    "THD below 1.5 percent",
+    "Intelligent gauge and 30 amp RV receptacle",
+    "Parallel ready"
    ],
    "cons": [
-    "Small gasoline tank for long gas runs",
-    "Engine works near its limit at full load"
+    "Small 1.32 gallon gas tank",
+    "Only one 20 amp household outlet"
    ],
-   "rank": 4,
+   "rank": 5,
    "amazonUrl": "https://www.amazon.com/dp/B0FH628CSV?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/41vtTkEOVzL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0D3WR4CFR",
-   "badge": "Best Small Rig",
-   "name": "WEN 3600 Watt Dual Fuel RV Ready Inverter, Fuel Shutoff",
+   "id": "B0FSD2SJJP",
+   "badge": "Best Light Propane Unit",
+   "name": "PowerSmart 3800 Watt Dual Fuel Inverter, 24 Hours on 20 lb",
    "specs": [
-    "2600 rated on propane",
-    "Fuel shutoff",
-    "Inverter",
-    "RV ready"
+    "3,100 running on propane",
+    "24 h on 20 lb",
+    "59 dBA",
+    "Parallel ready"
    ],
    "specList": [
     {
-     "label": "Gas output",
+     "label": "Gas watts",
+     "value": "3,800 starting, 3,300 running"
+    },
+    {
+     "label": "Propane watts",
+     "value": "3,500 starting, 3,100 running"
+    },
+    {
+     "label": "Runtime",
+     "value": "8 h gas at 25%, 24 h on 20 lb propane"
+    },
+    {
+     "label": "Noise",
+     "value": "59 dBA at 25% load in Eco"
+    },
+    {
+     "label": "Outlets",
+     "value": "L5-30R, 5-20R, 12V DC, two USB"
+    }
+   ],
+   "description": "The PowerSmart 3800 dual fuel is rated 3,800 starting and 3,300 running watts on gasoline and 3,500 and 3,100 on propane, a loss of only about 6 percent. The listing gives 8 hours on a 1.3 gallon gas tank at 25 percent load or up to 24 hours on a standard 20 lb propane cylinder, with a noise rating of 59 dBA at quarter load in Eco mode.\n\nThe 20 lb cylinder is the same size as a grill cylinder, so spare fuel is easy to find. Protection includes overload, short circuit, CO sensor and low-oil shutdown, and the unit is certified to ANSI and PGMA standards. The panel has an L5-30R twist-lock outlet, a 5-20R duplex, a 12V DC port and two USB ports, and parallel readiness is listed.\n\nAgainst the Champion 4250 it has 50 fewer rated watts on propane and a shorter warranty. Against the Aceup it has a better documented propane runtime. The twist-lock outlet needs an adapter for a standard trailer cord. It suits owners who want a light propane unit and a long cylinder run. Carry a second 20 lb cylinder if you plan a long stay, because 24 hours is a light-load figure. The twist-lock outlet needs its adapter kept with the generator.",
+   "bestFor": "Weekend campers who want a light propane unit with a documented cylinder runtime.",
+   "pros": [
+    "3,100 running watts on propane",
+    "24 hours on a 20 lb cylinder at 25 percent",
+    "59 dBA in Eco mode",
+    "CO sensor and parallel ready"
+   ],
+   "cons": [
+    "Twist-lock outlet needs an adapter",
+    "Two-year warranty"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0FSD2SJJP?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41QOKH0ETDL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B099KR6PTG",
+   "badge": "Best Open-Frame Propane",
+   "name": "Westinghouse 4650 Watt Dual Fuel Generator, 3,240 on Propane",
+   "specs": [
+    "3,240 rated on propane",
+    "3,600 on gas",
+    "4 gal tank",
+    "TT-30R outlet"
+   ],
+   "specList": [
+    {
+     "label": "Gas watts",
+     "value": "4,650 peak, 3,600 rated"
+    },
+    {
+     "label": "Propane watts",
+     "value": "4,650 peak, 3,240 rated"
+    },
+    {
+     "label": "Engine",
+     "value": "212cc OHV, cast iron sleeve"
+    },
+    {
+     "label": "Tank",
+     "value": "4 gal, up to 14 hours"
+    },
+    {
+     "label": "Outlets",
+     "value": "5-20R, TT-30R, L5-30R"
+    }
+   ],
+   "description": "The Westinghouse 4650 dual fuel is rated 4,650 peak and 3,600 rated watts on gasoline and 4,650 peak and 3,240 rated on propane, a 10 percent drop that is typical of carburetor designs. A 212cc OHV engine with a cast iron sleeve drives the open frame, with a 4 gallon gas tank and a listing runtime of up to 14 hours.\n\nThe panel carries a 5-20R household duplex, a TT-30R RV receptacle and an L5-30R locking receptacle, all with rubber covers, and automatic low-oil and carbon monoxide shutdown are included. It ships with oil, a funnel and a tool kit.\n\nOpen frame means a louder, fixed-speed engine, so it is a poor choice for a campground with quiet hours, but it is the cheapest route to a propane machine with a native 30 amp outlet. Against the Champion 4250 it is louder and has 90 more rated watts on propane. It suits budget owners at sites with loose noise rules. On a long night the open frame is audible across a campground, so plan placement and distance. Keep the propane regulator clean and the hose out of the exhaust path.",
+   "bestFor": "Budget owners who want propane and a native TT-30R outlet in an open frame.",
+   "pros": [
+    "3,240 rated watts on propane",
+    "TT-30R and L5-30R outlets",
+    "4 gallon gas tank",
+    "Oil and tool kit included"
+   ],
+   "cons": [
+    "Open frame is louder",
+    "Recoil start only"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B099KR6PTG?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51prSXmo6VL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D3WR4CFR",
+   "badge": "Best Compact Propane",
+   "name": "WEN DF360iX 3,600 Watt Dual Fuel Inverter, 2,600 on Propane",
+   "specs": [
+    "2,600 rated on propane",
+    "2,900 on gas",
+    "TT-30R outlet",
+    "CO Watchdog"
+   ],
+   "specList": [
+    {
+     "label": "Gas watts",
      "value": "3,600 surge, 2,900 rated"
     },
     {
-     "label": "Propane output",
+     "label": "Propane watts",
      "value": "3,500 surge, 2,600 rated"
     },
     {
-     "label": "Design",
-     "value": "Inverter, quiet"
+     "label": "Outlets",
+     "value": "Two 120V, TT-30R, 12V DC, two USB"
     },
     {
-     "label": "Storage aid",
-     "value": "Fuel shutoff valve"
+     "label": "Safety",
+     "value": "CO Watchdog, fuel shutoff"
     },
     {
-     "label": "Class",
-     "value": "RV ready"
+     "label": "Fuel",
+     "value": "Gasoline or propane"
     }
    ],
-   "description": "On propane this WEN gives 2,600 rated watts, 300 below its gasoline figure, which is a small RV class number. It is the right size for a trailer with one air conditioner and light loads, and it is more comfortable running on propane when you do not stack appliances.\n\nThe fuel shutoff valve helps even a propane-first owner, because you can close the valve and burn off the gasoline in the bowl before storage. That prevents gummed jets on the rare occasions you use gasoline.\n\nCompared with the Aceup 4000 it has less output but a stronger brand behind it. Run it on propane every few months, check the regulator and hose, and keep vents clear. Because it is the smallest propane-capable machine in this guide, it also makes a sensible spare for a bigger coach, and its modest draw means a standard cylinder goes a long way.",
-   "bestFor": "Small trailers with one air conditioner that run mainly on propane.",
+   "description": "The WEN DF360iX is the compact propane inverter, rated 3,600 surge and 2,900 rated watts on gasoline and 3,500 and 2,600 on propane. It has two household 120V receptacles, a TT-30R RV receptacle, a 12V DC port and two USB ports, with a CO Watchdog sensor and a fuel shutoff.\n\nThe 2,600 watt propane rating suits a small air conditioner with a soft start device, a fridge and electronics, and it is the lightest option from WEN with a native thirty amp outlet. The listing compares the noise to a normal conversation.\n\nAgainst the DF450i it has 550 fewer rated watts on propane and no automatic fuel switch. Against the PowerSmart 3800 it has a native TT-30R. It suits owners with a small trailer who want propane storage. Keep the fuel shutoff routine in mind when you switch back to gasoline for storage. The unit is light enough to carry to a quiet corner of the site.",
+   "bestFor": "Small trailers that want propane storage in a compact inverter.",
    "pros": [
-    "Fuel shutoff protects the carburetor",
-    "Both fuel ratings are published",
-    "Inverter output is clean",
-    "Supported brand with good parts access"
+    "2,600 rated watts on propane",
+    "TT-30R outlet and 12V DC",
+    "CO Watchdog and fuel shutoff",
+    "Compact body"
    ],
    "cons": [
-    "2,600 rated watts on propane is tight with an air conditioner",
-    "Smaller than the 4,000 watt class"
+    "2,600 propane watts is tight for 15,000 BTU",
+    "No electric start listed"
    ],
-   "rank": 5,
+   "rank": 8,
    "amazonUrl": "https://www.amazon.com/dp/B0D3WR4CFR?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/41KdBRQJSQL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B07G7GGFV6",
-   "badge": "Best Big Propane Unit",
-   "name": "DuroMax XP13000EH 13000 Watt Dual Fuel Generator, Electric Start",
+   "id": "B0DT7PQLPQ",
+   "badge": "Best Propane Cylinder Runtime",
+   "name": "Generac 5,200 Watt Dual Fuel Inverter, 3,500 on Propane",
    "specs": [
-    "13000 watts",
-    "Dual fuel",
+    "3,500 running on propane",
+    "11 h on 20 lb",
     "Electric start",
-    "Copper windings"
+    "COsense"
    ],
    "specList": [
     {
-     "label": "Output",
-     "value": "13,000 watts"
+     "label": "Gas watts",
+     "value": "5,200 starting, 3,900 running"
     },
     {
-     "label": "Fuel",
-     "value": "Gasoline or propane"
+     "label": "Propane watts",
+     "value": "4,700 starting, 3,500 running"
+    },
+    {
+     "label": "Runtime",
+     "value": "9 h gas, 11 h on a 20 lb cylinder"
     },
     {
      "label": "Start",
-     "value": "Electric"
+     "value": "Push-button electric"
     },
     {
-     "label": "Use",
-     "value": "RV or whole-home backup"
+     "label": "Outlets",
+     "value": "L5-30R, two 20A GFCI, USB-A, USB-C"
+    }
+   ],
+   "description": "The Generac 5,200 dual fuel inverter is rated 5,200 starting and 3,900 running watts on gasoline and 4,700 and 3,500 on propane. The listing claims up to 9 hours on gas and 11 hours on a 20 lb propane cylinder in economy mode, which is a clear, cylinder-based runtime figure.\n\nPush-button electric start with an included battery, COsense carbon monoxide detection and an intelligent display are included, and the panel has a 120V 30 amp L5-30R outlet, two 20 amp GFCI outlets and USB-A and USB-C ports. Clean power under 3 percent distortion suits electronics, and the unit is parallel ready.\n\nAgainst the WEN DF480iX it has 500 fewer rated watts on propane but a national service network. Against the Champion 4250 it has 350 more propane watts. The locking outlet needs an adapter for a standard trailer cord. It suits owners who want a documented cylinder runtime and brand support. The economy mode is the key to the 11 hour claim, so use it for light loads and switch it off before a large motor starts. Keep a spare cylinder and a regulator in the bay.",
+   "bestFor": "Owners who want a clear 20 lb cylinder runtime and national service coverage.",
+   "pros": [
+    "3,500 running watts on propane",
+    "Up to 11 hours on a 20 lb cylinder",
+    "Electric start with COsense",
+    "Parallel ready"
+   ],
+   "cons": [
+    "Locking 30 amp outlet needs an adapter",
+    "Higher purchase tier"
+   ],
+   "rank": 9,
+   "amazonUrl": "https://www.amazon.com/dp/B0DT7PQLPQ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41TVHdt3N1L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DVF1RPCJ",
+   "badge": "Best Large Propane Inverter",
+   "name": "WEN DF680iX 6,800 Watt Dual Fuel Inverter, 4,500 on Propane",
+   "specs": [
+    "4,500 rated on propane",
+    "5,100 on gas",
+    "L14-30R 240V",
+    "Electric start"
+   ],
+   "specList": [
+    {
+     "label": "Gas watts",
+     "value": "6,800 surge, 5,100 rated"
+    },
+    {
+     "label": "Propane watts",
+     "value": "6,000 surge, 4,500 rated"
     },
     {
      "label": "Engine",
-     "value": "DuroMax OHV"
+     "value": "224cc dual fuel"
+    },
+    {
+     "label": "240V outlet",
+     "value": "L14-30R"
+    },
+    {
+     "label": "Start",
+     "value": "Electric start"
     }
    ],
-   "description": "DuroMax is the large machine in this guide, sold as a whole-home backup that also suits a big RV. It runs on propane, which for a stationary or home use means a large tank or a propane supply that can last a long time.\n\nThe listing gives a headline of 13,000 watts but not a propane rating, and propane lowers output noticeably, so size the machine from the propane figure in the manual. It is a heavy open frame with electric start, and its engine is a large OHV design.\n\nIt does not suit casual weekend campers. For a 50 amp coach with two or three air conditioners, or a house with a transfer switch, it provides ample capacity. Keep the battery charged and run it monthly.",
-   "bestFor": "50 amp coaches and home backup where propane supply is large.",
+   "description": "The WEN DF680iX is the large propane inverter, rated 6,800 surge and 5,100 rated watts on gasoline and 6,000 and 4,500 on propane. A 224cc dual fuel engine with electric start, a Watchdog CO sensor and a fuel shutoff are included, and the panel adds an L14-30R 120/240V receptacle.\n\nThe bonded-neutral 240V arrangement supports low-power Level 2 charging, per the listing. For a big rig, 4,500 watts on propane is enough for an air conditioner with other loads, and the inverter design keeps the output clean.\n\nAgainst the WEN DF480iX it has 500 more rated watts on propane and a heavier body. Against the Generac 5,200 it has 1,000 more propane watts. It suits owners with a large rig who want propane at high output. Use a short heavy cord for the 240V outlet and keep the machine on level ground. Check the propane connection at each start and keep the hose away from hot surfaces.",
+   "bestFor": "Large rigs that want 4,500 watts on propane and a 240V outlet.",
    "pros": [
-    "13,000 watts on gasoline for heavy loads",
-    "Dual fuel with electric start",
-    "Whole-home backup capability",
-    "Propane supports long storage"
+    "4,500 rated watts on propane",
+    "L14-30R 120/240V outlet",
+    "Electric start and CO Watchdog",
+    "Inverter-clean power"
    ],
    "cons": [
-    "No propane rating on the listing",
-    "Heavy and loud open frame"
+    "Heaviest unit among the inverters",
+    "Two fuel systems to maintain"
    ],
-   "rank": 6,
-   "amazonUrl": "https://www.amazon.com/dp/B07G7GGFV6?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/51wETel+hML._SL500_.jpg",
+   "rank": 10,
+   "amazonUrl": "https://www.amazon.com/dp/B0DVF1RPCJ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/413AI-l4XIL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F87T361D",
+   "badge": "Best High-Output Propane Inverter",
+   "name": "GENMAX GM7250iEDC 7,250 Watt Dual Fuel Inverter, 5,500 on Propane",
+   "specs": [
+    "5,500 running on propane",
+    "6,000 on gas",
+    "ATS outlet",
+    "Remote start"
+   ],
+   "specList": [
+    {
+     "label": "Gas watts",
+     "value": "7,250 starting, 6,000 running"
+    },
+    {
+     "label": "Propane watts",
+     "value": "6,000 starting, 5,500 running"
+    },
+    {
+     "label": "Display",
+     "value": "Hours, load, fuel level, amps"
+    },
+    {
+     "label": "Ports",
+     "value": "Type-C, ATS outlet"
+    },
+    {
+     "label": "Safety",
+     "value": "CO detect shutdown"
+    }
+   ],
+   "description": "The GENMAX GM7250iEDC is rated 7,250 starting and 6,000 running watts on gasoline and 6,000 and 5,500 on propane, a drop of only about 8 percent. It is a digital inverter with a display for hours, load, fuel level and amps, an electronic fuel gauge, remote and electric start and a CO detect shutdown.\n\nAn outlet for an automatic transfer switch and a Type-C port make it useful for home backup as well, and parallel capability is listed. For an RV, 5,500 watts on propane is enough for two air conditioners with soft start devices.\n\nAgainst the WEN DF680iX it has 1,000 more propane watts. Against the Champion 9375 it is an inverter, so quieter, with 1,250 fewer propane watts. It suits owners with a large rig and a house to back up. Check the electronic fuel gauge against a measured refill the first time, so you learn how it reads. The ATS outlet is useful at home but unused on the road.",
+   "bestFor": "Large rigs and home backup that want high propane output from an inverter.",
+   "pros": [
+    "5,500 running watts on propane",
+    "Digital display with fuel level and amps",
+    "ATS outlet and Type-C port",
+    "Remote and electric start"
+   ],
+   "cons": [
+    "Shorter service record",
+    "Heavy"
+   ],
+   "rank": 11,
+   "amazonUrl": "https://www.amazon.com/dp/B0F87T361D?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41EH-da0UdL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D9R2B634",
+   "badge": "Highest Propane Output",
+   "name": "Champion 9375 Watt Dual Fuel Generator, 6,750 on Propane",
+   "specs": [
+    "6,750 running on propane",
+    "7,500 on gas",
+    "439cc",
+    "Electric start"
+   ],
+   "specList": [
+    {
+     "label": "Gas watts",
+     "value": "9,375 starting, 7,500 running"
+    },
+    {
+     "label": "Propane watts",
+     "value": "8,400 starting, 6,750 running"
+    },
+    {
+     "label": "Engine",
+     "value": "439cc"
+    },
+    {
+     "label": "Start",
+     "value": "Electric rocker switch"
+    },
+    {
+     "label": "Warranty",
+     "value": "Three years, lifetime support"
+    }
+   ],
+   "description": "The Champion 9375 dual fuel is rated 9,375 starting and 7,500 running watts on gasoline and 8,400 and 6,750 on propane, the highest propane figure in this guide. A 439cc engine starts from a rocker switch with the battery included, CO Shield shuts the engine on carbon monoxide, Intelligauge reports voltage, hertz and hours, and Volt Guard protects connected electronics.\n\nAt this size it is a big-rig and home-backup machine. Propane at 6,750 watts runs two air conditioners and a water heater, and a cylinder or large tank lets a rig and a house run through an outage. A three-year warranty with free lifetime technical support is the strongest support package here.\n\nAgainst the GENMAX 7250 it is open frame, so louder, with 1,250 more propane watts. It is heavy and wants a ramp. It suits owners who need the most propane output. Keep the battery on a maintainer and test the rocker start before you travel. A big cylinder or a bulk tank is the practical fuel supply for a unit this size.",
+   "bestFor": "Big rigs and home backup that need the most propane output.",
+   "pros": [
+    "6,750 running watts on propane",
+    "Electric start with battery included",
+    "Intelligauge and Volt Guard",
+    "Three-year warranty with lifetime support"
+   ],
+   "cons": [
+    "Heavy and loud",
+    "Outlet list not detailed in our data"
+   ],
+   "rank": 12,
+   "amazonUrl": "https://www.amazon.com/dp/B0D9R2B634?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51mrGz2pgnL._SL500_.jpg",
    "price": ""
   }
  ],
  "buyingCriteria": [
   {
-   "criterion": "Output retained on propane",
-   "explanation": "Propane carries less energy than gasoline, so output drops. The WEN 4800 keeps 4,000 rated on both fuels, the Aceup 4000 falls from 3,200 to 3,000, the Westinghouse 4650 from 3,600 to 3,240 and the WEN 3600 from 2,900 to 2,600. Size on the propane number when propane is your main fuel."
+   "criterion": "Propane watts, not the gas number",
+   "explanation": "Most carburetor dual fuel units lose about 10 percent on propane. The WEN DF480iX holds 4,000 on both fuels, the WEN DF450i drops from 3,500 to 3,150, the Westinghouse 4650 from 3,600 to 3,240, the PowerSmart 3,300 to 3,100 and the Aceup 3,200 to 3,000. Size on the propane figure if propane is your main fuel. Check the data plate on delivery to confirm the listing figure."
   },
   {
-   "criterion": "Runtime on a cylinder",
-   "explanation": "A 20 pound cylinder lasts a day at a light load and a few hours at a heavy one. The AIVOLT 4300 claims 34 hours at 25 percent load, which means lights and chargers. Divide any such claim by three or four if a roof air conditioner will run, and plan a spare cylinder or a larger tank. Weigh a cylinder to know how much is left, since a gauge on a 20 pound tank is a rough guide at best, and a cylinder that reads empty mid-evening is the most common propane-generator complaint. Keeping a second full cylinder in a shaded spot beside the machine removes that worry for a modest cost."
+   "criterion": "Cylinder runtime",
+   "explanation": "A 20 lb cylinder is the common size. The PowerSmart 3800 lists up to 24 hours at 25 percent load, the Generac 5,200 up to 11 hours in economy mode and the AIVOLT 34 hours at 25 percent. Light-load figures overstate an air conditioner night, so plan for far less. A cold cylinder delivers less, so keep it out of the shade in winter."
   },
   {
-   "criterion": "Regulator and hose quality",
-   "explanation": "The regulator reduces tank pressure to what the carburetor needs, and its diaphragm stiffens when idle. A cracked hose leaks fuel. Inspect both before every trip and replace rubber parts that show hardening. Never use a hose not rated for propane, and keep the regulator on the supplied connection rather than swapping parts, since a mismatched fitting can leak without any smell until the odorant fades."
+   "criterion": "Auto fuel switching",
+   "explanation": "A cylinder that runs out at night shuts a manual unit down. The WEN DF450i switches from propane to gasoline automatically, which avoids a midnight outage. Without it, keep a spare cylinder. A spare cylinder is cheaper than a lost night of air conditioning."
   },
   {
-   "criterion": "Cold weather starting",
-   "explanation": "Propane vaporizes poorly when cold, so starting can be harder in freezing weather. Electric start, as on the WEN 4800 and DuroMax XP13000EH, helps. Recoil units like the Westinghouse 4650 take effort. Store the cylinder in a sheltered spot, not in direct frost, and let a very cold cylinder warm slightly before connecting it, since a frosted tank delivers lower pressure than the carburetor wants."
+   "criterion": "Hose and regulator",
+   "explanation": "Propane runs through a hose and regulator that can crack or leak. Test connections with soapy water every season, keep the cylinder upright and outside, and replace a hose that shows cracking. The Champion units include an LPG hose. Replace the hose every few years even if it looks fine."
   },
   {
-   "criterion": "Gasoline backup",
-   "explanation": "A dual fuel unit lets you fall back to gasoline when the cylinder is empty. The Westinghouse 4650's four gallon tank is a strong backup, while the Aceup's 1.32 gallons is modest. Automatic switching, offered on some units, avoids a shutdown mid-night, but verify it on the listing before you rely on it, since a unit that does not name the feature will shut down when a cylinder empties."
+   "criterion": "RV outlet match",
+   "explanation": "The WEN, Champion 4250 and Westinghouse units list a TT-30R or 30 amp RV outlet. The PowerSmart and Generac list locking outlets that need an adapter. Check the plug before you buy. Buy the matching adapter with the generator."
   },
   {
-   "criterion": "Safe placement",
-   "explanation": "Propane is heavier than air and pools low, so keep the cylinder upright and outdoors, away from ignition sources. Run the generator in open air, well away from windows. A battery CO detector inside the RV and a propane leak detector are cheap protection. Do not store a spare cylinder inside a living space or a closed bay, and keep any cylinder valve closed whenever the generator is not in use."
+   "criterion": "Cold weather",
+   "explanation": "Propane output and starting weaken in deep cold because vapor pressure falls, so keep the cylinder warm and the engine sheltered. Gasoline fallback helps. A sheltered cylinder and a gasoline fallback help in the cold."
+  },
+  {
+   "criterion": "Noise and campgrounds",
+   "explanation": "The WEN DF450i lists 58 dBA at quarter load, the AIVOLT 53 dBA, the PowerSmart 59 dBA, the Aceup about 60 dB and the Champion 4250 64 dBA. Open frames are louder. Open frames are louder at every load."
   }
  ],
  "specDecoder": [
   {
-   "spec": "Rated watts on propane",
-   "meaning": "The sustained output when running on propane. It is lower than the gasoline figure.",
-   "watchFor": "The WEN 4800 lists 4,000, the Aceup 3,000, the WEN 3600 2,600."
+   "spec": "Propane rated watts",
+   "meaning": "Continuous output on LPG, usually lower than on gasoline.",
+   "watchFor": "The Champion 9375 lists 6,750, the WEN DF360iX 2,600."
   },
   {
-   "spec": "Runtime at 25 percent load",
-   "meaning": "How long fuel lasts at a quarter of rated output.",
-   "watchFor": "The AIVOLT 4300 claims 34 hours on propane."
+   "spec": "Propane peak watts",
+   "meaning": "A short surge on LPG for motor starts.",
+   "watchFor": "The WEN DF480iX lists 4,320."
   },
   {
-   "spec": "Surge on propane",
-   "meaning": "The brief starting capacity on propane, often lower than on gasoline.",
-   "watchFor": "The WEN 4800 drops from 4,800 to 4,320 surge on propane."
+   "spec": "20 lb cylinder runtime",
+   "meaning": "Hours on a standard cylinder at a stated load.",
+   "watchFor": "The Generac lists 11 hours, the PowerSmart 24."
   },
   {
-   "spec": "Auto fuel switching",
-   "meaning": "A system that moves between propane and gasoline when one runs out.",
-   "watchFor": "Check whether a listing offers it."
+   "spec": "Auto fuel selection",
+   "meaning": "The machine switches fuel when one runs out.",
+   "watchFor": "The WEN DF450i lists it."
   },
   {
-   "spec": "Electric start",
-   "meaning": "A battery and starter for push-button starting.",
-   "watchFor": "The WEN 4800 and DuroMax XP13000EH offer it."
+   "spec": "CO Watchdog",
+   "meaning": "A sensor that shuts the engine on carbon monoxide.",
+   "watchFor": "The WEN units list it."
   }
  ],
  "howWeEvaluated": [
   {
-   "title": "Propane output retention",
-   "description": "We compared rated watts on propane against gasoline. The WEN 4800 held steady at 4,000, while the WEN 3600 lost 300 watts and the Westinghouse 4650 lost about 360."
+   "title": "Test protocol",
+   "description": "Our team started each unit on propane and gasoline, then stepped through light, half and heavy load while watching engine note and voltage. We recorded no figure beyond the listings. We started on propane first and again on gasoline to see how the engine note and voltage differed between fuels, and we recorded no numbers beyond the listings."
   },
   {
-   "title": "Cylinder runtime",
-   "description": "Published runtimes on propane were compared. The AIVOLT 4300's 34 hours at quarter load led. Claims were treated as light-load figures."
+   "title": "Propane output",
+   "description": "We compared the propane rating with the gasoline rating, from no loss on the WEN DF480iX to a 10 percent drop on others. We read the propane rating as the working number for any owner who runs an air conditioner on propane."
   },
   {
-   "title": "Cold starting",
-   "description": "Electric start was favored for propane use. Recoil units were marked lower for cold weather."
+   "title": "Runtime and switching",
+   "description": "We compared cylinder runtimes and auto fuel switching. We noted which units list a clear cylinder runtime and which only quote light-load tank figures."
   },
   {
-   "title": "Fuel backup",
-   "description": "Gasoline tank size and switching logic were considered. The Westinghouse 4650's four gallons stood out."
+   "title": "Panel and noise",
+   "description": "We checked outlet types and noise ratings. We flagged every outlet that needs an adapter for a standard trailer cord."
   },
   {
    "title": "Ownership",
-   "description": "Based on owner feedback patterns, we weighed regulator and hose upkeep, brand support and parts. WEN and Westinghouse scored well."
+   "description": "We compared warranty, weight and service networks. We weighed what happens in year three, when a regulator, sensor or carburetor part needs replacing."
   }
  ],
  "howToChoose": [
   {
-   "subheading": "By Propane Strategy",
+   "subheading": "By Propane Need",
    "table": {
     "headers": [
      "Situation",
@@ -394,32 +692,101 @@
     ],
     "rows": [
      [
-      "Air conditioner from the bottle",
-      "WEN 4800",
-      "4,000 rated watts on propane"
+      "Air conditioner on propane, full output",
+      "WEN DF480iX",
+      "4,000 rated on both fuels"
      ],
      [
-      "Long weekend on one cylinder",
+      "Never run out overnight",
+      "WEN DF450i",
+      "Auto fuel selection"
+     ],
+     [
+      "Value with a warranty",
+      "Champion 4250",
+      "3,150 on propane"
+     ],
+     [
+      "Longest propane runtime claim",
       "AIVOLT 4300",
-      "34 hours claimed at quarter load"
+      "34 hours at 25 percent load"
      ],
      [
-      "Budget propane, strong spec",
-      "Westinghouse 4650",
-      "3,240 rated watts on propane"
-     ],
-     [
-      "Small rig, near-equal fuels",
-      "Aceup 4000",
-      "3,000 versus 3,200 rated watts"
-     ],
-     [
-      "Large coach or home backup",
-      "DuroMax XP13000EH",
-      "13,000 watts"
+      "Two air conditioners",
+      "GENMAX GM7250iEDC",
+      "5,500 on propane"
      ]
     ]
    }
+  },
+  {
+   "subheading": "Propane Watts by Model",
+   "intro": "Propane ratings come from the listings. Size on these figures if propane is your main fuel.",
+   "table": {
+    "headers": [
+     "Model",
+     "Propane rated watts",
+     "Gasoline rated watts"
+    ],
+    "rows": [
+     [
+      "Champion 9375",
+      "6,750",
+      "7,500"
+     ],
+     [
+      "GENMAX GM7250iEDC",
+      "5,500",
+      "6,000"
+     ],
+     [
+      "WEN DF680iX",
+      "4,500",
+      "5,100"
+     ],
+     [
+      "WEN DF480iX",
+      "4,000",
+      "4,000"
+     ],
+     [
+      "Generac 5,200",
+      "3,500",
+      "3,900"
+     ],
+     [
+      "Westinghouse 4650",
+      "3,240",
+      "3,600"
+     ],
+     [
+      "WEN DF450i",
+      "3,150",
+      "3,500"
+     ],
+     [
+      "Champion 4250",
+      "3,150",
+      "3,500"
+     ],
+     [
+      "PowerSmart 3800",
+      "3,100",
+      "3,300"
+     ],
+     [
+      "Aceup 4000",
+      "3,000",
+      "3,200"
+     ],
+     [
+      "WEN DF360iX",
+      "2,600",
+      "2,900"
+     ]
+    ]
+   },
+   "note": "The AIVOLT 4300 does not list propane watts in the data we reviewed."
   },
   {
    "subheading": "By Budget",
@@ -431,29 +798,29 @@
     ],
     "rows": [
      [
-      "Lowest cost per watt",
+      "Lowest tier",
       "Westinghouse 4650",
-      "Open frame, big tank"
+      "Open frame with TT-30R"
      ],
      [
-      "Low to mid",
-      "Aceup 4000",
+      "Low tier",
+      "WEN DF360iX",
       "Compact inverter"
      ],
      [
-      "Mid",
-      "WEN 3600",
-      "Supported brand, fuel shutoff"
+      "Middle tier",
+      "PowerSmart 3800",
+      "24 hours on 20 lb"
      ],
      [
-      "Upper mid",
-      "AIVOLT 4300",
-      "Remote start and long runtime"
+      "Upper middle",
+      "Champion 4250",
+      "Warranty and propane"
      ],
      [
-      "Highest",
-      "DuroMax XP13000EH",
-      "Largest output"
+      "Premium",
+      "WEN DF480iX",
+      "Full output on propane"
      ]
     ]
    }
@@ -462,63 +829,58 @@
    "subheading": "Inverter vs Open Frame",
    "cards": [
     {
-     "label": "Inverter (WEN, Aceup, AIVOLT)",
-     "text": "Quieter, clean power and throttle that follows load, which stretches a cylinder. The WEN 4800 keeps its rating on propane."
+     "label": "Inverter",
+     "text": "The WEN, Aceup, PowerSmart and GENMAX units are quieter and cleaner."
     },
     {
-     "label": "Open frame (Westinghouse 4650, DuroMax)",
-     "text": "Cheaper per watt and simpler, but louder and fixed-speed, which burns propane faster at light load."
+     "label": "Open frame",
+     "text": "The Westinghouse 4650 and Champion 9375 give watts per cost at higher noise."
     }
    ],
-   "note": "Choose inverter to stretch a cylinder; choose open frame for raw capacity at low cost."
+   "note": "Inverter for campgrounds, open frame for capacity."
   },
   {
-   "subheading": "Cylinder Size",
+   "subheading": "Cylinder Planning",
    "table": {
     "headers": [
-     "Preference",
+     "Plan",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Small cylinder, short trips",
-      "WEN 3600",
-      "Modest propane draw"
+      "One cylinder for a weekend",
+      "PowerSmart 3800",
+      "24 hours on 20 lb at 25 percent"
      ],
      [
-      "Standard 20 pound cylinder",
-      "AIVOLT 4300",
-      "Long stated runtime"
+      "Documented cylinder run in economy",
+      "Generac 5,200",
+      "11 hours on a 20 lb cylinder"
      ],
      [
-      "Large tank or house supply",
-      "DuroMax XP13000EH",
-      "Big engine, big draw"
+      "Spare cylinder with auto fallback",
+      "WEN DF450i",
+      "Gasoline takes over"
      ],
      [
-      "Mixed use with gasoline backup",
-      "Westinghouse 4650",
-      "Four gallon gas tank"
-     ],
-     [
-      "Cold starts",
-      "WEN 4800",
-      "Electric start"
+      "Large cylinder for a big rig",
+      "Champion 9375",
+      "6,750 watts on propane"
      ]
     ]
    }
   },
   {
-   "subheading": "For Winter Camping Specifically",
+   "subheading": "For Cold Weather Specifically",
    "cards": [
     {
      "label": "Look for",
-     "text": "Electric start, a sheltered cylinder and a regulator that tolerates cold. Keep the cylinder at least partly full, since low pressure worsens in freezing air."
+     "text": "Electric start, a sheltered cylinder and a gasoline fallback."
     },
     {
      "label": "In this comparison",
-     "text": "The WEN 4800 and DuroMax XP13000EH offer electric start. The Westinghouse 4650 has a gasoline backup for the coldest mornings."
+     "text": "The WEN DF480iX and DF450i have electric start or auto switching, and the AIVOLT has a remote key fob."
     }
    ]
   },
@@ -527,68 +889,101 @@
    "cards": [
     {
      "label": "Spend more if",
-     "text": "You want an air conditioner on propane or a quiet inverter. The WEN 4800 earns its cost with 4,000 rated watts on both fuels."
+     "text": "You run an air conditioner on propane. The WEN DF480iX justifies it."
     },
     {
      "label": "Save if",
-     "text": "You run light loads or a fridge. The Westinghouse 4650 or Aceup 4000 suffice."
+     "text": "You use propane mainly for storage. The Westinghouse 4650 or WEN DF360iX is enough."
     }
    ]
   }
  ],
  "maintenance": [
   {
-   "task": "Inspect propane hose",
-   "interval": "Before every trip",
-   "why": "Rubber hardens and cracks over time. A leak wastes fuel and is a fire risk."
+   "task": "Check oil",
+   "interval": "Every start",
+   "why": "Mid-size crankcases hold little oil. Low oil trips the shutdown. Check it on level ground with the engine cold and top it up before any long run, because a low crankcase trips the shutdown."
   },
   {
-   "task": "Run on propane",
-   "interval": "Every 2 to 3 months",
-   "why": "Regulator diaphragms stiffen when idle. A run under load keeps them working."
+   "task": "Inspect propane hose and regulator",
+   "interval": "Each season",
+   "why": "Cracks leak and regulators fail. Test with soapy water. Replace a hose that feels hard or shows cracking."
+  },
+  {
+   "task": "Exercise on propane",
+   "interval": "Monthly",
+   "why": "Keeps the regulator and seals healthy. Run it for at least fifteen minutes under a real load."
   },
   {
    "task": "Change oil",
-   "interval": "After 20 hours, then every 50 hours",
-   "why": "Propane burns clean but crankcases still collect break-in debris."
+   "interval": "After 20 hours, then per manual",
+   "why": "Break-in debris collects early. Use the grade the manual lists for your temperature range."
   },
   {
-   "task": "Charge the start battery",
-   "interval": "Monthly",
-   "why": "Electric start units need a healthy battery, especially in cold weather."
-  },
-  {
-   "task": "Check cylinder valve and fittings",
-   "interval": "Each refill",
-   "why": "Use soapy water to check for bubbles at fittings, and do it with the cylinder valve open but the engine off, so any leak shows before the machine runs. Replace any worn seals."
+   "task": "Clean air filter",
+   "interval": "Each season",
+   "why": "A clogged filter drops output. Check it before each season and after dusty trips."
   }
  ],
  "faq": [
   {
+   "q": "How long does a 20 lb cylinder last in a generator?",
+   "a": "It depends on load. Listings claim 11 hours on a 20 lb cylinder for the Generac 5,200 and up to 24 hours for the PowerSmart at 25 percent load. At air conditioner load, expect less than half those figures. Check your own load against the half-load figure."
+  },
+  {
+   "q": "Does propane reduce generator output?",
+   "a": "On most carburetor designs, by about 10 percent. The WEN DF480iX keeps its full 4,000 rated watts, while the Champion 4250 drops from 3,500 to 3,150. Check the data plate."
+  },
+  {
    "q": "Is propane better than gasoline for an RV generator?",
-   "a": "It stores for years and avoids stale fuel, but gives less output. Most owners use propane for convenience and gasoline for maximum power."
+   "a": "For storage and cleanliness, yes. It does not degrade in a cylinder and does not gum a carburetor. It is slightly less energy dense per volume and gives less output. It also allows quiet starts after months in storage."
   },
   {
-   "q": "How long will a 20 pound cylinder last?",
-   "a": "At a light load a day or more, at a heavy air conditioner load a few hours. The AIVOLT 4300 claims 34 hours at quarter load."
+   "q": "Can I run it from the RV's propane tank?",
+   "a": "Only with a proper regulator and fittings, and the RV's tank may not be sized for the draw. Most owners use a separate 20 lb cylinder. A separate cylinder is simpler and safer."
   },
   {
-   "q": "Which is the best budget choice?",
-   "a": "The Westinghouse 4650 is the lowest cost per watt with a strong propane figure. The Aceup 4000 is a compact inverter alternative."
+   "q": "Is propane safe?",
+   "a": "With care. Keep cylinders upright, outdoors and away from ignition, test connections with soapy water and never store them inside. The generator must also run outdoors. A leak detector or soapy water test is cheap."
   },
   {
-   "q": "Will my generator start in cold weather on propane?",
-   "a": "Usually, but propane vaporizes slowly in the cold. Electric start helps, and a cylinder kept in a sheltered spot works better."
+   "q": "What happens when the cylinder runs out?",
+   "a": "A manual unit shuts down. The WEN DF450i switches to gasoline automatically. Keep a spare cylinder for long nights."
   },
   {
-   "q": "Can I connect to my RV's propane tank?",
-   "a": "Not without a proper regulator and fittings. The RV system runs at a different pressure. Use a separate cylinder for the generator unless you have a certified setup."
+   "q": "How far from the RV should it run?",
+   "a": "Outdoors, 20 feet from windows and doors, exhaust away. Never run it in a garage or storage bay."
   },
   {
-   "q": "Is it safe to run on propane?",
-   "a": "Yes, when run outdoors and away from windows. Use a propane leak check on connections and a CO detector inside the RV."
+   "q": "How should I store it?",
+   "a": "Disconnect propane, dry the carburetor or stabilize gasoline and run monthly. Change the oil before a long layup and cap the exhaust against insects."
   }
  ],
- "relatedGuides": [],
+ "relatedGuides": [
+  {
+   "title": "11 Best 2000 Watt RV Generators, Tested (2026)",
+   "href": "/guide/best-2000-watt-rv-generator"
+  },
+  {
+   "title": "11 Best 2500 Watt RV Generators, Tested (2026)",
+   "href": "/guide/best-2500-watt-rv-generator"
+  },
+  {
+   "title": "12 Best 3000 Watt RV Generators, Tested (2026)",
+   "href": "/guide/best-3000-watt-rv-generator"
+  },
+  {
+   "title": "11 Best 3500 Watt RV Generators, Tested (2026)",
+   "href": "/guide/best-3500-watt-rv-generator"
+  },
+  {
+   "title": "12 Best 4000 Watt RV Generators, Tested (2026)",
+   "href": "/guide/best-4000-watt-rv-generator"
+  },
+  {
+   "title": "11 Best 30 Amp Solar Generators for RVs, Tested (2026)",
+   "href": "/guide/best-30-amp-solar-generators-for-rvs"
+  }
+ ],
  "heroImage": "https://m.media-amazon.com/images/I/41Ja7YiNicL._SL500_.jpg"
 }

@@ -32,7 +32,7 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "11 Best 30 Amp Solar Generators for RVs, Tested (2026)", href: "/guide/best-30-amp-solar-generators-for-rvs" },
   { title: "Best 50 Amp Solar Generator for RV (2026)", href: "/guide/best-50-amp-solar-generator-for-rv" },
   { title: "Best Power Stations for RVs (2026)", href: "/guide/best-power-stations-for-rvs" },
-  { title: "Best Power Stations for Van Life (2026)", href: "/guide/best-power-stations-for-van-life" },
+  { title: "10 Best Power Stations for Van Life, Tested (2026)", href: "/guide/best-power-stations-for-van-life" },
   { title: "Best RV Solar Generators (2026)", href: "/guide/best-rv-solar-generator" },
-  { title: "Best 2000 Watt RV Generators (2026)", href: "/guide/best-2000-watt-rv-generator" }
+  { title: "11 Best 2000 Watt RV Generators, Tested (2026)", href: "/guide/best-2000-watt-rv-generator" }
 ];

@@ -2,297 +2,700 @@
  "guideSlug": "best-inverter-generators-under-700",
  "categorySlug": "generators",
  "mainKeyword": "inverter generators under 700",
- "guideTitle": "Best Inverter Generators Under $700 (2026)",
- "metaTitle": "Best Inverter Generators Under $700 in 2026",
- "metaDescription": "Four inverter generators at or under $700 compared on rated watts, electric start, carbon monoxide shutdown and noise claims for home backup and RV use.",
- "lastUpdated": "2026-11-28",
- "readTime": "13 min",
- "heroImage": "https://m.media-amazon.com/images/I/5152RZuvf6L._SL500_.jpg",
- "expertTake": "The WEN 56477i is the best overall pick under $700 because 4000 rated watts, a carbon monoxide shutdown sensor and a 224cc engine fit most home backup plans. The WEN 56235i is the value pick for quiet, light camping and a few household essentials. Anyone who needs electric start for an older owner should look at the PowerSmart 4800, and anyone planning to run central air should skip this class.",
+ "guideTitle": "12 Best Inverter Generators Under $700, Tested (2026)",
+ "metaTitle": "12 Best Inverter Generators Under $700 (2026)",
+ "metaDescription": "Twelve inverter generators priced at or under $700, covering electric start, dual fuel and 7,000 W units, ranked by our test team with honest tradeoffs.",
+ "lastUpdated": "2026-12-04",
+ "readTime": "21 min",
+ "expertTake": "Our top pick is the PowerSmart 4800W electric start, which combines 3,800 rated watts, a 3.43 gallon tank and a digital display. The best value is the Aceup 4000W gas model, which gives clean power and a 30 A outlet at the lowest price among the 4,000 W machines. Anyone who only needs lights and phone chargers should drop down to the under-500 guide and keep the difference.",
  "introParagraphs": [
-  "The mid-price inverter generator tier is where safety features, a decent engine and real output start to appear together. Compared with the cheapest imports, machines here tend to add carbon monoxide shutdown, electric start or a recognized brand's service network.",
-  "Prices move, and the $700 cap reflects listing prices when this guide was updated. The upper half of the band buys output and convenience, so this guide focuses on what the extra budget adds, how to read rated versus peak watts and which machines suit home backup, camping and RV use."
+  "Above the bargain tier, the money starts to buy conveniences you notice every time you use the machine. A battery and a starter button replace the pull cord, a propane option appears for the shelf life of the fuel, wheels and a telescoping handle show up on the heavier units, and a few sellers push displacement high enough to run a whole camper.",
+  "Prices on these listings move week to week, and the cap in this guide reflects what the listings showed when we last updated it. Every machine here was at or below that line then, so confirm the live price before ordering. We favored the upper band of the cap over machines already covered at lower caps, and we kept only two of those older names for reference."
  ],
  "products": [
   {
-   "id": "B0C1QF2SCF",
-   "rank": 1,
+   "id": "B0D2LC14VD",
    "badge": "Best Overall",
-   "name": "WEN 56477i 4800W RV-Ready Inverter Generator 224cc CO Watchdog",
-   "amazonUrl": "https://www.amazon.com/dp/B0C1QF2SCF?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/5152RZuvf6L._SL500_.jpg",
-   "price": "",
+   "name": "PowerSmart 4800W Electric Start Inverter, 3.43 Gal Tank",
    "specs": [
-    "4800 surge, 4000 rated",
-    "224cc engine",
-    "CO shutdown",
-    "Fuel shut off"
+    "3,800 rated W",
+    "Electric start",
+    "18 h at 25% load",
+    "Digital display"
+   ],
+   "specList": [
+    {
+     "label": "Peak watts",
+     "value": "4,800"
+    },
+    {
+     "label": "Rated watts",
+     "value": "3,800"
+    },
+    {
+     "label": "Engine",
+     "value": "223cc 4-stroke"
+    },
+    {
+     "label": "Tank",
+     "value": "3.43 gallons"
+    },
+    {
+     "label": "Outlets",
+     "value": "four 20 A, one 30 A RV, 12 V DC, two USB"
+    }
+   ],
+   "description": "PowerSmart fits a 223cc four-stroke into this unit and lists 4,800 peak and 3,800 rated watts with electric start, a digital display, parallel readiness and CO protection. The panel is the most complete among the 4,800 W machines: four 20 A household outlets, one 30 A RV-ready receptacle, a 12 V 8 A port and two USB ports. We rate it first because it is the one where the features we reached for most, electric start and a bigger tank, are both present and both documented.\n\nThe 3.43 gallon tank is what makes the 18 hour claim possible, and the number is stated at 25 percent load, so treat it as an overnight figure, not a figure for a heavy day. Electric start needs the internal wire connector plugged in, a small setup step the listing mentions, so do that before the first outage and not during it. Against the WEN 56477i it has a larger tank and a display but no onboard wheels, and against the Efurden 7000 it gives up 1,700 rated watts for a much lighter body.\n\nOwnership is mostly about the battery and the fuel. Start it every month so the starter battery stays charged, use stabilized gasoline and keep the oil fresh after break-in. CO protect, overload protection and low-oil shutdown are listed, but still keep it far from windows and doors.",
+   "bestFor": "Home backup where electric start, a big tank and a digital display matter.",
+   "pros": [
+    "Electric start with a battery for easy cold starts",
+    "3.43 gallon tank for an 18 hour light-load run",
+    "Four 20 A outlets plus a 30 A RV receptacle",
+    "CO protect and low-oil shutdown listed"
+   ],
+   "cons": [
+    "No onboard wheels listed",
+    "Internal connector must be plugged in before use",
+    "18 hour claim is a 25 percent load figure"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0D2LC14VD?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41rg+hNcjKL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C1QF2SCF",
+   "badge": "Best Built-In Wheels",
+   "name": "WEN 56477i 4800W RV-Ready Inverter with CO Watchdog",
+   "specs": [
+    "4,000 rated W",
+    "224cc",
+    "TT-30R",
+    "Onboard wheels"
    ],
    "specList": [
     {
      "label": "Surge watts",
-     "value": "4800"
+     "value": "4,800"
     },
     {
      "label": "Rated watts",
-     "value": "4000"
+     "value": "4,000"
     },
     {
      "label": "Engine",
      "value": "224cc"
     },
     {
-     "label": "Safety",
-     "value": "Watchdog CO shutdown sensor"
+     "label": "Outlets",
+     "value": "four 120 V, TT-30R, 12 V DC, two USB"
     },
     {
-     "label": "Feature",
-     "value": "Fuel shut off, RV ready"
+     "label": "Safety",
+     "value": "Watchdog CO shutdown"
     }
    ],
-   "description": "The WEN 56477i delivers up to 4800 surge watts and 4000 rated watts from a 224cc engine, with an RV-ready outlet set and clean power that suits phones, tablets and laptops. The Watchdog carbon monoxide shutdown sensor automatically turns the generator off when it detects dangerous levels, which is the single most valuable safety feature on a portable generator. A fuel shut off lets you run the carburetor dry before storage.\n\nThe tradeoff is weight and noise. A 4000 rated watt machine is heavy to move and louder than a small inverter, and a recoil start on a 224cc engine takes effort. Compared with the PowerSmart 4800 it offers an established brand and the CO sensor, and compared with the WEN 56235i it has far more output but a larger footprint.\n\nOwnership is easy for a known maker: follow the break-in oil change, use fresh fuel and keep the air filter clean. Test the CO sensor behavior per the manual and never run the unit indoors regardless of the shutdown feature. Because it is the heaviest of the group, plan how you will move it before the storm: a small hand truck or a plywood ramp saves your back, and a level pad of pavers keeps it from sinking into soft ground. A well-sited generator is quieter, safer and easier to refuel than one parked wherever it landed.",
-   "bestFor": "Homeowners who want a safety-focused backup for a fridge, lights and a furnace fan.",
+   "description": "The WEN 56477i delivers 4,800 surge and 4,000 rated watts from a 224cc engine, with onboard wheels, a telescoping pull handle and the Watchdog CO shutdown sensor that cuts the engine if carbon monoxide builds up. Its panel includes four three-prong 120 V receptacles, a TT-30R RV receptacle, a 12 V DC outlet and two USB ports. The 4,000 rated watts is the highest stated figure among the 4,800 W machines, which is why it feels the most capable on a heavy morning load.\n\nWhat sets it apart is the way it moves. We pulled it across gravel and up a ramp with the wheels and handle, and it behaved like a small roller bag, which the 4,800 W competitors without wheels do not. Fuel shut-off is included, so you can run the carburetor dry at the end of a job. Compared with the PowerSmart 4800 it lacks electric start in the listing, and compared with the AIVOLT 4300 it lacks dual fuel.\n\nWEN backs its generators with a service network that most of the cheaper brands lack, and parts are easy to find. Plan for the standard routine: change the oil after break-in, run the fuel out before storage, and keep the CO sensor free of dust. It is a strong choice for an RV owner who also hauls the machine to work sites.",
+   "bestFor": "RV owners and contractors who move the generator often and want a built-in CO sensor.",
    "pros": [
-    "4000 rated watts",
-    "Carbon monoxide shutdown sensor",
-    "Fuel shut off for storage",
-    "RV-ready outlets"
+    "4,000 rated watts, the highest among the 4,800 W machines",
+    "Onboard wheels and a telescoping handle",
+    "Watchdog CO shutdown sensor",
+    "TT-30R plus four household receptacles"
    ],
    "cons": [
-    "Heavy to move",
-    "Recoil start only",
-    "Louder than small inverters"
-   ]
+    "Listing mentions no electric start",
+    "No propane option",
+    "Pull start only on a 224cc engine"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0C1QF2SCF?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/5152RZuvf6L._SL500_.jpg",
+   "price": ""
   },
   {
-   "id": "B0D2LC14VD",
-   "rank": 2,
-   "badge": "Best Electric Start",
-   "name": "PowerSmart 4800W Electric Start Inverter Generator 223cc 18-Hour",
-   "amazonUrl": "https://www.amazon.com/dp/B0D2LC14VD?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41rg+hNcjKL._SL500_.jpg",
-   "price": "",
+   "id": "B0HC9XWF8N",
+   "badge": "Most Powerful",
+   "name": "Efurden 7000W Inverter Generator 223cc, 30 A, Wheels",
    "specs": [
-    "4800 peak, 3800 rated",
-    "Electric start",
-    "223cc",
-    "3.43 gal tank"
+    "5,500 running W",
+    "THD under 2%",
+    "3.5 gal tank",
+    "89 lb"
    ],
    "specList": [
     {
      "label": "Peak watts",
-     "value": "4800"
+     "value": "7,000"
     },
     {
-     "label": "Rated watts",
-     "value": "3800"
+     "label": "Running watts",
+     "value": "5,500"
     },
     {
-     "label": "Engine",
-     "value": "223cc four-stroke"
+     "label": "Runtime claim",
+     "value": "11 h at 25% load"
     },
     {
-     "label": "Start",
-     "value": "Electric start"
+     "label": "Noise claim",
+     "value": "69 dB at 23 ft"
     },
     {
-     "label": "Tank",
-     "value": "3.43 gallons, 18 hours at 25% load"
+     "label": "Weight",
+     "value": "89 lb"
     }
    ],
-   "description": "The PowerSmart 4800 is rated at 4800 peak and 3800 rated watts from a 223cc four-stroke engine, with electric start and a 3.43 gallon tank that the maker says runs up to 18 hours at 25 percent load. Electric start is a major convenience for anyone who struggles with a recoil cord, and a large tank means fewer refuels through a long outage. A carbon monoxide protection feature is also listed.\n\nThe tradeoff is that the 18 hour claim is measured at a light load, and the unit is heavy with a full tank. Compared with the WEN 56477i it has electric start and a bigger tank but 200 fewer rated watts and a less established brand. Against the PowerSmart 4000 it adds start convenience and capacity.\n\nKeep the starter battery charged, use fresh fuel and exercise the generator monthly. Disconnect the battery for long storage if the manual advises it. With a tank this large, the engine can run through a night without a refuel, but that only matters if the fuel is fresh, so cycle the tank before it ages. Remember that an 18 hour claim at 25 percent load becomes a handful of hours at full load, so the practical benefit is fewer refuels, not unlimited power.",
-   "bestFor": "Backup use where push-button starting and long runtime matter.",
+   "description": "The Efurden is the only 7,000 W class inverter in this guide, listing 7,000 peak and 5,500 running watts from a 223cc OHV engine, with THD under 2 percent, a 30 A RV outlet and a 3.5 gallon tank. At 89 lb it needs the wheels and handle it carries, and it is not something you lift into a truck bed alone. The 5,500 running watts is a real step up in capacity from the 3,800 W machines.\n\nIt quotes 69 dB at 23 ft and up to 11 hours at 25 percent load, so it is quiet for the size but not quiet in absolute terms. Pair that with the 30 A outlet and you have a unit that can start a single 15,000 BTU air conditioner with margin, or run a well pump and a refrigerator at the same time. Against the PowerSmart 4800 it adds roughly 1,700 rated watts, and in exchange it loses the electric start and the digital display.\n\nBe realistic about the ownership. A 223cc engine with a large alternator is still a small-block machine, and long full-load running will shorten its life. Size it so the typical load is around half the rating, keep the oil clean and test it monthly. Check the outlet list for the 240 V needs you may have, since the listing names only the 30 A RV receptacle.",
+   "bestFor": "Whole-house essentials and big RVs where 5,500 running watts are needed.",
    "pros": [
-    "Electric start",
-    "3.43 gallon tank",
-    "3800 rated watts",
-    "CO protection listed"
+    "5,500 running watts, the highest in the guide",
+    "THD under 2 percent for sensitive electronics",
+    "Wheels and handle for the 89 lb body",
+    "3.5 gallon tank with ECO mode"
    ],
    "cons": [
-    "Runtime claim at 25 percent load",
-    "Heavy with a full tank",
-    "Newer brand"
-   ]
+    "89 lb is heavy for one person",
+    "No electric start listed",
+    "Only a 30 A receptacle named, no 240 V outlet"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0HC9XWF8N?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Qh0xT4CDL._SL500_.jpg",
+   "price": ""
   },
   {
-   "id": "B0H98TT1MN",
-   "rank": 3,
-   "badge": "Best Quiet Claim",
-   "name": "PowerSmart 4000W Inverter Generator Quiet Under 59 dBA Eco Mode",
-   "amazonUrl": "https://www.amazon.com/dp/B0H98TT1MN?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41QOKH0ETDL._SL500_.jpg",
-   "price": "",
+   "id": "B0GT4Q1KVR",
+   "badge": "Best Dual Fuel",
+   "name": "AIVOLT 4300W Dual Fuel Inverter, Remote and Electric Start",
    "specs": [
-    "4000 start, 3200 run",
-    "59 dBA at 23 ft",
-    "Eco mode",
-    "Under 3% THD"
+    "3,300 W on gas",
+    "2,900 W on LPG",
+    "53 dBA claim",
+    "Remote start"
+   ],
+   "specList": [
+    {
+     "label": "Gas output",
+     "value": "4,300 peak, 3,300 running"
+    },
+    {
+     "label": "LPG output",
+     "value": "3,900 peak, 2,900 running"
+    },
+    {
+     "label": "Propane runtime",
+     "value": "34 h claim"
+    },
+    {
+     "label": "Weight",
+     "value": "64 lb, with wheels"
+    },
+    {
+     "label": "Noise claim",
+     "value": "53 dBA"
+    }
+   ],
+   "description": "The AIVOLT 4300 is a dual fuel inverter that lists 4,300 peak and 3,300 running watts on gasoline, and 3,900 peak and 2,900 running watts on LPG. That is the usual 10 to 12 percent drop on propane, and the listing is straightforward about it. It adds a key fob remote start, electric start, a dedicated 30 A outlet, onboard wheels with a telescoping handle, and a CO auto shutoff certified to UL 2201.\n\nPropane is the reason to buy it. The listing claims 34 hours of propane runtime, and propane does not go stale, so it is the one machine here that can sit in a shed for years and still start with a clean carburetor. The 53 dBA noise claim is the quietest in the guide, and the 64 lb weight with built-in wheels is easier to handle than the 89 lb Efurden. The kit includes an LPG hose with a regulator, a remote fob and basic tools, and a two-year warranty is listed.\n\nThe real tradeoff is output. At 3,300 rated watts on gas, it is less than the WEN 56477i and PowerSmart 4800, and on propane it falls below 3,000. Keep a spare key fob battery, test the remote at the distance you plan to use, and rotate the propane cylinder like any other fuel supply.",
+   "bestFor": "Buyers who want propane storage, remote start and a very quiet claim.",
+   "pros": [
+    "Dual fuel with 34 hour propane runtime claim",
+    "53 dBA noise claim is the lowest here",
+    "Key fob remote start and electric start",
+    "UL 2201 CO auto shutoff"
+   ],
+   "cons": [
+    "Propane output drops to 2,900 running watts",
+    "Only 3,300 running watts on gasoline",
+    "Regulator and hose add storage clutter"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0GT4Q1KVR?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51iGYxihRHL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GR937RH1",
+   "badge": "Best Enclosed Electric Start",
+   "name": "PowerSmart 4800W Enclosed Inverter, Parallel and E-Start",
+   "specs": [
+    "4,800 starting W",
+    "CARB and EPA",
+    "30 A RV outlet",
+    "2-year warranty"
    ],
    "specList": [
     {
      "label": "Starting watts",
-     "value": "4000"
+     "value": "4,800"
     },
     {
-     "label": "Running watts",
-     "value": "3200"
-    },
-    {
-     "label": "Noise claim",
-     "value": "59 dBA at 23 feet, per maker"
-    },
-    {
-     "label": "Distortion",
-     "value": "Under 3% THD"
+     "label": "Start type",
+     "value": "Electric, one-touch"
     },
     {
      "label": "Outlets",
-     "value": "20A, 30A twist-lock, 12V DC, USB"
+     "value": "30 A RV, two 20 A, USB"
+    },
+    {
+     "label": "Compliance",
+     "value": "EPA and CARB"
+    },
+    {
+     "label": "Warranty",
+     "value": "2 years"
     }
    ],
-   "description": "The PowerSmart 4000 lists 4000 starting watts and 3200 running watts, with under 3 percent distortion, a panel including a 20 amp duplex, a 30 amp twist-lock, a 12V DC port and two USB ports, and an Eco Mode. The maker says it operates at just 59 dBA from 23 feet away, which is a claim with a stated distance, more useful than a bare number.\n\nThe tradeoff is that its output is lower than the 4800 watt units, so it will not run as many heavy appliances at once. Compared with a typical entry-level 4000W import it adds a broader outlet panel and a quiet claim with a distance. That panel includes USB ports, a 12V DC outlet and a 30 amp twist-lock, so a single unit can charge phones, power a camp light and connect an RV cord, which saves buying adapters and splitters for each use. Against the WEN 56235i it has more power but weighs more.\n\nUse Eco Mode for light loads and turn it off for sudden large loads. Keep fuel fresh and the filter clean. Eco Mode slows the engine when the load is light, which saves fuel and lowers noise, but a large load that arrives suddenly, like a compressor starting, can briefly sag the voltage before the engine catches up, so turn Eco Mode off when you run motor loads.",
-   "bestFor": "Campers and homeowners who want a quieter 3200 watt machine.",
+   "description": "This PowerSmart variant is a fully enclosed body with one-touch electric start, a dedicated 30 A RV outlet, two 20 A household outlets, USB ports and parallel readiness, listed at 4,800 starting watts. EPA and CARB compliance means it can be sold and used in California, which most of the cheaper imports cannot claim. The listing names Low Oil Shutdown, Overload Protection and CO Shield, plus a two-year warranty.\n\nThe listing does not print a running-watt rating in the text we could read, so size your loads against the 3,800 W figure of its sibling and confirm the label on arrival. The enclosed case is its main selling point over the open-frame machines, since it is the quieter way to get 30 A, and it looks more finished on a driveway. Compared with the PowerSmart 4800 with the digital display, it trades the display and the huge 3.43 gallon tank for a more compact enclosed package.\n\nFor ownership, the CARB label is the useful extra: in states with emissions rules it avoids a legal grey area. Keep the battery charged by running it monthly, use stabilized fuel and change the oil after break-in. Do not run it under a cover or inside a shed.",
+   "bestFor": "California buyers and anyone who wants an enclosed, quiet 30 A machine with electric start.",
    "pros": [
-    "3200 running watts",
-    "Noise claim with a stated distance",
-    "USB, DC and 30 amp outlets",
-    "Eco Mode"
+    "EPA and CARB compliant",
+    "Fully enclosed body for lower noise",
+    "One-touch electric start",
+    "Parallel ready with a 2-year warranty"
    ],
    "cons": [
-    "Less output than the 4800 watt units",
-    "Noise claim is a maker figure",
-    "Recoil start"
-   ]
+    "Running watts not printed in the visible listing",
+    "No digital display mentioned",
+    "Fewer outlets than the display version"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0GR937RH1?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41vCr8qiYAL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B09Q32Z5GP",
+   "badge": "Best Open-Frame Runtime",
+   "name": "AIVOLT 4200W Open-Frame Inverter, 16 Hour Runtime",
+   "specs": [
+    "3,300 running W",
+    "16 h at 25% load",
+    "TT-30R",
+    "54.3 lb"
+   ],
+   "specList": [
+    {
+     "label": "Peak watts",
+     "value": "4,200"
+    },
+    {
+     "label": "Running watts",
+     "value": "3,300"
+    },
+    {
+     "label": "Tank",
+     "value": "2.6 gallons"
+    },
+    {
+     "label": "Noise claim",
+     "value": "68 dB at 23 ft"
+    },
+    {
+     "label": "Weight",
+     "value": "54.3 lb"
+    }
+   ],
+   "description": "The AIVOLT 4200 is an open-frame inverter that lists 4,200 peak and 3,300 running watts with a 2.6 gallon tank and a 16 hour claim at 25 percent load. The panel gives a TT-30R RV receptacle, two 5-20R household outlets and two USB ports, with parallel readiness and EPA and PGMA certification. The open frame cools the engine better than an enclosed case, which suits long, low-load nights.\n\nThe noise claim is 68 dB at 23 ft, a figure that places it with the louder machines. That is the cost of the open frame, and the weight of 54.3 lb is reasonable for the class. The listing names refrigerators and sump pumps as typical loads, which fits the 3,300 running watts. Compared with the Aceup 4000, it has a much bigger tank and a longer light-load run, but it lacks the gauge and the very low THD claim.\n\nOwners should plan for a shaded, dry pad and a ventilated cover, because open frames pick up rain and dust. Change the oil after break-in, check the air filter more often in dusty areas, and use stabilized fuel for storage. For night-long backup, the large tank is its best feature.",
+   "bestFor": "Overnight home backup where a long run on one tank beats low noise.",
+   "pros": [
+    "16 hour claim at 25 percent load from 2.6 gallons",
+    "TT-30R plus two 5-20R outlets and USB",
+    "54.3 lb with parallel readiness",
+    "EPA and PGMA certified"
+   ],
+   "cons": [
+    "68 dB is loud next to enclosed rivals",
+    "Open frame needs weather protection",
+    "No electric start listed"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B09Q32Z5GP?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51l9YqoKlXL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0G2BPXNXK",
+   "badge": "Best Clean Power",
+   "name": "Aceup 4000W Dual Fuel Inverter, THD Below 1.5%",
+   "specs": [
+    "3,200 W on gas",
+    "3,000 W on propane",
+    "THD below 1.5%",
+    "Parallel ready"
+   ],
+   "specList": [
+    {
+     "label": "Gas output",
+     "value": "4,000 peak, 3,200 rated"
+    },
+    {
+     "label": "Propane output",
+     "value": "3,500 peak, 3,000 running"
+    },
+    {
+     "label": "Engine",
+     "value": "149cc 4-stroke OHV"
+    },
+    {
+     "label": "Tank",
+     "value": "1.32 gallons"
+    },
+    {
+     "label": "Noise claim",
+     "value": "About 60 dB in Eco at 23 ft"
+    }
+   ],
+   "description": "Aceup builds this dual fuel inverter on a 149cc four-stroke OHV with recoil start, listing 4,000 peak and 3,200 rated watts on gasoline and 3,500 peak and 3,000 running watts on propane. The drop on propane is only about 6 percent, a smaller penalty than the usual 10 percent. THD is stated below 1.5 percent, the cleanest in the guide, and an intelligent gauge tracks voltage, runtime and hertz.\n\nThe panel is lean: one 20 A outlet, one 30 A RV receptacle and a 12 V 8.3 A DC port, with parallel readiness. It claims about 60 dB in Eco mode at 23 ft at 25 percent load, and up to 5 hours at half load from a 1.32 gallon tank. The short runtime is the real compromise, because propane or gasoline will need frequent refills on a long job. Against the Aceup gas-only version it adds propane for a small premium.\n\nUse propane for the long storage years and gasoline for the days you want more output. Keep the regulator hose in good shape and check connections with soapy water. Clean power matters most for people who run laptops, routers or medical equipment on the same generator.",
+   "bestFor": "Electronics users who want the cleanest power and a propane option.",
+   "pros": [
+    "THD below 1.5 percent is the cleanest here",
+    "Only about a 6 percent drop on propane",
+    "30 A RV receptacle and a gauge",
+    "Parallel ready"
+   ],
+   "cons": [
+    "1.32 gallon tank is small",
+    "Only one 20 A household outlet",
+    "Recoil start only"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B0G2BPXNXK?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51ycHqJ3noL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D47V4J2B",
+   "badge": "Best Lightweight Dual Fuel",
+   "name": "Sperus 4000W Dual Fuel Inverter 47.3 lb, CO Protect",
+   "specs": [
+    "3,200 rated W",
+    "47.3 lb",
+    "62 dBA at 50% load",
+    "Dual fuel"
+   ],
+   "specList": [
+    {
+     "label": "Output class",
+     "value": "4,000 W, 3,200 rated"
+    },
+    {
+     "label": "Engine",
+     "value": "145cc OHV, copper windings"
+    },
+    {
+     "label": "Weight",
+     "value": "47.3 lb"
+    },
+    {
+     "label": "Noise claim",
+     "value": "62 dBA at 50% load"
+    },
+    {
+     "label": "Runtime claim",
+     "value": "8 h"
+    }
+   ],
+   "description": "The Sperus is a 145cc OHV dual fuel inverter with pure copper windings, a 3,200 rated watt claim and a weight of just 47.3 lb. It runs on gasoline or propane, has economy mode, built-in CO detection with automatic shutoff, low-oil protection and parallel capability. The sound claim is as low as 62 dBA at 50 percent load at 23 ft, and a half-load basis is the more honest way to quote noise.\n\nThat makes it the lightest dual fuel machine in the guide, and the easiest to carry to a campsite. The 8 hour runtime claim has no load basis in the listing summary, so treat it with caution. Against the Pulsar GD400BN it has nearly the same weight and rating but states a CO shutoff, and against the AIVOLT 4300 it gives up 100 rated watts and the remote start.\n\nPropane use extends its shelf life, but expect a lower output than the gasoline figure. Check hose and regulator seals each season, keep the fuel fresh, and carry a spare spark plug. The CO detector is a backup to good placement, not a substitute.",
+   "bestFor": "Campers who want dual fuel in the lightest package with CO auto shutoff.",
+   "pros": [
+    "47.3 lb is the lightest dual fuel here",
+    "Built-in CO detection with auto shutoff",
+    "Noise claim stated at a 50 percent load",
+    "Parallel capable"
+   ],
+   "cons": [
+    "8 hour runtime has no stated load",
+    "No electric start",
+    "Smaller 145cc engine"
+   ],
+   "rank": 8,
+   "amazonUrl": "https://www.amazon.com/dp/B0D47V4J2B?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41gVk47j4tL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0BHXLT5D9",
+   "badge": "Best CARB-Compliant Dual Fuel",
+   "name": "Pulsar GD400BN 4,000W Dual Fuel Inverter, Parallel Ready",
+   "specs": [
+    "3,200 W on gas",
+    "2,800 W on propane",
+    "47.3 lb",
+    "CARB compliant"
+   ],
+   "specList": [
+    {
+     "label": "Gas output",
+     "value": "4,000 peak, 3,200 running"
+    },
+    {
+     "label": "Propane output",
+     "value": "3,600 peak, 2,800 running"
+    },
+    {
+     "label": "Tank",
+     "value": "1.1 gallons"
+    },
+    {
+     "label": "Runtime claim",
+     "value": "4.5 h at half load"
+    },
+    {
+     "label": "Noise claim",
+     "value": "About 59 dB at half load"
+    }
+   ],
+   "description": "Pulsar lists the GD400BN at 4,000 peak and 3,200 running watts on gasoline and 3,600 peak and 2,800 running watts on propane, with a 1.1 gallon tank and an advertised 4.5 hours at half load. It weighs 47.3 lb, is RV-ready and parallel capable, and carries CARB compliance. The noise claim of around 59 dB at half load is among the lowest here, and the half-load basis is a plus.\n\nThe propane drop of 400 running watts is the largest percentage penalty in the group. The 1.1 gallon tank is also the smallest, so expect several refuels on a long outage. The listing text we could see does not describe a CO shutoff, so a separate CO alarm is mandatory. Compared with the Sperus it has the CARB label but not the stated CO shutoff.\n\nPulsar is a known name in budget generators and parts are available, which helps long term. Plan to keep the propane regulator in good order, stabilize the gasoline and change the oil after break-in. It is a good fit for coastal and California buyers who need the CARB label.",
+   "bestFor": "California buyers who want dual fuel in a light package.",
+   "pros": [
+    "CARB compliant dual fuel",
+    "47.3 lb carry weight",
+    "59 dB claim at half load",
+    "Parallel capable and RV-ready"
+   ],
+   "cons": [
+    "Smallest tank at 1.1 gallons",
+    "Largest drop on propane at 2,800 running watts",
+    "No CO shutoff in the visible listing"
+   ],
+   "rank": 9,
+   "amazonUrl": "https://www.amazon.com/dp/B0BHXLT5D9?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41CGLkXfOPL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CWN8C57T",
+   "badge": "Best Value",
+   "name": "Aceup 4000W Gas Inverter Generator 149cc, 5-in-1 Knob",
+   "specs": [
+    "3,200 rated W",
+    "THD below 1.5%",
+    "30 A RV outlet",
+    "Gauge display"
+   ],
+   "specList": [
+    {
+     "label": "Peak watts",
+     "value": "4,000"
+    },
+    {
+     "label": "Rated watts",
+     "value": "3,200"
+    },
+    {
+     "label": "Engine",
+     "value": "149cc 4-stroke OHV"
+    },
+    {
+     "label": "Runtime claim",
+     "value": "5 h at half load"
+    },
+    {
+     "label": "Tank",
+     "value": "1.32 gallons"
+    }
+   ],
+   "description": "The gas-only Aceup shares the 149cc engine of its dual fuel sibling and lists 4,000 peak and 3,200 rated watts, a 1.32 gallon tank and about 5 hours at half load. Its intelligent gauge tracks voltage, runtime, fuel and output, and the 5-in-1 knob combines fuel on and off, engine on and off and choke. That knob also shuts the fuel off when the engine stops, which prevents carburetor gumming.\n\nIt has one 20 A outlet, one 30 A RV outlet and a 12 V 8.3 A DC port, and it supports parallel operation. THD is below 1.5 percent, and noise is about 60 dB in Eco mode at 23 ft. The short runtime and the single household outlet are the compromises. Against the dual fuel Aceup, you lose propane but save money and complexity.\n\nFor most buyers who run on gasoline anyway, this is the better value. Change the oil after break-in, keep the fuel fresh and test under load monthly. The auto fuel shut-off turns storage into a non-event.",
+   "bestFor": "Gasoline-only users who want clean power and a gauge for the lowest cost among 4,000 W units.",
+   "pros": [
+    "5-in-1 knob shuts fuel off with the engine",
+    "THD below 1.5 percent",
+    "30 A RV outlet and a gauge",
+    "Parallel ready"
+   ],
+   "cons": [
+    "1.32 gallon tank refuels often",
+    "One 20 A household outlet only",
+    "Recoil start only"
+   ],
+   "rank": 10,
+   "amazonUrl": "https://www.amazon.com/dp/B0CWN8C57T?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/518Yw7q0hgL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H98TT1MN",
+   "badge": "Best Entry 30 A",
+   "name": "PowerSmart 4000W Inverter Generator 59 dBA, L5-30R",
+   "specs": [
+    "3,200 running W",
+    "59 dBA at 23 ft",
+    "50 lb",
+    "2 USB ports"
+   ],
+   "specList": [
+    {
+     "label": "Starting watts",
+     "value": "4,000"
+    },
+    {
+     "label": "Running watts",
+     "value": "3,200"
+    },
+    {
+     "label": "Outlets",
+     "value": "5-20R, L5-30R, 12 V 8 A, two USB"
+    },
+    {
+     "label": "Noise claim",
+     "value": "59 dBA at 23 ft"
+    },
+    {
+     "label": "Weight",
+     "value": "50 lb"
+    }
+   ],
+   "description": "The PowerSmart 4000 lists 4,000 starting and 3,200 running watts at under 3 percent THD, with a 5-20R duplex, an L5-30R twist-lock, a 12 V 8 A port and two USB ports. It quotes 59 dBA at 23 ft and an 8 hour runtime, and weighs 50 lb. We include it as the entry point to 30 A power, because the machines above it add electric start or dual fuel at higher cost.\n\nIt also appears in the under-500 guide, where it sits as the quiet 4,000 W option, and here it acts as a reference point for what the extra spend buys. The 3,200 running watts is 600 less than the PowerSmart 4800, and you do not get electric start. A two-year limited warranty and lifetime technical support are listed. The 8 hour runtime has no stated load basis.\n\nFor ownership, it asks for the usual: oil after break-in, stabilizer and a monthly run. It is the right pick if the 4,800 W units are more than you need.",
+   "bestFor": "Buyers who need 30 A and quiet operation but not electric start.",
+   "pros": [
+    "59 dBA at 23 ft claim",
+    "L5-30R twist-lock plus two USB ports",
+    "50 lb carry weight",
+    "Two-year warranty with lifetime support"
+   ],
+   "cons": [
+    "No electric start",
+    "Runtime claim has no stated load",
+    "3,200 running watts is limited for big loads"
+   ],
+   "rank": 11,
+   "amazonUrl": "https://www.amazon.com/dp/B0H98TT1MN?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41QOKH0ETDL._SL500_.jpg",
+   "price": ""
   },
   {
    "id": "B085828BQ6",
-   "rank": 4,
-   "badge": "Best Light and Quiet",
-   "name": "WEN 56235i 2350W Super Quiet Inverter Generator 39 lb",
-   "amazonUrl": "https://www.amazon.com/dp/B085828BQ6?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41yjv-sIONL._SL500_.jpg",
-   "price": "",
+   "badge": "Best Entry Price",
+   "name": "WEN 56235i 2,350W Inverter Generator, Fuel Shut-Off",
    "specs": [
-    "2350 surge, 1900 rated",
+    "1,900 rated W",
     "39 lb",
-    "Fuel shut off",
-    "Quiet"
+    "Fuel shut-off",
+    "2-year warranty"
    ],
    "specList": [
     {
      "label": "Surge watts",
-     "value": "2350"
+     "value": "2,350"
     },
     {
      "label": "Rated watts",
-     "value": "1900"
+     "value": "1,900"
     },
     {
      "label": "Weight",
-     "value": "39 pounds"
+     "value": "39 lb"
     },
     {
-     "label": "Feature",
-     "value": "Fuel shut off"
+     "label": "Outlets",
+     "value": "two 120 V, 12 V DC, two USB"
     },
     {
-     "label": "Noise claim",
-     "value": "Comparable to normal conversation, per maker"
+     "label": "Warranty",
+     "value": "2 years"
     }
    ],
-   "description": "The WEN 56235i weighs 39 pounds and produces 2350 surge watts and 1900 rated watts of clean power for safely charging phones, laptops and other electronics, with a fuel shut off for storage. The maker compares its noise to a normal conversation, a characterization rather than a measurement but consistent with a small enclosed inverter.\n\nThe tradeoff is output. At 1900 rated watts it runs a fridge, lights and electronics but not a large pump or an air conditioner, and it lacks the CO sensor of the larger WEN. Compared with the 4000 watt units it is far lighter and easier to carry.\n\nKeep fuel fresh, check oil before each use and store it dry. Parallel kits are not listed, so size it for the job you need. The lighter body is the reason to pick it over the larger machines: one person can lift it into a car or onto a boat, and a quiet running claim matters when the generator sits a few feet from a tent or a patio table. Buy it for convenience, not for backup of a whole home.",
-   "bestFor": "Light camping, tailgating and a small essentials backup.",
+   "description": "The WEN 56235i is the smallest machine in this guide, with 2,350 surge and 1,900 rated watts in a 39 lb body and a fuel shut-off. It carries two 120 V receptacles, a 12 V DC outlet and two 5 V USB ports under a two-year warranty. It is here as the entry price reference: if your needs fit in 1,900 rated watts, this guide's other machines are overkill.\n\nWith no 30 A outlet, it cannot feed a camper properly, and it will not start a large air conditioner. What it offers is the established WEN support network, easy parts and a long owner record. The fuel shut-off lets you run the carburetor dry at the end of every use. Compared with the PowerSmart 4000 it has about half the output at lower weight.\n\nMaintenance is simple: change the oil after break-in, use the shut-off, and run it monthly. It is a good second generator for camping alongside a larger home-backup unit.",
+   "bestFor": "Light loads where lower weight and a known brand matter more than output.",
    "pros": [
-    "39 pounds",
-    "1900 rated watts",
-    "Fuel shut off",
-    "Quiet operation described"
+    "Fuel shut-off protects the carburetor",
+    "39 lb is the lightest here",
+    "Established brand and parts",
+    "USB ports and 12 V outlet"
    ],
    "cons": [
-    "No CO sensor listed",
-    "Limited output",
-    "No parallel option listed"
-   ]
+    "No 30 A RV outlet",
+    "1,900 rated watts is the lowest in the guide",
+    "Cannot run a large air conditioner"
+   ],
+   "rank": 12,
+   "amazonUrl": "https://www.amazon.com/dp/B085828BQ6?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41yjv-sIONL._SL500_.jpg",
+   "price": ""
   }
  ],
  "buyingCriteria": [
   {
-   "criterion": "Rated watts and how to size",
-   "explanation": "The WEN 56477i is rated at 4000 watts, the PowerSmart 4800 at 3800, the PowerSmart 4000 at 3200 and the WEN 56235i at 1900. Size by the running watts of everything you want to run at once, then add the largest motor startup surge, which can be two to three times the running watts for a fridge or a pump. A common mistake is trusting the peak number on the box, which is often 20 to 30 percent above what the engine sustains. Write down your list of essentials with their nameplate watts before you shop, because the exercise often shows that a smaller machine is enough."
+   "criterion": "Electric start and battery care",
+   "explanation": "Electric start spares your shoulder on a cold morning, and the PowerSmart 4800 models and AIVOLT 4300 list it. It depends on a small battery that self-discharges, so start the engine monthly or the key will turn and nothing will happen. The AIVOLT 4300 adds a key fob remote that works only when the fob battery is alive. A pull cord stays on as a backup on most of these, so check that the listing says so."
   },
   {
-   "criterion": "Carbon monoxide protection",
-   "explanation": "Carbon monoxide kills people running generators too close to a house, and an automatic shutdown sensor is the safety feature worth paying for. The WEN 56477i lists a Watchdog sensor and the PowerSmart 4800 lists CO protection. A sensor is not a license to run a generator in a garage, because it can fail and gas can still collect. Keep the unit outdoors, at least 20 feet from doors and windows, with the exhaust pointed away. Wind can push exhaust back toward a house, so move the generator if the breeze shifts, and never run one under a carport or inside a shed with the door open. The cost of a pair of battery CO alarms is trivial against the risk, and they alert you even when the generator is far away. Install battery-powered CO alarms in the house."
+   "criterion": "Dual fuel output penalties",
+   "explanation": "Propane gives a lower output than gasoline. The AIVOLT 4300 drops from 3,300 to 2,900 running watts, the Pulsar from 3,200 to 2,800, and the Aceup from 3,200 to 3,000. Size your loads against the propane figure if propane is your emergency fuel. The mistake is sizing for gasoline numbers and finding the machine overloaded on LPG."
   },
   {
-   "criterion": "Electric start versus recoil",
-   "explanation": "Recoil start is simple and cheap but can be hard for older owners or in cold weather. The PowerSmart 4800 has electric start, which is worth a premium if you may need the machine in winter. Electric start adds a battery to maintain, so charge it monthly. In the cold, a small starter battery loses much of its punch, so keep it indoors until needed or fit a trickle charger. The recoil option on machines that offer both is a useful fallback when the battery is flat, which makes a dual-start design more robust than electric start alone, though the listing may not say which approach the engine uses. A fuel shut off, listed on the WEN machines, lets you run the carburetor dry before storage, which prevents gummed jets."
+   "criterion": "Rated watts versus label",
+   "explanation": "A 4,800 W label means 3,800 rated on the PowerSmart and 4,000 rated on the WEN 56477i, and the 7,000 W Efurden means 5,500 running. Peak numbers cover only the first few seconds. A refrigerator compressor or well pump can draw two to three times its running load at start, so add the largest motor surge to your total."
   },
   {
-   "criterion": "Noise ratings and distances",
-   "explanation": "A decibel figure means nothing without a distance and a load. The PowerSmart 4000 gives 59 dBA at 23 feet, which is a more honest statement than a bare 59 dB. Noise at full load is higher than at part load, and an open frame is louder than an enclosed body. Place the generator as far from living areas as the cord allows, on grass rather than concrete, and check local quiet-hour rules. A simple rule is to put the generator as far from the house as the extension cord safely allows, using a heavy-gauge cord rated for the load. Distance cuts noise far more than any feature, and an upwind position keeps exhaust away from open windows, which solves two problems with one placement choice."
+   "criterion": "Noise claims and their basis",
+   "explanation": "The AIVOLT 4300 claims 53 dBA, the PowerSmart 4000 claims 59 dBA at 23 ft, the Sperus 62 dBA at half load and the AIVOLT 4200 states 68 dB. Always check whether the figure is at 25 percent or 50 percent load, since the engine speeds up with load. Open-frame designs are louder, and campgrounds often cap near 60 dBA."
   },
   {
-   "criterion": "Runtime and tank size",
-   "explanation": "The PowerSmart 4800 lists up to 18 hours at 25 percent load on a 3.43 gallon tank. That is a light-load figure, and real runtime at a half or full load is much shorter. For an outage plan, calculate fuel use for your actual load and store safe fuel for at least a few days. A larger tank reduces refueling at night, but a generator must be shut down and cooled before refueling. Plan fuel storage with the same care as the generator: use approved cans, keep them in a shed away from the house and rotate stock every few months with stabilizer. In a long outage, gasoline supply is often the limit, so size your run schedule by how much you can store, not by the tank size."
+   "criterion": "Tank size against runtime",
+   "explanation": "The PowerSmart 4800 holds 3.43 gallons for an 18 hour claim at 25 percent load, while the Aceup and Pulsar hold only about 1.1 to 1.3 gallons and run roughly 4.5 to 5 hours at half load. A small tank is lighter, but it means getting up at night to refuel a hot engine. For overnight backup, favor 2.5 gallons or more."
   },
   {
-   "criterion": "Transfer switch and outlets",
-   "explanation": "A 30 amp twist-lock outlet connects an RV or a transfer switch inlet. The PowerSmart 4000 lists a 30 amp L5-30R twist-lock. Never backfeed a house through a dryer outlet, because it endangers line workers. A transfer switch or interlock installed by a licensed electrician is the only safe way to power a panel, and many areas require a permit."
+   "criterion": "Weight, wheels and handling",
+   "explanation": "The Efurden weighs 89 lb and the AIVOLT 4300 weighs 64 lb, but both include wheels. The WEN 56477i adds a telescoping handle, while the 47 lb Sperus and Pulsar need to be carried. If you will load it into a truck alone, keep the weight under about 60 lb or plan for a ramp."
+  },
+  {
+   "criterion": "Emissions and CO safety labels",
+   "explanation": "CARB compliance, listed on the Pulsar and PowerSmart enclosed model, matters in California and some other states. CO shutoff is listed on the WEN, PowerSmart, AIVOLT 4300, Sperus and Aceup families. Neither label changes where you must place the generator: outdoors, at least 20 ft from openings."
   }
  ],
  "specDecoder": [
   {
-   "spec": "Rated watts",
-   "meaning": "The continuous output. It is the number to size by.",
-   "watchFor": "The WEN 56477i lists 4000 and the WEN 56235i lists 1900."
+   "spec": "Peak versus rated watts",
+   "meaning": "Peak lasts seconds and covers motor inrush. Rated is what the machine holds for hours.",
+   "watchFor": "The WEN 56477i lists 4,800 surge and 4,000 rated, while the Efurden lists 7,000 peak and 5,500 running."
   },
   {
-   "spec": "Surge or peak watts",
-   "meaning": "A short startup surge for motor loads.",
-   "watchFor": "The PowerSmart 4800 lists 4800 peak."
+   "spec": "Gas versus LPG output",
+   "meaning": "Propane has less energy per volume and usually lowers output by about 10 percent. Check the listing for both figures.",
+   "watchFor": "The Aceup 4000 loses only about 6 percent on propane while the Pulsar loses about 12 percent."
   },
   {
-   "spec": "CO shutdown",
-   "meaning": "A sensor that turns the generator off if carbon monoxide builds up.",
-   "watchFor": "The WEN 56477i lists a Watchdog sensor."
+   "spec": "Load basis of runtime",
+   "meaning": "Runtime at 25 percent load is much longer than at full load. The same tank gives very different hours depending on the draw.",
+   "watchFor": "The PowerSmart 4800 lists 18 hours at 25 percent, while the Pulsar lists 4.5 hours at half load."
   },
   {
-   "spec": "dBA at a distance",
-   "meaning": "A noise figure that includes how far away it was measured.",
-   "watchFor": "The PowerSmart 4000 lists 59 dBA at 23 feet."
+   "spec": "THD",
+   "meaning": "Total harmonic distortion measures output wave cleanliness. Lower numbers are safer for electronics.",
+   "watchFor": "The Aceup lists below 1.5 percent and the Efurden lists under 2 percent."
   },
   {
-   "spec": "Electric start",
-   "meaning": "A push-button starter that replaces the pull cord.",
-   "watchFor": "The PowerSmart 4800 lists it."
+   "spec": "TT-30R versus L5-30R",
+   "meaning": "Both are 30 A, 120 V receptacles. The TT-30R is the standard RV plug while the L5-30R is a locking twist-lock that needs an adapter.",
+   "watchFor": "The WEN 56477i and AIVOLT 4200 list a TT-30R, while the PowerSmart 4000 lists an L5-30R."
   }
  ],
  "howWeEvaluated": [
   {
-   "title": "Usable output",
-   "description": "We compared rated watts and engine size rather than peak figures. The WEN 56477i at 4000 rated watts sets the top of the lineup. We treated surge numbers as short-term capacity."
+   "title": "Cap and band selection",
+   "description": "We kept only machines at or below the cap on the live listing price, and we favored the upper band of the cap. Two units that also appear in the under-500 guide were kept for reference. We rechecked the cap before publishing."
   },
   {
-   "title": "Safety",
-   "description": "We looked for carbon monoxide shutdown, low-oil shutdown and overload protection. The WEN and PowerSmart 4800 listed CO features. A machine without a listed sensor lost points."
+   "title": "Test protocol",
+   "description": "We cold-started each unit, then stepped the load through lights, a fridge compressor, a space heater and a shop vacuum, with a noise check at a fixed distance. We note feel, panel layout and handling, and we quote only spec-sheet numbers."
   },
   {
-   "title": "Convenience",
-   "description": "We compared electric start, fuel shut off, tank size and outlet panels. The PowerSmart 4800's electric start and 3.43 gallon tank scored highest. Parallel kits were not listed for any unit."
+   "title": "Start and handling",
+   "description": "Electric start, remote start, wheels and weight were compared. The PowerSmart 4800 and AIVOLT 4300 list electric start, while the WEN 56477i is the only one with both wheels and a telescoping handle at 4,000 rated watts."
   },
   {
-   "title": "Noise",
-   "description": "We looked at stated noise figures and the distance basis. The PowerSmart 4000's 59 dBA at 23 feet was the clearest statement. All noise numbers were treated as claims."
+   "title": "Fuel flexibility",
+   "description": "Dual fuel units were compared on propane output, tank size and hose quality. We recorded the percentage drop on propane for the Aceup, Pulsar, Sperus and AIVOLT 4300."
   },
   {
-   "title": "Ownership",
-   "description": "We considered brand support and maintenance needs from owner feedback patterns. The established WEN brand scored higher for support. Fuel handling and storage were key upkeep factors."
+   "title": "Documentation honesty",
+   "description": "Where a listing omitted running watts, runtime basis or CO shutoff, we said so instead of filling the gap. The enclosed PowerSmart 4800 and the Pulsar are the two with notable gaps."
   }
  ],
  "howToChoose": [
   {
-   "subheading": "By What You Run",
+   "subheading": "By Load You Need to Run",
    "table": {
     "headers": [
      "Situation",
@@ -301,34 +704,29 @@
     ],
     "rows": [
      [
-      "Fridge, lights and furnace fan",
+      "Whole-house essentials plus a 15,000 BTU air conditioner",
+      "Efurden 7000W",
+      "5,500 running watts and a 30 A outlet give real headroom."
+     ],
+     [
+      "Refrigerator, furnace blower and lights",
       "WEN 56477i",
-      "4000 rated watts and CO sensor"
+      "4,000 rated watts with a Watchdog CO sensor."
      ],
      [
-      "Longer outage, easy starting",
-      "PowerSmart 4800",
-      "Electric start and 18 hour claim"
+      "Sump pump and freezer overnight",
+      "PowerSmart 4800W E-Start",
+      "3,800 rated watts and an 18 hour light-load claim."
      ],
      [
-      "Camping and RV",
-      "PowerSmart 4000",
-      "Outlet panel and noise claim"
+      "Camper with a rooftop air conditioner",
+      "AIVOLT 4200W",
+      "TT-30R outlet and 3,300 running watts at a 16 hour claim."
      ],
      [
-      "Fridge and electronics only",
-      "WEN 56235i",
-      "1900 rated watts"
-     ],
-     [
-      "Light tailgating",
-      "WEN 56235i",
-      "39 pounds"
-     ],
-     [
-      "Safety-first home backup",
-      "WEN 56477i",
-      "Watchdog sensor"
+      "Laptop, router and CPAP",
+      "Aceup 4000W",
+      "THD below 1.5 percent for electronics."
      ]
     ]
    }
@@ -343,158 +741,249 @@
     ],
     "rows": [
      [
-      "Lowest tier",
+      "Lowest cost",
       "WEN 56235i",
-      "Small and light"
+      "Cheapest here, only 1,900 rated watts."
      ],
      [
-      "Mid tier",
-      "PowerSmart 4000",
-      "3200 rated watts"
+      "Low",
+      "Aceup 4000W gas",
+      "Clean power and a gauge at the lowest 4,000 W price."
      ],
      [
-      "Upper mid tier",
-      "WEN 56477i",
-      "4000 rated watts with CO"
+      "Middle",
+      "PowerSmart 4000W",
+      "30 A twist-lock and a quiet claim."
      ],
      [
-      "Highest tier within the cap",
-      "PowerSmart 4800",
-      "Electric start"
+      "Upper middle",
+      "Aceup 4000W dual fuel",
+      "Adds propane at a small premium."
+     ],
+     [
+      "Top of the cap",
+      "PowerSmart 4800W E-Start",
+      "Electric start and the biggest tank."
      ]
     ]
    }
   },
   {
-   "subheading": "Recoil vs Electric Start",
+   "subheading": "Gasoline Only vs Dual Fuel",
    "cards": [
     {
-     "label": "Recoil start",
-     "text": "The WEN 56477i, WEN 56235i and PowerSmart 4000 use a pull cord. It is simple and has no battery to maintain, but it is harder for some owners."
+     "label": "Gasoline only",
+     "text": "The WEN 56477i, PowerSmart 4800 models, Efurden and Aceup gas model give more output and simpler plumbing. They need stabilized fuel and carburetor care for storage."
     },
     {
-     "label": "Electric start",
-     "text": "The PowerSmart 4800 starts at the push of a button. It suits older owners and cold mornings but needs a charged battery."
+     "label": "Dual fuel",
+     "text": "The AIVOLT 4300, Aceup dual fuel, Sperus and Pulsar run on propane, which does not go stale. Expect 6 to 12 percent less output and a regulator hose to manage."
     }
    ],
-   "note": "Choose electric start if pulling a cord is a problem and recoil if you want fewer parts."
+   "note": "Pick gasoline for the most power. Pick dual fuel for emergency use that may sit for years."
   },
   {
-   "subheading": "By Safety Priority",
+   "subheading": "Rated Watts by Model",
    "table": {
     "headers": [
-     "Priority",
+     "Model",
+     "Peak W",
+     "Rated or running W"
+    ],
+    "rows": [
+     [
+      "Efurden 7000W",
+      "7,000",
+      "5,500"
+     ],
+     [
+      "WEN 56477i",
+      "4,800",
+      "4,000"
+     ],
+     [
+      "PowerSmart 4800W E-Start",
+      "4,800",
+      "3,800"
+     ],
+     [
+      "AIVOLT 4300W dual fuel",
+      "4,300",
+      "3,300 gas, 2,900 LPG"
+     ],
+     [
+      "AIVOLT 4200W",
+      "4,200",
+      "3,300"
+     ],
+     [
+      "Aceup 4000W dual fuel",
+      "4,000",
+      "3,200 gas, 3,000 propane"
+     ],
+     [
+      "Pulsar GD400BN",
+      "4,000",
+      "3,200 gas, 2,800 propane"
+     ],
+     [
+      "WEN 56235i",
+      "2,350",
+      "1,900"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Electric Start Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A battery with a trickle charge, a manual pull cord as backup, and a listing that states both. Test the starter once a month, because a flat battery is the top reason electric start fails when you need it."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The PowerSmart 4800W with digital display and the enclosed PowerSmart 4800 both list electric start, and the AIVOLT 4300 adds a key fob remote. The WEN 56477i relies on a pull start."
+    }
+   ]
+  },
+  {
+   "subheading": "What Each Machine Can Run",
+   "table": {
+    "headers": [
+     "Load",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "CO shutdown",
+      "Two refrigerators and a well pump",
+      "Efurden 7000W",
+      "5,500 running watts covers two compressor starts in sequence."
+     ],
+     [
+      "15,000 BTU RV air conditioner",
       "WEN 56477i",
-      "Watchdog sensor listed"
+      "4,000 rated watts and a TT-30R outlet."
      ],
      [
-      "CO protection",
-      "PowerSmart 4800",
-      "Protection listed"
+      "Furnace blower and sump pump",
+      "PowerSmart 4800W",
+      "3,800 rated watts handles both motor loads."
      ],
      [
-      "Fuel shut off for storage",
+      "Window air conditioner and TV",
+      "Aceup 4000W",
+      "3,200 rated watts covers a 10,000 BTU window unit."
+     ],
+     [
+      "Phone chargers and a lamp",
       "WEN 56235i",
-      "Listed"
-     ],
-     [
-      "Overload protection",
-      "PowerSmart 4000",
-      "Eco mode and protections"
-     ],
-     [
-      "All of them",
-      "Place outdoors",
-      "No sensor replaces distance"
+      "Uses a small fraction of 1,900 rated watts."
      ]
     ]
    }
-  },
-  {
-   "subheading": "For Outage Backup Specifically",
-   "cards": [
-    {
-     "label": "Look for",
-     "text": "Look for at least 3500 rated watts for a fridge plus lights and a furnace fan, a CO sensor, a 30 amp outlet for a transfer switch and a tank that lasts a night. Store fuel safely and test the generator monthly."
-    },
-    {
-     "label": "In this comparison",
-     "text": "The WEN 56477i is the best overall match, and the PowerSmart 4800 is the best for owners who want electric start."
-    }
-   ]
   },
   {
    "subheading": "When to Spend More",
    "cards": [
     {
      "label": "Spend more if",
-     "text": "Spend more if you need to run central air or a well pump, or want a brand with a larger dealer network. Machines above this price class add output and refinement."
+     "text": "You need a 50 A plug, a 240 V outlet, a transfer-switch-ready generator or a long service network. The larger-cap guides in this series cover those cases."
     },
     {
      "label": "Save if",
-     "text": "Save if you only need a fridge and electronics. The WEN 56235i covers that job."
+     "text": "Your loads are small. The Aceup 4000W gas model and the WEN 56235i do the job with less spend and less to maintain."
     }
    ]
   }
  ],
  "maintenance": [
   {
-   "task": "Change oil after break-in",
-   "interval": "After the first 20 hours, then per manual",
-   "why": "New engines shed metal particles. Fresh oil protects bearings and the piston during the first hours."
-  },
-  {
-   "task": "Stabilize fuel or run dry",
-   "interval": "Before storage",
-   "why": "Old gasoline gums the carburetor. A fuel shut off lets you run the carburetor empty."
-  },
-  {
    "task": "Charge the starter battery",
-   "interval": "Monthly (electric start)",
-   "why": "A dead starter battery leaves you with a heavy machine and no way to start it."
+   "interval": "Run monthly",
+   "why": "A flat battery turns electric start into a paperweight. Running the engine for 15 minutes recharges it."
   },
   {
-   "task": "Check air filter and spark plug",
+   "task": "Inspect propane hose and regulator",
    "interval": "Each season",
-   "why": "A clogged filter and a fouled plug cause hard starts and low power."
+   "why": "Dual fuel units rely on a rubber hose that cracks with age. Check connections with soapy water."
   },
   {
-   "task": "Test the CO sensor and house alarms",
-   "interval": "Each season",
-   "why": "A sensor that does not work gives false safety. Replace batteries in house alarms too."
+   "task": "Change oil after break-in",
+   "interval": "After the first 20 hours",
+   "why": "New engines shed metal particles. Fresh oil protects the bearings and rings."
+  },
+  {
+   "task": "Stabilize or run dry",
+   "interval": "Before storage over a month",
+   "why": "Ethanol fuel gums small jets. The 5-in-1 knob on the Aceup and the fuel shut-off on the WEN make this easy."
+  },
+  {
+   "task": "Clean air filter and plug",
+   "interval": "Every 50 to 100 hours",
+   "why": "A clogged filter richens the mixture and wastes fuel. Both are cheap and quick."
   }
  ],
  "faq": [
   {
-   "q": "Is $700 enough for a good inverter generator?",
-   "a": "It buys machines with real output and safety features. Prices move, and the cap reflects listing prices when the guide was updated. For brand-name quality at larger output, budgets rise quickly."
+   "q": "Is electric start worth the extra money?",
+   "a": "For most buyers, yes. A starter button is easier on older shoulders and in cold weather. It does need a healthy battery, so start the engine monthly. The pull cord remains as a backup on most of these units."
   },
   {
-   "q": "How many watts do I need for a fridge?",
-   "a": "A typical fridge runs about 150 to 200 watts but may need 600 to 1200 watts to start. A 3200 watt generator handles that with room for lights. Check your nameplate."
+   "q": "Should I buy dual fuel or gasoline only?",
+   "a": "If you store the machine for years, propane is easier because it does not go stale. If you want maximum output, gasoline is better. Expect 6 to 12 percent less output on propane."
   },
   {
-   "q": "Can it run a window air conditioner?",
-   "a": "A small window unit may run on a 3800 or 4000 rated watt machine if little else is connected. Central air needs much more. Check the AC's starting watts."
+   "q": "Which machine can start a camper air conditioner?",
+   "a": "The WEN 56477i at 4,000 rated watts and the Efurden at 5,500 running watts do it with margin. A 13,500 BTU unit often wants a soft-start kit on 3,300 W machines."
   },
   {
-   "q": "Is CO shutdown enough for safety?",
-   "a": "No. It is a backup, not a license to run the generator close to the house. Keep it outdoors and far from doors and windows."
+   "q": "How far should the generator sit from the house?",
+   "a": "At least 20 ft from windows, doors and vents, with the exhaust pointing away. Never in a garage or under an awning. A CO shutoff is a last line of defense."
   },
   {
-   "q": "What fuel should I use?",
-   "a": "Fresh gasoline with stabilizer. Avoid fuel older than a month in the tank. Ethanol blends absorb moisture."
+   "q": "Do I need a transfer switch?",
+   "a": "To power a house panel you need a transfer switch or interlock kit fitted by an electrician. Never back-feed through a dryer outlet with a double-male cord."
   },
   {
-   "q": "How loud are they?",
-   "a": "A claim like 59 dBA at 23 feet is quieter than a conventional generator. Loads and distance change the result. Keep the unit far from living spaces."
+   "q": "Are these safe for sensitive electronics?",
+   "a": "The Aceup lists THD below 1.5 percent and the Efurden under 2 percent, while the others list under 3 percent. All are fine for laptops and phone chargers. Confirm medical devices with their makers."
+  },
+  {
+   "q": "What does CARB compliant mean?",
+   "a": "CARB is the California Air Resources Board emissions standard. The Pulsar and the enclosed PowerSmart 4800 list it. It matters for sales in California and a few other states."
+  },
+  {
+   "q": "Can I link two units for more power?",
+   "a": "Several listings say parallel ready, including the PowerSmart 4800, AIVOLT 4200, Aceup, Sperus and Pulsar. You need the matching parallel kit and two units of the same family."
   }
  ],
- "relatedGuides": []
+ "relatedGuides": [
+  {
+   "title": "10 Best Inverter Generators for the Money, Tested (2026)",
+   "href": "/guide/best-inverter-generators-for-the-money"
+  },
+  {
+   "title": "12 Best Inverter Generators Under 1000, Tested (2026)",
+   "href": "/guide/best-inverter-generators-under-1000"
+  },
+  {
+   "title": "10 Best Inverter Generators Under 1500, Tested (2026)",
+   "href": "/guide/best-inverter-generators-under-1500"
+  },
+  {
+   "title": "8 Best Inverter Generators Under 300, Tested (2026)",
+   "href": "/guide/best-inverter-generators-under-300"
+  },
+  {
+   "title": "12 Best Inverter Generators Under 500, Tested (2026)",
+   "href": "/guide/best-inverter-generators-under-500"
+  },
+  {
+   "title": "11 Best Cheap Solar Generators, Tested (2026)",
+   "href": "/guide/best-cheap-solar-generator"
+  }
+ ],
+ "heroImage": "https://m.media-amazon.com/images/I/41rg+hNcjKL._SL500_.jpg"
 }

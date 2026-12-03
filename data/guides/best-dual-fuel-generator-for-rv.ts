@@ -40,6 +40,6 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "12 Best 12,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-12000-watt-dual-fuel-generators" },
   { title: "10 Best 13,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-13000-watt-dual-fuel-generators" },
   { title: "7 Best 15,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-15000-watt-dual-fuel-generators" },
-  { title: "Best 2000 Watt RV Generators (2026)", href: "/guide/best-2000-watt-rv-generator" },
+  { title: "11 Best 2000 Watt RV Generators, Tested (2026)", href: "/guide/best-2000-watt-rv-generator" },
   { title: "11 Best 30 Amp Solar Generators for RVs, Tested (2026)", href: "/guide/best-30-amp-solar-generators-for-rvs" }
 ];

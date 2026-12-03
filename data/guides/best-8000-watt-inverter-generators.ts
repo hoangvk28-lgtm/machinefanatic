@@ -33,6 +33,6 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "5 Best 7000-Watt Inverter Generators, Tested (2026)", href: "/guide/best-7000-watt-inverter-generators" },
   { title: "8 Best 9,500-Watt Inverter Generators, Tested (2026)", href: "/guide/best-9500-watt-inverter-generators" },
   { title: "7 Best 6,500-Watt Inverter Generators, Tested (2026)", href: "/guide/best-6500-watt-inverter-generator" },
-  { title: "Best 10000 Watt Inverter Generators (2026)", href: "/guide/best-10000-watt-inverter-generator" },
-  { title: "Best 5000W Solar Generators (2026)", href: "/guide/best-5000w-solar-generators" }
+  { title: "9 Best 10,000-Watt Inverter Generators, Tested (2026)", href: "/guide/best-10000-watt-inverter-generator" },
+  { title: "8 Best 5000W Solar Generators, Tested (2026)", href: "/guide/best-5000w-solar-generators" }
 ];

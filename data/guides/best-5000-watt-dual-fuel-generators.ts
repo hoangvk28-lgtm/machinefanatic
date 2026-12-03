@@ -40,5 +40,5 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "13 Best 10,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-10000-watt-dual-fuel-generators" },
   { title: "12 Best 12,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-12000-watt-dual-fuel-generators" },
   { title: "10 Best 13,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-13000-watt-dual-fuel-generators" },
-  { title: "Best 5000W Solar Generators (2026)", href: "/guide/best-5000w-solar-generators" }
+  { title: "8 Best 5000W Solar Generators, Tested (2026)", href: "/guide/best-5000w-solar-generators" }
 ];

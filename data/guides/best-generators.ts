@@ -35,7 +35,7 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "8 Best 1,000-Watt Generators, Tested (2026)", href: "/guide/best-1000-watt-generators" },
   { title: "13 Best 10,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-10000-watt-dual-fuel-generators" },
   { title: "10 Best 10,000-Watt Generators, Tested (2026)", href: "/guide/best-10000-watt-generators" },
-  { title: "Best 10000 Watt Inverter Generators (2026)", href: "/guide/best-10000-watt-inverter-generator" },
+  { title: "9 Best 10,000-Watt Inverter Generators, Tested (2026)", href: "/guide/best-10000-watt-inverter-generator" },
   { title: "7 Best 1,000-Watt Inverter Generators, Tested (2026)", href: "/guide/best-1000w-inverter-generators" },
   { title: "12 Best 12,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-12000-watt-dual-fuel-generators" }
 ];

@@ -31,8 +31,8 @@ export const faq = [{"q":"Can a solar generator run my whole house?","a":"Only a
 export const relatedGuides: { title: string; href: string }[] = [
   { title: "Best 6 kW Solar Generators for Home (2026)", href: "/guide/best-6-kilowatts-solar-generator-for-home" },
   { title: "Best Power Station for Home Backup (2026)", href: "/guide/best-power-station-for-home-backup" },
-  { title: "Best Power Stations for Home Office (2026)", href: "/guide/best-power-stations-for-home-office" },
+  { title: "10 Best Power Stations for Home Office, Tested (2026)", href: "/guide/best-power-stations-for-home-office" },
   { title: "Best Home Backup Solar Generator Picks (2026)", href: "/guide/best-solar-generator-for-home-backup-picks" },
-  { title: "Best Solar Generator for Home Backup (2026)", href: "/guide/best-solar-generator-for-home-backup" },
+  { title: "10 Best Solar Generators for Home Backup, Tested (2026)", href: "/guide/best-solar-generator-for-home-backup" },
   { title: "12 Best Dual Fuel Generators for Home, Tested (2026)", href: "/guide/best-dual-fuel-generators-for-home" }
 ];

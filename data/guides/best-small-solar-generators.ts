@@ -37,8 +37,8 @@ export const faq = [{"q":"Can a small solar generator run a refrigerator?","a":"
 export const relatedGuides: { title: string; href: string }[] = [
   { title: "12 Best 1,000W Solar Generators, Tested (2026)", href: "/guide/best-1000w-solar-generators" },
   { title: "12 Best 2,000W Solar Generators, Tested (2026)", href: "/guide/best-2000w-solar-generators" },
-  { title: "Best Power Stations Under $1000 (2026)", href: "/guide/best-power-stations-under-1000" },
-  { title: "Best Solar Generators Under $1,000 (2026)", href: "/guide/best-solar-generators-under-1000" },
+  { title: "8 Best Power Stations Under 1,000 (2026)", href: "/guide/best-power-stations-under-1000" },
+  { title: "Best Solar Generators Under 1,000 (2026)", href: "/guide/best-solar-generators-under-1000" },
   { title: "11 Best 1500 Watt Solar Generators, Tested (2026)", href: "/guide/best-1500-watt-solar-generators" },
   { title: "8 Best 1,000-Watt Generators, Tested (2026)", href: "/guide/best-1000-watt-generators" }
 ];

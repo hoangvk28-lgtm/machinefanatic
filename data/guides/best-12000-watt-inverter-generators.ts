@@ -37,8 +37,8 @@ export const faq = [{"q":"Is 12,000 watts really 12,000 watts?","a":"No. It is a
 export const relatedGuides: { title: string; href: string }[] = [
   { title: "12 Best 12,000-Watt Dual Fuel Generators, Tested (2026)", href: "/guide/best-12000-watt-dual-fuel-generators" },
   { title: "9 Best 12,000-Watt Generators, Tested (2026)", href: "/guide/best-12000-watt-generators" },
-  { title: "Best 10000 Watt Inverter Generators (2026)", href: "/guide/best-10000-watt-inverter-generator" },
-  { title: "Best 2500 Watt Inverter Generators (2026)", href: "/guide/best-2500-watt-inverter-generator" },
+  { title: "9 Best 10,000-Watt Inverter Generators, Tested (2026)", href: "/guide/best-10000-watt-inverter-generator" },
+  { title: "11 Best 2,500-Watt Inverter Generators, Tested (2026)", href: "/guide/best-2500-watt-inverter-generator" },
   { title: "9 Best 2,300-Watt Inverter Generators, Tested (2026)", href: "/guide/best-2300-watt-inverter-generators" },
   { title: "12 Best 2,000W Solar Generators, Tested (2026)", href: "/guide/best-2000w-solar-generators" }
 ];

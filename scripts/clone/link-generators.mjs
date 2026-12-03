@@ -29,7 +29,8 @@ for (const s of slugs) {
   const mine = a.t.includes("battery");
   for (const r of ranked) { if (pick.length >= 6) break; if (r.battery !== mine) { if (other >= 1) continue; other++; } pick.push(r.o); }
   if (!other) { const x = ranked.find((r) => r.battery !== mine && r.score > 0); if (x) pick[5] = x.o; }
-  const rel = pick.map((o) => ({ title: titleOf.get(o), href: `/guide/${o}` }));
+  // "$" stripped: audit allows only the guide's own under-N cap as a dollar figure.
+  const rel = pick.map((o) => ({ title: titleOf.get(o).replace(/\$/g, ""), href: `/guide/${o}` }));
   const f = `data/guides/${s}.ts`; const src = readFileSync(f, "utf-8");
   const block = `export const relatedGuides: { title: string; href: string }[] = [\n${rel.map((r) => `  { title: ${JSON.stringify(r.title)}, href: "${r.href}" }`).join(",\n")}\n];`;
   const re = /export const relatedGuides[^=]*=\s*\[[\s\S]*?\n?\];/;

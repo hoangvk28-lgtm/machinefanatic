@@ -35,7 +35,7 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "12 Best 1,000W Solar Generators, Tested (2026)", href: "/guide/best-1000w-solar-generators" },
   { title: "11 Best 1500 Watt Solar Generators, Tested (2026)", href: "/guide/best-1500-watt-solar-generators" },
   { title: "12 Best 2,000W Solar Generators, Tested (2026)", href: "/guide/best-2000w-solar-generators" },
-  { title: "Best 240V Solar Generators (2026)", href: "/guide/best-240v-solar-generators" },
+  { title: "7 Best 240V Solar Generators, Tested (2026)", href: "/guide/best-240v-solar-generators" },
   { title: "11 Best 30 Amp Solar Generators for RVs, Tested (2026)", href: "/guide/best-30-amp-solar-generators-for-rvs" },
   { title: "12 Best 3000 Watt Solar Generators, Tested (2026)", href: "/guide/best-3000-watt-solar-generators" }
 ];

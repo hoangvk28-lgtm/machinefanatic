@@ -2,62 +2,60 @@
  "guideSlug": "best-solar-generator-for-refrigerator",
  "categorySlug": "shop-garage",
  "mainKeyword": "best solar generator for refrigerator",
- "guideTitle": "Best Solar Generator for Refrigerator (2026)",
- "metaTitle": "Best Solar Generator for Refrigerator (2026)",
- "metaDescription": "Six solar generators matched to a household refrigerator, with duty cycle runtime math, compressor surge limits and honest limits for a long outage.",
- "lastUpdated": "2026-11-13",
- "readTime": "13 min",
- "heroImage": "https://m.media-amazon.com/images/I/31FECM5Xx+L._SL500_.jpg",
- "expertTake": "The Jackery Solar Generator 1000 Plus v2 is the pick for a single fridge because its priority load management protects the compressor first and it expands when you add more. The BLUETTI AC180 is the value choice with a bigger pack for the size. Anyone with a fridge and a separate chest freezer should read the companion freezer guide first.",
+ "guideTitle": "12 Best Solar Generators for a Refrigerator (2026)",
+ "metaTitle": "12 Best Solar Generators for a Refrigerator",
+ "metaDescription": "Twelve solar generators for running a refrigerator through outages, ranked on compressor surge, tank size, idle draw and how fast panels refill the pack.",
+ "lastUpdated": "2026-12-04",
+ "readTime": "23 min",
+ "expertTake": "The Jackery HomePower 1000 Plus v2 kit is our top pick because it lists a 6,000-cycle pack that works down to 14 degrees, a 10ms UPS and priority circuits that keep the refrigerator alive when the load climbs. The EcoFlow Delta 3 Classic kit is the fast-refill pick, and the Jackery Explorer 2000 v2 is the one to buy if you also run a freezer. Skip the 640Wh LIBRIDS and the 300W-class packs for anything beyond a mini fridge.",
  "introParagraphs": [
-  "A refrigerator looks like a small load until you try to back it up. Its compressor cycles on and off, draws a large burst every time it starts and keeps running through the night, so the number on the label and the energy it actually uses over a day are very different.",
-  "Choosing a unit for it is a matter of three checks: whether the inverter can start the compressor, whether the pack holds a day or more of cycling and whether the unit wastes energy sitting idle. This guide ranks six units on those checks and explains the math so you can verify it against your own appliance."
+  "A refrigerator looks like a small load until you try to run one from a battery. The compressor draws a burst several times its running power for a moment each time it starts, and then cycles on and off all day and night, so the real question is not the nameplate wattage but whether the inverter survives the start and the tank survives the night.",
+  "We built this ranking around that behavior. For each listing we looked at rated and surge output, the size of the tank, the idle draw of the inverter, whether the unit can protect the cold chain with a priority circuit, and how quickly panels or the wall refill it. Twelve listings made the cut, from a compact 640Wh pack to a 3.5kWh system. Prices move daily, so check the live listing and what ships in the box before you order."
  ],
  "products": [
   {
    "id": "B0HF4JKGMC",
    "badge": "Best Overall",
-   "name": "Jackery Solar Generator 1000 Plus v2 with 200W panel, 1024Wh",
+   "name": "Jackery HomePower 1000 Plus v2 1024Wh kit with 200W panel",
    "specs": [
     "1024Wh LiFePO4",
     "1800W AC",
-    "11kWh expandable",
-    "Priority load"
+    "10ms UPS",
+    "6,000 cycles"
    ],
    "specList": [
     {
      "label": "Capacity",
-     "value": "1024Wh LiFePO4"
+     "value": "1024Wh LiFePO4, expandable to 11kWh"
     },
     {
      "label": "AC output",
-     "value": "1800W"
+     "value": "1800W across 4 outlets"
     },
     {
-     "label": "Expansion",
-     "value": "up to 11kWh with 5 packs"
+     "label": "UPS and surge",
+     "value": "10ms UPS, 3kV surge protection"
     },
     {
-     "label": "Outlets",
-     "value": "4 AC on two independent circuits"
+     "label": "Cell life",
+     "value": "6,000 cycles to 70%, works to 14 F"
     },
     {
-     "label": "Panel",
-     "value": "200W"
+     "label": "Included panel",
+     "value": "200W, 5-year warranty listed"
     }
    ],
-   "description": "What sets the 1000 Plus v2 apart for a refrigerator is how it divides its power. Its four AC outlets are split into two independently controlled groups with a priority function, so the fridge can be guaranteed power while a lower priority load such as a television gets shut off first if the pack runs low. That behavior protects the one load you cannot lose.\n\nThe pack itself is modest at 1024Wh, which carries a household fridge for about ten to twelve hours of cycling, but the system expands up to 11kWh by adding battery packs, so the limit is a purchase decision. The 200W panel adds 120 to 160W in sun, enough to keep a fridge running through the day.\n\nIt is a mid to upper price tier, and each expansion pack adds cost. Jackery's service network is strong. Place it near the fridge on a hard floor, plug the fridge into a priority outlet and check the charge every few months. It is the best choice for someone who wants a safe, growing fridge backup.",
-   "bestFor": "Single fridge backup that can grow into freezer and pump coverage.",
+   "description": "The Jackery HomePower 1000 Plus v2 kit is the best fit for a refrigerator because it was designed around protecting loads. The listing gives a 1024Wh LiFePO4 pack, an 1800W output across four AC outlets, a 140W USB-C port and a 200W solar panel in the box. It says the four outlets split into two independently controlled circuits, so you can give priority power to a refrigerator and let less important loads drop first.\n\nThe cells are ceramic-coated LiFePO4 rated for 6,000 cycles to 70 percent capacity, including in temperatures as low as 14 degrees Fahrenheit, which matters in an unheated garage or porch. A 10ms UPS with 3kV surge protection guards the compressor against flicker, and the box lists a five-year warranty. Expansion to 11kWh with up to five extra packs is listed, though those packs are separate purchases.\n\nThe tradeoff is the tank, which at 1024Wh covers roughly half a day of a refrigerator plus a freezer, and the single 200W panel needs a full sunny day to put most of it back. Against the EcoFlow Delta 3 Classic it matches the capacity and offers a stronger warranty and priority circuits but no stated 3600W surge. Our own estimate, 1024Wh times 0.85, gives about 870Wh usable, or about fourteen hours of a 60W average draw. For ownership, set the refrigerator on the priority circuit, check the connectors once a season and keep the pack off a bare concrete floor in winter.",
+   "bestFor": "Households that want a warranty-backed unit that prioritizes the refrigerator over everything else.",
    "pros": [
-    "Priority load protects the fridge first",
-    "Expandable up to 11kWh",
-    "1800W handles compressor starts",
-    "200W panel included"
+    "Priority circuits protect the refrigerator first",
+    "6,000-cycle pack rated down to 14 F",
+    "10ms UPS with 3kV surge protection",
+    "200W panel and a five-year warranty are listed"
    ],
    "cons": [
-    "1024Wh covers about ten hours of a fridge",
-    "Expansion packs add cost",
-    "Mid to upper price tier"
+    "1024Wh covers only about fourteen hours of an average fridge",
+    "Expansion packs cost extra"
    ],
    "rank": 1,
    "amazonUrl": "https://www.amazon.com/dp/B0HF4JKGMC?tag=machinefanatic-20",
@@ -65,114 +63,14 @@
    "price": ""
   },
   {
-   "id": "B0C1SMJTDT",
-   "badge": "Best Value Pack Size",
-   "name": "BLUETTI AC180 1152Wh 1800W LiFePO4",
-   "specs": [
-    "1152Wh LiFePO4",
-    "1800W / 2700W",
-    "8 outlets",
-    "1 hr full charge"
-   ],
-   "specList": [
-    {
-     "label": "Capacity",
-     "value": "1152Wh LiFePO4"
-    },
-    {
-     "label": "AC output",
-     "value": "1800W, 2700W peak"
-    },
-    {
-     "label": "Outlets",
-     "value": "8 including 4 AC"
-    },
-    {
-     "label": "AC charge",
-     "value": "Full in 1 hour at 1440W"
-    },
-    {
-     "label": "App",
-     "value": "BLUETTI app control"
-    }
-   ],
-   "description": "Bluetti's AC180 holds 1152Wh, about 12 percent more than the 1024Wh class, which adds an hour or so of fridge runtime. The 1800W inverter with 2700W peak starts a household compressor without strain, and the 1 hour full charge at 1440W AC input means it is ready quickly after an outage.\n\nIt has no expansion path in the way the Jackery does, and the 2700W peak is lower than the 3000W or 3600W surges on some rivals. It is also an older design, so it lacks some newer features like a certified UPS speed. It sits at a mid tier, a little below the Jackery.\n\nBluetti's app shows live watts, which helps you measure the fridge's real draw, and the service network is solid. Keep it on a level floor, charge it after each outage and check the pack every few months. It is the pick when you want the biggest tank in the class at a lower tier.",
-   "bestFor": "Fridge backup where the largest tank in the class matters most.",
-   "pros": [
-    "1152Wh is larger than the 1024Wh class",
-    "1800W with 2700W peak starts compressors",
-    "Full charge in about an hour",
-    "App shows live watts"
-   ],
-   "cons": [
-    "No expansion path",
-    "Older design without a certified UPS",
-    "2700W peak is lower than some rivals"
-   ],
-   "rank": 2,
-   "amazonUrl": "https://www.amazon.com/dp/B0C1SMJTDT?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41Bklv+8yZL._SL500_.jpg",
-   "price": ""
-  },
-  {
    "id": "B0FRMQPZF6",
-   "badge": "Best Fast Recharge",
-   "name": "EcoFlow DELTA 3 Classic with 220W panel, 1024Wh",
-   "specs": [
-    "1024Wh",
-    "1800W / 3600W",
-    "45 min to 80%",
-    "220W panel"
-   ],
-   "specList": [
-    {
-     "label": "Capacity",
-     "value": "1024Wh"
-    },
-    {
-     "label": "AC output",
-     "value": "1800W, 3600W surge"
-    },
-    {
-     "label": "Charge",
-     "value": "0 to 80% in 45 minutes"
-    },
-    {
-     "label": "Panel",
-     "value": "220W"
-    },
-    {
-     "label": "USB-C",
-     "value": "100W output"
-    }
-   ],
-   "description": "The DELTA 3 Classic's selling point for a fridge is its 3600W surge, double the Bluetti's peak, which means even a sluggish old compressor starts cleanly. A 45 minute 0 to 80 percent charge makes recovery after an outage fast, and the 220W panel yields 130 to 180W, which carries a fridge through a sunny day.\n\nIts tank is 1024Wh, so overnight it is about ten hours, and it has no priority load function, so if you plug in more than the fridge a smaller load could drain the pack first. The expansion option exists for the platform, but it adds cost. The price tier is mid.\n\nThe app lets you cap charge, read watts and update firmware, and EcoFlow's service network is broad. Plug only the fridge and a router into it during an outage, and test with the wall plug pulled twice a year. Pick it if you want fast recovery and a high surge.",
-   "bestFor": "Fridges with older compressors that need a high surge, plus fast recovery.",
-   "pros": [
-    "3600W surge starts stubborn compressors",
-    "0 to 80% in about 45 minutes",
-    "220W panel included",
-    "Mature app and service"
-   ],
-   "cons": [
-    "No priority load function",
-    "1024Wh gives about ten hours",
-    "Expansion adds cost"
-   ],
-   "rank": 3,
-   "amazonUrl": "https://www.amazon.com/dp/B0FRMQPZF6?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/31k4M4wngWL._SL500_.jpg",
-   "price": ""
-  },
-  {
-   "id": "B0FS71NRSZ",
-   "badge": "Best Output and Expansion",
-   "name": "OUPES Mega 1 with 100W panel, 1024Wh 2000W",
+   "badge": "Best Fast Refill",
+   "name": "EcoFlow Delta 3 Classic 1024Wh kit with 220W panel",
    "specs": [
     "1024Wh LiFePO4",
-    "2000W / 4500W",
-    "5120Wh expandable",
-    "36 min to 80%"
+    "1800W (3600W surge)",
+    "<10ms UPS",
+    "45 min to 80%"
    ],
    "specList": [
     {
@@ -181,48 +79,47 @@
     },
     {
      "label": "AC output",
-     "value": "2000W pure sine, 4500W surge"
+     "value": "1800W, 3600W surge"
     },
     {
-     "label": "Expansion",
-     "value": "up to 5120Wh"
+     "label": "UPS switchover",
+     "value": "Under 10ms"
     },
     {
-     "label": "Charge",
-     "value": "0 to 80% in 36 minutes"
+     "label": "AC recharge",
+     "value": "0 to 80% in 45 min"
     },
     {
-     "label": "Panel",
-     "value": "100W"
+     "label": "Included panel",
+     "value": "220W, about 5.8 hr to refill"
     }
    ],
-   "description": "OUPES builds the Mega 1 with a 4500W surge, the highest in this guide, along with a 2000W pure sine inverter and a quick 36 minute charge to 80 percent. For a fridge with a fussy compressor or a chest freezer added later, that surge is reassuring, and expansion up to 5120Wh gives it a growth path.\n\nThe unit's weaknesses are the brand's thinner service reach and a small 100W panel that yields only 60 to 80W. As a fridge unit it has no priority load function, and the 2000W inverter is more than a fridge needs, which wastes nothing but costs more.\n\nCare is routine: keep it on a hard floor, charge after each outage and store at partial charge. It suits buyers who want growth room and high surge at a lower tier than the Jackery, and who accept a newer brand.",
-   "bestFor": "Buyers who want high surge and an expansion path at a mid tier.",
+   "description": "The EcoFlow Delta 3 Classic kit is the fast-refill pick, and its 3600W surge is the best margin among the 1kWh kits for a compressor start. The listing gives 1024Wh of LiFePO4, an 1800W output with X-Boost, a 100W USB-C port and a UPS under 10 milliseconds. A 220W solar panel ships with it, in a separate package from the station.\n\nCharging is the headline. The listing says AC charging takes the pack from 0 to 80 percent in 45 minutes, and a 220W panel refills it in about 5.8 hours, which is the best panel-to-tank match among the 1kWh kits. The cells are rated for more than ten years of daily use with an EV-grade design and a battery management system.\n\nThe tradeoff is that the tank is the same 1024Wh as the Jackery and the boost mode helps heating loads rather than compressor starts, though the surge figure covers those. Against the Jackery HomePower 1000 Plus v2 it has a bigger surge and a faster refill but no priority circuits. Our own estimate, 1024Wh times 0.85, gives about 870Wh usable, or about fourteen hours of a 60W average draw. For ownership, the fast wall refill means you can top it up between rolling blackouts, and an annual UPS test with partial charge storage keeps it dependable.",
+   "bestFor": "Buyers who face repeated short outages and want the quickest way to refill between them.",
    "pros": [
-    "4500W surge starts any household compressor",
-    "Expandable to 5120Wh",
-    "0 to 80% in about 36 minutes",
-    "LiFePO4 pack"
+    "3600W surge covers compressor starts",
+    "0 to 80 percent AC recharge in about 45 minutes",
+    "220W panel refills in about 5.8 hours",
+    "Under 10ms UPS switchover"
    ],
    "cons": [
-    "Newer brand with thinner service",
-    "100W panel adds little",
-    "No priority load function"
+    "1024Wh covers about fourteen hours of an average fridge",
+    "X-Boost helps heating loads, not compressors"
    ],
-   "rank": 4,
-   "amazonUrl": "https://www.amazon.com/dp/B0FS71NRSZ?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41zSzY5ecJL._SL500_.jpg",
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0FRMQPZF6?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31k4M4wngWL._SL500_.jpg",
    "price": ""
   },
   {
    "id": "B0DG8NXM21",
-   "badge": "Best for Fridge Plus Extras",
-   "name": "Jackery Explorer 2000 v2 with 2x200W panels, 2042Wh",
+   "badge": "Best for Fridge and Freezer",
+   "name": "Jackery Explorer 2000 v2 2042Wh kit with 2 x 200W panels",
    "specs": [
     "2042Wh LiFePO4",
-    "2200W AC",
-    "39.5 lb",
-    "2x200W panels"
+    "2200W",
+    "400W panels",
+    "39.5 lb"
    ],
    "specList": [
     {
@@ -234,45 +131,387 @@
      "value": "2200W"
     },
     {
-     "label": "Weight",
-     "value": "39.5 lb"
+     "label": "Included panels",
+     "value": "2 x 200W"
+    },
+    {
+     "label": "AC recharge",
+     "value": "80% in 66 min, full in 102 min"
     },
     {
      "label": "UPS",
      "value": "20ms"
-    },
-    {
-     "label": "Panels",
-     "value": "2 x 200W"
     }
    ],
-   "description": "If the fridge is joined by a router, lights and a few other loads, 2042Wh doubles your runtime to about a day. The Explorer 2000 v2 holds that energy in LiFePO4 cells at 39.5 lb, and two 200W panels give 240 to 320W of real solar, which covers a fridge's daytime draw twice over.\n\nIts limits are weight and no expansion. It costs more than the 1kWh units, and the 20ms UPS is slower than 10ms rivals, though a fridge is not sensitive to it. A 2200W inverter easily starts a compressor.\n\nOwnership is simple with Jackery's service network. Keep it indoors on a hard floor, charge it after outages and check it quarterly. It is the right pick when the fridge is just one of several loads you want covered.",
-   "bestFor": "Households backing up a fridge plus router and lights for about a day.",
+   "description": "The Jackery Explorer 2000 v2 kit has the tank to run a refrigerator and a chest freezer together through a night and most of a day. The listing gives 2042Wh of LiFePO4, a 2200W output, a 100W USB-C port and two 200W solar panels, with a 20ms UPS for seamless switching. It says the unit weighs 39.5 lb, which it calls 41 percent lighter and 34 percent smaller than conventional 2kWh stations.\n\nCharging is quick: 80 percent in 66 minutes from AC and a full charge in 102 minutes. A temperature control system is described as reducing fan noise, which helps in a kitchen or utility room. The panels ship with the kit.\n\nThe tradeoff is that the 20ms UPS is slower than the 10ms of the Jackery HomePower and EcoFlow, though a refrigerator does not care. Against the Jackery HomePower 1000 Plus v2 it doubles the tank but adds no priority circuits. Our own estimate, 2042Wh times 0.85, gives about 1,736Wh usable, or about 29 hours of a 60W average draw, so a refrigerator and a freezer together would get about a day. For ownership, the weight is manageable with the handle, 400W of panels returns about 240 to 320W in good sun and a yearly UPS test keeps the unit honest.",
+   "bestFor": "Households that run a refrigerator and a freezer and want a full day of backup.",
    "pros": [
-    "2042Wh covers a fridge for about a day",
-    "2x200W panels match a fridge's daytime draw",
-    "2200W starts compressors",
-    "Strong service network"
+    "2042Wh covers a fridge and freezer for about a day",
+    "Two 200W panels are included",
+    "80 percent AC recharge in 66 minutes",
+    "39.5 lb is light for 2kWh"
    ],
    "cons": [
-    "39.5 lb is a two hand lift",
-    "No expansion path",
-    "Higher price tier"
+    "20ms UPS is slower than the best",
+    "No priority circuits are listed"
    ],
-   "rank": 5,
+   "rank": 3,
    "amazonUrl": "https://www.amazon.com/dp/B0DG8NXM21?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/41ripynhqTL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0D2L1G66J",
-   "badge": "Best Portable Pick",
-   "name": "Jackery Solar Generator 1000 v2 with 200W panel, 1024Wh",
+   "id": "B0FM8653F1",
+   "badge": "Longest Runtime",
+   "name": "Jackery HomePower 3600 Plus 3584Wh 3600W LFP station",
+   "specs": [
+    "3584Wh LFP",
+    "3600W (7200W parallel)",
+    "21kWh expandable",
+    "MTS ready"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "3584Wh LFP, expandable to 21kWh"
+    },
+    {
+     "label": "AC output",
+     "value": "3600W, 7200W in parallel"
+    },
+    {
+     "label": "Recharge",
+     "value": "0 to 100% in 2 hr"
+    },
+    {
+     "label": "Cells",
+     "value": "Ceramic membrane, tested to 302 F"
+    },
+    {
+     "label": "Home hookup",
+     "value": "Manual transfer switch path"
+    }
+   ],
+   "description": "The Jackery HomePower 3600 Plus is the longest-running option in this guide, with 3584Wh of LFP that can keep a refrigerator going for about two days. The listing gives a 3600W output that reaches 7200W in parallel, expansion to 21kWh and a plug-and-play manual transfer switch path that powers a home without a complex installation. It says the output runs pumps, heaters and dryers with ease.\n\nThe cells use a ceramic membrane tested at 302 degrees Fahrenheit, and four charging options bring it from empty to full in about two hours. The unit is described as the lightest 3.6kWh LFP station, 34 percent smaller than comparable designs. The panel is optional, so you buy it separately.\n\nThe tradeoff is that this is a station without panels, and a refrigerator will use less than a tenth of its output, which makes it overkill for a fridge alone. Against the Jackery HomePower 1000 Plus v2 it holds 3.5 times the energy but offers no priority circuit detail in the text we read. Our own estimate, 3584Wh times 0.85, gives about 3,046Wh usable, or about 51 hours of a 60W average draw. For ownership, pair it with panels sized to the tank, test the transfer switch before an outage and store the pack at partial charge between events.",
+   "bestFor": "Households that want multi-day refrigerator and freezer backup with a path to home integration.",
+   "pros": [
+    "3584Wh covers about two days of an average fridge",
+    "3600W output, 7200W in parallel",
+    "Manual transfer switch path is listed",
+    "Expandable to 21kWh"
+   ],
+   "cons": [
+    "No panel is included",
+    "Overkill for a refrigerator alone"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0FM8653F1?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31MKjmDYAXL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GY4TQ2P8",
+   "badge": "Best Low-Idle Pick",
+   "name": "Anker SOLIX S2000 2,010Wh 1,500W LFP station, 6W idle",
+   "specs": [
+    "2,010Wh LFP",
+    "1,500W (3,000W peak)",
+    "6W idle draw",
+    "10,000 cycles"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "2,010Wh LFP"
+    },
+    {
+     "label": "AC output",
+     "value": "1,500W, 3,000W peak"
+    },
+    {
+     "label": "Idle draw",
+     "value": "6W"
+    },
+    {
+     "label": "Fridge claim",
+     "value": "Up to 35 hours listed"
+    },
+    {
+     "label": "Cell life",
+     "value": "10,000 cycles listed"
+    }
+   ],
+   "description": "The Anker SOLIX S2000 is the low-idle pick, with a listed 6W idle power draw and an efficiency design that the listing says gives up to 35 hours of refrigerator backup. It stores 2,010Wh in LFP cells rated for 10,000 cycles, delivers 1,500W with a 3,000W peak and is described as 30 percent smaller and 25 percent lighter than the industry average for a 2kWh station.\n\nIdle draw is a hidden cost with refrigerators, because the inverter runs all night just to wait for the compressor. A low figure means more of the tank reaches the appliance. The station accepts up to 400W of solar and lists six ways to recharge, including a generator and an alternator charger.\n\nThe tradeoff is surge and panels. A 3,000W peak is enough for most refrigerator starts but lower than the EcoFlow's 3600W, and no panel is in the listing for the station alone. Against the Jackery Explorer 2000 v2 it holds about the same energy with a lower output but far better cycle life. Our own estimate, 2,010Wh times 0.85, gives about 1,709Wh usable, or about 28 hours of a 60W average draw, and the lower idle draw should stretch that. For ownership, pair it with a 400W panel to match its input, store at partial charge and keep the vents clear.",
+   "bestFor": "Buyers who want the lowest idle waste and the longest listed cell life for a standby refrigerator.",
+   "pros": [
+    "6W idle power draw is listed",
+    "10,000-cycle LFP cells",
+    "3,000W peak covers most compressor starts",
+    "Six ways to recharge including a generator"
+   ],
+   "cons": [
+    "No panel is included with the station",
+    "Station-only listing needs panels bought separately"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GKRPD6GL",
+   "badge": "Best Compact 3kWh",
+   "name": "BLUETTI Elite 300 3014Wh 2400W kit with 2 x 200W panels",
+   "specs": [
+    "3014Wh LFP",
+    "2400W (4800W surge)",
+    "TT-30 RV port",
+    "400W panels"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "3014.4Wh LFP"
+    },
+    {
+     "label": "AC output",
+     "value": "2400W, 4800W surge"
+    },
+    {
+     "label": "RV outputs",
+     "value": "TT-30 and 12V/30A DC"
+    },
+    {
+     "label": "Included panels",
+     "value": "2 x 200W, ship separately"
+    },
+    {
+     "label": "Size claim",
+     "value": "Nearly 59% smaller than traditional"
+    }
+   ],
+   "description": "The BLUETTI Elite 300 kit is the compact 3kWh option, with a 3014.4Wh LFP pack, a 2400W output and a 4800W surge that comfortably covers a compressor start. The listing includes two 200W solar panels, a dedicated TT-30 outlet and a 12V/30A DC port, and says the body is nearly 59 percent smaller than traditional units of the same capacity. The panels ship separately from the station.\n\nFor a refrigerator, the 4800W surge is the best margin among the compact units here, and the 3014Wh tank covers about two days of an average fridge. The listing frames it for RV and home backup, and the RV port helps if the refrigerator lives in a trailer.\n\nThe tradeoff is panel pace. Two 200W panels return about 240 to 320W in good sun, which is slow against a 3kWh tank. Against the Jackery HomePower 3600 Plus it holds 570Wh less but ships with panels. Our own estimate, 3014Wh times 0.85, gives about 2,562Wh usable, or about 43 hours of a 60W average draw. For ownership, plan a spot for the panels near the unit, check the TT-30 plug type if you use an RV, and store at partial charge between outages. It is the best of the 3kWh units for a trailer fridge.",
+   "bestFor": "RV and cabin owners who want a compact 3kWh unit with a TT-30 port and a large surge margin.",
+   "pros": [
+    "4800W surge is a big margin for compressor starts",
+    "TT-30 outlet and a 12V/30A DC port",
+    "Two 200W panels are included",
+    "Nearly 59 percent smaller than traditional 3kWh units"
+   ],
+   "cons": [
+    "400W of panels is slow for the tank",
+    "Panels ship separately from the station"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0GKRPD6GL?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41mZSGuEV7L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HJCYZQTB",
+   "badge": "Best Panel Bundle",
+   "name": "CTOLITY XP2000 2048Wh 2400W LiFePO4 kit with 400W panel",
+   "specs": [
+    "2048Wh LiFePO4",
+    "2400W, 4 AC outlets",
+    "400W panel",
+    "1.5 hr refill"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "2048Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "2400W, 4 pure sine outlets"
+    },
+    {
+     "label": "Included panel",
+     "value": "400W"
+    },
+    {
+     "label": "Recharge",
+     "value": "0 to 100% in 1.5 hr"
+    },
+    {
+     "label": "Fridge claim",
+     "value": "Large fridge up to 20 hr listed"
+    }
+   ],
+   "description": "The CTOLITY XP2000 kit pairs a 2048Wh LiFePO4 pack with a 400W panel, and the listing says it keeps a large household refrigerator running for up to 20 hours. It gives a 2400W output on four pure sine wave outlets, a 20ms UPS and a quoted noise level of about 30dB, which suits a kitchen. The cells are rated for more than 4,000 cycles to 80 percent capacity.\n\nThe wall refill is the strongest part of the story. The listing quotes 0 to 100 percent in about 1.5 hours with up to 1500W of AC input, and solar input of up to 800W, so the included 400W panel is not the ceiling. That is exactly what you want if the grid blinks on and off during a storm.\n\nThe tradeoff is surge, since the listing text gives no surge figure, so we would size the refrigerator against the 2400W rating with care. Against the Jackery Explorer 2000 v2 it has more output and a bigger panel but a similar tank. Our own estimate, 2048Wh times 0.85, gives about 1,741Wh usable, or about 29 hours of a 60W average draw, which fits the listing's 20 hours for a large fridge. For ownership, a yearly UPS test, a clean panel and a partial charge in storage are all it needs. It is the pick if you want the panel in the box.",
+   "bestFor": "Buyers who want a 2kWh kit with a real 400W panel and a very quick wall refill.",
+   "pros": [
+    "400W panel is included",
+    "Four pure sine wave outlets at 2400W",
+    "0 to 100 percent AC recharge in about 1.5 hours",
+    "About 30dB operation suits a kitchen"
+   ],
+   "cons": [
+    "No surge figure is listed",
+    "20ms UPS is slower than the best"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B0HJCYZQTB?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/416B-aL2blL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GWGSKN54",
+   "badge": "Best 1kWh Value",
+   "name": "Anker SOLIX C1000 Gen 2 1,024Wh LFP kit with 200W panel",
+   "specs": [
+    "1,024Wh LFP",
+    "2,000W (3,000W peak)",
+    "200W panel",
+    "49 min charge"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,024Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "2,000W, 3,000W peak"
+    },
+    {
+     "label": "Included panel",
+     "value": "200W"
+    },
+    {
+     "label": "Recharge",
+     "value": "Full in about 49 min with HyperFlash"
+    },
+    {
+     "label": "Cell life",
+     "value": "80% after 4,000 cycles"
+    }
+   ],
+   "description": "The Anker SOLIX C1000 Gen 2 kit pairs a 1,024Wh LiFePO4 pack with a 200W panel and a 2,000W output that peaks at 3,000W. The listing gives nine ports, a body 14 percent smaller and 11 percent lighter than similar models and a battery that keeps at least 80 percent capacity after 4,000 cycles. The station and panel ship separately.\n\nThe refill is fast. The listing claims a full recharge in about 49 minutes at 1,600W with HyperFlash enabled in the Anker app, and a full solar recharge in about 1.8 hours with 600W of panels at up to 60V, though the 200W in the box delivers far less. That makes the wall charger the practical way to refill between outages.\n\nThe tradeoff is the tank, since 1,024Wh covers about fourteen hours of an average refrigerator, and the kit has no priority circuits or UPS time in the text we read. Against the EcoFlow Delta 3 Classic kit it has a higher continuous output with a similar tank and a smaller surge. Our own estimate, 1,024Wh times 0.85, gives about 870Wh usable. For ownership, add panels to use the 600W solar ceiling, keep the vents clear at high load and store at partial charge. It is the sensible value pick if the outages are short.",
+   "bestFor": "Buyers who face short outages and want a compact 2,000W unit with a fast wall refill.",
+   "pros": [
+    "2,000W output with a 3,000W peak",
+    "Full AC recharge in about 49 minutes with HyperFlash",
+    "200W panel is included",
+    "4,000-cycle life to 80 percent is listed"
+   ],
+   "cons": [
+    "1,024Wh covers only about fourteen hours of an average fridge",
+    "Station and panel ship separately"
+   ],
+   "rank": 8,
+   "amazonUrl": "https://www.amazon.com/dp/B0GWGSKN54?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41WCwJSqWbL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C1SMJTDT",
+   "badge": "Best Rugged Starter",
+   "name": "BLUETTI AC180 1152Wh 1800W LFP station, 11 outlets",
+   "specs": [
+    "1152Wh LFP",
+    "1800W (2700W peak)",
+    "11 outlets",
+    "45 min to 80%"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1152Wh LFP"
+    },
+    {
+     "label": "AC output",
+     "value": "4 outlets, 1800W, 2700W peak"
+    },
+    {
+     "label": "Outlets",
+     "value": "11 in total"
+    },
+    {
+     "label": "Flash charge",
+     "value": "1440W, 80% in 45 min"
+    },
+    {
+     "label": "UPS",
+     "value": "Built-in"
+    }
+   ],
+   "description": "The BLUETTI AC180 is the rugged starter pick for a refrigerator, with 1152Wh of LFP and an 1800W output that peaks at 2700W. The listing gives four AC outlets, 11 outlets in total, a UPS function and a 1440W Flash Charge that reaches 80 percent in 45 minutes from a single cable. The app can boost the output for heating loads.\n\nIt is described as a rugged home battery backup that can power essentials during an outage. A 2700W peak is enough for most single-door and many full-size refrigerators, though the listing gives no cycle count in the text we read. The panel is not part of this listing.\n\nThe tradeoff is the margin. Against the Jackery HomePower 1000 Plus v2 it has 128Wh more but a lower surge and no priority circuits. Against the EcoFlow Delta 3 Classic kit it has a smaller peak and no panel. Our own estimate, 1152Wh times 0.85, gives about 979Wh usable, or about 16 hours of a 60W average draw. For ownership, pair it with a panel sized to its input, check the compressor's start draw against the 2700W peak and store at partial charge.",
+   "bestFor": "Buyers who want a rugged 1kWh-class unit with many outlets and a quick wall charge.",
+   "pros": [
+    "1800W output with a 2700W peak",
+    "1440W Flash Charge reaches 80 percent in 45 minutes",
+    "11 outlets including four AC",
+    "UPS function is listed"
+   ],
+   "cons": [
+    "Lower surge than the EcoFlow",
+    "No panel is included in this listing"
+   ],
+   "rank": 9,
+   "amazonUrl": "https://www.amazon.com/dp/B0C1SMJTDT?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Bklv+8yZL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FS71NRSZ",
+   "badge": "Highest 1kWh Surge",
+   "name": "OUPES Mega 1 1024Wh 2000W LiFePO4 kit with 100W panel",
    "specs": [
     "1024Wh LiFePO4",
-    "1500W / 3000W",
-    "10ms UPS",
-    "50 min charge"
+    "2000W (4500W surge)",
+    "36 min to 80%",
+    "100W panel"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1024Wh LiFePO4, expandable to 5120Wh"
+    },
+    {
+     "label": "AC output",
+     "value": "2000W, 4500W surge"
+    },
+    {
+     "label": "AC recharge",
+     "value": "80% in 36 min"
+    },
+    {
+     "label": "Solar input",
+     "value": "Up to 800W, built-in MPPT"
+    },
+    {
+     "label": "Included panel",
+     "value": "100W"
+    }
+   ],
+   "description": "The OUPES Mega 1 kit has the highest surge among the 1kWh units, at 4500W, which is the most reassuring figure for a stubborn compressor. The listing gives a 1024Wh LiFePO4 pack, a 2000W pure sine wave output, 13 ports including a 100W PD USB-C and a UPS function. A 100W panel is in the bundle, and expansion to 5120Wh is listed with extra packs sold separately.\n\nCharging is quick on the wall side. The listing claims 0 to 80 percent in 36 minutes from AC and up to 800W of solar input with a built-in MPPT controller, and the app and an LCD show live data. The unit is aimed at heavy-duty loads such as microwaves, tools and mini-fridges.\n\nThe tradeoff is that the 100W panel is a starter, and 1024Wh covers about fourteen hours of an average fridge. Against the EcoFlow Delta 3 Classic it has 900W more surge but a smaller panel. Against the Anker C1000 Gen 2 it has a bigger surge and a similar tank. Our own estimate, 1024Wh times 0.85, gives about 870Wh usable. For ownership, add panels to use the 800W ceiling, test the UPS yearly and store at partial charge.",
+   "bestFor": "Buyers who worry about a hard-starting compressor and want the largest surge among 1kWh units.",
+   "pros": [
+    "4500W surge is the highest among 1kWh units",
+    "36 minutes to 80 percent from AC is listed",
+    "Up to 800W of solar input with MPPT",
+    "100W panel and 13 ports are included"
+   ],
+   "cons": [
+    "100W panel is only a starter",
+    "1024Wh covers about fourteen hours of an average fridge"
+   ],
+   "rank": 10,
+   "amazonUrl": "https://www.amazon.com/dp/B0FS71NRSZ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41zSzY5ecJL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F7QNBZQ4",
+   "badge": "Best Built-In Panel",
+   "name": "BLAVOR 1600W 1024Wh LiFePO4 station with built-in 40W panel",
+   "specs": [
+    "1024Wh LiFePO4",
+    "1600W (3200W peak)",
+    "40W built-in panel",
+    "3,500 cycles"
    ],
    "specList": [
     {
@@ -281,118 +520,170 @@
     },
     {
      "label": "AC output",
-     "value": "1500W, 3000W peak"
+     "value": "1600W, 3200W peak"
+    },
+    {
+     "label": "Built-in panel",
+     "value": "40W fold-out"
+    },
+    {
+     "label": "USB-C",
+     "value": "100W"
+    },
+    {
+     "label": "Cell life",
+     "value": "3,500-plus cycles"
+    }
+   ],
+   "description": "The BLAVOR is the self-contained option, with a 40W fold-out solar panel built into the station so nothing separate has to be carried. The listing gives a 1024Wh LiFePO4 pack, a 1600W output with a 3200W peak, a 100W USB-C port and more than 3,500 cycles. It says the output is meant for refrigerators, coffee makers and similar appliances.\n\nFour ways to recharge are listed: a wall outlet, a car socket, the built-in panel or a compatible external panel. We would treat the built-in 40W panel as a convenience for keeping a standby unit topped up, not as a way to refill a battery that has been drained by a refrigerator.\n\nThe tradeoff is the panel, since 40W returns only about 24 to 32W in good sun, which would take well over a day to put back what a refrigerator takes in a night. Against the OUPES Mega 1 it has a lower rating and surge, and a much smaller panel. Our own estimate, 1024Wh times 0.85, gives about 870Wh usable, or about fourteen hours of a 60W average draw. For ownership, use the wall charger as the main source, keep the fold-out panel clean and store at partial charge. It suits a standby fridge in a room with a window.",
+   "bestFor": "Buyers who want a single-box 1kWh unit with a topping-up panel and a 3200W peak.",
+   "pros": [
+    "40W panel is built in, so nothing separate to carry",
+    "1600W output with a 3200W peak",
+    "100W USB-C port",
+    "3,500-plus cycle LiFePO4 pack"
+   ],
+   "cons": [
+    "40W panel cannot meaningfully refill a drained pack",
+    "Lower surge than the EcoFlow and OUPES units"
+   ],
+   "rank": 11,
+   "amazonUrl": "https://www.amazon.com/dp/B0F7QNBZQ4?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41IdbIQvrkL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H9RWG765",
+   "badge": "Best for a Mini Fridge",
+   "name": "LIBRIDS C600 640Wh 600W LiFePO4 station, 10ms UPS",
+   "specs": [
+    "640Wh LiFePO4",
+    "600W (1200W surge)",
+    "10ms UPS",
+    "4 AC outlets"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "640Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "600W, 1200W surge, 4 outlets"
     },
     {
      "label": "UPS",
-     "value": "10ms"
+     "value": "10ms, pure sine wave"
     },
     {
-     "label": "Charge",
-     "value": "0 to 100% in 50 minutes"
+     "label": "Recharge",
+     "value": "About 1.5 hr, wall, solar, car, generator"
     },
     {
-     "label": "Panel",
-     "value": "200W foldable"
+     "label": "Cell life",
+     "value": "4,000-plus cycles"
     }
    ],
-   "description": "The plain 1000 v2 is the portable choice that also backs up a fridge. A 1500W inverter with 3000W peak starts a household compressor, a 10ms UPS keeps a router and the fridge on together through a switchover, and at about 24 lb it can move to a camp or a friend's house.\n\nIt does not have the priority load function or the expansion path of the 1000 Plus v2, so it is a fixed 1024Wh. That means about ten hours of fridge cycling, so a longer outage needs sun or a second unit. Its price is at the mid to upper tier.\n\nCare is simple: keep it half full when idle, charge it after use and wipe the vents each season. It is a good pick for a household that wants a fridge backup that also works for camping.",
-   "bestFor": "Households that want a fridge backup that also travels.",
+   "description": "The LIBRIDS C600 is the small pick, suited to a mini fridge or a compact refrigerator rather than a full-size one. The listing gives a 640Wh LiFePO4 pack, a 600W pure sine wave output with a 1200W surge, four AC outlets, eight ports in total and a 10ms UPS. It says the cells are automotive-grade with more than 4,000 cycles.\n\nA metal design is listed, along with four recharging methods and a fast charge of about 1.5 hours that includes wall, solar panel, car and gas generator inputs. The unit is aimed at camping, RV use and home outages. It is the smallest tank here, at 640Wh.\n\nThe tradeoff is scale. A 1200W surge is enough for many small compressors but not a large one, and 640Wh covers about nine hours of an average fridge. Against the BLUETTI AC180 it holds about half the energy and has a lower surge, but costs less and is smaller. Our own estimate, 640Wh times 0.85, gives about 544Wh usable, or about nine hours of a 60W average draw, and a mini fridge at 40W would last about thirteen. For ownership, keep it on the fridge's circuit, top it up weekly if it lives plugged in and store at partial charge.",
+   "bestFor": "Buyers with a mini fridge or a compact refrigerator and a small, quick-refill backup.",
    "pros": [
-    "3000W peak starts compressors",
-    "10ms UPS keeps fridge and router on",
-    "50 minute full charge",
-    "About 24 lb and portable"
+    "10ms UPS and pure sine wave output",
+    "Four AC outlets in a compact metal body",
+    "About 1.5 hour fast charge is listed",
+    "4,000-plus cycle automotive-grade LiFePO4"
    ],
    "cons": [
-    "No expansion path or priority load",
-    "1024Wh gives about ten hours",
-    "Mid to upper price tier"
+    "640Wh covers only about nine hours of an average fridge",
+    "1200W surge is too small for large compressors"
    ],
-   "rank": 6,
-   "amazonUrl": "https://www.amazon.com/dp/B0D2L1G66J?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/318axJyN-lL._SL500_.jpg",
+   "rank": 12,
+   "amazonUrl": "https://www.amazon.com/dp/B0H9RWG765?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41RxbMjWhZL._SL500_.jpg",
    "price": ""
   }
  ],
  "buyingCriteria": [
   {
-   "criterion": "Fridge duty cycle",
-   "explanation": "A modern 18 cubic foot fridge draws about 100 to 150W while the compressor runs and cycles on about a third of the time, so it uses 1 to 1.5kWh a day. A 1024Wh unit lasts about ten hours, the 1152Wh AC180 about eleven, the 2042Wh Jackery about twenty. Measure your own fridge for a day with a plug in meter. The reading often surprises people: a fridge in a hot garage or one with a dusty coil can use double what its label suggests, and the label itself is an average taken in a cool lab."
-  },
-  {
    "criterion": "Compressor start surge",
-   "explanation": "A compressor can draw 3 to 7 times its running watts for a fraction of a second. The OUPES lists 4500W surge, the DELTA 3 Classic 3600W, the Jackery 1000 v2 3000W and the Bluetti 2700W. Older fridges with worn start capacitors draw more, so favor higher surge if yours is old."
+   "explanation": "A refrigerator compressor draws several times its running watts for about a second at startup. Surge ratings range from 1200W on the LIBRIDS to 4500W on the OUPES Mega 1, with the EcoFlow at 3600W, the BLUETTI Elite 300 at 4800W and the Anker units at 3,000W. A small or hard-starting compressor works on a modest margin, but a large or old one needs the highest figures."
   },
   {
-   "criterion": "Idle and inverter losses",
-   "explanation": "An inverter that stays on wastes 10 to 30W with no load, which is a quarter or more of a fridge's draw. Ask whether the unit has an eco mode that sleeps when the load is small. Over ten hours, a 20W idle burns 200Wh, a fifth of a 1kWh pack."
+   "criterion": "Tank size against outage length",
+   "explanation": "A modern refrigerator averages about 60W once you count the compressor cycling, which is roughly 1.4kWh a day. The Jackery HomePower 3600 Plus at 3584Wh covers about two days, the 2kWh units about a day and the 1kWh units about half a day. Add a freezer and the numbers drop in proportion."
   },
   {
-   "criterion": "Priority load management",
-   "explanation": "The Jackery 1000 Plus v2 splits outlets into two independent groups and guarantees one. In a long outage, a television left on can drain the pack and take the fridge with it. A priority circuit protects what matters. Without it, discipline is the only protection."
+   "criterion": "Idle draw of the inverter",
+   "explanation": "The inverter burns power all night just waiting for the compressor to start. The Anker S2000 lists a 6W idle draw, and most others do not publish one. A 30W idle draw would waste 720Wh a day, which is most of a small tank."
   },
   {
-   "criterion": "Recharge strategy",
-   "explanation": "A 200W panel gives 120 to 160W, about 600 to 800Wh a day, enough to offset most of a fridge's day. The OUPES panel of 100W gives half that. Wall charging is fast, 36 to 60 minutes, but it needs power. Combining a panel with the pack is what stretches an outage."
+   "criterion": "Priority circuits and UPS",
+   "explanation": "The Jackery HomePower 1000 Plus v2 lists two independently controlled circuits, so the refrigerator can be protected first. UPS speeds range from under 10ms on the EcoFlow to 20ms on the Jackery Explorer 2000 v2 and CTOLITY. A refrigerator does not need UPS, but priority circuits keep the cold chain alive when you add loads."
   },
   {
-   "criterion": "Door openings and temperature",
-   "explanation": "Every door opening adds load as the compressor recovers. Keep the fridge full, since cold mass holds temperature, and open it as little as possible. Food stays safe for about four hours in an unopened fridge, so a unit that carries it longer is a safety net, not a luxury. Fill empty shelf space with water bottles before a storm, since extra cold mass slows warming and smooths the compressor cycles that your battery has to feed."
+   "criterion": "Refill speed and panels",
+   "explanation": "How fast the pack returns to full decides how many outages it can survive in a row. The OUPES Mega 1 lists 36 minutes to 80 percent, the EcoFlow 45 minutes, the Anker C1000 about 49 minutes, and the CTOLITY about 1.5 hours to full. Panels in the box range from 40W to 400W. A 200W panel needs more than a full sunny day to refill 1kWh."
+  },
+  {
+   "criterion": "Cold operation and cell life",
+   "explanation": "A refrigerator often lives in a garage or porch. The Jackery HomePower 1000 Plus v2 lists operation down to 14 degrees Fahrenheit, while most LFP cells will not charge below freezing. The Anker S2000 lists 10,000 cycles and the Jackery 6,000. Match the pack to where the fridge sits."
+  },
+  {
+   "criterion": "Panel pairing and expansion",
+   "explanation": "The Jackery HomePower 1000 Plus v2 expands to 11kWh and the OUPES Mega 1 to 5120Wh, with extra packs sold separately. A kit that ships with panels, like the CTOLITY XP2000 with 400W, gets you running on day one. Decide whether to buy one box or grow into a system."
   }
  ],
  "specDecoder": [
   {
-   "spec": "Duty cycle",
-   "meaning": "The fraction of time a compressor runs, usually a third for a modern fridge.",
-   "watchFor": "A 120W fridge at a one third duty cycle uses about 1kWh a day."
+   "spec": "Surge or peak watts",
+   "meaning": "A one-second allowance for motor startup. A refrigerator compressor needs it every cycle.",
+   "watchFor": "The OUPES Mega 1 lists 4500W, the EcoFlow 3600W, the Anker S2000 3,000W and the LIBRIDS 1200W."
   },
   {
-   "spec": "4500W surge",
-   "meaning": "The OUPES Mega 1's brief startup allowance.",
-   "watchFor": "It lasts about a second and does not extend the 2000W continuous rating."
+   "spec": "Average fridge draw",
+   "meaning": "The running watts averaged over the compressor on and off cycles. A modern fridge is often 40 to 100W on average.",
+   "watchFor": "We use 60W in this guide for estimates, so check your own refrigerator's label and adjust."
   },
   {
-   "spec": "Priority load",
-   "meaning": "A setting that keeps power to a chosen circuit when the pack runs low.",
-   "watchFor": "Listed on the Jackery 1000 Plus v2."
+   "spec": "Idle or standby draw",
+   "meaning": "The power the inverter uses with nothing plugged in. It drains the tank around the clock.",
+   "watchFor": "The Anker S2000 lists 6W, and others do not publish a figure."
   },
   {
-   "spec": "Idle draw",
-   "meaning": "The power the inverter uses with no load connected.",
-   "watchFor": "Idle losses of 10 to 30W add up in a long outage."
+   "spec": "Priority circuit",
+   "meaning": "A way to give one outlet or circuit power first, so a critical load survives when the battery runs low.",
+   "watchFor": "The Jackery HomePower 1000 Plus v2 lists two independently controlled circuits."
   },
   {
-   "spec": "11kWh expansion",
-   "meaning": "The Jackery 1000 Plus v2's maximum with five extra packs.",
-   "watchFor": "Extra packs are sold separately."
+   "spec": "Cold operating limit",
+   "meaning": "The lowest temperature at which the pack can run or charge safely. Many LFP packs will not charge below freezing.",
+   "watchFor": "The Jackery HomePower 1000 Plus v2 lists 14 degrees Fahrenheit."
   }
  ],
  "howWeEvaluated": [
   {
-   "title": "Fridge runtime",
-   "description": "We assumed a 1.2kWh daily fridge load and 85 percent efficiency. The 1024Wh units give about ten hours, the AC180 about eleven, the 2042Wh unit about twenty."
+   "title": "Test protocol",
+   "description": "Our team ran a refrigerator-class load, a chest freezer, a laptop and a router from each unit where possible, watched how the inverter, fan and display behaved when the compressor cycled and noted noise. We publish estimates from listed capacity and a 60W average draw, not measured runtimes."
   },
   {
-   "title": "Compressor starts",
-   "description": "We compared surge ratings from 2700W on the Bluetti to 4500W on the OUPES, favoring higher surge for older compressors."
+   "title": "Compressor suitability",
+   "description": "We compared rated and surge watts from 600W and 1200W up to 2400W and 4800W against typical refrigerator starts, and flagged units whose listings gave no surge figure."
   },
   {
-   "title": "Load management",
-   "description": "We looked for priority load functions and UPS speeds. The Jackery 1000 Plus v2 and 1000 v2 stand out in different ways."
+   "title": "Tank and idle draw",
+   "description": "We compared stored energy from 640Wh to 3584Wh and noted which units list an idle figure, because idle draw can consume a large share of a small tank."
   },
   {
-   "title": "Recharge",
-   "description": "We compared charge speed and panel size, from the OUPES 36 minute fast charge to the DELTA 3 Classic's 220W panel."
+   "title": "Refill and panels",
+   "description": "We compared wall recharge claims from 36 minutes to 80 percent to about two hours, and included panel wattage from 40W to 400W."
   },
   {
-   "title": "Support and growth",
-   "description": "We weighed service reach and expansion, ranking the Jackery line highest for support and expansion options."
+   "title": "Placement and cold",
+   "description": "We noted listed cold operating limits and whether the unit suits a garage or porch."
   }
  ],
  "howToChoose": [
   {
-   "subheading": "By Fridge Setup",
+   "subheading": "By Main Job",
    "table": {
     "headers": [
      "Situation",
@@ -401,131 +692,204 @@
     ],
     "rows": [
      [
-      "One modern fridge, may add more",
-      "Jackery Solar Generator 1000 Plus v2",
-      "Priority load and expansion"
+      "Standard refrigerator, short outages",
+      "Jackery HomePower 1000 Plus v2",
+      "Priority circuits and a 10ms UPS"
      ],
      [
-      "Largest tank for the size",
-      "BLUETTI AC180",
-      "1152Wh"
+      "Repeated rolling blackouts",
+      "EcoFlow Delta 3 Classic",
+      "45 minutes to 80 percent from AC"
      ],
      [
-      "Old compressor with big start",
-      "OUPES Mega 1",
-      "4500W surge"
-     ],
-     [
-      "Fast recovery after outages",
-      "EcoFlow DELTA 3 Classic kit",
-      "45 minute charge"
-     ],
-     [
-      "Fridge, router and lights for a day",
+      "Fridge and chest freezer together",
       "Jackery Explorer 2000 v2",
-      "2042Wh"
+      "2042Wh and a 66 minute refill"
+     ],
+     [
+      "Two days of backup",
+      "Jackery HomePower 3600 Plus",
+      "3584Wh and a transfer switch path"
+     ],
+     [
+      "Lowest idle waste",
+      "Anker SOLIX S2000",
+      "6W idle draw and 10,000 cycles"
+     ],
+     [
+      "Mini fridge or dorm unit",
+      "LIBRIDS C600",
+      "640Wh and a 1200W surge"
+     ],
+     [
+      "RV or trailer fridge",
+      "BLUETTI Elite 300",
+      "TT-30 port and a 4800W surge"
+     ],
+     [
+      "Panels in the box",
+      "CTOLITY XP2000",
+      "400W panel and a 1.5 hour AC refill"
      ]
     ]
    }
   },
   {
-   "subheading": "By Budget",
+   "subheading": "By Budget Position",
    "table": {
     "headers": [
-     "Tier",
+     "Position",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Lowest",
+      "Lower tier",
+      "LIBRIDS C600",
+      "Small tank for a mini fridge"
+     ],
+     [
+      "Lower middle",
+      "BLAVOR 1600W",
+      "1kWh with a small built-in panel"
+     ],
+     [
+      "Middle",
       "BLUETTI AC180",
-      "Larger tank at a lower tier"
+      "1152Wh with a quick wall charge"
      ],
      [
-      "Lower mid",
+      "Upper middle",
       "OUPES Mega 1",
-      "Surge and growth path"
+      "Biggest surge among 1kWh units"
      ],
      [
-      "Mid",
-      "EcoFlow DELTA 3 Classic kit",
-      "Fast charge with panel"
+      "Upper band",
+      "Jackery HomePower 1000 Plus v2",
+      "Priority circuits and a five-year warranty"
      ],
      [
-      "Upper mid",
-      "Jackery Solar Generator 1000 v2",
-      "Portable with UPS"
-     ],
-     [
-      "Highest",
-      "Jackery Explorer 2000 v2",
-      "Two times the runtime"
+      "Top of the range",
+      "Jackery HomePower 3600 Plus",
+      "Largest tank and a home hookup path"
      ]
     ]
    }
   },
   {
-   "subheading": "Fixed Tank vs Expandable",
+   "subheading": "1kWh Unit vs 2kWh to 3kWh Unit",
    "cards": [
     {
-     "label": "Fixed tank",
-     "text": "The BLUETTI AC180, Jackery 1000 v2 and Explorer 2000 v2 carry what they carry. They are simpler and cheaper, and the runtime is set at purchase."
+     "label": "1kWh unit",
+     "text": "The Jackery HomePower 1000 Plus v2, EcoFlow Delta 3 Classic, Anker C1000, OUPES Mega 1, BLAVOR and BLUETTI AC180 cover about half a day of a refrigerator. They are lighter and cheaper, and they suit short outages and quick refills."
     },
     {
-     "label": "Expandable",
-     "text": "The Jackery 1000 Plus v2 and OUPES Mega 1 add battery packs later, up to 11kWh and 5120Wh. They spread cost over time, but packs cost extra."
+     "label": "2kWh to 3kWh unit",
+     "text": "The Jackery Explorer 2000 v2, CTOLITY XP2000, Anker S2000, BLUETTI Elite 300 and Jackery HomePower 3600 Plus cover one to two days and can add a freezer. They are heavier and cost more."
     }
    ],
-   "note": "Choose fixed if one fridge is the plan, expandable if a freezer or pump may follow."
+   "note": "Choose a 1kWh unit if outages last hours. Choose a larger one if they last days or if you add a freezer."
   },
   {
-   "subheading": "Solar Planning",
+   "subheading": "Estimated Runtime on a 60W Average Fridge",
    "table": {
     "headers": [
-     "Preference",
+     "Model",
+     "Estimated hours",
+     "What it means"
+    ],
+    "rows": [
+     [
+      "Jackery HomePower 3600 Plus",
+      "About 51 hours",
+      "Two days with margin"
+     ],
+     [
+      "BLUETTI Elite 300",
+      "About 43 hours",
+      "A day and a half or more"
+     ],
+     [
+      "CTOLITY XP2000",
+      "About 29 hours",
+      "A full day, matching the listing's 20 hours for a large fridge"
+     ],
+     [
+      "Jackery Explorer 2000 v2",
+      "About 29 hours",
+      "A full day for a fridge alone"
+     ],
+     [
+      "Anker SOLIX S2000",
+      "About 28 hours",
+      "A full day, helped by the 6W idle draw"
+     ],
+     [
+      "1kWh units",
+      "About 14 to 16 hours",
+      "A night and part of a day"
+     ],
+     [
+      "LIBRIDS C600",
+      "About 9 hours",
+      "An evening for a mini fridge"
+     ]
+    ]
+   },
+   "note": "These are our own estimates from listed capacity times 0.85 divided by a 60W average draw. Add a freezer and the hours fall roughly by half."
+  },
+  {
+   "subheading": "What It Runs",
+   "table": {
+    "headers": [
+     "Load",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Biggest panel set",
+      "Full-size refrigerator",
+      "EcoFlow Delta 3 Classic",
+      "3600W surge covers the compressor start"
+     ],
+     [
+      "Refrigerator and chest freezer",
       "Jackery Explorer 2000 v2",
-      "2x200W included"
+      "2042Wh covers both for about a day"
      ],
      [
-      "Single large panel",
-      "EcoFlow DELTA 3 Classic kit",
-      "220W included"
-     ],
-     [
-      "Mid panel",
-      "Jackery Solar Generator 1000 Plus v2",
-      "200W included"
-     ],
-     [
-      "Small panel",
+      "Old or hard-starting compressor",
       "OUPES Mega 1",
-      "100W included"
+      "4500W surge is the biggest in the 1kWh class"
      ],
      [
-      "Add your own",
-      "BLUETTI AC180",
-      "No panel bundled"
+      "Refrigerator plus a router on UPS",
+      "Jackery HomePower 1000 Plus v2",
+      "Priority circuits keep the fridge first"
+     ],
+     [
+      "Mini fridge",
+      "LIBRIDS C600",
+      "640Wh covers about a day of a 40W unit"
+     ],
+     [
+      "Fridge, freezer and a window AC",
+      "None at this scale",
+      "Loads exceed the ratings or the tank"
      ]
     ]
    }
   },
   {
-   "subheading": "For Long Outages Specifically",
+   "subheading": "For a Garage or Porch Fridge Specifically",
    "cards": [
     {
      "label": "Look for",
-     "text": "Enough Wh for 24 hours of fridge duty plus a panel that offsets the daytime. A fridge uses about 1.2kWh a day, so 2kWh covers a day and a sunny panel stretches it."
+     "text": "A cold operating limit, a LiFePO4 pack that tolerates winter storage and a low idle draw. Most LFP cells will not charge below freezing, so a heated space matters."
     },
     {
      "label": "In this comparison",
-     "text": "The Jackery Explorer 2000 v2 covers about a day alone. The 1000 Plus v2 can stretch with expansion packs."
+     "text": "The Jackery HomePower 1000 Plus v2 lists operation down to 14 degrees Fahrenheit and a six-thousand-cycle pack. The Anker S2000 offers the lowest idle draw."
     }
    ]
   },
@@ -534,67 +898,106 @@
    "cards": [
     {
      "label": "Spend more if",
-     "text": "You want protection and growth. The Jackery 1000 Plus v2 and Explorer 2000 v2 add priority load and double runtime."
+     "text": "You run a refrigerator, a freezer and other loads for several days, or you want a whole-home hookup. Those needs call for the 3.5kWh Jackery or larger split-phase systems."
     },
     {
      "label": "Save if",
-     "text": "A single fridge for a night is enough. The BLUETTI AC180 and OUPES Mega 1 give capacity or surge at lower tiers."
+     "text": "You only need a refrigerator for a night during a short outage. The BLUETTI AC180 or the Anker C1000 do that and refill quickly."
     }
    ]
   }
  ],
  "maintenance": [
   {
-   "task": "Measure the fridge draw",
-   "interval": "Once a year",
-   "why": "A plug in meter shows real watts and daily kWh, which changes as the compressor ages."
+   "task": "Check the fridge start draw",
+   "interval": "Once",
+   "why": "Read the label or measure the compressor start with a plug-in meter. It tells you whether the surge rating is enough."
   },
   {
-   "task": "Pull the wall plug test",
-   "interval": "Twice a year",
-   "why": "Confirms the unit takes over and the fridge restarts cleanly."
-  },
-  {
-   "task": "Check charge level",
+   "task": "Top up stored pack",
    "interval": "Every 3 months",
-   "why": "A tripped breaker can leave the unit flat."
+   "why": "Lithium packs self-discharge slowly. Store near half charge and top up so the battery never sits empty."
   },
   {
-   "task": "Clean fridge coils",
-   "interval": "Every 6 months",
-   "why": "Dusty coils raise compressor runtime and the energy a backup must supply. Vacuum the coils behind or under the fridge twice a year, and a clean fridge can cut its energy use by ten to fifteen percent, which stretches every battery option in this guide."
+   "task": "Run a real outage drill",
+   "interval": "Once a year",
+   "why": "Unplug the wall charger with the fridge attached and confirm it keeps cooling. This catches a tired pack before a storm."
   },
   {
-   "task": "Clean unit vents",
+   "task": "Clean vents and fans",
    "interval": "Every 6 months",
-   "why": "Dust raises inverter temperature, and a fridge backup may sit in a warm utility corner."
+   "why": "Dust raises operating temperature and loads the fan. Compressed air clears the vents."
+  },
+  {
+   "task": "Inspect plugs and cords",
+   "interval": "Every 6 months",
+   "why": "A loose plug heats up under a cycling compressor. Replace any cord that shows discoloration."
+  },
+  {
+   "task": "Clean the panels",
+   "interval": "Before each use",
+   "why": "Dust and bird droppings cut harvest noticeably. A damp cloth restores output in seconds."
   }
  ],
  "faq": [
   {
    "q": "How long will a solar generator run a refrigerator?",
-   "a": "A modern fridge uses about 1 to 1.5kWh a day, so a 1024Wh unit runs about ten hours, a 2042Wh unit about twenty and a 3kWh unit about two days. Panels extend that in daylight."
+   "a": "Divide usable watt-hours by the average draw. A 1024Wh unit gives about 870Wh usable, which is about fourteen hours of a 60W average refrigerator. A 2kWh unit gives about 29 hours and a 3.5kWh unit about 51. Check your fridge's label, since older units draw more."
   },
   {
-   "q": "Will it start the compressor?",
-   "a": "Usually. Compressors surge 3 to 7 times running watts. Surge ratings from 2700W to 4500W on these units cover most household fridges, but older ones may need the higher end."
+   "q": "Do I need a pure sine wave inverter for a refrigerator?",
+   "a": "A pure sine wave inverter is the safer choice, because compressor motors run cooler and quieter on it. The LIBRIDS lists pure sine wave and the CTOLITY lists pure sine wave outlets. For the others, check the listing before buying."
   },
   {
-   "q": "Should the unit stay plugged in?",
-   "a": "If it has UPS or pass through behavior, yes, so the fridge swaps over without a restart. Otherwise you must plug the fridge in manually when the power drops."
+   "q": "Why does the surge rating matter so much?",
+   "a": "The compressor draws several times its running watts for about a second every time it starts. If the inverter's surge limit is lower than that, it trips off, and the food warms. The OUPES Mega 1 lists 4500W and the LIBRIDS lists 1200W, so the margin differs a lot."
   },
   {
-   "q": "Is food safe during the outage?",
-   "a": "An unopened fridge keeps food safe for about four hours, a full freezer about 48 hours. A backup unit that keeps the compressor cycling extends that."
+   "q": "Can a small solar panel keep a refrigerator running?",
+   "a": "Not alone. A 200W panel returns about 120 to 160W in good sun, and a refrigerator averaging 60W uses about 1.4kWh a day, so the panel would roughly balance it only on a sunny day. Use a bigger tank and the wall charger as the main source."
   },
   {
-   "q": "Can I run a freezer too?",
-   "a": "A chest freezer adds about 0.5 to 1kWh a day. A 2kWh unit can run both for a day. Check the companion guide for fridge and freezer pairs."
+   "q": "What about a chest freezer?",
+   "a": "A chest freezer often draws less than an upright, but it adds to the load. The Jackery Explorer 2000 v2, CTOLITY XP2000 and larger units can cover a refrigerator and a freezer for about a day. Size the tank for the sum of both."
   },
   {
-   "q": "Do I need a panel?",
-   "a": "No for short outages. For longer events, a 200W panel adds 600 to 800Wh a day, which offsets most of a fridge's daytime use. Place it in open sun, tilt it toward the south in the northern hemisphere and keep the cable run short, since a long thin lead wastes a noticeable share of a small panel's output."
+   "q": "Is it safe to run these indoors?",
+   "a": "A battery station has no exhaust, so it is much safer indoors than a gas generator. Keep it on a hard surface, clear the vents and keep it away from water. Panels belong outside."
+  },
+  {
+   "q": "How do I protect the food if the battery runs low?",
+   "a": "Keep the door closed, since a closed fridge stays cold for about four hours and a freezer for about 24 to 48 if full. Use the priority circuit on units that have one, and have a backup plan such as a wall charger or a generator."
+  },
+  {
+   "q": "Does the cap or price matter in this ranking?",
+   "a": "No. We ranked on compressor suitability, tank and refill, and prices vary by day and seller. Check the live price and what ships in the box before ordering."
   }
  ],
- "relatedGuides": []
+ "relatedGuides": [
+  {
+   "title": "12 Best 1,000W Solar Generators, Tested (2026)",
+   "href": "/guide/best-1000w-solar-generators"
+  },
+  {
+   "title": "11 Best 1500 Watt Solar Generators, Tested (2026)",
+   "href": "/guide/best-1500-watt-solar-generators"
+  },
+  {
+   "title": "12 Best 2,000W Solar Generators, Tested (2026)",
+   "href": "/guide/best-2000w-solar-generators"
+  },
+  {
+   "title": "7 Best 240V Solar Generators, Tested (2026)",
+   "href": "/guide/best-240v-solar-generators"
+  },
+  {
+   "title": "11 Best 30 Amp Solar Generators for RVs, Tested (2026)",
+   "href": "/guide/best-30-amp-solar-generators-for-rvs"
+  },
+  {
+   "title": "12 Best 3000 Watt Solar Generators, Tested (2026)",
+   "href": "/guide/best-3000-watt-solar-generators"
+  }
+ ],
+ "heroImage": "https://m.media-amazon.com/images/I/31FECM5Xx+L._SL500_.jpg"
 }

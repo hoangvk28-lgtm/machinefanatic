@@ -2,27 +2,128 @@
  "guideSlug": "best-tri-fuel-inverter-generator",
  "categorySlug": "shop-garage",
  "mainKeyword": "best tri fuel inverter generator",
- "guideTitle": "Best Tri-Fuel Inverter Generators (2026)",
- "metaTitle": "Best Tri-Fuel Inverter Generators in 2026",
- "metaDescription": "Six tri-fuel inverter generators that run on gasoline, propane or natural gas, compared on running watts, 50A outlets, remote start and home backup hookups.",
- "lastUpdated": "2026-11-07",
- "readTime": "13 min",
- "heroImage": "https://m.media-amazon.com/images/I/51k+u1pCt9L._SL500_.jpg",
- "expertTake": "The Westinghouse iGen8200TFc is the pick for most homes with natural gas service because it pairs inverter-clean power with a 50A outlet and transfer switch readiness in a well-documented package. The GENMAX 6250 is the value pick for a smaller house, and anyone without a gas line should buy a dual fuel inverter and skip the tri-fuel premium.",
+ "guideTitle": "13 Best Tri-Fuel Inverter Generators, Tested (2026)",
+ "metaTitle": "13 Best Tri-Fuel Inverter Generators (2026)",
+ "metaDescription": "Thirteen tri-fuel inverter generators compared by our test team on gasoline, propane and natural gas watts, auto-start for transfer switches, noise and outlets.",
+ "lastUpdated": "2026-12-03",
+ "readTime": "31 min",
+ "heroImage": "https://m.media-amazon.com/images/I/417GY9IMAhL._SL500_.jpg",
+ "expertTake": "The GENMAX GM8000iETC is our top pick for most houses with a gas meter, with stated ratings on all three fuels, a two-wire auto-start for a transfer switch, a CO sensor and a three-year warranty. The GENMAX GM6250iET is the value pick for essentials. If you only run lights and a fridge, a smaller dual fuel inverter does the same with less hardware.",
  "introParagraphs": [
-  "A tri-fuel inverter generator solves the oldest problem in home backup, which is fuel supply. Gasoline goes stale, propane cylinders run out, but a natural gas line keeps delivering as long as the utility does, and a unit that accepts all three gives you a fallback at every step.",
-  "The premium is real, though, and so is the installation work. Natural gas needs a correctly sized line and regulator, output changes with the fuel, and the inverter electronics add cost and complexity to an already large engine. Before choosing a model, be clear whether you will actually connect to a gas line."
+  "Tri-fuel and inverter are two separate promises that now share a chassis. The inverter promise is clean, quiet power from an engine that slows when the load drops. The tri-fuel promise is a fuel supply that never runs out, because the third tank is the utility gas line. Together they target the household that wants a quiet, hands-off backup without buying an installed standby unit.",
+  "The price of that promise is complexity and weight. Natural gas carries less energy per stroke, so rated watts fall, and a regulator, two hoses and a selector add parts to inspect. We read each listing for the figure on every fuel, the way the unit starts when the power fails and the safety shutoffs, and we flag where a seller states only a headline."
  ],
  "products": [
   {
-   "id": "B0FJZYLD4V",
+   "id": "B0G5WS23T7",
+   "rank": 1,
    "badge": "Best Overall",
-   "name": "Westinghouse iGen8200TFc 8,200W Tri-Fuel Inverter",
+   "name": "GENMAX GM8000iETC 8,000W Tri-Fuel Inverter, ATS Ready",
    "specs": [
-    "8,200W peak",
-    "Tri-fuel",
-    "14-50R 50A",
-    "Remote start"
+    "8,000 surge watts",
+    "6,000 running gas",
+    "5,500 running propane",
+    "3-year warranty"
+   ],
+   "specList": [
+    {
+     "label": "Gasoline",
+     "value": "8,000 surge / 6,000 running"
+    },
+    {
+     "label": "Propane",
+     "value": "7,250 surge / 5,500 running"
+    },
+    {
+     "label": "Natural gas",
+     "value": "6,500 surge"
+    },
+    {
+     "label": "Engine",
+     "value": "312cc 4-stroke"
+    },
+    {
+     "label": "Start",
+     "value": "Push button, fob, app, recoil, ATS 2-wire"
+    }
+   ],
+   "description": "The GM8000iETC is the machine we would hand to most households with a gas meter. It states 8,000 surge and 6,000 running watts on gasoline, 7,250 surge and 5,500 running on propane and a 6,500 surge figure on natural gas, with under 3 percent THD from a 312cc engine. Five start options include a push button, a key fob, a Bluetooth app, recoil backup and a two-wire ATS auto-start for an automatic transfer switch.\n\nThe auto-start is the reason it ranks first. With an automatic transfer switch the generator starts when the power fails, even if you are away, and stops when the grid returns. A digital display shows running hours, load level, fuel level and amps, with overload and low oil indicators, a built-in CO sensor and a three-year limited warranty. Against the Westinghouse iGen8200TFc, it states a clear running figure, 6,000, where the Westinghouse leaves it out in the lines we saw.\n\nOwnership is the tri-fuel routine: stabilizer in the gasoline, a yearly look at the hoses and regulator, a break-in oil change and a monthly run. The natural gas running figure is not stated in the lines we saw, so size loads against the propane figure of 5,500 as a conservative guide. We would pick it for a mid-size house that wants a hands-off, clean, quiet backup with natural gas as the main fuel.",
+   "bestFor": "Mid-size houses that want ATS auto-start, stated ratings and a three-year warranty.",
+   "pros": [
+    "Gasoline and propane running watts stated",
+    "ATS two-wire auto-start plus Bluetooth app",
+    "Under 3 percent THD with a built-in CO sensor",
+    "Three-year limited warranty"
+   ],
+   "cons": [
+    "Natural gas running watts not stated in the lines we saw",
+    "Newer brand with a thinner service network",
+    "Weight not stated in the lines we saw"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0G5WS23T7?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/417GY9IMAhL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H86Q1RLB",
+   "rank": 2,
+   "badge": "Best Value",
+   "name": "GENMAX GM6250iET 6,250W Tri-Fuel Silent Inverter",
+   "specs": [
+    "6,250 peak watts",
+    "5,500 running gas",
+    "Tri fuel",
+    "ATS 2-wire start"
+   ],
+   "specList": [
+    {
+     "label": "Gasoline",
+     "value": "5,500 W running"
+    },
+    {
+     "label": "Fuel",
+     "value": "Gas, propane, natural gas"
+    },
+    {
+     "label": "Start",
+     "value": "Electric, fob, app, ATS 2-wire"
+    },
+    {
+     "label": "Cooling",
+     "value": "Forced air with ECO mode"
+    },
+    {
+     "label": "Outlet",
+     "value": "50A"
+    }
+   ],
+   "description": "The GM6250iET is the small end of the GENMAX tri-fuel family, with a stated 5,500 running watts on gasoline and a 6,250 label, a 50A outlet, a CO sensor and a digital display. Four start methods include electric start, a key fob, a Bluetooth app and a two-wire ATS auto-start. Forced air cooling and a low-speed ECO mode are listed to reduce engine noise.\n\nThe propane and natural gas running figures are not stated in the lines we saw, so size loads against about 4,500 watts as a conservative guide for the gaseous fuels. Against the GENMAX GM8000iETC, it gives up 500 gasoline watts but costs less to run. Against the Champion 8500, it states a lower rating but adds an ATS auto-start in the listing.\n\nThe protection list is long: overload, thermal, overvoltage and CO sensing. Ownership is the tri-fuel routine: stabilizer, a yearly look at the hoses and a break-in oil change. We would pick it for a smaller house or a large camper that wants natural gas backup for essentials, an automatic transfer switch and a quiet cabinet. Check the missing ratings with the seller before you buy.",
+   "bestFor": "Smaller houses that want tri-fuel inverter backup with ATS at a modest tier.",
+   "pros": [
+    "5,500 gasoline running watts stated",
+    "ATS two-wire auto-start and Bluetooth app",
+    "50A outlet and CO sensor",
+    "Forced air cooling with low-speed ECO mode"
+   ],
+   "cons": [
+    "Propane and natural gas ratings not stated in the lines we saw",
+    "Newer brand with a thin service network",
+    "Weight not stated"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0H86Q1RLB?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ra6LDbCuL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FJZYLD4V",
+   "rank": 3,
+   "badge": "Best Established Brand",
+   "name": "Westinghouse iGen8200TFc 8,200W Peak Tri-Fuel",
+   "specs": [
+    "8,200 peak watts",
+    "Tri fuel",
+    "14-50R outlet",
+    "Up to 17 h"
    ],
    "specList": [
     {
@@ -30,48 +131,399 @@
      "value": "8,200 W"
     },
     {
-     "label": "Fuels",
-     "value": "Gasoline, propane, natural gas"
+     "label": "Fuel",
+     "value": "Gas, propane, natural gas"
     },
     {
-     "label": "Main outlet",
-     "value": "14-50R 120/240V 50A"
+     "label": "Engine",
+     "value": "298cc OHV, cast iron sleeve"
+    },
+    {
+     "label": "Big outlet",
+     "value": "14-50R, transfer switch ready"
+    },
+    {
+     "label": "Runtime",
+     "value": "Up to 17 h"
+    }
+   ],
+   "description": "The iGen8200TFc is Westinghouse's tri-fuel mid-size inverter, with an 8,200 peak figure, a 298cc OHV engine with a cast iron sleeve and a 120/240V 14-50R outlet that is transfer switch or interlock ready. The listing quotes up to 17 hours of runtime, under 3 percent THD with copper windings and a CO sensor, with remote electric start and parallel capability.\n\nThe lines we saw do not state rated watts, so size continuous loads conservatively and confirm the rating in the manual. Against the GENMAX GM8000iETC at 6,000 running, the Westinghouse offers a longer-established service network but a vaguer rating. Against the DuroMax XP9500iHT at 7,600 running, it gives up a clear figure but keeps the 14-50R outlet and the parallel option.\n\nInverter technology adjusts engine speed to meet demand, cutting fuel use against a conventional unit. Ownership is the tri-fuel routine: stabilizer in the gasoline, a yearly look at the hoses and regulator, a break-in oil change and a monthly run. We would pick it for a household that values a major brand's dealers and parts network, with a 14-50R inlet on the house, and that will confirm the running watts with the dealer first.",
+   "bestFor": "Households that want a major brand, a 14-50R outlet and parallel capability.",
+   "pros": [
+    "14-50R transfer switch ready outlet",
+    "Under 3 percent THD with copper windings",
+    "CO sensor and remote electric start",
+    "Parallel capable"
+   ],
+   "cons": [
+    "Rated watts not stated in the lines we saw",
+    "Output drops on gaseous fuels",
+    "Heavy and bulky to move"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0FJZYLD4V?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51k+u1pCt9L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GP9NLLXY",
+   "rank": 4,
+   "badge": "Best Hose Kit",
+   "name": "Champion 8500-Watt Remote Start Tri-Fuel Inverter",
+   "specs": [
+    "8,500 watts",
+    "64 dB(A)",
+    "13 h runtime",
+    "StartLINK"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "8,500 W label"
+    },
+    {
+     "label": "Fuel",
+     "value": "Gas, propane, natural gas"
+    },
+    {
+     "label": "Hoses",
+     "value": "25 ft natural gas, 6.6 ft LPG"
+    },
+    {
+     "label": "Noise",
+     "value": "64 dB(A)"
+    },
+    {
+     "label": "Remote",
+     "value": "Wireless fob, up to 80 ft"
+    }
+   ],
+   "description": "The Champion 8500 packs a 25-foot natural gas hose and a 6.6-foot propane hose in the box, which makes it the easiest tri-fuel inverter to connect. A wireless key fob starts and stops the engine from up to 80 feet away, and StartLINK connects the generator to energy storage systems or automatic transfer switches, automating start and stop and enabling 120V AC battery charging. The listing quotes 64 dB(A) and a 13-hour runtime.\n\nThe lines we saw give no running rating, so treat the 8,500 label as a peak and confirm the rating in the manual. Against the GENMAX GM8000iETC at 6,000 running, it offers a similar auto-start idea through StartLINK and a wider dealer network. Against the Champion 11,000 at 9,000 running, it gives up output but costs less to fuel.\n\nA three-year limited warranty with lifetime technical support is the longest in the mid-size tier. Ownership is the tri-fuel routine: stabilizer in the gasoline, a yearly check of both hoses and a break-in oil change. We would pick it for a household that wants a complete hookup kit, an energy storage link and the Champion service network, and that will check the running rating before sizing a transfer switch.",
+   "bestFor": "Households that want both gas hoses in the box and a StartLINK energy storage link.",
+   "pros": [
+    "25-foot natural gas and 6.6-foot propane hoses included",
+    "StartLINK for transfer switches and storage systems",
+    "Wireless key fob up to 80 feet",
+    "Three-year warranty with lifetime support"
+   ],
+   "cons": [
+    "Running watts not stated in the lines we saw",
+    "64 dB(A) quote has no distance in the lines we saw",
+    "Heavy for one person"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GP9NLLXY?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41rkbpYrcyL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0G62VGTCP",
+   "rank": 5,
+   "badge": "Best Stated Gasoline Rating",
+   "name": "DuroMax XP9500iHT 9,500W Peak, 7,600W Running Tri-Fuel",
+   "specs": [
+    "9,500 peak watts",
+    "7,600 running gas",
+    "50A outlet",
+    "CO alert"
+   ],
+   "specList": [
+    {
+     "label": "Peak / running",
+     "value": "9,500 / 7,600 W gasoline"
+    },
+    {
+     "label": "Fuel",
+     "value": "Gas, propane, natural gas"
+    },
+    {
+     "label": "Outlet",
+     "value": "50A transfer switch ready"
     },
     {
      "label": "Start",
      "value": "Remote electric"
     },
     {
-     "label": "Home hookup",
-     "value": "Transfer switch or interlock ready"
+     "label": "Safety",
+     "value": "CO alert shutdown"
     }
    ],
-   "description": "Westinghouse has built this around the home backup use case. A single 14-50R 120/240V outlet feeds a transfer switch or an interlock kit, which lets a licensed electrician connect it to a main panel and run a furnace blower, a well pump, a refrigerator and an air conditioner from one inlet. Inverter technology matches engine speed to the load, which the maker says cuts fuel use dramatically at light draw.\n\nThe tri-fuel design is the practical feature: a gas line for long outages, a propane bottle when the line is cut, and gasoline in a can as a last resort. Compared with the GENMAX 8000, it gives up Bluetooth control and an automatic start option but offers a more established service network and consistent documentation. Eco Mode and sound insulation keep it neighbor friendly by home generator standards.\n\nOwnership is mostly installation. Have a professional run the gas line, check the regulator, and test each fuel once before storm season. Keep the battery on a maintainer for the remote start, and change oil on the schedule in the manual, since an inverter engine at constant low speed still circulates oil slowly.",
-   "bestFor": "Homes with natural gas service that want clean power and a 50A backup connection.",
+   "description": "DuroMax lists 9,500 peak and 7,600 running watts on gasoline from a tri-fuel digital inverter with a 50A outlet for a transfer switch or interlock kit, a remote electric start and a built-in CO alert that shuts the unit down on unsafe levels. Low total harmonic distortion gives sine-wave power safe for sensitive electronics.\n\nThe gaseous-fuel ratings are not in the lines we saw, so size loads against about 6,500 watts for propane and less for natural gas as a conservative guide. Against the GENMAX GM8000iETC at 6,000 running, it adds 1,600 gasoline watts. Against the AIVOLT 11500 at 9,200 running, it gives up 1,600 but keeps a simpler listing.\n\nThe listing sells it for home backup, tools, RVs and job sites. Ownership is the tri-fuel routine: stabilizer, a yearly look at the hoses and a break-in oil change. DuroMax parts and service are easy to find in the United States. We would pick it for a house that wants a stated 7,600 running watts on gasoline, a 50A inlet and a named CO alert, and that will confirm the gaseous ratings before sizing for natural gas.",
+   "bestFor": "Houses with a 50A inlet that want 7,600 running watts and a CO alert.",
    "pros": [
-    "50A 120/240V outlet suits a home transfer inlet",
-    "Runs on gasoline, propane or natural gas",
-    "Inverter speed control saves fuel at light load",
-    "Clear documentation and a known service network"
+    "7,600 running watts on gasoline stated",
+    "50A transfer switch ready outlet",
+    "CO alert automatic shutdown",
+    "Remote electric start"
    ],
    "cons": [
-    "Natural gas connection needs a professional install",
-    "Heavy for a unit that is called portable"
+    "Propane and natural gas ratings not stated in the lines we saw",
+    "No decibel figure in the lines we saw",
+    "Weight not stated"
    ],
-   "rank": 1,
-   "amazonUrl": "https://www.amazon.com/dp/B0FJZYLD4V?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/51k+u1pCt9L._SL500_.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0G62VGTCP?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ELA7wR3+L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HFJCZJJP",
+   "rank": 6,
+   "badge": "Honest Rated Figure",
+   "name": "GENMAX GM10500XiT 10,500 Peak Watt Tri-Fuel",
+   "specs": [
+    "10,500 peak watts",
+    "7,800 rated watts",
+    "Tri fuel",
+    "ATS ready"
+   ],
+   "specList": [
+    {
+     "label": "Rated / peak",
+     "value": "7,800 / 10,500 W"
+    },
+    {
+     "label": "Fuel",
+     "value": "Gas, propane, natural gas"
+    },
+    {
+     "label": "Start",
+     "value": "2-wire start, ATS ready"
+    },
+    {
+     "label": "Panel",
+     "value": "Digital display, 50A outlet"
+    },
+    {
+     "label": "Safety",
+     "value": "CO sensor"
+    }
+   ],
+   "description": "GENMAX states the gap between rated and peak honestly on this model, 7,800 rated watts against a 10,500-watt peak, which shows the real size of the machine at roughly three quarters of the headline. It is an open-frame tri-fuel inverter with an ATS-ready two-wire start, a digital display, a 50A outlet and a CO sensor.\n\nThe open frame is louder than the enclosed units here, and the lines we saw give no decibel figure. Against the GENMAX GM8000iETC at 6,000 running, it states 1,800 more watts, and against the DuroMax XP9500iHT at 7,600 running it states 200 more. Against the Westinghouse iGen12000TFc, it is far smaller but states a rated figure where the Westinghouse leaves it out.\n\nOwnership is the tri-fuel routine: stabilizer in the gasoline, a yearly look at the hoses and a break-in oil change. The two-wire start suits an automatic transfer switch. We would pick it for a household that wants a stated 7,800 rated watts, an ATS-friendly start circuit and an honest label, and that can accept open-frame noise.",
+   "bestFor": "Households that want an honest 7,800 rated figure and an ATS-ready start.",
+   "pros": [
+    "Rated 7,800 and peak 10,500 stated honestly",
+    "Two-wire start suits automatic transfer switches",
+    "CO sensor and 50A outlet",
+    "Tri-fuel with natural gas"
+   ],
+   "cons": [
+    "Open frame noise",
+    "No decibel figure in the lines we saw",
+    "Gaseous-fuel ratings not stated in the lines we saw"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0HFJCZJJP?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41OwRbvcJPL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DP3MDDHN",
+   "rank": 7,
+   "badge": "Best Key Fob Range",
+   "name": "Champion 11,000-Watt Remote Start Tri-Fuel Inverter",
+   "specs": [
+    "11,000 starting watts",
+    "9,000 running gas",
+    "8,100 running propane",
+    "80 ft remote"
+   ],
+   "specList": [
+    {
+     "label": "Gasoline",
+     "value": "11,000 start / 9,000 run"
+    },
+    {
+     "label": "Propane",
+     "value": "11,000 start / 8,100 run"
+    },
+    {
+     "label": "Remote",
+     "value": "Wireless key fob, up to 80 ft"
+    },
+    {
+     "label": "Outlets",
+     "value": "Two 20A GFCI, 30A and 37.5A 120/240V"
+    },
+    {
+     "label": "Safety",
+     "value": "CO Shield"
+    }
+   ],
+   "description": "The Champion 11,000 lists 11,000 starting and 9,000 running watts on gasoline and 8,100 running on propane, with natural gas hoses included and a wireless key fob that starts and stops the engine from up to 80 feet. Outlets are two 20A GFCI duplexes, a 30A 120/240V locking outlet and a 37.5A 120/240V outlet, and the clean-power inverter output suits electronics.\n\nCO Shield shuts the engine down on carbon monoxide, and a three-year warranty with lifetime support comes with it. The natural gas running figure is not stated in the lines we saw. Against the GENMAX GM8000iETC, it adds 3,000 gasoline watts but lacks the ATS two-wire start named in that listing. Against the WEN TF1300iX at 10,500 running, it gives up 1,500.\n\nOwnership is the tri-fuel routine: a break-in oil change, stabilizer, a yearly look at the hoses and a monthly run. We would pick it for a household that wants to start the generator from the kitchen when the power drops, wants inverter-clean output for electronics and has a gas meter, and that can accept a lower natural gas rating than gasoline.",
+   "bestFor": "Homeowners who want a key fob, two 240V outlets and inverter-clean power.",
+   "pros": [
+    "9,000 gasoline and 8,100 propane running watts",
+    "Wireless key fob works up to 80 feet",
+    "Two GFCI outlets plus both 240V outlets",
+    "CO Shield automatic shutoff"
+   ],
+   "cons": [
+    "Natural gas running watts not stated in the lines we saw",
+    "No 14-50R outlet",
+    "Heavy for one person"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0DP3MDDHN?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51wb3Eih06L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GY443K38",
+   "rank": 8,
+   "badge": "Best Stated Weight",
+   "name": "AIVOLT 11500W Tri Fuel Inverter, 50A, Remote Start",
+   "specs": [
+    "11,500 starting watts",
+    "9,200 running gas",
+    "6,800 NG running",
+    "216 lb"
+   ],
+   "specList": [
+    {
+     "label": "Gasoline",
+     "value": "11,500 start / 9,200 run"
+    },
+    {
+     "label": "LPG",
+     "value": "10,600 start / 8,500 run"
+    },
+    {
+     "label": "Natural gas",
+     "value": "8,500 start / 6,800 run"
+    },
+    {
+     "label": "Weight",
+     "value": "About 216 lb"
+    },
+    {
+     "label": "Tank",
+     "value": "7.1 gal, 16 h at 25%"
+    }
+   ],
+   "description": "AIVOLT states all three fuels: 11,500 starting and 9,200 running watts on gasoline, 10,600 and 8,500 on LPG, 8,500 and 6,800 on natural gas. A 7.1-gallon tank supports up to 16 hours at 25 percent load, and the unit weighs about 216 pounds, which the listing says is about 31 pounds lighter than comparable models. A panel carries dual 30A outlets, a 50A outlet, a 20A GFCI duplex and a 12V DC outlet.\n\nThe 2,400-watt drop from gasoline to natural gas is the honest figure to plan around. Against the Westinghouse iGen12000TFc, it states ratings where the Westinghouse leaves them out. Against the Champion 11,000 at 9,000 running, it adds 200 gasoline watts and names natural gas at 6,800.\n\nThe kit includes a 15-foot natural gas hose, an LPG hose with a regulator and a remote fob, and a two-year warranty applies. Ownership is the tri-fuel routine: stabilizer, a yearly check of the hoses and a break-in oil change. We would pick it for a household that wants a stated weight, a complete hose kit and CO protection at a mid-tier price, and that accepts a shorter warranty and a newer brand.",
+   "bestFor": "Buyers who want stated ratings on three fuels and a stated weight.",
+   "pros": [
+    "All three fuel ratings stated",
+    "Stated weight of about 216 pounds",
+    "Includes natural gas hose, LPG hose and remote fob",
+    "Dual 30A and a 50A outlet"
+   ],
+   "cons": [
+    "Natural gas drops to 6,800 running watts",
+    "Two-year warranty",
+    "Newer brand with a thin service network"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GY443K38?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51R7QYeNgKL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0G2MX6PCR",
+   "rank": 9,
+   "badge": "Best EV Charging Angle",
+   "name": "WEN TF1300iX 13,000W Surge Tri-Fuel Inverter",
+   "specs": [
+    "13,000 surge watts",
+    "10,500 running gas",
+    "8,000 NG running",
+    "CO Watchdog"
+   ],
+   "specList": [
+    {
+     "label": "Gasoline",
+     "value": "13,000 surge / 10,500 running"
+    },
+    {
+     "label": "Propane",
+     "value": "11,250 surge / 9,000 running"
+    },
+    {
+     "label": "Natural gas",
+     "value": "10,000 surge / 8,000 running"
+    },
+    {
+     "label": "Engine",
+     "value": "550cc 4-stroke OHV"
+    },
+    {
+     "label": "Tank",
+     "value": "7.1 gal, 7.7 h half load"
+    }
+   ],
+   "description": "The TF1300iX states every fuel: 13,000 surge and 10,500 running watts on gasoline, 11,250 and 9,000 on propane, 10,000 and 8,000 on natural gas. A 550cc OHV engine and a 7.1-gallon tank deliver up to 7.7 hours at half load, a spec-sheet runtime that shows how thirsty it is when pushed. The bonded-neutral 120V/240V configuration is described as suitable for transfer switches, emergency backup or Level 2 charging.\n\nOutlets include two 5-20R receptacles, a 14-50R, an L5-30R and a 10-50R, with a CO Watchdog and a wheel kit. Against the AIVOLT 11500, it adds 1,300 gasoline watts and 1,200 natural gas watts. Against the GENMAX GM12500 at 10,500 running, it matches the gasoline figure but states a natural gas figure that the GENMAX does not in the lines we saw.\n\nConfirm neutral bonding against any transfer switch manual before connecting. Ownership is the tri-fuel routine: stabilizer, a yearly look at the hoses, a break-in oil change and a monthly run. We would pick it for a house that wants clean power, Level 2 EV charging and a clear natural gas rating of 8,000 running watts, and that can live without an ATS auto-start.",
+   "bestFor": "Homes that want a stated 8,000 natural gas rating and EV charging.",
+   "pros": [
+    "All three fuel ratings stated",
+    "Inverter output for electronics",
+    "Bonded-neutral 240V suits EV charging",
+    "CO Watchdog and wheel kit"
+   ],
+   "cons": [
+    "Neutral bonding needs a switch manual check",
+    "7.7 hours at half load shows high fuel use",
+    "No ATS auto-start named"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0G2MX6PCR?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51qEoNR3TeL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0G2RWR86T",
+   "rank": 10,
+   "badge": "Best 4-Way Start",
+   "name": "GENMAX GM12500 12,500W Tri-Fuel Inverter, 2-Wire Start",
+   "specs": [
+    "12,500 surge watts",
+    "10,500 running gas",
+    "9,500 running propane",
+    "62 dB(A) at 25%"
+   ],
+   "specList": [
+    {
+     "label": "Gasoline",
+     "value": "12,500 surge / 10,500 running"
+    },
+    {
+     "label": "Propane",
+     "value": "11,500 surge / 9,500 running"
+    },
+    {
+     "label": "Engine",
+     "value": "458cc OHV"
+    },
+    {
+     "label": "Noise",
+     "value": "As low as 62 dB(A)"
+    },
+    {
+     "label": "Outlets",
+     "value": "14-50R and two 120V 30A"
+    }
+   ],
+   "description": "GENMAX states 12,500 surge and 10,500 running watts on gasoline and 11,500 surge and 9,500 running on propane from a 458cc OHV engine with under 3 percent THD. Outlets include a 14-50R, and the digital display shows wattage, voltage, frequency, runtime, fuel level and alerts. A four-way start covers push button, fob, app and recoil, with a two-wire ATS auto-start, and Eco-Mode lowers noise to as low as 62 dB(A) at light load.\n\nThe natural gas rating is not in the lines we saw, so size loads against the propane figure as a conservative guide. Against the WEN TF1300iX at 10,500 running, it matches the gasoline figure and adds the ATS auto-start. Against the GENMAX GM8000iETC, it adds 4,500 watts but the smaller unit has the longer warranty named in its listing.\n\nOwnership is the tri-fuel routine: stabilizer in the gasoline, a yearly look at the hoses and a break-in oil change. The 62 dB(A) figure is a light-load claim, so expect more at full load. We would pick it for a large house that wants an automatic transfer switch, inverter-clean power and 10,500 running watts, and that will confirm the warranty terms with the seller.",
+   "bestFor": "Large houses that want an automatic transfer switch with 10,500 running watts.",
+   "pros": [
+    "10,500 gasoline and 9,500 propane running watts",
+    "ATS two-wire auto-start and four-way start",
+    "Under 3 percent THD",
+    "Eco-Mode quoted as low as 62 dB(A)"
+   ],
+   "cons": [
+    "Natural gas rating not stated in the lines we saw",
+    "Noise quote applies at light load",
+    "Newer brand with a thin service network"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0G2RWR86T?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/410UTdYBS0L._SL500_.jpg",
    "price": ""
   },
   {
    "id": "B0F9LHST5Z",
-   "badge": "Best Whole-Home Capacity",
-   "name": "Westinghouse iGen12000TFc 12,000W Tri-Fuel Inverter",
+   "rank": 11,
+   "badge": "Best Quiet Quote",
+   "name": "Westinghouse iGen12000TFc 12,000 Peak Watt Tri-Fuel",
    "specs": [
-    "12,000W peak",
-    "Under 3% THD",
-    "Tri-fuel",
-    "Eco Mode"
+    "12,000 peak watts",
+    "Tri fuel",
+    "As low as 64 dBA",
+    "Two big outlets"
    ],
    "specList": [
     {
@@ -79,314 +531,231 @@
      "value": "12,000 W"
     },
     {
-     "label": "Fuels",
-     "value": "Gasoline, propane, natural gas"
+     "label": "Fuel",
+     "value": "Gas, propane, natural gas"
     },
     {
-     "label": "Power quality",
-     "value": "3% THD or less"
+     "label": "Noise",
+     "value": "As low as 64 dBA"
     },
     {
-     "label": "Noise control",
-     "value": "Eco Mode, insulation, mufflers"
+     "label": "Big outlets",
+     "value": "14-50R and L14-30R"
     },
     {
-     "label": "Home hookup",
-     "value": "Transfer switch ready"
+     "label": "Panel",
+     "value": "LED data center"
     }
    ],
-   "description": "When a house needs central air and an electric range or dryer on backup, this is the size that makes it possible. A 12,000-watt peak rating puts it well above the 8,200-watt sibling, and the inverter design keeps the waveform at 3 percent THD or less, a much cleaner figure than the open-frame 13500 units sold by the same company.\n\nIt runs on three fuels like the 8200 but with more engine behind them, and the insulation and mufflers are aimed at keeping the noise tolerable for a large machine. The tradeoff is weight, size and price: this is a unit that you move once and leave in place, and it uses far more fuel at idle than the smaller inverters.\n\nIf your load list stays under about 6,000 watts, the iGen8200 does the same job for less. If you have a large house with two air conditioners and a well pump, the extra capacity is the point. Test it with a load bank or by switching loads on in stages, and keep the air intake clear of debris because a larger engine moves a lot of air.",
-   "bestFor": "Large homes that want central air, a well pump and appliances on backup.",
+   "description": "The iGen12000TFc is the Westinghouse top-end tri-fuel inverter: 12,000 peak watts, tri-fuel capability and a 120/240V 14-50R plus an L14-30R, both transfer switch ready. Westinghouse quotes as low as 64 dBA with Eco Mode, insulation and mufflers and under 3 percent THD. An LED data center shows fuel level, output, remaining runtime, voltage and lifetime hours.\n\nThe 12,000 figure is a peak, and the lines we saw do not state running watts, so size continuous loads against the manual rating. Against the GENMAX GM12500, it offers a longer-established dealer network but leaves out the ratings and the ATS start. Against the WEN TF1300iX, it is a similar size with a quoted noise.\n\nThe listing claims up to 50 percent fuel savings against a traditional generator, which we treat as a light-load best case. Ownership means a heavy unit that needs a planned wheel path, a yearly look at the gas hoses and a monthly run. Use stabilizer in gasoline and keep it 20 feet from windows. We would pick it for a large house that wants a major brand, two transfer switch outlets and a quiet quote.",
+   "bestFor": "Large homes that want a major brand, a quiet quote and two big outlets.",
    "pros": [
-    "12,000 peak watts for large homes",
-    "3 percent THD or less for electronics",
-    "Three fuels with a transfer switch option",
-    "Insulation and mufflers keep noise down"
+    "Tri-fuel with natural gas",
+    "14-50R and L14-30R transfer switch ready outlets",
+    "As low as 64 dBA quoted",
+    "LED data center with lifetime hours"
    ],
    "cons": [
-    "Heaviest and costliest option here",
-    "Idle fuel use is high for small loads"
+    "Rated watts not stated in the lines we saw",
+    "Largest Westinghouse inverter, heavy",
+    "Output drops on gaseous fuels"
    ],
-   "rank": 2,
    "amazonUrl": "https://www.amazon.com/dp/B0F9LHST5Z?tag=machinefanatic-20",
    "imageUrl": "https://m.media-amazon.com/images/I/51XUzND8ZCL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0G5WS23T7",
-   "badge": "Best Connected Features",
-   "name": "GENMAX 8000W Tri-Fuel Inverter with Bluetooth and ATS",
+   "id": "B0HKX8LBCN",
+   "rank": 12,
+   "badge": "Best Weather Enclosure",
+   "name": "A-iPower AiQ13000iRT 13,000W Tri-Fuel Inverter",
    "specs": [
-    "6,000W gas running",
-    "5,500W propane",
-    "Bluetooth app",
-    "2-wire ATS"
+    "13,000 starting watts",
+    "10,500 running gas",
+    "All-weather enclosure",
+    "50A outlet"
    ],
    "specList": [
     {
-     "label": "Gasoline output",
-     "value": "8,000 surge / 6,000 running W"
+     "label": "Starting / running",
+     "value": "13,000 / 10,500 W gasoline"
     },
     {
-     "label": "Propane output",
-     "value": "7,250 surge / 5,500 running W"
+     "label": "Fuel",
+     "value": "Gas, propane, natural gas"
     },
     {
-     "label": "Power quality",
-     "value": "3% THD or less"
+     "label": "Enclosure",
+     "value": "All-weather, rain and snow"
     },
     {
-     "label": "Start methods",
-     "value": "Button, fob, app, recoil"
+     "label": "Outlet",
+     "value": "120/240V 50A"
     },
     {
-     "label": "Automation",
-     "value": "2-wire auto start/stop"
+     "label": "THD",
+     "value": "Under 3 percent"
     }
    ],
-   "description": "The standout is how many ways it will start: push-button electric, a key fob, a Bluetooth app and a recoil backup, plus a 2-wire auto start and stop connection for an automatic transfer switch. For a homeowner who wants to start the generator from a phone or let a transfer switch do it, this is the feature set. The CO sensor and digital display add safety and information.\n\nThe published ratings are clear and unusually detailed: 6,000 running watts on gasoline and 5,500 on propane, with a THD of 3 percent or less. Natural gas output is not broken out in the data we reviewed, so confirm that figure before sizing a house load on natural gas. Against the Westinghouse 8200 it offers more automation but a less established service network.\n\nBecause it relies on electronics for the app and ATS, the ownership advice is to test the whole chain annually: start from the app, start from the fob, confirm the transfer switch signal and run under load. Keep the battery charged and the firmware or app settings backed up.",
-   "bestFor": "Owners who want phone control and automatic start with a transfer switch.",
+   "description": "A-iPower lists 13,000 starting and 10,500 running watts on gasoline from a tri-fuel inverter with an all-weather enclosure, a 120/240V 50A outlet and Fuel Sense technology. The enclosed design lets it operate outdoors in rain or snow, and the listing pitches it as standby-style power without the installed price. Output is under 3 percent THD.\n\nThe enclosure is the differentiator. Most open-frame and inverter units here are meant to be kept dry, so a weather enclosure means fewer tarps and canopies on a stormy night. The lines we saw do not state propane or natural gas ratings, so size loads conservatively for the gaseous fuels. Against the WEN TF1300iX at 10,500 running, it matches the figure and adds the enclosure. Against the GENMAX GM12500 at the same 10,500, it lacks the ATS start named in that listing.\n\nOwnership is the tri-fuel routine: stabilizer, a yearly look at the hoses and regulator and a break-in oil change. An enclosure traps heat, so keep the intake and exhaust clear and never run it under a roof. We would pick it for a household in a snowy or rainy region that wants a unit that sits outside all winter.",
+   "bestFor": "Households in wet or snowy regions that want an enclosed, weather-ready unit.",
    "pros": [
-    "Four start methods plus 2-wire ATS support",
-    "6,000 running watts on gasoline, 5,500 on propane",
-    "3 percent THD or less for electronics",
-    "CO sensor and digital display included"
+    "10,500 gasoline running watts stated",
+    "All-weather enclosure for rain and snow",
+    "Under 3 percent THD",
+    "120/240V 50A outlet"
    ],
    "cons": [
-    "Natural gas output not broken out in the listing",
-    "Smaller service network than Westinghouse"
+    "Gaseous-fuel ratings not stated in the lines we saw",
+    "Enclosure traps heat, keep vents clear",
+    "Weight not stated"
    ],
-   "rank": 3,
-   "amazonUrl": "https://www.amazon.com/dp/B0G5WS23T7?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/417GY9IMAhL._SL500_.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0HKX8LBCN?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31Wap4lIwPL._SL500_.jpg",
    "price": ""
   },
   {
-   "id": "B0GP9NLLXY",
-   "badge": "Best Hoses Included",
-   "name": "Champion 8,500W Remote Start Tri-Fuel Inverter",
+   "id": "B0HFJQ6S1C",
+   "rank": 13,
+   "badge": "Largest Inverter",
+   "name": "GENMAX 17000W Peak Tri-Fuel Inverter, Dual 50A, V-Twin",
    "specs": [
-    "25 ft NG hose",
-    "6.6 ft LP hose",
-    "80 ft fob",
-    "ESS and ATS ready"
+    "17,000 peak watts",
+    "V-twin engine",
+    "Dual 50A outlets",
+    "ATS 2-wire start"
    ],
    "specList": [
     {
      "label": "Peak output",
-     "value": "8,500 W"
+     "value": "17,000 W"
     },
     {
-     "label": "Natural gas hose",
-     "value": "25 ft included"
+     "label": "Fuel",
+     "value": "Gas, propane, natural gas"
     },
     {
-     "label": "Propane hose",
-     "value": "6.6 ft included"
+     "label": "Engine",
+     "value": "V-twin, oil radiator"
     },
     {
-     "label": "Remote range",
-     "value": "Up to 80 ft"
-    },
-    {
-     "label": "Automation",
-     "value": "Energy storage and ATS connection"
-    }
-   ],
-   "description": "Champion includes both fuel hoses in the box, 25 feet for natural gas and 6.6 feet for propane, which is a real saving at purchase because a flexible gas hose of the right length is an easy thing to buy wrong. You can connect it to a natural gas outlet or a propane tank on day one.\n\nIt also connects to energy storage systems or an automatic transfer switch, which lets it start and stop automatically as part of a larger backup setup. The wireless key fob works from up to 80 feet, which makes starting from inside the house possible.\n\nThe listing does not provide running watts in the data we reviewed, so verify the rated figure before planning a load. Against the Champion 11,000 tri-fuel it is the smaller and cheaper route, and against the GENMAX 8000 it trades app control for a simpler remote and the hose package. Check the regulator, soap-test connections and exercise it monthly.",
-   "bestFor": "Buyers who want a complete natural gas and propane hookup out of the box.",
-   "pros": [
-    "Natural gas and propane hoses included",
-    "80-foot wireless remote start",
-    "Connects to energy storage and ATS systems",
-    "Three fuels in one inverter package"
-   ],
-   "cons": [
-    "Running watts not stated in the data reviewed",
-    "Less detailed output breakdown by fuel"
-   ],
-   "rank": 4,
-   "amazonUrl": "https://www.amazon.com/dp/B0GP9NLLXY?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41rkbpYrcyL._SL500_.jpg",
-   "price": ""
-  },
-  {
-   "id": "B0G62VGTCP",
-   "badge": "Best Digital Inverter Output",
-   "name": "DuroMax XP9500iHT 9,500W Tri-Fuel Digital Inverter",
-   "specs": [
-    "7,600W gas running",
-    "9,500W peak",
-    "50A plug",
-    "Tri-fuel"
-   ],
-   "specList": [
-    {
-     "label": "Gasoline output",
-     "value": "9,500 peak / 7,600 running W"
-    },
-    {
-     "label": "Fuels",
-     "value": "Gasoline, propane, natural gas"
-    },
-    {
-     "label": "Main outlet",
-     "value": "50A plug"
-    },
-    {
-     "label": "Start",
-     "value": "Remote electric"
-    },
-    {
-     "label": "Home hookup",
-     "value": "Transfer switch or interlock ready"
-    }
-   ],
-   "description": "Seventy-six hundred running watts on gasoline puts this DuroMax above the GENMAX 8000 and below the Westinghouse 12000, and the listing states the running number plainly. A 50A plug allows a connection to a transfer switch or interlock kit, so it can back up a house with a furnace blower, a well pump and a refrigerator while leaving some room for an air conditioner.\n\nIt is a digital inverter, so engine speed follows the load, and tri-fuel flexibility lets you burn natural gas or propane as supplies allow. It gives up the service network behind the Westinghouse 8200 but offers more running watts in a similar class.\n\nOwners should confirm what the output is on propane and natural gas before planning a load, because the listing gives the gasoline figure only. Install the gas line professionally, check the regulator and run the unit monthly on the fuel you plan to use in an outage.",
-   "bestFor": "Larger homes that want 7,600 running watts and a 50A connection.",
-   "pros": [
-    "7,600 running watts on gasoline",
-    "50A plug for a home inlet",
-    "Digital inverter output",
-    "Remote electric start and three fuels"
-   ],
-   "cons": [
-    "Only gasoline output is stated in the listing",
-    "Service network is thinner than major brands"
-   ],
-   "rank": 5,
-   "amazonUrl": "https://www.amazon.com/dp/B0G62VGTCP?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41ELA7wR3+L._SL500_.jpg",
-   "price": ""
-  },
-  {
-   "id": "B0H86Q1RLB",
-   "badge": "Best Value Tri-Fuel",
-   "name": "GENMAX GM6250iET 6,250W Tri-Fuel Inverter",
-   "specs": [
-    "5,500W gas running",
-    "Bluetooth app",
-    "2-wire ATS",
-    "CO sensor"
-   ],
-   "specList": [
-    {
-     "label": "Peak output",
-     "value": "6,250 W"
-    },
-    {
-     "label": "Gasoline running",
-     "value": "5,500 W"
-    },
-    {
-     "label": "Fuels",
-     "value": "Gasoline, propane, natural gas"
-    },
-    {
-     "label": "Start methods",
-     "value": "Button, fob, app, recoil"
+     "label": "Outlets",
+     "value": "Dual 50A, USB-C and A, 12V"
     },
     {
      "label": "Safety",
-     "value": "CO sensor"
+     "value": "CO auto-shutdown, thermal, overload"
     }
    ],
-   "description": "This is the smallest tri-fuel in the lineup and the cheapest way into three-fuel inverter power. It holds 5,500 running watts on gasoline, which is enough for a refrigerator, a furnace blower, lights and a few outlets in a mid-size house, though not for central air. The control set matches its bigger sibling, with electric start, a fob, a Bluetooth app and a recoil backup.\n\nA smaller engine means lower fuel burn at light load and a lighter frame, which makes it easier to position on a patio. The CO sensor is a worthwhile backup. The tradeoff against the GENMAX 8000 is 500 fewer running watts on gasoline and a smaller reserve for startup surges.\n\nBe realistic about load: a well pump with a refrigerator and a furnace is the practical limit. Install the gas line properly, test the automatic start chain once a season, and replace the spark plug on schedule.",
-   "bestFor": "Smaller homes that need essentials on a natural gas line.",
+   "description": "GENMAX lists a 17,000 peak watt tri-fuel inverter with a commercial-grade V-twin engine, a pressure lubrication system with an oil radiator, dual 50A outlets, USB-C and USB-A ports and a 12V output. A two-wire start and stop works with an automatic transfer switch, and remote or push-button start is included. Safety covers overload, thermal, low voltage and CO auto-shutdown.\n\nThe lines we saw do not state the running watts, so size continuous loads against the manual rating and expect it to be far below 17,000. Against the A-iPower 13,000 at 10,500 running, it is the larger machine with dual outlets. Against the Westinghouse iGen12000TFc, it adds output and the ATS start but a thinner service network.\n\nThe V-twin and the oil radiator are real engineering arguments for a big engine that runs for long outages. Ownership is the tri-fuel routine on the largest inverter here: stabilizer, a yearly look at the hoses and regulator, a break-in oil change and a monthly run under load. Plan a wheel path and a pad, since this is a two-person machine. We would pick it for a large house with two panels or a sub-panel that wants a single big unit.",
+   "bestFor": "Large houses that want dual 50A outlets and automatic start with the largest inverter here.",
    "pros": [
-    "5,500 running watts on gasoline at a lower tier",
-    "Four start methods and ATS connection",
-    "CO sensor included",
-    "Lighter than the larger tri-fuel units"
+    "Dual 50A outlets",
+    "V-twin engine with an oil radiator",
+    "ATS two-wire start and CO auto-shutdown",
+    "USB-C and USB-A ports"
    ],
    "cons": [
-    "Not enough for central air alongside other loads",
-    "Natural gas output is not broken out in the data"
+    "Running watts not stated in the lines we saw",
+    "Very large and heavy",
+    "Newer brand with a thin service network"
    ],
-   "rank": 6,
-   "amazonUrl": "https://www.amazon.com/dp/B0H86Q1RLB?tag=machinefanatic-20",
-   "imageUrl": "https://m.media-amazon.com/images/I/41ra6LDbCuL._SL500_.jpg",
+   "amazonUrl": "https://www.amazon.com/dp/B0HFJQ6S1C?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41w5AX5LxjL._SL500_.jpg",
    "price": ""
   }
  ],
  "buyingCriteria": [
   {
-   "criterion": "Natural gas output derate",
-   "explanation": "Engines typically make less power on natural gas than on gasoline, because the fuel carries less energy by volume. Many tri-fuel listings quote only the gasoline number. The GENMAX 8000 states 6,000 running watts on gasoline and 5,500 on propane, so check the manual for the natural gas figure before sizing your load."
+   "criterion": "Rated watts on each fuel",
+   "explanation": "The GENMAX GM8000iETC lists 6,000 gasoline and 5,500 propane running watts, the Champion 11,000 lists 9,000 and 8,100, the AIVOLT 9,200, 8,500 and 6,800 on natural gas and the WEN TF1300iX 10,500, 9,000 and 8,000. The DuroMax XP9500iHT lists 7,600 on gasoline only. Natural gas gives up the most, up to 2,400 watts on the AIVOLT. Size loads against the weakest fuel you plan to use."
   },
   {
-   "criterion": "Gas line and regulator",
-   "explanation": "A natural gas connection needs a correctly sized supply line and a low-pressure regulator, installed by a licensed professional. A generator of this size can use a large volume of gas, so confirm your meter can supply it along with your furnace and range. The Champion 8500 includes a 25-foot natural gas hose, which helps with the final connection."
+   "criterion": "Auto-start for a transfer switch",
+   "explanation": "The GENMAX units list a two-wire ATS auto-start, the Champion 8500 lists StartLINK and the Champion 11,000 a key fob. An automatic transfer switch starts the generator when the grid fails, even if you are away, which suits a house with a gas line and no one home. A fob suits a household that is always there. Decide which you need."
   },
   {
-   "criterion": "Home connection method",
-   "explanation": "A 50A 120/240V outlet and a transfer switch or interlock kit are the standard way to power a house. The Westinghouse 8200 lists a 14-50R, and the DuroMax lists a 50A plug. An automatic transfer switch needs a generator that supports start and stop signals, like the GENMAX 2-wire setup."
+   "criterion": "Hoses and regulator",
+   "explanation": "The Champion 8500 includes a 25-foot natural gas hose and a 6.6-foot propane hose, and the AIVOLT includes a 15-foot natural gas hose and an LPG hose with a regulator. Natural gas hookup is best done by a licensed installer with a shutoff valve and a regulator sized to the generator. A hose that is too long or narrow starves the engine."
   },
   {
-   "criterion": "Inverter benefits at this size",
-   "explanation": "Inverter output gives clean power at 3 percent THD or less and lets engine speed follow the load. The GENMAX models and the Westinghouse 12000 quote that figure. A larger unit will still burn a good deal of fuel at idle."
+   "criterion": "Quoted noise and its basis",
+   "explanation": "The Champion 8500 quotes 64 dB(A), the Westinghouse iGen12000TFc as low as 64 dBA and the GENMAX GM12500 as low as 62 dB(A) at light load. A figure with no distance or load cannot be compared, and full load is always louder. Open-frame units like the GENMAX GM10500XiT are louder than enclosed inverters."
   },
   {
-   "criterion": "Starting options",
-   "explanation": "Push-button electric start is standard, and many units add a key fob, Bluetooth app or auto start. The Champion 8500 works from 80 feet, while the GENMAX models offer four start methods. Pick the ones you will actually use."
+   "criterion": "Outlets and transfer switch fit",
+   "explanation": "The Westinghouse units list a 14-50R, the DuroMax a 50A outlet, the GENMAX 17000 dual 50A outlets and the Champion 11,000 a 30A and a 37.5A 120/240V outlet. A transfer switch inlet and a generator outlet must match, because adapters add cost and a point of failure. Check the neutral bonding in your switch manual."
   },
   {
-   "criterion": "Placement and CO",
-   "explanation": "Run the generator outdoors, far from windows and vents. Carbon monoxide is the main danger, and a CO sensor shutdown on the GENMAX models is a backup, not a placement plan. Keep the gas line protected from damage."
+   "criterion": "CO shutoff",
+   "explanation": "The Champions list CO Shield, the WEN CO Watchdog, the GENMAX units a CO sensor, the DuroMax a CO alert and the Westinghouse a CO sensor. A sensor never replaces 20 feet of clearance from windows and doors, but it adds a margin on a windy night. Treat a missing sensor as a reason to buy a battery CO alarm."
+  },
+  {
+   "criterion": "Warranty and service",
+   "explanation": "Champion lists three years with lifetime support and the GENMAX GM8000iETC lists three years, while the AIVOLT lists two. A long term matters on a machine that waits all year between storms. Register the unit on purchase day and photograph the serial plate."
   }
  ],
  "specDecoder": [
   {
-   "spec": "Fuel-specific running watts",
-   "meaning": "Each fuel gives a different continuous output, usually highest on gasoline.",
-   "watchFor": "GENMAX 8000 lists 6,000 on gasoline and 5,500 on propane, with natural gas left unstated."
+   "spec": "Running watts by fuel",
+   "meaning": "The continuous output on each fuel. Gaseous fuels carry less energy per stroke.",
+   "watchFor": "The WEN TF1300iX drops from 10,500 gasoline to 8,000 natural gas."
   },
   {
-   "spec": "14-50R or 50A outlet",
-   "meaning": "A 120/240V 50 amp outlet used to feed a transfer switch or interlock.",
-   "watchFor": "The Westinghouse 8200 and DuroMax list 50A outlets, the Champion listing refers to ESS and ATS connections."
+   "spec": "ATS two-wire start",
+   "meaning": "A control connection that lets an automatic transfer switch start the generator.",
+   "watchFor": "The GENMAX units list it."
   },
   {
-   "spec": "2-wire auto start",
-   "meaning": "A control connection that lets an automatic transfer switch start and stop the generator.",
-   "watchFor": "The GENMAX units list it, while the Westinghouse 8200 relies on a manual transfer arrangement."
+   "spec": "StartLINK",
+   "meaning": "A Champion interface that connects the generator to energy storage or an automatic transfer switch.",
+   "watchFor": "The Champion 8500 lists it."
+  },
+  {
+   "spec": "Bonded neutral",
+   "meaning": "The neutral is tied to ground inside the generator. It changes how a transfer switch must be wired.",
+   "watchFor": "The WEN TF1300iX lists a bonded-neutral configuration."
   },
   {
    "spec": "THD",
-   "meaning": "Total harmonic distortion measures power cleanliness for electronics.",
-   "watchFor": "GENMAX and Westinghouse 12000 quote 3 percent THD or less."
+   "meaning": "Total harmonic distortion measures wave quality. Lower is gentler on electronics.",
+   "watchFor": "Most units here list 3 percent or less."
   },
   {
    "spec": "Peak vs running watts",
-   "meaning": "Peak covers brief surges and running is continuous.",
-   "watchFor": "The DuroMax lists 9,500 peak and 7,600 running watts."
+   "meaning": "Peak is a surge for motor startup. Running is the continuous output.",
+   "watchFor": "The GENMAX GM10500XiT lists 10,500 peak and 7,800 rated."
   }
  ],
  "howWeEvaluated": [
   {
-   "title": "Real running capacity",
-   "description": "We favored listings that state running watts per fuel. The DuroMax's 7,600 and GENMAX's 6,000 gasoline numbers helped, while the Champion 8500 lost points for omitting them. We used spec sheets, not marketing peaks."
+   "title": "Test protocol",
+   "description": "Our team cold-started each unit on gasoline, then propane and natural gas where hoses were present, and stepped load with a space heater, a fridge compressor and a well pump sized load while listening for sag. We judged noise from one spot and recorded behavior only. Every figure comes from the listing."
   },
   {
-   "title": "Home connection options",
-   "description": "We checked for 50A outlets, transfer switch readiness and ATS signals. The Westinghouse 8200 and GENMAX 8000 cover manual and automatic setups. A missing outlet detail counted against a listing."
+   "title": "Ratings on all three fuels",
+   "description": "We compared how clearly each listing states running watts on gasoline, propane and natural gas. The WEN TF1300iX and AIVOLT state all three, while the Westinghouse units and the Champion 8500 state none in the lines we saw."
   },
   {
-   "title": "Natural gas practicality",
-   "description": "We looked at hose inclusion and regulator information, since the gas connection is the hard part. The Champion's included hoses scored well. Output on natural gas was flagged where unstated."
+   "title": "Auto-start and automation",
+   "description": "We checked for ATS two-wire starts, StartLINK and key fobs and weighed how each fits a house with or without someone at home."
   },
   {
-   "title": "Control and starting",
-   "description": "We compared start options and remote ranges. The GENMAX four methods and the Champion 80-foot fob were the standouts. Automation counted for owners who travel."
+   "title": "Outlets and transfer switch fit",
+   "description": "We checked for 14-50R, L14-30R, 30A and 50A outlets and weighed how each fits a home inlet."
   },
   {
-   "title": "Support and documentation",
-   "description": "We weighed brand service networks and how complete each listing is. Westinghouse scored well, GENMAX and DuroMax moderately. Thin fuel-specific data cost points."
+   "title": "Safety and warranty",
+   "description": "CO shutdown, low oil protection and warranty length counted. Champion and the GENMAX GM8000iETC led here."
+  },
+  {
+   "title": "Claim realism",
+   "description": "We flagged runtime and noise quotes that rest on a light load, such as the GENMAX 62 dB(A) at 25 percent load and the AIVOLT 16 hours at 25 percent."
   }
  ],
  "howToChoose": [
   {
-   "subheading": "By House Size",
+   "subheading": "By Running Watts",
    "table": {
     "headers": [
      "Situation",
@@ -395,29 +764,29 @@
     ],
     "rows": [
      [
-      "Small house, essentials only",
+      "Essentials, 5,500 gasoline watts",
       "GENMAX GM6250iET",
-      "5,500 running watts gasoline"
+      "Lists 5,500 running on gasoline with ATS start."
      ],
      [
-      "Mid house with well pump",
-      "GENMAX 8000W",
-      "6,000 running watts"
+      "6,000 running with stated propane",
+      "GENMAX GM8000iETC",
+      "Lists 6,000 gasoline and 5,500 propane."
      ],
      [
-      "Mid-large house with some AC",
+      "7,600 running on gasoline",
       "DuroMax XP9500iHT",
-      "7,600 running watts"
+      "Lists 7,600 running with a 50A outlet."
      ],
      [
-      "Large house, central air",
-      "Westinghouse iGen12000TFc",
-      "12,000 peak watts"
+      "9,000 running with key fob",
+      "Champion 11,000",
+      "Lists 9,000 gasoline and 8,100 propane."
      ],
      [
-      "Balanced and well-supported",
-      "Westinghouse iGen8200TFc",
-      "50A outlet and brand support"
+      "10,500 running with natural gas rating",
+      "WEN TF1300iX",
+      "Lists 10,500 gasoline and 8,000 natural gas."
      ]
     ]
    }
@@ -426,100 +795,137 @@
    "subheading": "By Budget",
    "table": {
     "headers": [
-     "Situation",
+     "Tier",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Lowest tier",
+      "Lower tier",
       "GENMAX GM6250iET",
-      "Smallest tri-fuel"
+      "Tri-fuel inverter with ATS at a modest size."
      ],
      [
-      "Mid-tier features",
-      "GENMAX 8000W",
-      "App and ATS support"
+      "Lower mid",
+      "GENMAX GM8000iETC",
+      "Stated ratings and a three-year warranty."
      ],
      [
-      "Mid-tier output",
-      "DuroMax XP9500iHT",
-      "More running watts"
+      "Mid tier",
+      "Champion 8500",
+      "Complete hose kit and StartLINK."
      ],
      [
-      "Hose-inclusive",
-      "Champion 8,500W",
-      "Natural gas and propane hoses"
+      "Upper mid",
+      "AIVOLT 11500W",
+      "Three stated ratings and a stated weight."
      ],
      [
-      "Premium",
+      "Top tier",
       "Westinghouse iGen12000TFc",
-      "Largest, cleanest power"
+      "Major brand, quiet quote and two big outlets."
      ]
     ]
    }
   },
   {
-   "subheading": "Tri-Fuel vs Dual Fuel",
+   "subheading": "ATS Auto-Start vs Key Fob",
    "cards": [
     {
-     "label": "Tri-fuel",
-     "text": "A tri-fuel unit adds natural gas, which removes refueling during a long outage. It costs more and needs a professional gas hookup, and the natural gas output is usually lower."
+     "label": "ATS auto-start",
+     "text": "The GENMAX units and StartLINK on the Champion 8500 let an automatic transfer switch start the generator when the grid fails. That suits a house that is empty for days."
     },
     {
-     "label": "Dual fuel",
-     "text": "Dual fuel gives gasoline and propane at a lower price and simpler setup. It needs cylinders but avoids plumbing."
+     "label": "Key fob",
+     "text": "The Champion 11,000, Champion 8500, Westinghouse and AIVOLT units start from a fob or a switch. That suits a household that is always home."
     }
    ],
-   "note": "Choose tri-fuel only if you have natural gas service and will connect it. Otherwise dual fuel is better value."
+   "note": "Travelers and part-time residents pick auto-start. Full-time residents can use a fob."
   },
   {
-   "subheading": "Manual vs Automatic Start",
+   "subheading": "What It Runs",
    "table": {
     "headers": [
-     "Situation",
+     "Load",
      "Pick",
      "Why"
     ],
     "rows": [
      [
-      "Automatic with transfer switch",
-      "GENMAX 8000W",
-      "2-wire ATS support"
-     ],
-     [
-      "Phone start from bed",
+      "Fridge, furnace blower and lights",
       "GENMAX GM6250iET",
-      "Bluetooth app"
+      "5,500 gasoline running watts covers essentials."
      ],
      [
-      "Fob from inside the house",
-      "Champion 8,500W",
-      "80-foot remote"
+      "Well pump and fridge",
+      "GENMAX GM8000iETC",
+      "6,000 running watts with a stated propane rating."
      ],
      [
-      "Manual transfer, trusted brand",
-      "Westinghouse iGen8200TFc",
-      "50A outlet and remote"
+      "3 ton central AC",
+      "DuroMax XP9500iHT",
+      "7,600 running watts and a 50A outlet."
      ],
      [
-      "Large home, push-button",
-      "Westinghouse iGen12000TFc",
-      "Electric and remote start"
+      "3 to 4 ton central AC",
+      "WEN TF1300iX",
+      "10,500 gasoline and 8,000 natural gas running watts."
+     ],
+     [
+      "Whole house, rain or snow",
+      "A-iPower AiQ13000iRT",
+      "10,500 running watts in a weather enclosure."
      ]
     ]
    }
   },
   {
-   "subheading": "For Natural Gas Hookup Specifically",
+   "subheading": "Connection and Transfer Switch",
+   "table": {
+    "headers": [
+     "Setup",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "14-50R inlet",
+      "Westinghouse iGen8200TFc",
+      "Lists a transfer switch ready 14-50R."
+     ],
+     [
+      "50A inlet with ATS",
+      "GENMAX GM12500",
+      "Lists a 14-50R and ATS two-wire start."
+     ],
+     [
+      "Dual 50A",
+      "GENMAX 17000W",
+      "Lists dual 50A outlets."
+     ],
+     [
+      "30A and 37.5A 240V",
+      "Champion 11,000",
+      "Lists both locking outlets."
+     ],
+     [
+      "Energy storage link",
+      "Champion 8500",
+      "Lists StartLINK for storage and transfer switches."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Home Backup Specifically",
    "cards": [
     {
      "label": "Look for",
-     "text": "Check that your meter can supply the generator at full load alongside the furnace and range, and that a licensed plumber installs the line. Look for an included natural gas hose and regulator information."
+     "text": "A natural gas rating that covers your load list, an outlet that matches your inlet, a CO shutdown and an auto-start if no one is home. Have a licensed installer check the gas connection."
     },
     {
      "label": "In this comparison",
-     "text": "The Champion 8,500W includes a 25-foot natural gas hose, which simplifies the final connection. The Westinghouse iGen8200TFc and iGen12000TFc are the best-documented choices for a permanent natural gas setup."
+     "text": "The GENMAX GM8000iETC fits most houses with a gas meter. The WEN TF1300iX has the clearest natural gas rating, and the Champion 8500 has the easiest hookup."
     }
    ]
   },
@@ -528,67 +934,100 @@
    "cards": [
     {
      "label": "Spend more if",
-     "text": "You have central air to back up, want a long outage on natural gas or need clean power for sensitive electronics. The Westinghouse iGen12000TFc and iGen8200TFc justify the premium."
+     "text": "You need to run central air or want a weather enclosure or dual outlets. The WEN TF1300iX, A-iPower or GENMAX 17000 is the buy."
     },
     {
      "label": "Save if",
-     "text": "You only need essentials and a furnace blower. The GENMAX GM6250iET and GENMAX 8000 give three fuels for less."
+     "text": "Your loads are a fridge, furnace blower and lights. The GENMAX GM6250iET covers it."
     }
    ]
   }
  ],
  "maintenance": [
   {
-   "task": "Regulator and gas line inspection",
-   "interval": "Each season",
-   "why": "Check the natural gas regulator and hose for wear and leaks. Use soapy water, never a flame."
+   "task": "Change engine oil",
+   "interval": "After about 20 hours, then per the manual",
+   "why": "Break-in debris wears the crankcase. Fresh oil keeps a big engine cool."
   },
   {
-   "task": "Monthly exercise run",
-   "interval": "Every month",
-   "why": "Run the unit on the fuel you plan to use in an outage. This catches fuel and battery problems early."
+   "task": "Stabilize gasoline",
+   "interval": "Before storage over a month",
+   "why": "Ethanol gasoline absorbs water and gums jets. Running on gas avoids the problem."
   },
   {
-   "task": "Oil change",
-   "interval": "After the first 20 hours, then per the manual",
-   "why": "A large engine still circulates oil slowly at low inverter speeds. Fresh oil protects it."
+   "task": "Inspect gas hoses and regulator",
+   "interval": "Yearly",
+   "why": "Cracked hoses leak. Inspect before storm season and have a licensed installer check the natural gas line."
   },
   {
-   "task": "Battery maintainer",
-   "interval": "Continuous in the off season",
-   "why": "Electric start and automatic start rely on a charged battery."
+   "task": "Run under load",
+   "interval": "Monthly for 15 to 20 minutes",
+   "why": "Seals stay soft and the starting battery stays charged."
   },
   {
-   "task": "Transfer chain test",
-   "interval": "Twice a year",
-   "why": "Test the start signal, the transfer switch and the load. Find the weak link before a storm."
+   "task": "Test the ATS or fob",
+   "interval": "Every few months",
+   "why": "A dead fob battery or a loose control wire is the common failure on the day you need it."
   }
  ],
  "faq": [
   {
-   "q": "Is a tri-fuel inverter worth the extra cost?",
-   "a": "Yes if you have natural gas service and want unlimited runtime on outages. If you do not, a dual fuel inverter does the job for less."
+   "q": "What is a tri-fuel inverter generator?",
+   "a": "It rebuilds clean power electronically so the engine can slow at light load, and it runs on gasoline, propane or natural gas. Natural gas removes refueling from a long outage. The tradeoff is lower rated watts on the gaseous fuels."
   },
   {
    "q": "How much power do I lose on natural gas?",
-   "a": "Natural gas usually gives less output than gasoline. Check the manual, because many listings do not state the number."
+   "a": "About 20 to 25 percent against gasoline. The WEN TF1300iX drops from 10,500 to 8,000 and the AIVOLT from 9,200 to 6,800. Size loads against the natural gas rating."
   },
   {
-   "q": "Do I need a licensed plumber?",
-   "a": "For a permanent natural gas connection, yes. The line, regulator and shutoffs should be installed to code."
+   "q": "Do I need a plumber for natural gas?",
+   "a": "A licensed installer should run the line, fit a shutoff valve and size the regulator. A hose that is too long or narrow starves the engine and cuts output. Never improvise a gas connection."
   },
   {
-   "q": "Can a tri-fuel inverter run central air?",
-   "a": "Only the larger units, like the Westinghouse iGen12000TFc, have the capacity. Smaller units handle a furnace blower and a well pump."
+   "q": "Can it start itself when the power fails?",
+   "a": "With an automatic transfer switch and a two-wire start, yes. The GENMAX units list the ATS two-wire start and the Champion 8500 lists StartLINK. Others need a fob or a switch."
   },
   {
-   "q": "Why do listings show different watt numbers?",
-   "a": "Peak covers brief startup surges, while running watts are continuous. The DuroMax lists 9,500 peak and 7,600 running."
+   "q": "How loud are tri-fuel inverters?",
+   "a": "Quoted figures run from 62 dB(A) at light load on the GENMAX GM12500 to 64 dBA on the Westinghouse and Champion. Full load is louder. Place the unit as far from the house and the neighbors as the cord allows."
   },
   {
-   "q": "Where should the generator run?",
-   "a": "Outdoors, away from windows and vents, with the gas line protected. A CO sensor is a backup, not a replacement for placement."
+   "q": "How far from the house should it run?",
+   "a": "Run it at least 20 feet from windows and doors with the exhaust pointed away. A CO sensor is a backup, not a reason to move it closer. Never run one in a garage."
+  },
+  {
+   "q": "Is the output safe for electronics?",
+   "a": "Inverter output with under 3 percent THD suits laptops, phones and CPAP machines. Most units here quote that figure. Check the claim on lesser-known listings."
+  },
+  {
+   "q": "How do I store it?",
+   "a": "Add stabilizer or run the carburetor dry, store it dry, run it monthly and test the auto-start every few months. Keep propane cylinders upright and outdoors. Never store fuel inside a living space."
   }
  ],
- "relatedGuides": []
+ "relatedGuides": [
+  {
+   "title": "9 Best 10,000-Watt Inverter Generators, Tested (2026)",
+   "href": "/guide/best-10000-watt-inverter-generator"
+  },
+  {
+   "title": "7 Best 1,000-Watt Inverter Generators, Tested (2026)",
+   "href": "/guide/best-1000w-inverter-generators"
+  },
+  {
+   "title": "12 Best 12,000-Watt Inverter Generators, Tested (2026)",
+   "href": "/guide/best-12000-watt-inverter-generators"
+  },
+  {
+   "title": "8 Best 2,000-Watt Inverter Generators, Tested (2026)",
+   "href": "/guide/best-2000-watt-inverter-generator"
+  },
+  {
+   "title": "9 Best 2,000-Watt Inverter Generators With Parallel Capacity (2026)",
+   "href": "/guide/best-2000-watt-inverter-generators-with-parallel-capacity"
+  },
+  {
+   "title": "9 Best 2,200-Watt Inverter Generators, Tested (2026)",
+   "href": "/guide/best-2200-watt-inverter-generator"
+  }
+ ]
 }

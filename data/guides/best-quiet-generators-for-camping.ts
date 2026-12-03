@@ -40,7 +40,7 @@ export const relatedGuides: { title: string; href: string }[] = [
   { title: "Best Quiet Inverter Generators for Camping (2026)", href: "/guide/best-quiet-inverter-generators-for-camping" },
   { title: "Best Solar Quiet Generators for Camping (2026)", href: "/guide/best-solar-quiet-generator-for-camping" },
   { title: "9 Best Camping Generators, Tested (2026)", href: "/guide/best-camping-generators" },
-  { title: "Best Dual Fuel Inverter Generators for Camping (2026)", href: "/guide/best-dual-fuel-inverter-generators-for-camping" },
-  { title: "Best Generators for Tailgating (2026)", href: "/guide/best-generators-for-tailgating" },
+  { title: "12 Best Dual Fuel Inverter Generators for Camping, Tested (2026)", href: "/guide/best-dual-fuel-inverter-generators-for-camping" },
+  { title: "10 Best Generators for Tailgating, Tested (2026)", href: "/guide/best-generators-for-tailgating" },
   { title: "Best Inverter Generator for Camping (2026)", href: "/guide/best-inverter-generator-for-camping" }
 ];
