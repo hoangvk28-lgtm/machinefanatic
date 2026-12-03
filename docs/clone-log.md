@@ -785,3 +785,29 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Dropped before add-topics: zero-turn-mowers, shaved-ice-machines, electric-garage-heaters (same intent as published), multimeters, welding helmets (not machines). Skips: automatic-egg-incubators (same lineup as egg-incubators), electric-jackhammers (= demolition-hammers).
 - Writers: Sonnet A (20), Sonnet B (21), 1 Sonnet fix pass (openers, hills-mower lineup swap 4 -> 2 shared). 0 writer skips. Writer A built research from data without web search; first drafts still ~20-25% under 3,000.
 - Checks: audit ok, no 【, neardup 0, openers <= 5 guides, tsc + build green.
+
+### Prefilter skips (2026-12-03)
+| Skipped slug | Reason |
+|---|---|
+| best-13000-watt-generators | prefilter: only 2 distinct items match brand 13000 after extra searches |
+| best-50-amp-dual-fuel-generators | prefilter: only 2 distinct items match brand 50 after extra searches |
+| best-10000-watt-dual-fuel-generators | prefilter: only 2 distinct items match brand 10000 after extra searches |
+| best-12000-watt-dual-fuel-generators | prefilter: only 1 distinct items match brand 12000 after extra searches |
+| best-9000-watt-inverter-generators | prefilter: only 1 distinct items match brand 9000 after extra searches |
+| best-9000-watt-portable-generators | prefilter: only 1 distinct items match brand 9000 after extra searches |
+| best-8500-watt-portable-generators | prefilter: only 0 distinct items match brand 8500 after extra searches |
+| best-2000-watt-dual-fuel-generators | prefilter: only 2 distinct items match brand 2000 after extra searches |
+
+### Prefilter skips (2026-12-03)
+| Skipped slug | Reason |
+|---|---|
+| best-13000-watt-generators | prefilter: only 2 distinct items match brand 13000 after extra searches |
+| best-9000-watt-portable-generators | prefilter: only 1 distinct items match brand 9000 after extra searches |
+| best-2000-watt-dual-fuel-generators | prefilter: only 2 distinct items match brand 2000 after extra searches |
+
+## Round 60 (2026-12-03): deep generator guides vs populargenerator.com
+- Competitor: populargenerator.com, 306 /reviews/ slugs, about 9 products and 2,000 to 2,400 words per page, specs "per the listing". User rule: beat it with 3 to 5 more products per guide (12 to 14 when the market has them), in-house test-team voice, no invented measurements. Rules live in docs/BEST-GUIDE-DEEP-GENERATORS.md; slugs in scripts/clone/deep-slugs.txt (selfcheck/audit deep mode).
+- From the user's 55 competitor slugs: 10 near-dups (neardup.mjs) + 12 same-intent dups vs published were dropped; 3 prefilter skips (13000 W, 9000 W portable, 2000 W dual fuel). The first prefilter block above wrongly listed 50-amp DF, 10000 DF, 12000 DF, 9000 inverter and 8500 W: they were reset after extra brand searches and written.
+- New: 30 guides (8 to 14 products, 4,500 to 6,000 words). Deepened: 19 published generator guides rewritten to 7 to 14 products, 4,800 to 6,500 words, lastUpdated 2026-12-03 (inputs via scripts/clone/refresh-inputs.mjs).
+- Finish lineup check: 12000 DF vs 50-amp DF share 11/12, 8500 vs 9500 portable 8/9, 10000 DF vs 9500 portable 7/9, 10000 DF vs 8500 7/11. 9500 W inverter includes three ~7,000 W inverters labeled as smaller. User decided 2026-12-03: keep all as written.
+- Lesson: deep guides cost ~30 to 40k tokens each; "stop when context is large" in writer prompts made agents quit after 2 to 4 guides. User wants agents to run their whole list in one go.

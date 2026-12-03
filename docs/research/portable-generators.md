@@ -1,0 +1,24 @@
+# Portable (gas) generators research notes
+
+- Open-frame conventional generators spin the engine at 3,600 rpm to hold 60 Hz, so they are loud and burn fuel at a fixed rate regardless of load.
+- Inverter generators make AC, rectify to DC, then rebuild clean AC, so the engine can idle down; output is low THD (about 3 percent or less) and quieter.
+- Rated (running) watts are the continuous number; peak or starting watts last a few seconds. Size by running watts plus the biggest motor surge.
+- Motor loads (fridge compressor, sump pump, well pump, AC) can draw 2 to 3 times running watts for a moment at startup.
+- Dual fuel units give less output on propane (commonly 10 percent less); propane stores indefinitely and does not gum a carburetor.
+- 120 V only machines use 5-20R and often a 30 A TT-30R RV outlet; 120/240 V machines add L14-30R or 14-50R for 240 V loads and transfer switches.
+- A transfer switch or interlock kit is the legal way to back-feed a home panel; never back-feed through a dryer outlet with a male-to-male cord.
+- Bonded-neutral vs floating-neutral: portable generators that are bonded at the unit can be unsafe with some home transfer switches; check the manual.
+- CO shutdown sensors cut the engine when carbon monoxide builds up; still run the generator outdoors at least 20 ft from windows and doors, exhaust pointed away.
+- Campgrounds and RV parks often cap noise (commonly about 60 dBA); noise ratings are taken at a stated distance and 25 percent load, so full-load noise is higher.
+- Runtime claims are usually at 25 percent load; at full load, runtime can be roughly half or less.
+- Eco/economy throttle saves fuel at light load but can sag on sudden big loads; switch it off before starting a compressor.
+- Stale ethanol gasoline gums carburetor jets; use stabilizer or run the carburetor dry before storage.
+- Change oil after the first 20 hours (break-in) then about every 50 to 100 hours; small crankcases are shallow and run hot.
+- Low-oil shutdown protects the engine but stops it mid-job when oil is low; check oil level at every refuel.
+- Never refuel a hot engine; let it cool and use a funnel or a spout.
+- Parallel kits link two small inverter units for roughly double output when both are the same family.
+- Altitude derates output about 3 percent per 1,000 ft; spark plug and air filter service keeps output near rating.
+- Wheel kits and weight matter on job sites: open-frame 5 to 9 kW machines often exceed 150 lb.
+- Exercise the generator monthly under load for 15 to 20 minutes so the battery, carburetor and seals stay healthy.
+- EV charging from a generator: Level 1 uses 120 V at 12 to 16 A; Level 2 needs 240 V and a generator with a 14-50R or 10-30R outlet and enough clean running watts.
+- Many EVSEs refuse to start on unstable power; an inverter generator with low THD is the safer choice, and the generator should be sized well above the EVSE draw.

@@ -1,0 +1,21 @@
+# Solar generators (battery power stations) research notes
+
+- A "solar generator" is a battery power station plus an inverter and a solar charge controller; no fuel, no engine, safe indoors.
+- Capacity is in watt-hours (Wh); output is in watts. Runtime in hours is roughly Wh times 0.85 divided by load watts (inverter and conversion losses).
+- Continuous AC output is the real limit; surge or peak is for a second or two of motor startup.
+- Many units advertise a boost mode (X-Boost, Power Lifting) that lowers voltage to run heating loads above rated watts; it does not help motor surge.
+- LiFePO4 (LFP) cells commonly last 3,000+ cycles to 80 percent versus about 500 for older NMC cells.
+- Solar input is limited by the charge controller: input volts and amps decide how many panels you can wire in series or parallel.
+- Real solar charging gets about 60 to 80 percent of panel rating on a clear day, less in clouds, winter or a bad angle.
+- Pass-through charging and UPS switchover (about 10 ms) matter for CPAP, computers and routers.
+- 120 V only stations cannot run 240 V well pumps, central AC or Level 2 EV chargers; look for a 240 V outlet or dual-unit bridging.
+- Well pumps: a 1/2 hp pump needs about 1,000 W running and 2,000 to 3,000 W for a second at start; soft starters cut the surge sharply.
+- Level 1 EV charging draws about 1.4 kW, so a 1 kWh station adds only a few miles of range; stations are range-top-up tools, not charging stations.
+- Expansion batteries extend runtime; check that the unit supports the bus you plan to buy.
+- Fishing and boating: stations power fish finders, trolling motor battery top-ups, lights and phones; keep them dry and out of bilge water.
+- Operating temperature: most LFP stations will not charge below 32 F (0 C); a few include self-heating.
+- Fan noise under heavy load is the main audible downside; typical power-station noise is a steady fan whir.
+- Check carry weight: 1 kWh units run about 25 to 30 lb; 2 to 3 kWh units 40 to 70 lb with wheels or a handle.
+- Store at about 50 to 80 percent charge for long storage and top up every few months.
+- The Wh rating on the label is nominal; usable capacity after inverter loss is about 80 to 90 percent.
+- Pairing a station with an EcoFlow-style bypass transfer switch or a home integration kit is how to back up a panel; check the brand's accessories.

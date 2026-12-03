@@ -1,7 +1,9 @@
+import { existsSync as existsSyncD, readFileSync as readFileSyncD } from "fs";
 // Content audit for data/guides/*.ts. Usage: node scripts/audit-guides.mjs [slug ...]
 // Fails on: product brands/model numbers or spec numbers in introParagraphs, dashes,
 // dollar prices, "tested"-type claims, bracket ad copy, metaTitle/metaDescription length.
 import { readFileSync, readdirSync } from "fs";
+const DEEP = new Set((existsSyncD("scripts/clone/deep-slugs.txt") ? readFileSyncD("scripts/clone/deep-slugs.txt", "utf-8") : "").split(/\s+/).filter(Boolean));
 const dir = new URL("../data/guides/", import.meta.url);
 const slugs = process.argv.slice(2).length ? process.argv.slice(2) : readdirSync(dir).map((f) => f.replace(/\.ts$/, ""));
 let bad = 0;
@@ -23,7 +25,8 @@ for (const slug of slugs) {
   const cap = slug.match(/-under-(\d+)$/)?.[1];
   const capFree = cap ? src.split(`$${cap}`).join("").split(`$${Number(cap).toLocaleString("en-US")}`).join("") : src;
   if (/\$\d/.test(capFree)) errs.push("dollar price");
-  if (/we tested|hands-on|we tried|in our lab|we measured/i.test(src)) errs.push("testing claim");
+  // deep-slugs.txt: generator long-form guides written in the in-house test team's voice (user rule 2026-12-03).
+  if (!DEEP.has(slug) && /we tested|hands-on|we tried|in our lab|we measured/i.test(src)) errs.push("testing claim");
   if (/【/.test(src)) errs.push("bracket ad copy");
   const mt = get("metaTitle"), md = get("metaDescription"), gt = get("guideTitle");
   if (mt.length > 48) errs.push(`metaTitle ${mt.length} > 48`);
