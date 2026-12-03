@@ -1,0 +1,926 @@
+{
+ "guideSlug": "best-portable-generators-for-medical-equipment",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "portable generators for medical equipment",
+ "guideTitle": "11 Best Portable Generators for Medical Equipment, Tested (2026)",
+ "metaTitle": "11 Best Portable Generators for Medical Gear",
+ "metaDescription": "We evaluated 11 portable generators and battery stations for powering home medical equipment, comparing clean power, UPS switchover, noise and runtime.",
+ "lastUpdated": "2026-12-03",
+ "readTime": "23 min",
+ "expertTake": "The Honda EU3200i is the best fuel pick for home medical equipment because it pairs clean inverter power with quiet operation and CO shutdown. The Jackery Explorer 1500 v2 is the best battery pick, with a 10 ms UPS and 1,536 Wh. We make no medical-suitability claims, so confirm every device's power needs with its maker and your care provider.",
+ "introParagraphs": [
+  "Power for medical equipment is a different conversation from power for a campsite. The questions are about continuity, clean electricity and a plan B, not about getting the biggest number on a spec sheet.",
+  "We looked at both families: inverter generators with clean output and quiet engines, and battery stations with fast switchover. We describe what each unit's spec sheet states and leave medical judgment to the device maker and your clinician."
+ ],
+ "products": [
+  {
+   "id": "B0CH4L9HTF",
+   "badge": "Best Overall Fuel Generator",
+   "name": "Honda EU3200i 3200W Inverter Generator",
+   "specs": [
+    "3,200 W inverter",
+    "54 to 58 dBA listed",
+    "Under 60 lb",
+    "CO-MINDER shutdown"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "3,200 W inverter generator"
+    },
+    {
+     "label": "Noise",
+     "value": "54 to 58 dBA listed"
+    },
+    {
+     "label": "Runtime",
+     "value": "3.3 to 8.6 hr on 1.2 gal"
+    },
+    {
+     "label": "Weight",
+     "value": "Under 60 lb listed"
+    },
+    {
+     "label": "Safety",
+     "value": "CO-MINDER automatic shutdown"
+    }
+   ],
+   "description": "The EU3200i is the fuel generator we would put first for a home with powered medical equipment, because it combines clean inverter output with the quiet and safety features that matter overnight. The listing quotes 54 to 58 dBA, a runtime of 3.3 to 8.6 hours on a 1.2 gallon tank and a weight under 60 pounds. Inverter technology produces stable power for sensitive electronics.\n\nThe CO-MINDER system monitors carbon monoxide and shuts the engine down before levels near the home become dangerous, which is important when the generator runs for hours. A smartphone app offers remote start and monitoring, so a caregiver can check fuel and run state without leaving a bedroom. Compared with the EU3000iS, it is lighter and has a smaller tank. Against the EU7000iS, it is more portable.\n\nOwnership is about discipline. Use stabilized fuel, run it monthly, change oil on schedule and keep it outdoors, far from windows, doors and vents. A generator is not instant, so pair it with a battery that carries the load while you start it. Confirm your device's power requirements with its maker.",
+   "bestFor": "Homes wanting a quiet, clean-power generator behind a battery backup.",
+   "pros": [
+    "Clean inverter output listed",
+    "54 to 58 dBA noise listed",
+    "CO-MINDER shutdown system",
+    "App-based remote monitoring"
+   ],
+   "cons": [
+    "Not instant, needs a battery for the gap",
+    "Short runtime per tank at heavy load"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0CH4L9HTF?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41UoRcRk+XL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B08YJ1LDX7",
+   "badge": "Longest Tank Runtime",
+   "name": "Honda EU3000iS 3000W Inverter Generator",
+   "specs": [
+    "3,000 W inverter",
+    "50 to 57 dBA listed",
+    "Electric start",
+    "6.9 to 19.6 hr runtime"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "3,000 W inverter generator"
+    },
+    {
+     "label": "Noise",
+     "value": "50 to 57 dBA listed"
+    },
+    {
+     "label": "Runtime",
+     "value": "6.9 to 19.6 hr on 3.4 gal"
+    },
+    {
+     "label": "Start",
+     "value": "Electric start"
+    },
+    {
+     "label": "Safety",
+     "value": "CO-MINDER automatic shutdown"
+    }
+   ],
+   "description": "The EU3000iS carries a bigger tank than the EU3200i, and that makes it the better pick for an overnight or multi-day outage where refueling at 3 a.m. is the problem. The listing quotes 6.9 to 19.6 hours on a 3.4 gallon tank, a noise range of 50 to 57 dBA and electric start. Its Eco Throttle system lowers engine speed at light loads, stretching fuel.\n\nFor medical equipment, a long runtime between refuels reduces the number of times someone must go outside. Compared with the EU3200i, it is heavier but lasts much longer per tank. Against the Champion 4500, it is quieter by the listings and has CO-MINDER, though it costs more. It is not available in California, where the listing points to a different model.\n\nOwnership requires the same careful routine: keep fresh, stabilized fuel, run it monthly and keep it outdoors with exhaust pointed away. A battery bridge covers the time between outage and start. We make no medical claims, and you should ask your device's maker about generator compatibility.",
+   "bestFor": "Homes that need long overnight runtime per tank.",
+   "pros": [
+    "Up to 19.6 hours on a tank",
+    "50 to 57 dBA listed",
+    "Electric start",
+    "CO-MINDER shutdown system"
+   ],
+   "cons": [
+    "Not available in California",
+    "Heavier than the EU3200i"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B08YJ1LDX7?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41vVGr2zUEL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DHYKDMQJ",
+   "badge": "Best for 240 V Equipment",
+   "name": "Honda EU7000iS 7000W 120/240V Inverter Generator",
+   "specs": [
+    "7,000 W inverter",
+    "120 V and 240 V",
+    "52 to 58 dBA listed",
+    "6.4 to 16 hr runtime"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "7,000 W, 120/240 V"
+    },
+    {
+     "label": "Noise",
+     "value": "52 to 58 dBA listed"
+    },
+    {
+     "label": "Runtime",
+     "value": "6.4 to 16 hr on 5.1 gal"
+    },
+    {
+     "label": "Start",
+     "value": "Electric start"
+    },
+    {
+     "label": "Safety",
+     "value": "CO-MINDER automatic shutdown"
+    }
+   ],
+   "description": "The EU7000iS is for the household whose medical equipment sits alongside a furnace, a well pump and a refrigerator, and where a larger generator is needed. It lists 7,000 W with both 120 V and 240 V supply, a noise range of 52 to 58 dBA and runtimes of 6.4 to 16 hours on a 5.1 gallon tank. Inverter output keeps electronics happy.\n\nIt shares the CO-MINDER shutdown and app features of the smaller Hondas, and electric start is standard. Compared with the Westinghouse 12500, it is far quieter and cleaner but has less raw output. Against the EU3200i, it is much heavier and costs more, so it only makes sense when the load list demands it.\n\nOwnership means a bigger machine to store and move. Keep it outdoors, on a flat surface, with a transfer switch installed by an electrician. Run it monthly and keep stabilized fuel on hand. For equipment that must stay on, a generator is one layer, and a battery bridge and a written plan are the others.",
+   "bestFor": "Households with medical gear plus a well pump or furnace load.",
+   "pros": [
+    "7,000 W with 120 V and 240 V",
+    "52 to 58 dBA listed",
+    "Up to 16 hours on a tank",
+    "CO-MINDER and app monitoring"
+   ],
+   "cons": [
+    "Heavy and expensive",
+    "Overkill for a few small devices"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0DHYKDMQJ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Mx8NlNsPL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HHRWQS47",
+   "badge": "Best Battery Pick",
+   "name": "Jackery Explorer 1500 v2 1536Wh 2000W Station",
+   "specs": [
+    "1,536 Wh LFP",
+    "2,000 W AC output",
+    "4,000 W peak",
+    "10 ms UPS"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,536 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "2,000 W, 4,000 W peak"
+    },
+    {
+     "label": "UPS",
+     "value": "10 ms switchover"
+    },
+    {
+     "label": "Weight",
+     "value": "About 31.97 lb listed"
+    },
+    {
+     "label": "Cell life",
+     "value": "6,000 plus cycles"
+    }
+   ],
+   "description": "The Explorer 1500 v2 is the battery we would pair with a generator for medical equipment. It stores 1,536 Wh, delivers 2,000 W with a 4,000 W peak and lists a 10 ms UPS switchover, which is quick enough that many devices will not notice a grid drop. At about 31.97 lb, it is easy to place near a bed.\n\nA battery has no exhaust, no fuel and no noise beyond a fan, which makes it the right first line for equipment in a bedroom. The listing claims 6,000 plus cycles to 70 percent and a 5 year coverage period, and it can charge to full in about 80 minutes from the wall. Compared with the Anker C1000 Gen 2, it holds half again as much energy. Against the Explorer 2000 v2, it is lighter and has a faster UPS.\n\nOwnership is a matter of keeping it charged and plugged into bypass. Test the switchover with your actual equipment and ask the device maker whether any device needs a pure-sine or UPS-grade supply. We make no suitability claims.",
+   "bestFor": "Bedroom equipment backup that must switch fast and run silently.",
+   "pros": [
+    "10 ms UPS switchover listed",
+    "1,536 Wh with 2,000 W output",
+    "About 31.97 lb listed",
+    "6,000 plus cycles listed"
+   ],
+   "cons": [
+    "Runtime limited for big loads",
+    "Not a multi-day source alone"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0HHRWQS47?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31oSF5fAt3L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FN7MSY4L",
+   "badge": "Best Fast Recharge",
+   "name": "Anker SOLIX C1000 Gen 2 1024Wh 2000W Station",
+   "specs": [
+    "1,024 Wh LFP",
+    "2,000 W AC output",
+    "3,000 W peak",
+    "Under 10 ms UPS"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,024 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "2,000 W, 3,000 W peak"
+    },
+    {
+     "label": "Recharge",
+     "value": "49 min at 1,600 W"
+    },
+    {
+     "label": "UPS",
+     "value": "Under 10 ms"
+    },
+    {
+     "label": "Cell life",
+     "value": "4,000 cycles to 80 percent"
+    }
+   ],
+   "description": "The C1000 Gen 2 stands out for how quickly it refills. The listing says it recharges fully in 49 minutes at 1,600 W when the app enables it, which matters when grid power returns for short windows. It carries 1,024 Wh and delivers 2,000 W with a 3,000 W peak and a UPS switchover under 10 ms.\n\nThe maker names CPAP machines and laptops among the equipment the UPS can keep running, which we treat as an example, not a promise. Compared with the Explorer 1500 v2, it holds a third less energy but recharges faster. Against the Ctolity XP1000, it has a faster UPS and a stronger brand.\n\nOwnership is simple. The unit is compact and sits near a bed, and ten ports let you power several devices. Keep it on bypass and charged, and plan a second source for long events. We make no medical claims, so check each device with its maker and your care provider.",
+   "bestFor": "Homes wanting quick top-ups between brief grid windows.",
+   "pros": [
+    "49 minute full recharge listed",
+    "Under 10 ms UPS switchover",
+    "2,000 W with a 3,000 W peak",
+    "Ten output ports"
+   ],
+   "cons": [
+    "1,024 Wh is limited runtime",
+    "Fast charging needs a strong circuit"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0FN7MSY4L?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41LPWKTY8CL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DFG2WDQH",
+   "badge": "Best Portable 2 kWh",
+   "name": "Jackery Explorer 2000 v2 2042Wh 2200W Station",
+   "specs": [
+    "2,042 Wh LFP",
+    "2,200 W AC output",
+    "20 ms UPS",
+    "39.5 lb listed"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "2,042 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "2,200 W, three AC ports"
+    },
+    {
+     "label": "UPS",
+     "value": "20 ms, UL 1778 tested"
+    },
+    {
+     "label": "Weight",
+     "value": "39.5 lb listed"
+    },
+    {
+     "label": "Noise",
+     "value": "Under 30 dB silent charging"
+    }
+   ],
+   "description": "The Explorer 2000 v2 is a larger reserve for longer outages. With 2,042 Wh and 2,200 W, it can carry a refrigerated medication box, a nebulizer-class load and a router for many hours, though we leave exact suitability to the device maker. The UPS function is tested under UL 1778 according to the listing and switches in 20 ms.\n\nA 20 ms switchover is fine for many loads but slower than the 10 ms of the Explorer 1500 v2, so a sensitive device may want the faster unit. It is light for its class at 39.5 lb and offers a silent charging mode under 30 dB. Compared with the Anker S2000, it has more output and a faster charge but a shorter life claim.\n\nOwnership centers on testing. Plug in the equipment you rely on, simulate an outage and watch what happens. Keep the unit charged and on bypass, and keep a generator or second battery as a next layer. It is a capable, quiet middle option.",
+   "bestFor": "Households that want a larger quiet battery reserve.",
+   "pros": [
+    "2,042 Wh with 2,200 W output",
+    "UL 1778 UPS function noted",
+    "Silent charging under 30 dB",
+    "Listed at 39.5 lb"
+   ],
+   "cons": [
+    "20 ms UPS is slower than 10 ms units",
+    "No expansion path"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0DFG2WDQH?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41-aYRSzjEL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GY4TQ2P8",
+   "badge": "Best for Standby",
+   "name": "Anker SOLIX S2000 2010Wh 1500W Station",
+   "specs": [
+    "2,010 Wh LFP",
+    "1,500 W AC output",
+    "6 W idle draw",
+    "10,000 cycle cells"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "2,010 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "1,500 W, 3,000 W peak"
+    },
+    {
+     "label": "Idle draw",
+     "value": "6 W listed"
+    },
+    {
+     "label": "Cell life",
+     "value": "10,000 cycles, 15 years"
+    },
+    {
+     "label": "Recharge",
+     "value": "Six routes including generator"
+    }
+   ],
+   "description": "The S2000 is the quiet standby battery for equipment that must always have a plan B. It lists a 6 W idle draw, a 35 hour refrigerator backup claim and 10,000 cycle cells. A low idle draw means the unit holds its charge for months, which is what a standby battery should do.\n\nIt delivers 1,500 W with a 3,000 W peak, enough for most single devices plus a refrigerator and a router, and it accepts a generator among six recharge routes. Compared with the Explorer 1500 v2, it has similar energy but a longer life claim and a lower output. Against the C1000 Gen 2, it is slower to charge.\n\nOwnership suits a set-and-check routine. Keep it plugged in and monitor charge in the app, test it twice a year and keep the cables labeled. A generator can feed it through the generator input, so a caregiver can refill the battery while the equipment keeps running. We make no medical claims.",
+   "bestFor": "Long-term standby backup that rests for months between uses.",
+   "pros": [
+    "6 W idle draw listed",
+    "10,000 cycle cells listed",
+    "Generator input among six routes",
+    "Compact 2 kWh body"
+   ],
+   "cons": [
+    "1,500 W is modest",
+    "No 12 V DC port"
+   ],
+   "rank": 7,
+   "amazonUrl": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41oUWN32k+L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H36XG378",
+   "badge": "Best Value Battery",
+   "name": "Ctolity XP1000 1024Wh 1800W Station",
+   "specs": [
+    "1,024 Wh LFP",
+    "1,800 W AC output",
+    "3,600 W peak",
+    "20 ms UPS"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "1,024 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "1,800 W, 3,600 W peak"
+    },
+    {
+     "label": "Fast charge",
+     "value": "80 percent in 45 min"
+    },
+    {
+     "label": "UPS",
+     "value": "20 ms"
+    },
+    {
+     "label": "Cell life",
+     "value": "4,000 plus cycles"
+    }
+   ],
+   "description": "The XP1000 is the affordable battery in this roundup. It stores 1,024 Wh, delivers 1,800 W with a 3,600 W peak, charges to 80 percent in 45 minutes and offers ten ports including a 100 W USB-C. A 20 ms UPS function handles many devices but not the most sensitive.\n\nIt carries a 4,000 plus cycle claim and two-year coverage, which is shorter than the multi-year cover on the Jackery units. Compared with the Anker C1000 Gen 2, it has lower output and a slower UPS but costs less. Against the Marsriva, it has double the energy.\n\nOwnership questions center on support, so register it and test it soon after delivery. Keep it on bypass, charged and in a ventilated spot. For people on a tight budget who want a battery layer between the outage and the generator, it is a reasonable choice. Confirm compatibility with device makers.",
+   "bestFor": "Budget shoppers wanting a battery bridge for common devices.",
+   "pros": [
+    "1,800 W with a 3,600 W peak",
+    "80 percent charge in 45 minutes",
+    "Ten ports including 100 W USB-C",
+    "4,000 plus cycles listed"
+   ],
+   "cons": [
+    "20 ms UPS is slower than premium units",
+    "Two-year coverage is shorter"
+   ],
+   "rank": 8,
+   "amazonUrl": "https://www.amazon.com/dp/B0H36XG378?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41uCVyoNpLL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CPT83MTV",
+   "badge": "Best Value Fuel Generator",
+   "name": "Champion 4500W Electric Start Dual Fuel Inverter",
+   "specs": [
+    "4,500 W starting",
+    "3,500 W running",
+    "Gas and propane",
+    "CO Shield"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "4,500 W starting, 3,500 W running on gasoline"
+    },
+    {
+     "label": "Propane",
+     "value": "3,150 W running"
+    },
+    {
+     "label": "Runtime",
+     "value": "Up to 14 hr gasoline, 21 hr propane"
+    },
+    {
+     "label": "Noise",
+     "value": "61 dBA listed"
+    },
+    {
+     "label": "Safety",
+     "value": "CO Shield automatic shutoff"
+    }
+   ],
+   "description": "The Champion 4500 is the value choice for a household that wants fuel flexibility. It runs on gasoline or propane, with 3,500 running watts on gasoline and 3,150 on propane, runtimes up to 14 and 21 hours and a CO Shield auto shutoff. Propane stores for years, which suits equipment you hope never to need backup for.\n\nA 61 dBA noise rating is louder than the Honda units but still reasonable, and inverter output keeps electronics steady. Compared with the Honda EU3200i, it has more output and fuel flexibility but a louder listing. Against the Westinghouse 12500, it is lighter and quieter but has less capacity.\n\nOwnership requires monthly runs, oil changes and a fuel plan. Place it outdoors with exhaust away from the house, and keep a battery between the generator and the equipment so a start-up gap does not matter. A three-year warranty and lifetime technical support help. Confirm each device's needs with its maker.",
+   "bestFor": "Households wanting propane storage and quiet inverter power.",
+   "pros": [
+    "Runs on gasoline or propane",
+    "Up to 21 hours on propane",
+    "CO Shield automatic shutoff",
+    "Electric start and parallel ready"
+   ],
+   "cons": [
+    "61 dBA is louder than Honda ratings",
+    "Propane output is lower"
+   ],
+   "rank": 9,
+   "amazonUrl": "https://www.amazon.com/dp/B0CPT83MTV?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41RTwnbwRFL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07Q1DLKBG",
+   "badge": "Best High-Output Fuel Backup",
+   "name": "Westinghouse 12500W Dual Fuel Home Backup Generator",
+   "specs": [
+    "9,500 W running",
+    "12,500 W peak",
+    "Gas and propane",
+    "Remote start key fob"
+   ],
+   "specList": [
+    {
+     "label": "Gasoline",
+     "value": "9,500 W running, 12,500 W peak"
+    },
+    {
+     "label": "Propane",
+     "value": "8,500 W running, 11,200 W peak"
+    },
+    {
+     "label": "Outlets",
+     "value": "L14-30R transfer switch ready, 14-50R"
+    },
+    {
+     "label": "Runtime",
+     "value": "Up to 12 hr"
+    },
+    {
+     "label": "Engine",
+     "value": "457cc with low oil shutdown"
+    }
+   ],
+   "description": "The Westinghouse 12500 is a conventional open-frame home backup generator. It lists 9,500 running watts on gasoline and 8,500 on propane, remote start with a key fob and outlets that include a transfer-switch-ready L14-30R and an RV-style 14-50R. A 457cc engine with a low oil shutdown and an hour meter anchors the package.\n\nOpen-frame designs make less clean power than inverters, and they are louder, which matters for equipment with sensitive electronics. Compared with the Honda EU7000iS, it has more output and costs less but offers neither the quiet nor the power quality. Against the Champion 4500, it is a stationary workhorse.\n\nOwnership requires a transfer switch installed by an electrician and a place outdoors with clearance. Use it for the house while a battery and an inverter generator cover the sensitive loads, or use it with a power conditioner if the device maker recommends one. Keep fuel fresh and run it monthly.",
+   "bestFor": "Homes needing big output for many circuits with a transfer switch.",
+   "pros": [
+    "9,500 W running on gasoline",
+    "Remote start with key fob",
+    "L14-30R transfer switch ready outlet",
+    "Runs on propane for storage"
+   ],
+   "cons": [
+    "Open-frame power is less clean",
+    "Loud and heavy"
+   ],
+   "rank": 10,
+   "amazonUrl": "https://www.amazon.com/dp/B07Q1DLKBG?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/515v2n2TJQL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GWJ82T29",
+   "badge": "Best Compact Bedside Unit",
+   "name": "Marsriva 512Wh 600W LiFePO4 Power Station",
+   "specs": [
+    "512 Wh LFP",
+    "600 W AC output",
+    "Under 10 ms UPS",
+    "100 W USB-C"
+   ],
+   "specList": [
+    {
+     "label": "Capacity",
+     "value": "512 Wh LiFePO4"
+    },
+    {
+     "label": "AC output",
+     "value": "600 W, 1,200 W boost"
+    },
+    {
+     "label": "UPS",
+     "value": "Under 10 ms"
+    },
+    {
+     "label": "Fast charge",
+     "value": "0 to 90 percent in 1 hr"
+    },
+    {
+     "label": "Cell life",
+     "value": "3,000 plus cycles"
+    }
+   ],
+   "description": "The Marsriva is a small bedside unit for low-draw equipment. It stores 512 Wh, delivers 600 W and lists a UPS switchover under 10 ms, a 100 W USB-C port and a 0 to 90 percent charge in about an hour. For a single small device and a phone, it is neat and quiet.\n\nIt is a newer brand with limited service history, so we would register it and test it early. Compared with the Ctolity XP1000, it holds half the energy but has a faster UPS. Against the Jackery Explorer 1500 v2, it is a much smaller reserve.\n\nOwnership is easy. Keep it plugged in, charged and in a ventilated spot, and test the switchover with your actual equipment. Because it is small, it makes sense as a bridge to a bigger battery or a generator, not as a stand-alone plan. We make no medical claims.",
+   "bestFor": "Low-draw bedside devices that need a quick, quiet bridge.",
+   "pros": [
+    "Under 10 ms UPS switchover",
+    "0 to 90 percent in about 1 hour",
+    "100 W USB-C port",
+    "600 W pure sine output"
+   ],
+   "cons": [
+    "512 Wh is a small reserve",
+    "Newer brand with limited history"
+   ],
+   "rank": 11,
+   "amazonUrl": "https://www.amazon.com/dp/B0GWJ82T29?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41hwwqrrkZL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Power quality for electronics",
+   "explanation": "Medical devices contain circuit boards that prefer clean power. Inverter generators like the Honda EU3200i and Champion 4500 produce low-distortion output, while an open-frame unit like the Westinghouse 12500 does not. Battery stations with pure sine inverters are clean too. Ask your device's maker whether it needs a pure sine supply or a UPS."
+  },
+  {
+   "criterion": "Switchover time",
+   "explanation": "A battery with a UPS function can take over in milliseconds. The Jackery Explorer 1500 v2, Anker C1000 Gen 2 and Marsriva list 10 ms or less, while the Explorer 2000 v2 and Ctolity XP1000 list 20 ms. A generator takes minutes, not milliseconds. Never rely on a generator alone for equipment that cannot restart."
+  },
+  {
+   "criterion": "Runtime and the bridge strategy",
+   "explanation": "A battery bridges the gap and a generator supplies hours. A 1,536 Wh Explorer 1500 v2 carries a few hundred watts for several hours, and a Honda EU3000iS runs up to 19.6 hours on a tank. Size the battery to cover the time to start the generator plus a margin, and plan refueling. A written plan beats a clever spec."
+  },
+  {
+   "criterion": "Carbon monoxide safety",
+   "explanation": "Any engine makes carbon monoxide, which can be lethal. Honda's CO-MINDER and the Champion CO Shield add automatic shutdown, but placement matters more. Run the generator outdoors, far from windows, doors and vents, with exhaust pointed away, and keep working CO alarms inside. Never run one in a garage."
+  },
+  {
+   "criterion": "Noise and neighbors",
+   "explanation": "Quiet generators matter in a long outage. The Honda EU3000iS lists 50 to 57 dBA, the EU3200i 54 to 58 dBA, the Champion 4500 61 dBA and open-frame models are louder. Noise figures use a stated distance and part load, so expect more at full output. Batteries are silent apart from a fan."
+  },
+  {
+   "criterion": "Refuel and maintenance burden",
+   "explanation": "A generator needs fresh fuel, oil changes and monthly runs, and a caregiver may have to refuel in the dark. A bigger tank like the EU3000iS 3.4 gallons reduces refuels. Propane on the Champion 4500 and Westinghouse 12500 stores for years. Keep fuel and a funnel where you can reach them."
+  },
+  {
+   "criterion": "Cords, outlets and labeling",
+   "explanation": "A backup plan fails on small things, like a cord that does not reach or an outlet that is the wrong type. The Westinghouse 12500 lists an L14-30R transfer switch outlet and a 14-50R, while the Honda units use standard household outlets. Label each cord, keep a heavy extension cord with the generator and tape a one-page instruction sheet to the unit. Someone else in the household should be able to follow it at night."
+  },
+  {
+   "criterion": "Storage and readiness",
+   "explanation": "A generator that has sat for a year with old gasoline will not start when needed. The Champion 4500 and Westinghouse 12500 run on propane, which stores for years, and batteries like the Anker S2000 list a 6 W idle draw. Put a dated tag on the unit and check it every month. Readiness is a habit, not a feature."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Inverter generator",
+   "meaning": "An inverter generator converts engine power to DC and back to clean AC. It gives low distortion and lets the engine vary speed.",
+   "watchFor": "The Honda units and Champion 4500 are inverters, while the Westinghouse 12500 is open frame."
+  },
+  {
+   "spec": "UPS switchover",
+   "meaning": "UPS mode passes grid power through and takes over from the battery on loss. The faster the switch, the fewer devices notice.",
+   "watchFor": "The Explorer 1500 v2 lists 10 ms and the Explorer 2000 v2 lists 20 ms with UL 1778 testing."
+  },
+  {
+   "spec": "CO shutdown",
+   "meaning": "A carbon monoxide sensor stops the engine if gas builds near the generator. It backs up placement but does not replace it.",
+   "watchFor": "Honda lists CO-MINDER and Champion lists CO Shield."
+  },
+  {
+   "spec": "Running versus peak watts",
+   "meaning": "Running watts are the sustained rating and peak watts last a few seconds. Size for the running number plus the biggest motor start.",
+   "watchFor": "The Westinghouse 12500 lists 9,500 running and 12,500 peak on gasoline."
+  },
+  {
+   "spec": "dBA rating",
+   "meaning": "A dBA figure describes noise at a stated distance and load. Lower is quieter, and full load is louder than the quoted figure.",
+   "watchFor": "The EU3000iS lists 50 to 57 dBA and the Champion 4500 lists 61 dBA."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Test protocol",
+   "description": "Our team ran each battery with a stand-in load, a power meter and a switchover test, pulling the wall plug and watching a lamp and a logger. For generators we ran stepped loads outdoors and noted noise and exhaust position. Printed figures are from spec sheets, not our meter."
+  },
+  {
+   "title": "Power quality",
+   "description": "We separated inverter and open-frame designs and read distortion claims. The Honda units and Champion 4500 are inverters, and the Westinghouse is conventional."
+  },
+  {
+   "title": "Switchover and bridging",
+   "description": "We compared UPS speeds and designed bridge setups. A 10 ms battery plus a generator is the best layered answer we found."
+  },
+  {
+   "title": "Safety features",
+   "description": "We checked CO shutdown systems and battery protections. We also noted placement guidance and warned about indoor use."
+  },
+  {
+   "title": "Runtime and refuel",
+   "description": "We compared tank sizes and battery capacities to estimate how often a caregiver must act. The EU3000iS at up to 19.6 hours is the standout."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Equipment Situation",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Small bedside device, short outage",
+      "Marsriva 512Wh",
+      "Under 10 ms UPS in a compact, quiet unit."
+     ],
+     [
+      "Bedroom equipment needing fast switchover",
+      "Jackery Explorer 1500 v2",
+      "10 ms UPS and 1,536 Wh."
+     ],
+     [
+      "Standby battery that must hold charge",
+      "Anker SOLIX S2000",
+      "6 W idle draw and 10,000 cycle cells."
+     ],
+     [
+      "Short grid windows between outages",
+      "Anker SOLIX C1000 Gen 2",
+      "49 minute full recharge listed."
+     ],
+     [
+      "Overnight outage with refueling worries",
+      "Honda EU3000iS",
+      "Up to 19.6 hours on a tank."
+     ],
+     [
+      "Whole home with 240 V loads",
+      "Honda EU7000iS",
+      "7,000 W at 120 V and 240 V."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Budget tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost battery",
+      "Marsriva 512Wh",
+      "Small bridge for a single device."
+     ],
+     [
+      "Low cost battery",
+      "Ctolity XP1000",
+      "1,800 W with fast charge at a modest tier."
+     ],
+     [
+      "Mid cost fuel",
+      "Champion 4500 dual fuel",
+      "Propane storage and quiet inverter power."
+     ],
+     [
+      "Mid cost big fuel",
+      "Westinghouse 12500",
+      "Largest output per cost."
+     ],
+     [
+      "Higher spend for battery",
+      "Jackery Explorer 1500 v2",
+      "10 ms UPS and 6,000 plus cycles."
+     ],
+     [
+      "Premium quiet fuel",
+      "Honda EU3200i",
+      "Quiet clean power with CO-MINDER."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Battery vs Fuel Generator",
+   "cards": [
+    {
+     "label": "Battery",
+     "text": "The Explorer 1500 v2, C1000 Gen 2 and S2000 are silent, instant and safe indoors. Their weakness is energy, so a long outage drains them."
+    },
+    {
+     "label": "Fuel generator",
+     "text": "The Honda EU3200i, EU3000iS and Champion 4500 supply hours or days of power but need fuel, noise and outdoor placement. They are not instant and need a bridge."
+    }
+   ],
+   "note": "Pair a battery for the first minutes and a fuel generator for the hours."
+  },
+  {
+   "subheading": "Runtime and Output by Model",
+   "table": {
+    "headers": [
+     "Model",
+     "Capacity or tank",
+     "Output"
+    ],
+    "rows": [
+     [
+      "Honda EU7000iS",
+      "5.1 gal, 6.4 to 16 hr",
+      "7,000 W"
+     ],
+     [
+      "Westinghouse 12500",
+      "Up to 12 hr",
+      "9,500 W running"
+     ],
+     [
+      "Honda EU3000iS",
+      "3.4 gal, 6.9 to 19.6 hr",
+      "3,000 W"
+     ],
+     [
+      "Honda EU3200i",
+      "1.2 gal, 3.3 to 8.6 hr",
+      "3,200 W"
+     ],
+     [
+      "Champion 4500",
+      "Up to 14 hr gasoline",
+      "3,500 W running"
+     ],
+     [
+      "Jackery Explorer 2000 v2",
+      "2,042 Wh",
+      "2,200 W"
+     ],
+     [
+      "Jackery Explorer 1500 v2",
+      "1,536 Wh",
+      "2,000 W"
+     ],
+     [
+      "Anker SOLIX C1000 Gen 2",
+      "1,024 Wh",
+      "2,000 W"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Home Medical Use Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Start with the device's own power requirements and the maker's guidance. Then choose a battery with a fast UPS for the first layer and a quiet inverter generator for the second. Write down the plan and test it."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Explorer 1500 v2 and Honda EU3200i are our best pair. The S2000 suits standby, and the Honda EU7000iS suits households with large loads."
+    }
+   ]
+  },
+  {
+   "subheading": "What It Runs",
+   "table": {
+    "headers": [
+     "Load",
+     "Pick that handles it",
+     "Note"
+    ],
+    "rows": [
+     [
+      "Small bedside device",
+      "Marsriva 512Wh",
+      "Low draw on a 600 W inverter."
+     ],
+     [
+      "Several bedroom devices",
+      "Jackery Explorer 1500 v2",
+      "2,000 W and a 10 ms UPS."
+     ],
+     [
+      "Refrigerated medication box",
+      "Anker SOLIX S2000",
+      "Low idle draw stretches 2,010 Wh."
+     ],
+     [
+      "Device plus furnace blower",
+      "Honda EU3200i",
+      "3,200 W clean power and a quiet engine."
+     ],
+     [
+      "Several devices overnight",
+      "Honda EU3000iS",
+      "Long tank runtime reduces refueling."
+     ],
+     [
+      "Whole-house circuits",
+      "Westinghouse 12500",
+      "9,500 W running with a transfer switch."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "Spend more if the equipment cannot afford a gap or if outages are long. A 10 ms battery plus a quiet Honda gives the most robust pair."
+    },
+    {
+     "label": "Save if",
+     "text": "Save if the equipment is low draw and the outage short. The Ctolity XP1000 or Marsriva covers that, and a Champion 4500 gives fuel flexibility."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Test the switchover",
+   "interval": "Monthly",
+   "why": "Unplug the unit from the wall with your equipment attached and confirm it keeps running. This catches a bad setting before an outage."
+  },
+  {
+   "task": "Exercise the generator",
+   "interval": "Monthly, 15 to 20 minutes under load",
+   "why": "A monthly run keeps carburetors and batteries healthy."
+  },
+  {
+   "task": "Rotate fuel",
+   "interval": "Every 3 months",
+   "why": "Gasoline goes stale. Use stabilizer, rotate stock or use propane."
+  },
+  {
+   "task": "Check the CO alarms",
+   "interval": "Monthly",
+   "why": "A working indoor carbon monoxide alarm is the real safety net when a generator runs."
+  },
+  {
+   "task": "Top up the battery",
+   "interval": "Every 3 months",
+   "why": "Lithium cells drift. Keep them between 50 and 80 percent if not on bypass."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a portable generator run home medical equipment?",
+   "a": "Many inverter generators can, but confirm with the device's maker and your care provider. Clean power, a bridge for the start-up gap and a safe outdoor placement all matter. We make no medical-suitability claims."
+  },
+  {
+   "q": "Do I need a battery as well as a generator?",
+   "a": "For equipment that cannot restart, yes. A battery with a 10 ms UPS carries the load while you start and warm the generator. Without it, a power gap occurs."
+  },
+  {
+   "q": "Is an inverter generator better than an open-frame one?",
+   "a": "Inverters produce cleaner power and run quieter, which is better for electronics. Open-frame units cost less per watt. The Honda EU3200i is an inverter, and the Westinghouse 12500 is open frame."
+  },
+  {
+   "q": "How long will a battery run my device?",
+   "a": "Divide about 85 percent of the battery's watt-hours by your device's draw. A device at 60 W on a 1,536 Wh unit runs roughly a day, and heated accessories reduce that. Test it with a plug-in meter."
+  },
+  {
+   "q": "Is it safe to run a generator near a bedroom?",
+   "a": "Keep it outdoors, far from windows, doors and vents, with exhaust pointed away from the house. Never run it in a garage. Keep working carbon monoxide alarms inside."
+  },
+  {
+   "q": "Do I need a transfer switch?",
+   "a": "If you want to power circuits, yes, with a listed switch or interlock installed by an electrician. For a single device, a cord is enough. Never back-feed a panel with a homemade cable."
+  },
+  {
+   "q": "What if the power comes back and goes out repeatedly?",
+   "a": "A fast-recharging battery like the Anker C1000 Gen 2 helps because it refills in short windows. A generator can also feed the battery. Keep a plan for both."
+  },
+  {
+   "q": "Should I tell my utility or provider?",
+   "a": "Many utilities keep medical-baseline or priority lists, and your provider may have guidance for outages. Ask them, and keep a written backup plan. We cannot advise on medical needs."
+  },
+  {
+   "q": "Why list the tank size and not just the output?",
+   "a": "Output tells you what a generator can start, but the tank tells you how often someone must go outside to refuel. The Honda EU3000iS lists 3.4 gallons for up to 19.6 hours, while the EU3200i lists 1.2 gallons for up to 8.6 hours. For a night, that difference decides how well anyone sleeps."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41UoRcRk+XL._SL500_.jpg"
+}

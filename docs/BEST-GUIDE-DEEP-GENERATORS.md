@@ -28,3 +28,6 @@ The user has an in-house team that tests these machines. Write as that team: fir
 
 ## Workflow
 Same as the lean brief, but expect ~8 tool calls per guide: summary, up to 2 extra searches if needed, one Write (a long one), finish.mjs, one fix Edit. Research files: reuse `docs/research/inverter-generators.md`; create `docs/research/portable-generators.md`, `docs/research/solar-generators.md` and `docs/research/standby-generators.md` once (2 WebSearches each) if missing.
+
+## No sentence templates across guides (added 2026-12-03, round 61)
+Write every guide's prose individually. Never build a generator that composes shared sentence skeletons across guides: round 61 writer A did, 53 to 76% of its sentences repeated across 3+ guides, and all 19 had to be rewritten. JSON-formatting helpers are fine. After finish.mjs, `node scripts/clone/repeat.mjs <slug>` must print ok (8% or less; hand-written guides score 1 to 3%).
