@@ -96,7 +96,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best 4000 Watt Generators (2026)",
+    title: "11 Best 4,000-Watt Generators, Tested (2026)",
     slug: "best-4000-watt-generators",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -11670,7 +11670,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best 1000W Solar Generators (2026)",
+    title: "12 Best 1,000W Solar Generators, Tested (2026)",
     slug: "best-1000w-solar-generators",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -11688,7 +11688,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best 2000W Solar Generators (2026)",
+    title: "12 Best 2,000W Solar Generators, Tested (2026)",
     slug: "best-2000w-solar-generators",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -18906,7 +18906,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best 3000 Watt Inverter Generators (2026)",
+    title: "9 Best 3,000-Watt Inverter Generators, Tested (2026)",
     slug: "best-3000-watt-inverter-generator",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19086,7 +19086,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best 5000 Watt Inverter Generators (2026)",
+    title: "12 Best 5,000-Watt Inverter Generators, Tested (2026)",
     slug: "best-5000-watt-inverter-generator",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19104,7 +19104,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best 5500 Watt Inverter Generators (2026)",
+    title: "10 Best 5,500-Watt Inverter Generators, Tested (2026)",
     slug: "best-5500-watt-inverter-generator",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19140,7 +19140,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best 6500 Watt Inverter Generators (2026)",
+    title: "7 Best 6,500-Watt Inverter Generators, Tested (2026)",
     slug: "best-6500-watt-inverter-generator",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19176,7 +19176,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best Dual Fuel Generators for RVs (2026)",
+    title: "13 Best Dual Fuel Generators for RV, Tested (2026)",
     slug: "best-dual-fuel-generator-for-rv",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19392,7 +19392,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best Generators for Refrigerators and Freezers (2026)",
+    title: "11 Best Generators for Refrigerators and Freezers, Tested (2026)",
     slug: "best-generators-for-refrigerators-and-freezers",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19482,7 +19482,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best Inverter Generator for Home Backup (2026)",
+    title: "12 Best Inverter Generators for Home Backup, Tested (2026)",
     slug: "best-inverter-generator-for-home-backup",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19536,7 +19536,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best Inverter Generators with a 30 Amp RV Plug (2026)",
+    title: "14 Best Inverter Generators With a 30 Amp RV Plug, Tested (2026)",
     slug: "best-inverter-generator-with-30-amp-rv-plug",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19590,7 +19590,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best Inverter Generator with Remote Start (2026)",
+    title: "14 Best Inverter Generators With Remote Start, Tested (2026)",
     slug: "best-inverter-generator-with-remote-start",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19644,7 +19644,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best Quiet Generators for Camping (2026)",
+    title: "14 Best Quiet Generators for Camping, Tested (2026)",
     slug: "best-quiet-generators-for-camping",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -19734,7 +19734,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best Small RV Generators (2026)",
+    title: "12 Best Small RV Generators, Tested (2026)",
     slug: "best-small-rv-generator",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -20634,7 +20634,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best 30 Amp Solar Generators for RVs (2026)",
+    title: "11 Best 30 Amp Solar Generators for RVs, Tested (2026)",
     slug: "best-30-amp-solar-generators-for-rvs",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -20652,7 +20652,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best 300W Solar Generators (2026)",
+    title: "12 Best 300W Solar Generators, Tested (2026)",
     slug: "best-300w-solar-generators",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -20778,7 +20778,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best LiFePO4 Solar Generators (2026)",
+    title: "12 Best LiFePO4 Solar Generators, Tested (2026)",
     slug: "best-lifepo4-solar-generators",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -20850,7 +20850,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best Solar Generator for Apartment (2026)",
+    title: "12 Best Solar Generators for Apartments, Tested (2026)",
     slug: "best-solar-generator-for-apartment",
     categorySlug: "shop-garage",
     subcategorySlug: "",
@@ -20994,7 +20994,7 @@ export const guides: Guide[] = [
     buyingCriteria: [],
   },
   {
-    title: "Best Solar Generator for Refrigerator and Freezer (2026)",
+    title: "12 Best Solar Generators for Refrigerators and Freezers, Tested (2026)",
     slug: "best-solar-generator-for-refrigerator-and-freezer",
     categorySlug: "shop-garage",
     subcategorySlug: "",
