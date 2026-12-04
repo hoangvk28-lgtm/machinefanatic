@@ -1,0 +1,16 @@
+# Gas chainsaws and gas string trimmers research
+- Two-stroke engines burn oil mixed into fuel, usually 40:1 or 50:1; wrong ratio or stale mix is the top cause of hard starting and scored pistons.
+- Ethanol fuel above 10 percent and gas older than 30 days gum carburetor jets; use fresh mix or ethanol-free fuel, and drain the tank for storage.
+- Displacement (cc) sets power class: 25 to 35 cc is limbing and light trimming, 38 to 45 cc homeowner, 50 to 60 cc farm and ranch, 70 cc plus is felling and big cuts.
+- Bar length should not exceed what the engine can pull: roughly 14 to 16 inch for 35 to 40 cc, 18 to 20 inch for 50 to 60 cc, 20 to 24 inch for 70 cc. Oversized bars on small engines bog and cut slowly.
+- Brand-name saws (Husqvarna, Stihl) have emissions-compliant carbs, anti-vibration, easy-start systems and parts support; unbranded 52 to 72 cc imports lean on peak horsepower claims and thin parts support.
+- Peak horsepower numbers on imports are not measured to a common standard, so compare displacement and bar length instead.
+- Chain brake, low-kickback chain and a chain catcher are the basic safety set; full wrap handle and spring anti-vibration cut fatigue.
+- Chain sharpness and tension decide cut speed more than engine size; sharpen every few tanks and tension when the chain is warm.
+- Bar oil must be used on every chainsaw tank; running dry burns bar and chain in minutes.
+- Carburetor adjustment (H, L, idle screws) drifts with altitude and fuel; an engine that bogs or smokes needs a tuning pass.
+- Straight-shaft gas trimmers reach under fences and handle brush blades; curved-shaft ones are lighter and for open lawn.
+- Gas trimmers use bump-feed heads with 0.080 to 0.095 inch line; a brush blade or saw blade needs a harness and a straight shaft rated for it.
+- Multi-tool 4-in-1 and 6-in-1 gas pole-style kits trade engine quality for attachment count; pole saw and hedge attachments are light-duty.
+- 2-stroke engines idle with the head spinning only on a properly adjusted clutch; engagement at idle means the idle screw is too high.
+- Ear, eye, chaps and glove protection are non-negotiable for chainsaws; trimmers throw stones.

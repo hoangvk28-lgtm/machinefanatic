@@ -1,0 +1,11 @@
+# bug zappers, mosquito foggers, pond skimmers, electric composters
+- Bug zappers: UV 365 to 395nm attracts insects; zappers kill mostly beneficial moths, midges; mosquitoes are weakly attracted to UV; CO2 and octenol baits help.
+- Zapper voltage figures (4200V) are marketing; coverage "1/2 acre" is optimistic; place 15 to 25 feet away from seating, hung 5 to 7 feet.
+- Bulbs lose output well before they burn out; replace UV tube yearly; clean the grid or it arcs weakly.
+- Mosquito foggers: thermal propane foggers use heat to vaporize insecticide; ULV/cold foggers and cordless mist blowers atomize liquid; follow label; avoid pollinators; fog at dusk with no wind.
+- Electric kit does not include insecticide; propane foggers need a 1 lb cylinder with adapter.
+- Pond skimmers: draw surface water over a weir into a basket and mat before the pump; weir width and gph rating; skimmer needs the pump flowing; sets at water line.
+- Skimmer must be installed level; leaves in basket must be emptied weekly; winter dormant.
+- Electric composters do not compost: they dry and grind food waste to a soil amendment in 4 to 24 hours; output needs further composting outdoors; plants can be harmed by raw output.
+- Meat, bones, and large citrus are off-menu on most; run noise about 40 to 50dB; carbon filter replacement every few months.
+- Heat dry plus grind: volume reduction 80 to 90 percent; real compost needs microbes; use as soil mix at under 10 percent.

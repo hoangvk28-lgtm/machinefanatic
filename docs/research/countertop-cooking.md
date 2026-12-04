@@ -1,0 +1,13 @@
+# countertop cooking (skillets, woks, hot pots, multi-cookers, induction, steam ovens, panini presses)
+- Electric skillet: thermostat probe plugs into base; immersible only after probe removed. Wattage 1200 to 1500W on a 15A circuit; sizes 12x12 to 16 inch.
+- Depth matters: 2 inch pans fry, 3 inch plus handles braising and chicken; deep lids with vents prevent boil-over.
+- Ceramic nonstick wears faster than PTFE if scoured or overheated; avoid metal utensils and aerosol spray; 400F max dial.
+- Wok: flat-bottom electric woks never reach gas wok-hei temps; induction concave woks need a matching round-bottom pan; plug limit 1800W.
+- Hot pot: divider pots let two broths run; power dial matters because shabu needs a steady rolling simmer; 1500W boils 5L in about 10 minutes.
+- Multi-cooker: pressure vs slow-cook only; true pressure cookers seal at about 10 to 12 psi; non-pressure "cookers" do sear, braise, slow cook.
+- Induction: needs magnetic (ferromagnetic) cookware; 1800W is the 120V 15A ceiling; fan noise, pan detection and low-power cycling (pulse on/off) differ by model.
+- Induction min size pan about 4.5 to 5 inch; thin pans warp; do not cover coil with foil; keep vents clear.
+- Steam oven: countertop combi units use a water tank or boiler; descaling is mandatory in hard water; steam bakes bread and reheats without drying.
+- Panini press: floating hinge for thick sandwiches; plate size 9x11 vs 10x12; grease channel; reversible plates make griddle mode.
+- Breaker reality: two 1500W appliances on one kitchen circuit trip it; extension cords overheat.
+- Year-three: coating wear, thermostat probe contact corrosion, descaling, gasket age on pressure lids.

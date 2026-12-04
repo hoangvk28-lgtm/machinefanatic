@@ -1,0 +1,12 @@
+# CO2 laser cutters, handheld laser welders, laser rust removal
+- CO2 tube (10.6 micron) cuts clear and colored acrylic, wood, leather, paper, fabric; it will not cut or mark bare metal. Fiber lasers (1064 nm) are for metal.
+- Quoted CO2 watts are tube power; real cutting depth depends on focus, air assist and passes. 40-45W cuts about 1/4 in acrylic in passes, 55-80W handles 1/2 in with slower speed.
+- Class 4 laser: invisible reflected beam can blind. Need an enclosed, interlocked lid, wavelength-rated eyewear for open or fiber machines (OD rating at 1064 nm for fiber, 10.6 micron needs polycarbonate or acrylic viewing window), and never run unattended; fire is the main real risk.
+- Fume extraction is mandatory: ducted blower outdoors or filter with carbon. Never cut PVC, vinyl, pleather: chlorine gas wrecks optics and lungs.
+- CO2 tubes need water cooling: small units use a CW-3000 passive chiller, 60-90W tubes need an active CW-5200 class chiller; tube life is a few thousand hours; mirrors and lens need cleaning.
+- Handheld fiber laser welders (700 to 3000W) use wobble heads to widen the weld, weld thin stainless, steel and aluminum with little distortion and fast learning curve versus TIG; they need shielding gas, wire feeder for gaps, and joint fit-up is tight.
+- Laser welding needs real safety: Class 4 fiber, rated goggles (OD 7+ at 1064 nm), fume extraction, interlock on the gun, grounded workpiece; many listings are unbranded imports with thin US service.
+- Do not confuse 110V arc stick welders sold as handheld welders with laser welders; they are different machines entirely.
+- Laser rust cleaning: continuous wave (1500 to 3000W) is fast on thick rust and paint but heats the part; pulsed (100 to 300W) removes layers by ablation with little heat, better for tools, molds and thin parts; cleaning speed is quoted in square meters per hour on light rust only.
+- Wobble or scan width (about 130 to 300 mm) sets coverage; air-cooled is lighter, water-cooled sustains duty cycle.
+- Ownership: protective window and lens in the gun are consumables; keep the optics clean; confirm voltage (110V vs 220V) and breaker before buying.

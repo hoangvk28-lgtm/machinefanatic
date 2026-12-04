@@ -1,0 +1,11 @@
+# HVLP spray guns, compressed air dryers, airbrush compressors
+- HVLP atomizes at about 10 psi at the cap with high air volume; transfer efficiency is higher than conventional guns, less overspray. Gravity cups feed best on thin to medium paint; siphon and pressure feed for thicker material.
+- Nozzle (fluid tip) by material: 1.3 to 1.4 mm base and clear coat, 1.7 to 2.0 mm primer and urethane, 2.5 mm and up for thick high-build primer. Match to viscosity.
+- Air demand is the real limit: a typical full-size HVLP gun wants about 10 to 15 CFM at 40 psi; a small pancake compressor starves it and the pattern spits. Check CFM at 40 psi, not peak tank.
+- Moisture and oil in the line ruin paint (fisheyes, blushing): use a water separator, desiccant or refrigerated dryer near the gun, plus a regulator at the gun inlet.
+- Refrigerated dryers chill air to about 35 to 50 F dew point, condense and drain water; they need the air cooled and inlet temperature controlled, and rated CFM at 100 F inlet and 100 psi. Desiccant units give lower dew points for paint and CNC but media needs replacing. Size to the compressor CFM, and check non-cycling vs cycling.
+- A dryer does not remove oil aerosol: put a coalescing filter before it and a particulate filter after.
+- Electric turbine HVLP and compressor-free sprayers are fine for furniture and spot repair but lack the fine atomization of a gun on a compressor for automotive clear coat.
+- Airbrush compressors: look for PSI in the 20 to 35 working range, regulator, moisture trap, tank for pulse-free flow, auto stop/start. Piston oil-less compressors are low maintenance; a tank gives steady flow for fine detail; a small CFM like 0.7 to 1 is plenty.
+- Duty cycle matters: cheap diaphragm units overheat; dual fans or cool-runner designs extend life.
+- Clean the gun right after use; thinners leave residue; replace needle and cap seals.

@@ -1,0 +1,12 @@
+# Sauna heaters, hot tub heaters, ice bath and aquarium chillers
+- Sauna heater sizing: about 1 kW per 45 to 50 cu ft of room volume for a well insulated cabin; glass doors/walls add about 1 kW per 12 sq ft of glass; masonry or tile walls add a lot more. Undersize and it never reaches 170 F; oversize and it short cycles.
+- 120V plug-in heaters usually top out around 1.5 to 3 kW and suit small cabins or tents; 240V models of 4.5 to 9 kW need a dedicated circuit and a licensed electrician. A 6 kW heater draws 25 A at 240V (breaker 30 A); 9 kW draws about 37.5 A (breaker 50 A).
+- Keep clearances from the manufacturer (typically 4 to 18 in from walls); stone load matters, stones store heat and make the steam when water is ladled; replace crumbled stones yearly or two.
+- Controls: built-in vs external control panel; external is cooler and easier to service. Use a dry sauna rated heater, wire and thermal safety cut-out; do not cover the heater.
+- Infrared panels/boxes heat the body directly at lower air temps; different experience than a stone heater; do not compare kW.
+- Hot tub heaters: a spa uses 1.5 to 11 kW elements in a flow-through chamber; 5.5 kW is common on 240V spas; low-voltage plug-in 120V heaters add only about 1 to 1.5 kW. An immersion/bucket heater is not a safe or code compliant spa heater: need flow-through with a flow switch and high limit; never run dry. Check flow switch and GFCI.
+- Heat rate: 1 kW raises 100 gal about 0.8 F per hour in ideal conditions: 1 BTU raises 1 lb water 1 F, 8.34 lb per gal, 3412 BTU per kWh.
+- Chillers: cooling capacity is HP rating at a given ambient; 1/10 HP suits about 40 gal tanks, 1/3 HP about 80 to 110 gal, bigger tubs need 1/2 HP and up. Chillers lose capacity as ambient rises; give 6 to 12 in clearance for the condenser, clean the filter/condenser.
+- Cold plunge: chiller needs a filter and pump loop, ozone or sanitizer; ice-free cooling to about 37 to 42 F; ambient above 80 F cuts performance; draining and cleaning every few weeks.
+- Aquarium chillers: titanium evaporator is mandatory for saltwater; set 2 to 4 F under the target; use a thermostat with an accurate probe; add water flow of the correct GPH through the chiller. Fan-based coolers only cool by evaporation 2 to 4 F and add humidity; compressor chiller drops further.
+- Condensation, noise (45 to 55 dB), power 110V; refrigerant R290 vs R134a; check gas type.

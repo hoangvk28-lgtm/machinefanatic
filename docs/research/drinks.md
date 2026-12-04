@@ -1,0 +1,11 @@
+# drinks (tea makers, hot chocolate, beer brewing, wheatgrass juicers)
+- Iced tea makers drip hot water over leaves into a pitcher; brew strength depends on contact time; glass pitchers crack with thermal shock if filled with ice cold water.
+- Tea kettle/infuser: black tea wants near-boil, green about 175F, so variable temperature matters; steep time controls tannin.
+- Hot chocolate machines: heated stirring jug with whisk; non-stick jug; milk scorches if heated without stirring; stir plus froth; clean immediately.
+- Induction-base frothers vs heating-element jugs; capacity quoted in max milk line, not drink servings.
+- All-in-one beer brewers: electric kettle with mash basket, pump and controller; batch size quoted in total volume, real wort about 70 to 80 percent.
+- Brewing needs sanitation, a fermenter, and a way to chill wort; efficiency 65 to 80 percent; 120V 1500W heats 5 gallons slowly.
+- Boil-over, scorching from high watt density, and pump clogging with hop pellets are the common failures.
+- Wheatgrass: fibrous blades need an auger that grinds or crushes; high-RPM centrifugal juicers jam and waste yield.
+- Manual hand-crank wheatgrass juicers clamp to a counter; slow masticating juicers handle grass only if the auger has fine feeding; twin-gear juicers are best for grass.
+- Wheatgrass oxidizes quickly: drink within 15 minutes; clean screens at once or chlorophyll dries on.

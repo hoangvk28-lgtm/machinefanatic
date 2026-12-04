@@ -1,0 +1,12 @@
+# Walk-behind trenchers, rock saws, cabbing machines, candle wax melters
+- Walk-behind trenchers: chain with carbide teeth digs a narrow slot; width 4 to 6 in, depth 24 to 36 in on these classes; engine HP and tooth pitch set speed in clay and roots. Rocks over fist size and heavy clay stop small units.
+- Always call 811 before digging; a trencher can cut gas, electric and irrigation lines. Check frost and moisture; wet clay packs between teeth.
+- Ownership: check chain tension, replace worn teeth, grease boom bearings, drain fuel for storage.
+- Gas trencher listings: several are unbranded imports sharing one chassis; parts support differs from a Barreto or Ditch Witch dealer network.
+- Rock saws are wet saws: blade runs in coolant (water or oil-based); slab saws (10 in and up) cut slabs, trim saws (4 to 6 in) cut small pieces and trim cabs. Blade thickness sets kerf waste.
+- Use cutting oil or a dedicated lubricant; keep water level at blade's lower edge; vise and feed stop give straight cuts; never dry cut a notched diamond blade on hard stone.
+- Cabbing machine: stack of diamond wheels (about 80 to 3000 grit) plus polish wheel; 6 in and 8 in sizes; motor around 1/4 to 3/4 HP at about 1800 rpm; flat and slant (cabber) flexible wheels follow curves; water drip is essential, keep silica slurry wet to avoid dust.
+- Wheel set and spare wheels are the ongoing cost; silica dust from dry work is a lung hazard.
+- Candle wax melters: double boiler jackets or direct-heated pots; wax flash point matters: soy melts around 120 to 185 F, paraffin higher; never heat above fragrance flash point or wax flash point. Pour spout helps; thermostat accuracy and capacity set batch size.
+- Hot plates under a melting pot are the cheapest route; a spigot melter for production.
+- Wax fires: never leave unattended, never put water on wax fire; keep lid and thermometer.

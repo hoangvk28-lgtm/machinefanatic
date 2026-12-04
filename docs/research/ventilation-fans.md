@@ -1,0 +1,13 @@
+# Ventilation fans (bath, inline, crawl space, shop, misting)
+- Bath fan rule: at least 1 CFM per sq ft of bathroom for rooms up to 100 sq ft; bigger rooms add CFM per fixture. HVI rates CFM at 0.1 in static pressure; long or 3 inch ducts, elbows and roof caps cut real flow by a third or more.
+- Sones measure loudness: 1.0 sone is about a quiet refrigerator hum; 0.3 to 1.0 gets used daily, above 2.0 gets switched off, which defeats moisture control. Run the fan 20 minutes after a shower.
+- Duct: 4 inch is the norm up to about 80 CFM; 6 inch for 110 CFM and up. Insulated rigid duct to an exterior cap, never into an attic. Flex duct sags and collects water.
+- DC/ECM motors run quieter, draw less, hold flow better against duct resistance than shaded-pole AC motors. Housing depth matters in tight joist bays; 8x8 housings are often retrofit sized.
+- Inline fans: CFM is free-air; real flow under duct load is often half. Mixed flow and EC motors hold flow better than basic AC axial. Speed controllers: AC induction models can hum on cheap dimmers; use the matched controller.
+- Match duct size to fan size (4, 6, 8 inch). Hang with straps and rubber isolators; put the fan near the exhaust end, with a silencer or flex section to cut noise.
+- Crawl space exhaust fans: 'air out' units pull damp air out and rely on makeup air from vents; they do not fix a crawl space that is open to bulk water or bare dirt. A humidistat is the key control; the target is under 60 percent RH. In winter, exhausting cold crawl space air can freeze pipes unless a freeze thermostat shuts it off.
+- Encapsulated (sealed) crawl spaces are conditioned with a dehumidifier instead of venting; check local code before venting.
+- Shop fans: drum fans move air in a tight column, good for spot cooling; box and wall fans cover a wide arc; wall mount frees floor space. CFM claims differ by test method. Look for a sealed or permanently lubricated motor, a thermal overload and a tip-over safe stand.
+- Cordless jobsite fans trade runtime for freedom; 20V models give hours on low speed. HVLS ceiling fans move big slow air, effective in tall shops. Fans cool by evaporation on skin, not by lowering air temperature.
+- Misting fans: outdoor evaporative cooling works best when relative humidity is under about 60 percent; in muggy air a mist just wets you. Fine mist (nano or high pressure) evaporates before landing; coarse spray soaks. Tank size sets runtime; tap water minerals clog nozzles, use filtered or distilled water when possible, rinse and dry after a season.
+- Clean the nozzle with vinegar; empty the tank when storing to prevent mold. Battery models: check runtime on mist vs fan only.

@@ -1,0 +1,13 @@
+# Mini excavators research (1 to 2 ton direct-ship class)
+- Operating weight sets the class: about 2,600 to 3,100 lb (1.2 to 1.4 ton) fits a car-hauler or heavy pickup trailer; 1.7 to 1.8 ton (about 3,700 to 4,000 lb) needs a rated tandem trailer and a half-ton or three-quarter-ton truck.
+- Engine: 13.5 HP gas singles (Briggs-style or Chinese clones) vs 13 to 14 HP Kubota-style diesels vs 20 HP plus twin-cylinder. Diesel has better low-end torque and fuel economy; gas starts easier and is cheaper to service but is thirstier under load.
+- Hydraulic flow and relief pressure decide digging force and thumb performance, not engine HP alone. Quoted digging force (kN) is a peak number at the bucket tooth.
+- Side-swing (offset) boom lets you dig alongside a wall or fence without repositioning the tracks; useful in tight yards.
+- Pilot (joystick) controls are smoother and less tiring than lever-and-pedal setups; hydraulic thumb turns the bucket into a grabber for logs, rocks and demolition debris.
+- Retractable undercarriage narrows to fit through a 36 inch gate and widens for stability.
+- Many sub-2-ton units ship by freight, 90 percent assembled in a crate, from importers; ask about parts stock, a wiring diagram, a manual in English and who services it. Buy only where a US parts warehouse exists.
+- EPA or CARB compliance matters for resale and use in some states; verify the engine label and certification.
+- Track condition, grease points on the boom pivot pins and daily hydraulic fluid checks are the ownership routine; pins and bushings wear first on cheap units.
+- Call 811 before digging; mini excavators nick gas, fiber and water lines; use spotters near trenches over 4 feet and never undercut a trench wall.
+- Ground pressure is low (rubber tracks), but tipping is the real hazard on slopes and when swinging a loaded bucket sideways; keep the load low and travel with the bucket close to the ground.
+- Rental often beats buying for under about 30 hours a year; ownership pays for repeated landscaping, drainage or farm jobs.

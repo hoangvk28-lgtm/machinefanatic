@@ -1,0 +1,12 @@
+# chocolate fountains, tempering machines, nacho cheese dispensers
+- Fountain: auger lifts chocolate up the tower; needs 3 to 6 lb of couverture-grade chocolate thinned with oil or cocoa butter; cheap tiers stall on thick chocolate.
+- Fountain heating element only keeps chocolate warm, it does not melt solid; melt first in microwave or double boiler.
+- Taller towers (5 tier, 28 inch) need more chocolate and a wider base; countertop 4 tier holds about 2 to 4 lb.
+- Tempering: chocolate needs heating to about 115F dark, cooling to 80F, rewarm to 88 to 90F for stable cocoa butter crystals; melters hold temp but do not truly temper without seed technique.
+- True tempering machines (rotating bowl or wheel) automate the curve; melting pots with water jacket are melters.
+- Water bath melters prevent scorching; a drop of water seizes chocolate.
+- Capacity quoted in lb or L; two tank units allow dark and milk side by side.
+- Nacho cheese dispensers: heated sauce reservoir with a pump (or bag-in-box); 150 to 185F holding temp; food safety hot hold above 135F.
+- Bag-in-box types (Gold Medal) keep cheese off machine parts; pump types need teardown cleaning daily; sauce thickness affects pump.
+- Cheese sauce left warm for days spoils; follow discard schedule; water-bath heating avoids scorching.
+- Capacity: 2.8 qt is party size, 7.4 qt is concession.
