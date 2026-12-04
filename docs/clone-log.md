@@ -830,3 +830,10 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Data skips: sod-cutters (manual knives), floor-sanders (drywall sanders), floor-buffers (= floor scrubbers lineup), wet-saws-for-pavers (5 items, = tile saws).
 - Writers: Sonnet A (23), Sonnet B (23), 0 writer skips. Research files written without web search. Thin lineups: hollow-chisel-mortisers 4, brush-cutters 4, cordless-rivet-guns 3. pipe-benders are hand-operated (hydraulic + ratcheting), kept.
 - Checks: neardup 0, audit ok on 46, tsc green. Lineup overlap: mini-chainsaws vs cordless-chainsaw-under-100 share 3.
+
+## Round 63 (2026-12-04): 47 guides in auto shop, fabrication, concrete, tow-behind, pumps, ventilation, food processing
+- 58 invented topics; 4 already published (chamber vacuum sealers, popcorn, cotton candy, pole hedge trimmers), 7 same-intent drops (mini-tillers = mini-cultivators, electric-staplers = electric-staple-guns, garden-tractors = lawn-tractors, car-battery-chargers, condensate-pumps = dehumidifier-condensate-pumps, air-scalers = needle-scalers, oscillating-drum-sanders = drum-sanders); +3 (electric hoists, pallet jacks, CNC plasma).
+- Data skips: parts-washers (0 items), metal-shears (manual snips), sewer-jetters (pressure-washer attachments).
+- Writers: Sonnet C (22), Sonnet D (25), run in parallel with round 62's A and B on user request (4 at once). 0 writer skips. Research files written without web search.
+- Review items: wheel-balancers lineup is DIY/static/motorcycle/on-board balancers (no shop spin balancer on Amazon data); whole-house-fans all QuietCool; portable-sawmills 4 MechMaxx + 1 BILT HARD; post-drivers and meat-band-saws 4 products.
+- Checks: neardup 0, no pair with 3+ shared ASINs, audit ok on 47, tsc + build green (rounds 62 + 63).

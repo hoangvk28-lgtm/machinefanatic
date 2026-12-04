@@ -1,0 +1,12 @@
+- Concrete cut-off saws: gas 14 in (about 5 in depth, 5 HP class, belt driven, needs water for dust/silica control); electric 14 in with water feed suits indoor work.
+- Walk-behind worm drive 7 in saws: guided cuts in slabs, shallow depth (about 2 to 2.5 in), lighter, good for control joints.
+- Ring saws: 16 in ring blade, 10 to 12 in depth, tool for deep walls, need 3 phase or heavy circuit and water.
+- Silica dust: wet cutting or vacuum shroud is essential; blade segment type matters (wet vs dry, hard vs soft concrete).
+- Jumping jack rammers: 3000 to 3600 lb impact force class, 4 stroke 196cc to 209cc, best on cohesive soil; plate compactors better for granular.
+- Rammer ownership: oil in crankcase and spring housing, air filter dusty, shoe wear.
+- Concrete grinders: 5 in handheld surface grinders with dust shroud for edges; walk-behind 7 to 10 in planetary heads for floors; need vacuum.
+- Diamond segments: bond hardness inverse to concrete hardness. Scarifier uses carbide flails to remove coatings, not polish.
+- Mortar mixers: handheld paddle mixer on 2 speed or variable drill style; wheelbarrow drum mixer for batches; paddle mixers stall on stiff mix.
+- Drum mixers rated in cu ft of drum, usable batch is about 60 percent.
+- Rebar cutters: electric hydraulic cut #4 to #8 in seconds; capacity by bar number and grade; hydraulic oil upkeep, blade nicks.
+- Rebar tiers: battery tying guns, wire reels, tie sizes #3 to #14; compare cap by bar crossing and ties per charge.

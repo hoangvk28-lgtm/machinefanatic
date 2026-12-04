@@ -1,0 +1,18 @@
+# auto shop equipment (tire changers, balancers, lifts, jacks, induction heaters)
+- Tire changers: swing-arm vs tilt-back; clamp ranges split outside (OD) and inside (ID) clamping; low-profile and run-flat tires need a bead helper arm or assist arm.
+- Bead breaker is pneumatic: needs shop air, usually 120 to 145 psi supply; a small compressor starves it on the bead break.
+- Motor 1 to 2 hp 110V is typical for imports; 220V single phase is common on heavier units.
+- Wheel balancers: static (bubble) only corrects one plane; dynamic (spin) balancers correct two planes and need a cone/shaft plus correct wheel centering.
+- Balance weight placement: clip-on vs stick-on; centering with the wrong cone causes false readings.
+- Manual hand-spin balancers have lower accuracy than motor-driven computer balancers; accuracy quoted in grams.
+- Two-post lifts: capacity in pounds (9,000 to 12,000 typical home/pro), symmetric vs asymmetric arms, clear floor vs overhead (baseplate), height of overhead beam vs garage ceiling.
+- Concrete: 4 in minimum, 3,000 psi cured 28 days is the standard anchor requirement; never install on cracked slab; anchor bolt torque matters.
+- Single-point vs dual-point safety lock release; mechanical locks hold the load, hydraulics only lift.
+- 220V single-phase with 30 A circuit is typical; 110V units are slow.
+- Annual cable and pad inspection; check fluid, anchors torque after first week.
+- Transmission jacks: capacity vs saddle tilt; telescoping 2-stage extends reach; low-profile floor jacks for tight clearance; always strap the transmission.
+- Bottle jacks: tonnage rating, minimum and maximum height, extension screw; never a holding device, use jack stands; vehicle weight vs 3/4 rating.
+- Welded vs bolted cylinder body; fluid leak and bypass are the common failures; store upright.
+- Induction heaters: heat the nut not the bolt, red-hot in seconds, flameless; coil size matched to nut; watts 1000 to 2000 on 110V; no use near fuel lines, rubber bushings, plastic or brake lines; ferrous metal only.
+- Heating then cooling (penetrating oil wicks as it cools) breaks rust bond.
+- Year-three: hydraulic seals, caster and pivot lube, coil insulation wear.

@@ -1,0 +1,17 @@
+- Portable band sawmills: log diameter capacity, board width (less than log diameter), track length sets log length (add sections), engine HP, blade width, manual vs hydraulic log handling.
+- Band blades: dull fast on dirty/frozen logs; sharpen or replace; blade tension and guide alignment decide cut straightness; coolant/lube water keeps pitch off.
+- Track must be level and rigid; wood sleepers; sawmill production depends on operator, not just HP; 15 HP enough for hobby, 25 HP for faster cuts in big hardwood.
+- Import mills often sold as bundles: blades, trailer, log hooks. Check real trailer weight, check that the track extension count matches the claimed log length.
+- Kerf of band blade thinner than chainsaw mill, so more lumber per log.
+- Firewood processors: saw cuts log to length then wedge splits; hydraulic conveyor loads; splitting tons, cut diameter, cut length, saw bar length, engine HP, hydraulic GPM.
+- Cycle time depends on hydraulic pump flow; larger tons for knotty hardwood; 4-way vs 6-way wedge splits into more pieces per stroke.
+- Safety: guard, emergency stop, chain oil, hydraulic oil level and filter, chain sharpen, wear pads.
+- Needs a trailer hitch or a flat site; engine oil and hydraulic fluid changes, chain lube reservoir fill.
+- Brand rebadging: many import processors share frames; compare specs, warranty, parts.
+- Pumps: drain cleaning machines drum or sectional cable; cable diameter and length; ground cable corrodes; wear gloves, do not run reverse.
+- Booster pumps: pressure tank and switch; GPM and PSI; protect from dry running; need correct pipe size.
+- Sewage ejector: solids handling 2 in, switch type, basin vent and check valve; replace every 7 to 10 years.
+- Irrigation pumps: GPM at head, self priming, suction lift, 1.5 to 2 in ports, impeller wear.
+- Pool heat pumps: BTU, COP, ambient air temperature rating, pool volume, titanium exchanger; scaling in water chemistry.
+- Whole house fans: CFM versus attic vent area (1 sq ft per 750 CFM), damper, insulation cover; attic fans: roof vs gable, thermostat, CFM per sq ft of attic floor.
+- Dough sheeters: roller width, thickness range, belt, reversible; spiral mixers: bowl capacity vs flour capacity, two speed, fixed bowl; sausage stuffers: vertical vs horizontal, gear metal vs plastic, capacity lb; meat band saws: blade length, table, guard, throat; oil presses: screw press, heat, capacity kg/h, seed type.

@@ -1,0 +1,610 @@
+{
+ "guideSlug": "best-cnc-plasma-cutters",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "cnc plasma cutters",
+ "guideTitle": "Best CNC Plasma Cutters (2026)",
+ "metaTitle": "Best CNC Plasma Cutters for Shops (2026)",
+ "metaDescription": "Compare six CNC-ready plasma cutters and a complete 4 by 4 CNC table, from 50 to 85 amp non-HF blowback units, with cut capacity and table-integration advice.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "heroImage": "https://m.media-amazon.com/images/I/419nvwTO4eL._SL500_.jpg",
+ "expertTake": "The Eastwood Versa-Cut 4 by 4 table is the pick for a shop that wants a complete CNC cutting system out of the box. The ARCCAPTAIN iControl CUT65 is the pick if you are adding a plasma source to a table you already own. Skip the CNC route if you cut a few brackets a year, because a handheld plasma and a cutting guide are far cheaper. Buy a dryer and a filter before you buy more amperage.",
+ "introParagraphs": [
+  "Plasma cutting uses a constricted arc of ionized gas to melt a narrow kerf through conductive metal. Mounted on a CNC gantry, the same torch follows a programmed path, so a shop can cut brackets, signs and parts in repeatable shapes from sheet and plate. Cut edges need little cleanup on thin sheet when the table and source are matched.",
+  "Buying for CNC is different from buying a handheld cutter. Start method, interface with the table controller, cut quality at speed and the duty cycle of the power source all matter more than headline amperage. This guide compares CNC-ready plasma power sources and a complete table kit, explaining what each does well and where it falls short."
+ ],
+ "products": [
+  {
+   "id": "B0CN3XG878",
+   "rank": 1,
+   "badge": "Best Complete System",
+   "name": "Eastwood Versa-Cut 4 by 4 CNC Plasma Table with 40A Plasma Cutter",
+   "amazonUrl": "https://www.amazon.com/dp/B0CN3XG878?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/419nvwTO4eL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "4 by 4 ft table",
+    "40A plasma",
+    "LCD controller",
+    "All-in-one"
+   ],
+   "specList": [
+    {
+     "label": "Table size",
+     "value": "4 by 4 ft"
+    },
+    {
+     "label": "Plasma",
+     "value": "40A cutter included"
+    },
+    {
+     "label": "Controller",
+     "value": "CNC with LCD display"
+    },
+    {
+     "label": "Type",
+     "value": "Complete CNC system"
+    },
+    {
+     "label": "Use",
+     "value": "Sheet and plate cutting"
+    }
+   ],
+   "description": "This is the only complete system in the lineup: a 4 by 4 ft CNC plasma table, a 40A plasma cutter and a CNC controller with an LCD display. For someone who has never built a plasma table, getting a matched gantry, torch and power source in one box removes the integration headaches that stall many DIY builds.\n\nThe tradeoff is the plasma size. A 40A source handles thinner plate comfortably but is the smallest rating here, so thick plate cutting is slower and limited. Against buying a 65A or 85A source separately, you lose cutting depth but gain a matched system. For sheet metal, signs and small parts, 40A is plenty.\n\nOwnership centers on the torch consumables and the table slats. Keep the air supply dry and filtered, since moisture shortens consumable life and spoils cut quality. Replace the electrode and nozzle as a pair, clean the water or dust management and check the gantry rails for debris. A flat, level base and a vented space matter, because cutting throws smoke and sparks, and a table in a cramped corner is a fire risk.",
+   "bestFor": "A first CNC plasma system for sheet metal, signs and small parts.",
+   "pros": [
+    "Complete table, controller and plasma in one package",
+    "4 by 4 ft cutting area covers most sheet",
+    "LCD controller is easy to learn",
+    "No integration guesswork"
+   ],
+   "cons": [
+    "40A limits thick plate speed",
+    "Fixed table size",
+    "Needs clean dry air and a PC workflow"
+   ]
+  },
+  {
+   "id": "B0GL23JM5Q",
+   "rank": 2,
+   "badge": "Best CNC Integration",
+   "name": "ARCCAPTAIN iControl CUT65 MP Non-HF 65A Plasma Cutter",
+   "amazonUrl": "https://www.amazon.com/dp/B0GL23JM5Q?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51pURR-ebVL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "65A",
+    "Non-HF blowback",
+    "ARC OK output",
+    "App control"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "65A"
+    },
+    {
+     "label": "Start",
+     "value": "Non-HF blowback pilot arc"
+    },
+    {
+     "label": "CNC interface",
+     "value": "Pre-installed ARC OK and THC signals"
+    },
+    {
+     "label": "Control",
+     "value": "App control"
+    },
+    {
+     "label": "Use",
+     "value": "CNC table power source"
+    }
+   ],
+   "description": "Non-HF blowback start is what a CNC table wants. A high-frequency start can emit interference that confuses stepper drivers and controllers, while a blowback pilot arc starts mechanically and keeps the electronics quiet. This ARCCAPTAIN uses that approach and arrives with ARC OK and torch height control signal outputs already wired for CNC use.\n\nAt 65A it cuts thicker plate than the 40A table kit and is a flexible source for a custom table. App control adds convenience for setting parameters. The tradeoff is that you supply the table and controller, so this is a part of a system, not the whole thing, and the app is a feature that some users may never touch.\n\nAs always, keep the air dry, and check that the torch leads are clear of the gantry cable chains. Use the correct standoff and travel speed for each thickness. If your controller expects a divided arc voltage for THC, check that the source supplies it, because a table without proper feedback cannot hold standoff on warped plate. Against the LOTOS, it trades drag-cut convenience for tighter CNC integration, so choose by whether the machine will live on a table or move around.",
+   "bestFor": "Adding a CNC-ready plasma source to a custom or existing table.",
+   "pros": [
+    "Non-HF start avoids electronic interference",
+    "Pre-installed ARC OK and THC signals",
+    "65A cuts thicker plate",
+    "App control for parameters"
+   ],
+   "cons": [
+    "Table and controller sold separately",
+    "App is a nice-to-have",
+    "Needs clean dry air"
+   ]
+  },
+  {
+   "id": "B0FYJM4WGS",
+   "rank": 3,
+   "badge": "Best Drag Cut Flexibility",
+   "name": "LOTOS Apex LTP6300DCNC 63A CNC Drag-Cut Blowback Plasma Cutter",
+   "amazonUrl": "https://www.amazon.com/dp/B0FYJM4WGS?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51SrsV+4vOL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "63A",
+    "Drag-cut tip",
+    "Blowback start",
+    "110V/220V"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "63A"
+    },
+    {
+     "label": "Start",
+     "value": "Blowback pilot arc"
+    },
+    {
+     "label": "Cutting style",
+     "value": "Drag-cut or CNC"
+    },
+    {
+     "label": "Supply",
+     "value": "110V/220V"
+    },
+    {
+     "label": "CNC port",
+     "value": "Rear port outputs high-pressure signal"
+    }
+   ],
+   "description": "This cutter does two jobs. It is CNC-ready with a rear port, and it also supports drag cutting by resting the torch tip on the metal, which eliminates standoff fatigue for manual cuts. That makes it useful on a shop floor where the same machine feeds a table one day and cuts by hand the next.\n\nPower is 63A on 110V or 220V, enough for thick plate when run on 220V. Against the ARCCAPTAIN at 65A, it lacks the app and the integrated signal set but offers the drag-cut flexibility and a well-known brand with a service path.\n\nCheck the torch consumables, keep the air filtered and use the correct supply for the plate thickness. On 110V, expect reduced capacity. Switching between drag cutting and CNC means changing the torch tip and shield, so keep both sets labeled and stored apart. On a table, set the torch height by the controller; for hand cutting, rest the shield on the metal and drag, which gives a consistent standoff without effort.",
+   "bestFor": "A shop that wants one plasma for CNC and manual cutting.",
+   "pros": [
+    "Drag-cut and CNC modes",
+    "110V/220V flexibility",
+    "Blowback start for quiet electronics",
+    "Known brand support"
+   ],
+   "cons": [
+    "Lower capacity on 110V",
+    "No app or integrated THC signals",
+    "Needs clean dry air"
+   ]
+  },
+  {
+   "id": "B0DQYNYQHN",
+   "rank": 4,
+   "badge": "Best High Amperage",
+   "name": "SILATU 85A CNC Plasma Cutter, Non-HF Blowback, 1 in Max Cut",
+   "amazonUrl": "https://www.amazon.com/dp/B0DQYNYQHN?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51y7AI58scL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "85A",
+    "Non-HF blowback",
+    "1 in max cut",
+    "110V/220V"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "85A"
+    },
+    {
+     "label": "Start",
+     "value": "Non-HF blowback pilot arc"
+    },
+    {
+     "label": "Max cut",
+     "value": "1 in"
+    },
+    {
+     "label": "Supply",
+     "value": "110V/220V"
+    },
+    {
+     "label": "CNC function",
+     "value": "CNC-ready"
+    }
+   ],
+   "description": "With 85A, this is the highest-amperage source here and lists a maximum cut of 1 in. That capacity matters for structural plate and thick fabrication, and a bigger arc also cuts thinner material faster, which shortens cycle times on a table.\n\nThe tradeoff is power demand. An 85A cutter wants a solid 220V supply and a decent air source, and more amperage means more heat and consumable wear. Against the 65A units, you gain depth and speed but also cost and electrical needs.\n\nUse the lower settings for thin sheet to avoid wide kerfs and dross. Keep the air dry and use proper standoff. A larger source also needs a larger compressor, and many buyers discover too late that their shop air cannot sustain the flow the torch wants. If your work is mostly thin sheet, the extra amperage is wasted, and a 65A source will cut faster per dollar.",
+   "bestFor": "Thicker plate and faster production cutting.",
+   "pros": [
+    "85A lists a 1 in max cut",
+    "Non-HF start for CNC",
+    "Faster on thin metal too",
+    "110V/220V input"
+   ],
+   "cons": [
+    "Needs a robust 220V supply",
+    "Consumables wear faster at high amps",
+    "Larger and heavier"
+   ]
+  },
+  {
+   "id": "B0FJFDCHTC",
+   "rank": 5,
+   "badge": "Best Display",
+   "name": "ANDELI 65 Amp Plasma Cutter, 1.06 in Max Cut, Blowback Pilot Arc",
+   "amazonUrl": "https://www.amazon.com/dp/B0FJFDCHTC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51HzSS1IgqL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "65A",
+    "1.06 in max cut",
+    "Large LED display",
+    "110V/220V"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "65A"
+    },
+    {
+     "label": "Max cut",
+     "value": "1.06 in"
+    },
+    {
+     "label": "Display",
+     "value": "4.05 in LED"
+    },
+    {
+     "label": "Start",
+     "value": "Blowback pilot arc"
+    },
+    {
+     "label": "CNC",
+     "value": "CNC compatible"
+    }
+   ],
+   "description": "The ANDELI shows key parameters, air pressure, voltage and current, on a large LED display, which helps you dial in a cut without guessing. It lists a 1.06 in maximum cut at 65A and works on 110V or 220V.\n\nThe CNC compatibility lets it serve a table, and the blowback start suits CNC electronics. The tradeoff against the ARCCAPTAIN is integration detail: the ARCCAPTAIN highlights ARC OK and THC signals, while the ANDELI sells on display and capacity. Check your controller's input needs before buying.\n\nWatch the air pressure on the display and keep it steady. The display is also a diagnostic aid: if air pressure falls mid-cut, you see it before the consumable burns out. It also suits shops that move the cutter between jobs, because the display makes settings quick to check on arrival.",
+   "bestFor": "Operators who want clear parameter feedback on the display.",
+   "pros": [
+    "Large LED display shows key parameters",
+    "1.06 in listed maximum cut",
+    "110V/220V input",
+    "Blowback start"
+   ],
+   "cons": [
+    "Less emphasis on CNC signal outputs",
+    "Capacity drops on 110V",
+    "Needs a dry air supply"
+   ]
+  },
+  {
+   "id": "B0D5LN4HS1",
+   "rank": 6,
+   "badge": "Best Entry CNC Source",
+   "name": "Bestarc 50A Non-HF CNC Plasma Cutter, Blow Back Pilot Arc",
+   "amazonUrl": "https://www.amazon.com/dp/B0D5LN4HS1?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Wb88IrrLL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "50A",
+    "Non-HF blowback",
+    "1/2 in clean cut",
+    "110V/220V"
+   ],
+   "specList": [
+    {
+     "label": "Output",
+     "value": "50A"
+    },
+    {
+     "label": "Start",
+     "value": "Non-HF blowback pilot arc"
+    },
+    {
+     "label": "Clean cut",
+     "value": "Up to 1/2 in"
+    },
+    {
+     "label": "Supply",
+     "value": "110V/220V"
+    },
+    {
+     "label": "Display",
+     "value": "Large LED"
+    }
+   ],
+   "description": "The Bestarc 50A is the entry CNC-ready source, listing clean cuts to 1/2 in on dual 110V and 220V. A blowback pilot arc keeps the start quiet for CNC electronics, and a large LED shows the settings.\n\nThe tradeoff is capacity: 50A cuts 1/2 in cleanly but is slower on thicker plate than the 65A and 85A options. For most hobby and small shop work, 1/2 in is plenty.\n\nKeep the air dry and use the correct consumables. It is a sensible way to learn the process, and if you outgrow it, the table and software carry over to a larger source. Keep an eye on the duty cycle on long cuts, and let the unit rest before starting the next sheet.",
+   "bestFor": "Hobbyists adding a plasma to a table for sheet and light plate.",
+   "pros": [
+    "50A with a non-HF start",
+    "110V/220V dual voltage",
+    "Large LED display",
+    "Lower cost of entry"
+   ],
+   "cons": [
+    "Lower cut capacity than 65A and 85A",
+    "Slower on thick plate",
+    "Needs dry air"
+   ]
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Non-HF start",
+   "explanation": "A high-frequency arc start can interfere with stepper drivers and USB controllers, causing lost steps. Non-HF blowback start, used by the ARCCAPTAIN, SILATU, ANDELI, LOTOS and Bestarc, avoids this. If a CNC table is the goal, treat non-HF as essential. This single choice decides whether a table runs reliably."
+  },
+  {
+   "criterion": "Amperage and cut capacity",
+   "explanation": "Amperage sets the thickness you can sever. The Bestarc 50A lists clean cuts to 1/2 in, the ANDELI 65A to 1.06 in and the SILATU 85A to 1 in. More amps also cut thin material faster. Match amperage to your usual plate, then add margin. Thin sheet cuts better at lower amps with a fine tip. Cheap sources often exaggerate maximum cut, so favor the clean cut figure when it is listed."
+  },
+  {
+   "criterion": "CNC interface",
+   "explanation": "A CNC cutter should output an arc OK signal so the controller knows the arc has transferred, and ideally torch height control signals. The ARCCAPTAIN lists both pre-installed, and the LOTOS has a rear port. Without an interface, you may need adapter hardware. Verify your controller input before buying. Ask the seller for the pinout before buying."
+  },
+  {
+   "criterion": "Input voltage and duty cycle",
+   "explanation": "Most listed units accept 110V or 220V, but output drops on 110V. A high duty cycle matters on a table, where the torch cuts for minutes. Run on 220V when you can. A long extension cord is the usual weak link. A generator large enough for a plasma is rare, so plan on grid power."
+  },
+  {
+   "criterion": "Air supply quality",
+   "explanation": "Plasma needs clean, dry air at a steady pressure. Moisture and oil shorten consumables and spoil cuts. A filter, dryer and adequate compressor are part of the cost. Drain the tank each day."
+  },
+  {
+   "criterion": "Consumables and torch",
+   "explanation": "Electrodes and nozzles wear and affect cut quality. Choose a torch with widely available consumables and a design that supports drag cutting if you cut by hand. Buy consumables in quantity so you never stop mid-job. Cheap consumable kits often wear faster, so compare cost per hour rather than per piece."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Amperage",
+   "meaning": "The arc current. Higher amps cut thicker metal and faster. Real cutting speed also depends on air flow and torch consumables.",
+   "watchFor": "The Bestarc is 50A, the LOTOS 63A, the ANDELI and ARCCAPTAIN 65A and the SILATU 85A."
+  },
+  {
+   "spec": "Non-HF start",
+   "meaning": "A start method that avoids high-frequency interference. This matters most with USB or breakout-board controllers.",
+   "watchFor": "All six power sources are non-HF blowback."
+  },
+  {
+   "spec": "Max cut",
+   "meaning": "The thickest metal the cutter can sever, not the clean cut limit. Quality cuts happen well under this figure.",
+   "watchFor": "The SILATU lists 1 in and the ANDELI 1.06 in."
+  },
+  {
+   "spec": "ARC OK",
+   "meaning": "A signal that tells the CNC the arc has transferred. Without it, the controller may start motion before the pierce is complete.",
+   "watchFor": "The ARCCAPTAIN lists it as pre-installed."
+  },
+  {
+   "spec": "Duty cycle",
+   "meaning": "How long a cutter can run before cooling. At 110V the cycle is usually shorter than at 220V.",
+   "watchFor": "Check the rating at your supply voltage. Ask for the rating at 220V and at the amperage you cut."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "CNC compatibility",
+   "description": "We focused on non-HF start and signal outputs. A plasma that disturbs the stepper drivers is a poor CNC source, whatever its amperage, so start method came first."
+  },
+  {
+   "title": "Cut capacity",
+   "description": "We compared ratings from 50A to 85A and listed cut thicknesses. Listed maximum cut was treated as a ceiling and the clean cut figure as the working number."
+  },
+  {
+   "title": "System completeness",
+   "description": "We counted the Eastwood table kit as a full system. A matched table and torch save weeks of tuning for a first-time builder."
+  },
+  {
+   "title": "Usability",
+   "description": "We looked at displays and app control. A clear display helps when you tune pressure and current."
+  },
+  {
+   "title": "Ownership",
+   "description": "We considered air needs and consumables. Consumables and filtered air are the recurring costs of any plasma."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Setup",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "First CNC system",
+      "Eastwood Versa-Cut",
+      "Table and plasma included."
+     ],
+     [
+      "Own table, need a source",
+      "ARCCAPTAIN CUT65",
+      "Pre-installed CNC signals."
+     ],
+     [
+      "CNC and hand cutting",
+      "LOTOS LTP6300DCNC",
+      "Drag-cut and CNC."
+     ],
+     [
+      "Thick plate",
+      "SILATU 85A",
+      "Highest amperage."
+     ],
+     [
+      "Clear display",
+      "ANDELI 65A",
+      "Large LED."
+     ],
+     [
+      "Shop with a generator-free 220V line",
+      "SILATU 85A",
+      "Uses full 220V input for thick plate."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost",
+      "Bestarc 50A",
+      "Entry source."
+     ],
+     [
+      "Low, display",
+      "ANDELI 65A",
+      "65A with display."
+     ],
+     [
+      "Mid, flexible",
+      "LOTOS 63A",
+      "Drag-cut."
+     ],
+     [
+      "Mid-high, source",
+      "ARCCAPTAIN CUT65",
+      "CNC signals."
+     ],
+     [
+      "Highest, system",
+      "Eastwood Versa-Cut",
+      "Complete table."
+     ],
+     [
+      "Best cut per amp",
+      "ANDELI 65A",
+      "Lists 1.06 in max cut at 65A."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Complete System vs Source Only",
+   "cards": [
+    {
+     "label": "Complete system",
+     "text": "The Eastwood Versa-Cut gives you table, controller and plasma, which is easier to start with but less flexible."
+    },
+    {
+     "label": "Source only",
+     "text": "A source such as the ARCCAPTAIN or SILATU lets you build or choose your own table and upgrade independently."
+    }
+   ],
+   "note": "Choose the system for ease and the source for flexibility. Many hobbyists start with a system and later add a larger source on a custom frame."
+  },
+  {
+   "subheading": "By Plate Thickness",
+   "table": {
+    "headers": [
+     "Thickness",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Thin sheet",
+      "Eastwood Versa-Cut",
+      "40A is plenty."
+     ],
+     [
+      "Up to 1/2 in",
+      "Bestarc 50A",
+      "Clean cut rating."
+     ],
+     [
+      "Up to 1 in",
+      "ANDELI 65A",
+      "1.06 in max cut."
+     ],
+     [
+      "Heavy plate",
+      "SILATU 85A",
+      "85A power."
+     ],
+     [
+      "Fabricators on 220V",
+      "LOTOS 63A",
+      "Full capacity on 220V."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Sign and Bracket Cutting Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A table with good motion control and a plasma that cuts thin sheet cleanly."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Eastwood Versa-Cut is the best fit."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You cut plate or run production. The SILATU 85A or a complete system pays off. Production shops also value a faster pierce and a higher duty cycle."
+    },
+    {
+     "label": "Save if",
+     "text": "You cut thin sheet. The Bestarc 50A is enough. You can always step up the source later."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Replace consumables",
+   "interval": "As worn",
+   "why": "Worn electrodes and nozzles ruin cut quality. Replace the electrode and nozzle together. Keep a spare set on the table."
+  },
+  {
+   "task": "Drain the air filter",
+   "interval": "Daily",
+   "why": "Water spoils the arc. A small inline filter helps."
+  },
+  {
+   "task": "Check torch leads",
+   "interval": "Weekly",
+   "why": "Frayed leads cause arc problems. Replace any damaged torch lead immediately. Coil spare leads loosely so they do not kink."
+  },
+  {
+   "task": "Clean the slats",
+   "interval": "Monthly",
+   "why": "Dross buildup affects cut flatness. Turn or replace slats as needed. Empty the dross tray before it overflows."
+  },
+  {
+   "task": "Inspect rails",
+   "interval": "Quarterly",
+   "why": "Debris causes lost steps. Wipe and oil the rails lightly. Check belt tension at the same time."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a non-HF start?",
+   "a": "A start that does not use high-frequency sparks, so CNC electronics are not disturbed. It starts the pilot arc by touching or blowing back the electrode, which is quieter electrically. It is the standard choice for table builders."
+  },
+  {
+   "q": "How much amperage do I need?",
+   "a": "50A cuts about 1/2 in cleanly, and 65A to 85A cuts thicker plate. Rated clean cut and severance are different, so size the cutter to the clean figure. Thin sheet cuts cleanly at much lower current than the rating suggests. Heavy plate also calls for a good compressor and a torch with a proper shield cap."
+  },
+  {
+   "q": "Can I run a plasma on 110V?",
+   "a": "Yes, but capacity drops. 220V is better. Use a dedicated circuit and a short heavy cord. Thick plate on 110V is slow and may stall, so plan on 220V for anything over about 3/8 in."
+  },
+  {
+   "q": "Do I need a dryer?",
+   "a": "Yes. Dry, clean air extends consumables and improves cuts. A refrigerated dryer is the best choice for humid shops. Regulate to the pressure the maker lists and watch the gauge during cuts."
+  },
+  {
+   "q": "Do I need torch height control?",
+   "a": "For thin sheet, a floating head helps. THC helps on warped plate. Without it, keep plate flat and clamped. A floating head is enough for flat, clean sheet."
+  },
+  {
+   "q": "What software do I need?",
+   "a": "CAD or CAM that outputs g-code for your controller. Many tables ship with a recommended program. Free and paid options exist, and many beginners start with a sign-cutting workflow before moving to plate parts."
+  }
+ ],
+ "relatedGuides": []
+}

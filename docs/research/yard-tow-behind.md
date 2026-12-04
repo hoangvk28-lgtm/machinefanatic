@@ -1,0 +1,13 @@
+- Flail mowers cut with swinging hammers or Y blades on a horizontal rotor; they shred brush and leave fine mulch, safer against thrown objects than rotary cutters.
+- Tractor PTO flail mowers need matching PTO horsepower (typically 540 rpm), category 1 3 point hitch, and a driveshaft with shear or slip clutch.
+- Offset ditch bank flails slide beside the tractor to cut banks and fence lines; light duty flails suit 15 to 35 HP tractors and grass to small saplings.
+- Flail upkeep: grease the rotor bearings and driveshaft, replace worn flails/bolts, check gearbox oil, inspect belts.
+- Remote crawler mowers handle steep slopes, track drive, hydrostatic control; weight and fuel matter, transport needs a ramp trailer.
+- Walk-behind brush mowers: self-propelled, tracks, 3 forward 1 reverse, good for rough lots but heavy.
+- Tow-behind broadcast spreaders: hopper capacity in lb, spread width, tire size, agitator, shut-off lever near seat; pneumatic tires roll better on turf than semi-pneumatic.
+- Calibrate spreader settings, rinse fertilizer and salt off (rust and corrosion), keep gears greased; poly hopper resists rust.
+- Drop spreaders place material precisely under the hopper; broadcast covers wider but drifts.
+- Tow-behind sprayers: tank gallons, pump GPM and PSI, boom width, spot gun hose; 12V diaphragm pumps need chemical compatible seals; always rinse after use.
+- Pump flow should match nozzle count; low GPM pump with wide boom gives uneven spray.
+- Gas edgers: walk-behind with a vertical blade, 4-cycle avoids mixing fuel; stick edgers are lighter; blade depth set on wheels; steel blades dull on concrete.
+- Gas T-post drivers: 2-stroke 52cc about 55J energy, 4-stroke around 35J; use a sleeve that fits the post, ear and hand protection, avoid hitting rock; electric versions need a cord.
