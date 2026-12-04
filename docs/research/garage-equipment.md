@@ -1,0 +1,13 @@
+# garage equipment (spot welders, shop presses, engine hoists)
+- Spot welders: current in amps and arm throat depth; resistance spot welding works on sheet up to about 1 mm to 2 mm total thickness; thicker needs a bigger transformer.
+- Input power: 110V units limited in output; 220V much better; duty cycle and cooling.
+- Electrode tips are consumables; dress them; weld time and current set by thickness and coating.
+- Spot welds don't work well on galvanized or heavy rust without prep.
+- Shop presses: tonnage rating (12, 20, 30, 50 ton); frame H-type, floor-standing; hand pump vs air/hydraulic; bed plate pins and table rated capacity.
+- Ram stroke, adjustable bed height, safety guard; never exceed rated tonnage; side loading bends the ram.
+- Always use a press guard or shield; parts can shatter.
+- Check hydraulic fluid and seals; a press that bleeds down leaks past seals.
+- Engine hoists: capacity 1 or 2 ton listed at boom retracted; boom extension drops capacity significantly; foldable vs fixed.
+- Legs and casters: swiveling casters on rough surface; load leveler for balance; capacity depends on boom position.
+- Never work under a hoist-supported engine without stands; check weld seams.
+- Year-three: hydraulic fluid top-off, caster lube, check bolts, fold-hinge pins.

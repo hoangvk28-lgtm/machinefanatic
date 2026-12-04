@@ -1,0 +1,14 @@
+# air tools (impact wrenches, ratchets, hammers) + compressor sizing
+- Air tool CFM requirement is at 90 PSI; match to compressor delivered CFM not tank size.
+- Impact wrench: working torque vs max or breakaway torque; max reverse torque is the loosening figure and is the higher number.
+- Anvil sizes: 1/4, 3/8, 1/2, 3/4, 1 inch; 1/2 inch is the shop standard for lug nuts and suspension.
+- Twin-hammer, pin-less hammer, and power regulator on the rear exhaust; a 3-stage regulator helps limit torque on wheel studs.
+- Hose inside diameter matters: 3/8 inch hose for impacts, 1/4 inch starves them; air fitting size (1/4 NPT).
+- Air tools need oil daily (a few drops in the inlet) unless oil-free; moisture destroys the motor; use a filter/regulator.
+- Air ratchet: speed vs torque tradeoff, 3/8 inch drive small head for tight space; torque typically 30 to 50 ft-lb.
+- Air hammers: bit retainer type, stroke, blows per minute; chisel work, panel removal, exhaust cutting, rust breaking.
+- Compressor: tank size changes run time not power; CFM at 90 PSI is the figure; 10 gallon compressors run nailers and small tools, impact wrench intermittently.
+- 80 gallon stationary compressors: 5 hp or more, typically 240V single phase, 15 to 18 CFM at 90 PSI; two-stage pumps run cooler and last longer.
+- Oil-lubricated pumps last longer than oil-free; oil-free louder and shorter lived.
+- Drain tank every use, change pump oil on schedule, check safety valve.
+- Year-three: oil, moisture, hose leaks, filter element, drain valve replacement.

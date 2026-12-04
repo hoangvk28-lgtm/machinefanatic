@@ -1,0 +1,27 @@
+# Yard machines research notes (brush cutters, walk-behind brush mowers, string trimmer mowers, electric wheelbarrows, electric pruning shears, mini chainsaws)
+
+- Brush cutters use a metal blade (3-tooth, 8-tooth, 40/80-tooth or chainsaw-style) or heavy line for woody growth that line trimmers cannot cut; a harness, a straight shaft and two-handed bike or loop handles are standard on larger units.
+- Blade choice: 3-tooth for saplings and brush, 40 or 80 tooth for dense grass and weeds. Metal blades throw debris and kick back when they strike a hard object; use a guard, a harness and eye, face and hearing protection.
+- 2-stroke gas engines need a fuel-oil mix (commonly 40:1 or 50:1); 4-stroke engines use plain fuel and separate oil but weigh more. Wrong mix ruins a 2-stroke.
+- Displacement is a rough guide: 25 to 33 cc for light trimming, 40 to 52 cc for brush, 58 cc plus for heavy overgrowth; multi-tool heads (hedge, pole saw) add weight and weaken the engine for each tool.
+- No-load RPM is a marketing figure; torque under load and clutch quality decide real cutting ability.
+- Cordless brush cutters trade runtime for no fuel; battery packs under 3 Ah run short on thick brush.
+- Walk-behind brush mowers (string/line mowers, flail mowers, rough-cut mowers) cut tall grass, weeds and light brush on rough ground; cutting swath is usually 22 to 27 in.
+- Line-based walk-behind trimmers (a heavy line head on an engine with wheels) handle weeds and tall grass but not saplings. Flail and rough-cut decks cut saplings (often rated up to about 1.5 to 3 in) and are heavier.
+- Engine size of about 160 to 212 cc is typical on walk-behind brush units; self-propelled drive helps on slopes.
+- Never use on steep slopes without footing; stones and wire are thrown; keep bystanders back.
+- String trimmer mowers (wheeled line trimmers) fix a head under a deck on two wheels; they are good for overgrown lots and ditches, and heavier than a handheld trimmer.
+- Wheeled units reduce back strain versus a handheld; line wear is faster in tall wet grass; keep the line right length and avoid wrapping wire.
+- Electric wheelbarrows have a battery motor that drives the wheel or wheels; capacity is rated in pounds and cubic feet; real working load on slopes is far lower than the ratings.
+- Battery capacity (Ah, V) drives range; a steep slope or soft ground cuts runtime sharply. Tipping beds with a lever or powered dump matter for gravel and soil.
+- Tire type matters: pneumatic tires for soft ground; solid tires never go flat but ride rough.
+- Stay within the rated slope; loaded wheelbarrows are tippy on slopes.
+- Electric pruning shears use a motor to close a blade against an anvil or opposed blade; cutting diameter is typically 1 to 2 in on live wood at the rated maximum.
+- Cutting capacity ratings are for green wood; dry or hard wood is much tougher. Use the manufacturer's maximum only on soft green stems.
+- Brushless motors run cooler and last longer; a battery of 2 Ah or more is needed for steady work. Keep blades sharp and sap-free.
+- Safety: keep fingers out of the blade path; a blade lock or two-stage trigger prevents accidental closing.
+- Mini chainsaws are one-handed, 4 to 8 in bar saws on 20V or 21V batteries, meant for pruning and small logs; they are not for felling trees and are dangerous overhead.
+- Kickback: a one-handed saw is easy to kick back; use two hands where possible, wear eye protection and gloves, and keep the chain sharp and oiled.
+- Chain oil: most mini saws need bar oil added; some use a self-lubricating reservoir. Run a dry chain and it will overheat and stretch.
+- Chain tension must be checked often on small saws; a loose chain derails.
+- Safety rules from chainsaws.md apply: eye protection, secure footing, no cutting above shoulder height.

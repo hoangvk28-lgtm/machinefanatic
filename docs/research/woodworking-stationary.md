@@ -1,0 +1,15 @@
+# woodworking stationary (drum sanders, belt/disc, mortisers, jointer-planers, knife grinders)
+- Drum sanders: open-end vs closed-end; width capacity doubles with the flip-and-sand on open-end; conveyor feed speed must be matched to grit.
+- Sanding wide glue-ups flat: 80 to 120 grit first, light passes of about 1/64 inch or less per pass; deeper passes load the paper and burn.
+- Dust port size and cfm: drum sanders produce huge fine dust; need 600 cfm class collection or a cyclone.
+- Belt/disc combo: belt size (e.g. 1x30, 1x42, 4x36, 6x48) and disc diameter (6, 8, 9, 12 inch); a larger disc and 6 inch wide belt handle more.
+- Disc rotates down at table side; belt speed too fast burns wood, too slow does not stock-remove.
+- Tables and tilt: cast iron table flat and tilting to 45 degrees.
+- Mortisers: hollow chisel bit is a square chisel around an auger; 1/4, 3/8, 1/2 inch chisels typical; a drill press mortising attachment is flexy.
+- Chisel and bit must be set with a thin gap to the chisel (about the thickness of a card) to avoid burning.
+- Mortiser capacity: depth of 4 to 6 inch stroke; hold-down and fence matter.
+- Jointer-planer combos: single cutterhead, table flips between jointing and planing; changeover time and table coplanarity; helical heads cut quieter and tear less than straight knives.
+- Jointer bed length drives how flat edges get; 6 to 8 inch width typical benchtop, 12 inch on larger combos.
+- Knife grinders / knife belt makers: knifemaking belt grinder is usually 2x72 inch; variable speed motor and tilting platen; different from a bench grinder.
+- Belt grinder: 2x72 is the standard knifemaker format; belts are cheap and widely available; VFD or variable speed is key.
+- Year-three: replace abrasives, keep belt tracking, clean dust from motor, check knives or inserts.

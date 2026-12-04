@@ -1,0 +1,18 @@
+# metalworking (lathes, mills, drill presses, mag drills)
+- Lathe size is swing over bed x distance between centers; swing is the max diameter, bed length the max stock length.
+- Mini lathes: cast iron bed and ways matter more than motor watts; rigidity controls chatter and taper.
+- Brushed DC motors on benchtop lathes lose torque at low rpm; belt or gear low range keeps torque for threading and big diameters.
+- Spindle bore sets the longest bar you can pass through the headstock; 3/4 to 1 inch common on benchtop, 1.5 inch on larger.
+- Gearless electronic leadscrews switch metric/imperial by panel but are less proven than change gears for years of threading.
+- Plastic change gears strip on crashes; metal gears cost little and are worth the swap.
+- Mini mills: rigid column and dovetail ways beat spindle watts; round column mills lose tram when the head is moved.
+- R8 or MT3 taper is the useful spindle; B16 / ER collets common on mini mills; tiny 20000 rpm hobby spindle toys cut only wood, plastic, soft aluminum.
+- Backlash on leadscrews of 0.003 to 0.010 inch is normal on cheap mills; climb milling is risky without backlash control.
+- Floor drill press: quill travel, swing (distance spindle to column x2), motor hp, speed range; 3/4 to 1 hp is shop standard.
+- Belt-change speeds vs variable speed: belt change gives torque at low rpm, variable is convenient but check low-end torque.
+- Table runout and chuck runout (0.003 inch or worse) cause oversized holes; check with a rod.
+- Mag drills: magnetic holding force (lbf or newtons) must exceed cutting load; thin or rusty or painted steel cuts holding force sharply.
+- Annular cutters cut a ring, drill less material, need less torque than twist drills; core depth 1 to 2 inches typical.
+- Never use a mag drill on steel under about 1/4 inch without a thick backing plate; power loss or a tripped breaker can release the magnet, use a chain or strap overhead.
+- Coolant matters on annular cutters; dry cutting dulls them fast.
+- Year-three: lube ways, adjust gibs, replace worn drive belts, clean chips before they score ways.

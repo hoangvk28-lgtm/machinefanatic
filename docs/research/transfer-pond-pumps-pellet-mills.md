@@ -1,0 +1,21 @@
+# Gas water pumps, pond pumps and pellet mills research notes
+
+- Gas transfer pumps: a small engine drives a centrifugal impeller; flow is rated in GPM at zero lift and falls as head (lift plus friction) rises. Maximum head and suction lift are on the pump curve, not the box.
+- Port size (1, 1.5, 2, 3 in) sets flow class: 1 in about 30 to 50 GPM, 2 in about 130 to 200 GPM, 3 in about 240 to 300 GPM rated.
+- General purpose pumps pass only small solids (about 5/16 in); semi-trash pumps pass larger debris and are better for muddy or leafy water; full trash pumps pass bigger solids still.
+- Self-priming pumps pull water up a suction hose after the casing is filled once; run dry and the mechanical seal burns out. Fill the casing before every start.
+- Suction hose must be rigid, not collapsible, and airtight; a strainer prevents clogging. Discharge hose is flat layflat or PVC.
+- 4-stroke engines use plain gas and oil; 2-stroke engines use a fuel-oil mix and are lighter and cheaper; a wrong mix ruins them.
+- Run on ethanol-free fuel when possible; drain the carburetor for storage; stale fuel is the top cause of no-start.
+- Do not use for drinking water, fuel, chemicals or seawater unless the pump is rated for it; flush after use, especially salty or muddy water.
+- Use outdoors only; engine exhaust carries carbon monoxide.
+- Pond pumps: GPH is rated at zero head; real flow drops with lift. Pick pump flow so the whole pond volume turns over about once per hour for a filter loop, and about half that for a waterfall at modest head.
+- Magnetic-drive pumps are oil-free and safe for fish ponds; direct-drive pumps are stronger and cheaper but can need oil care.
+- Pond pumps run continuously; low wattage saves real electricity over a year; cord length should reach a GFCI outlet; use a GFCI.
+- Pre-filters and intake screens prevent clogs; clean them monthly in leaf season.
+- Pellet mills: a flat-die mill presses ground feed through a die with rollers; the die hole size sets pellet diameter (2.5 to 8 mm typical).
+- Raw material must be ground fine and conditioned with a little moisture; too dry will not bind, too wet clogs the die. Binder level matters for forage-heavy mixes.
+- Output is quoted in kg or lb per hour at the best case; a 3 kW motor produces about 100 to 200 kg/h at most, 5.5 kW about 200 to 400 lb/h; real output depends on material.
+- Motors run on 110V or 220V; a 5.5 kW motor on 110V draws very high current, so check the breaker and wiring before buying.
+- Pellets come out hot and must be cooled and dried before storage to avoid mold.
+- New die and roller sets need a break-in with oily bran; worn rollers and dies reduce output and pellet quality.

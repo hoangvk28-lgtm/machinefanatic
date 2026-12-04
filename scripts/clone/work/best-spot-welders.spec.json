@@ -1,0 +1,595 @@
+{
+ "guideSlug": "best-spot-welders",
+ "categorySlug": "welding",
+ "mainKeyword": "spot welders",
+ "guideTitle": "Best Spot Welders (2026)",
+ "metaTitle": "Best Spot Welders in 2026",
+ "metaDescription": "Six resistance spot welders compared by input capacity, output current, throat depth and sheet thickness, for auto body, HVAC and sheet metal work.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "expertTake": "The VEVOR 2.5KVA with 6 inch arms is the pick for auto body and sheet metal work because it pairs strong input capacity with real reach. The Stark USA 110V is the value pick for light household repair. Anyone who welds battery packs or thick plate should skip these and buy a battery pack welder or a MIG welder.",
+ "introParagraphs": [
+  "A resistance spot welder clamps two overlapping metal sheets between copper electrodes and passes a very large current for a fraction of a second, which melts a small nugget where the sheets touch. It joins sheet metal without filler, flux or gas, and it is how factories assemble car bodies, appliance panels and ductwork. It is a joining method that leaves a flat, filler-free surface.",
+  "Input capacity, output current, throat depth and the thickness it can fuse decide what a handheld unit can really do. This guide reads the spec sheets as a body-shop technician would, ranks six sheet-metal spot welders, and explains why the numbers on the box describe peak current and not the weld you will actually get."
+ ],
+ "products": [
+  {
+   "id": "B0HSBDT2ZR",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "VEVOR 2.5KVA portable spot welder, 1/8 in capacity, 6 in extended electrode arms",
+   "price": "",
+   "specs": [
+    "2.5 kVA input",
+    "6000A peak",
+    "6 in arms",
+    "1/8 in capacity"
+   ],
+   "specList": [
+    {
+     "label": "Input capacity",
+     "value": "2.5 kVA"
+    },
+    {
+     "label": "Peak output",
+     "value": "6000A"
+    },
+    {
+     "label": "Electrode arms",
+     "value": "150 mm (6 in) extended"
+    },
+    {
+     "label": "Stated capacity",
+     "value": "Steel up to 1/8 in"
+    },
+    {
+     "label": "Class",
+     "value": "Portable resistance welder"
+    }
+   ],
+   "description": "A 2.5 kilovolt-ampere input and a 6000 amp peak output give this welder the electrical headroom to fuse sheet steel reliably, and the 150 millimeter extended electrode arms reach into door jambs, rocker panels and other places a short-arm unit cannot. The larger transformer also helps it recover between welds. The listed capacity is steel up to 1/8 inch, which should be read as combined sheet thickness under ideal conditions.\n\nAgainst the VEVOR 1.5KVA unit, it has a stronger transformer and longer reach, which is the reason to pay a bit more. Against the Stark USA 220V model, the output rating is similar and the extended arms are the difference. It is the machine for auto body work where reach and consistency matter.\n\nOwnership centers on electrodes and fit-up. Keep the copper tips clean and dressed, make sure the sheets are clean and tight together, and follow the duty cycle so the transformer does not overheat. Always test on scrap of the same thickness and coating before welding the car. Its extra reach also makes it the easiest of the six to position in a tight panel.",
+   "bestFor": "Auto body panel work and sheet metal assemblies that need reach.",
+   "pros": [
+    "2.5 kVA input gives strong welding headroom",
+    "6 inch extended arms reach into panels",
+    "Handles sheet steel up to the stated 1/8 inch combined",
+    "Portable, handheld operation"
+   ],
+   "cons": [
+    "Needs a strong supply circuit",
+    "Duty cycle limits repeat welds",
+    "Peak current is a rating, not a guarantee"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0HSBDT2ZR?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41f4u3irW5L._SL500_.jpg"
+  },
+  {
+   "id": "B017JHWBNK",
+   "rank": 2,
+   "badge": "Best 220V Power",
+   "name": "Stark USA 220V portable spot welder, 2.5KVA, 6750A, 1/8 in capacity",
+   "price": "",
+   "specs": [
+    "220V input",
+    "2.5 kVA",
+    "6750A max",
+    "1/8 in capacity"
+   ],
+   "specList": [
+    {
+     "label": "Voltage",
+     "value": "220V"
+    },
+    {
+     "label": "Input capacity",
+     "value": "2.5 kVA"
+    },
+    {
+     "label": "Max output",
+     "value": "6750A"
+    },
+    {
+     "label": "Capacity",
+     "value": "1/8 in stated"
+    },
+    {
+     "label": "Class",
+     "value": "Heavy-duty handheld resistance welder"
+    }
+   ],
+   "description": "A 220 volt supply, a 2.5 kVA input and a maximum output of 6750 amps give this Stark the highest stated output in the lineup. Running on 220 volts means less line current for the same power, which helps when the circuit is not oversized. It targets fabricators and auto body shops that need more current than a 110 volt unit can deliver.\n\nAgainst the VEVOR 2.5 kVA, it states a higher output current but lacks the extended arms. Against the Stark 110V version, it is a different class, with far more power and a heavier supply need. It suits a shop with 220 volt service.\n\nOwnership means checking that your breaker and wiring can support the draw, keeping electrodes dressed and following the duty cycle. Weld a scrap coupon each session and peel it to check nugget size. A weld that peels cleanly without a button is a cold weld. Plan a dedicated outlet and a short supply path to get the most from the rating.",
+   "bestFor": "Shops with 220 volt service that need more output current for thicker sheet.",
+   "pros": [
+    "Highest stated output at 6750A",
+    "220 volt supply reduces line current",
+    "2.5 kVA input capacity",
+    "1/8 inch stated capacity"
+   ],
+   "cons": [
+    "Needs 220 volt service",
+    "Shorter reach than the VEVOR 6 inch arms",
+    "Heavier than 110 volt units"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B017JHWBNK?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41+o1mqlcBL._SL500_.jpg"
+  },
+  {
+   "id": "B0DFYG6TF8",
+   "rank": 3,
+   "badge": "Best Mid-Power 1.5 kVA",
+   "name": "VEVOR portable spot welder, 1.5KVA input, 6500A max, 1/8 in steel sheet",
+   "price": "",
+   "specs": [
+    "1.5 kVA input",
+    "6500A max",
+    "1/8 in capacity",
+    "Handheld"
+   ],
+   "specList": [
+    {
+     "label": "Input capacity",
+     "value": "1.5 kVA"
+    },
+    {
+     "label": "Max output",
+     "value": "6500A"
+    },
+    {
+     "label": "Stated capacity",
+     "value": "Steel sheets up to 1/8 in"
+    },
+    {
+     "label": "Operation",
+     "value": "Handheld"
+    },
+    {
+     "label": "Class",
+     "value": "Portable spot welder"
+    }
+   ],
+   "description": "A 1.5 kVA input paired with a stated 6500 amp maximum output makes this a mid-power portable unit that targets sheet steel. The headline capacity is the same 1/8 inch as the larger machines, but the smaller transformer means less sustained power. In practice, expect it to do best on thinner sheet.\n\nAgainst the VEVOR 2.5 kVA, it has less input and shorter reach, so it suits lighter work. Against the Stark 110V, it states higher current for a similar input class. It is a reasonable pick for hobby fabrication and body repair on thin panels.\n\nOwnership means managing heat: give it time to cool between weld sequences, and keep electrodes clean. Because the transformer is smaller, long runs of welds will trip thermal protection. Pull a test coupon before you weld the real part. It makes a sensible step up from the cheapest 110 volt unit when you want more current.",
+   "bestFor": "Thin sheet steel repairs and hobby fabrication on a modest circuit.",
+   "pros": [
+    "6500A stated output from a 1.5 kVA input",
+    "Handheld and portable",
+    "Lower tier than the 2.5 kVA machines",
+    "Fits light auto body work"
+   ],
+   "cons": [
+    "Smaller transformer limits sustained output",
+    "Shorter reach",
+    "Thermal limits on long weld runs"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0DFYG6TF8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41f4u3irW5L._SL500_.jpg"
+  },
+  {
+   "id": "B01H2OEIFO",
+   "rank": 4,
+   "badge": "Best 110V Value",
+   "name": "Stark USA portable spot welder, 110V, 1.5KVA, 5500A, 6 in throat, 1/8 in",
+   "price": "",
+   "specs": [
+    "110V",
+    "1.5 kVA",
+    "5500A",
+    "6 in throat"
+   ],
+   "specList": [
+    {
+     "label": "Voltage",
+     "value": "110V"
+    },
+    {
+     "label": "Input capacity",
+     "value": "1.5 kVA"
+    },
+    {
+     "label": "Max output",
+     "value": "5500A"
+    },
+    {
+     "label": "Throat depth",
+     "value": "6 in"
+    },
+    {
+     "label": "Stated capacity",
+     "value": "1/8 in"
+    }
+   ],
+   "description": "Running on ordinary 110 volt power makes this Stark the easiest of the group to set up, since it needs no special wiring. A 1.5 kVA input, 5500 amp maximum and 6 inch throat depth target light sheet metal and body repair. The 6 inch throat gives it reach comparable to the extended-arm VEVOR.\n\nAgainst the 220 volt Stark, it has far less power but fits any garage outlet. Against the VEVOR 1.5 kVA, it states lower output current and a longer throat. It is the practical entry point for a home shop.\n\nOwnership means being realistic. A 110 volt unit welds thin sheet well, and thicker material can be marginal. Check your breaker rating, avoid long extension cords and take breaks between welds to protect the transformer. Keep welds short and pause between runs to protect the transformer.",
+   "bestFor": "Home garage sheet metal repair on a standard 110 volt outlet.",
+   "pros": [
+    "Runs on a standard 110 volt outlet",
+    "6 inch throat for reach",
+    "Handheld operation",
+    "Lowest power need in the lineup"
+   ],
+   "cons": [
+    "Lowest output current of the group",
+    "Marginal on thicker sheet",
+    "Thermal limits on repeat welds"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B01H2OEIFO?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41G8Lfc41ML._SL500_.jpg"
+  },
+  {
+   "id": "B0CVTHSV4L",
+   "rank": 5,
+   "badge": "Best Preset Modes",
+   "name": "Portable 110V spot welder with replaceable electrodes, thickness presets 0.6+0.6 to 2+2 mm",
+   "price": "",
+   "specs": [
+    "110V",
+    "0.6+0.6 to 2+2 mm",
+    "Preset modes",
+    "Overheat protection"
+   ],
+   "specList": [
+    {
+     "label": "Voltage",
+     "value": "110V"
+    },
+    {
+     "label": "Thickness range",
+     "value": "0.6+0.6 mm to 2+2 mm"
+    },
+    {
+     "label": "Controls",
+     "value": "One-click mode, thickness and time"
+    },
+    {
+     "label": "Protection",
+     "value": "Built-in overheat protection"
+    },
+    {
+     "label": "Electrodes",
+     "value": "Replaceable tips"
+    }
+   ],
+   "description": "One-click selection of welding mode, workpiece thickness and welding time makes this the most beginner-friendly unit in the lineup. The listed range runs from 0.6 plus 0.6 millimeters up to 2 plus 2 millimeters, which covers most sheet steel body panels and appliance metal. Built-in overheat protection shuts it down before the transformer is damaged, and the electrodes are replaceable.\n\nAgainst the other 110 volt Stark, it adds presets that take the guesswork out of time and current. Against the bigger VEVOR units, it is lighter duty. The presets suit users who do not weld daily and want repeatable results.\n\nOwnership means testing the presets on scrap of the same coating, since galvanized and painted steel change the result. Keep electrodes clean and replace them when they mushroom. Respect the overheat protection rather than defeating it. The presets are a starting point, so always confirm them on scrap before trusting them.",
+   "bestFor": "Beginners and occasional users who want preset thickness and time settings.",
+   "pros": [
+    "Preset thickness and time controls",
+    "Built-in overheat protection",
+    "Replaceable electrodes",
+    "Range from 0.6+0.6 to 2+2 mm"
+   ],
+   "cons": [
+    "Brand support is unknown",
+    "Lighter duty than 2.5 kVA machines",
+    "Presets still need test coupons"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0CVTHSV4L?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41PHA4tNLlL._SL500_.jpg"
+  },
+  {
+   "id": "B0F3WQLVR8",
+   "rank": 6,
+   "badge": "Best Thin Sheet Specialist",
+   "name": "Hoteche portable single-phase spot welder, 8KW input, 1.2+1.2 mm capacity",
+   "price": "",
+   "specs": [
+    "8 kW input",
+    "2.5V no-load",
+    "1.2+1.2 mm",
+    "Single phase"
+   ],
+   "specList": [
+    {
+     "label": "Input",
+     "value": "8 kW"
+    },
+    {
+     "label": "No-load voltage",
+     "value": "2.5V"
+    },
+    {
+     "label": "Capacity",
+     "value": "1.2 mm + 1.2 mm"
+    },
+    {
+     "label": "Phase",
+     "value": "Single phase"
+    },
+    {
+     "label": "Use",
+     "value": "Sheet metal assembly"
+    }
+   ],
+   "description": "A stated 1.2 plus 1.2 millimeter capacity is the most conservative figure in the lineup, which is a good sign of honesty, since many listings claim far more than a transformer can deliver. The 8 kilowatt input and 2.5 volt no-load voltage suit sheet metal assembly such as cabinets, ductwork and enclosures. It runs on single-phase power.\n\nAgainst the VEVOR and Stark 1/8 inch machines, it claims a thinner capacity, which fits thinner stock better. Against the preset-mode unit, it lacks one-click presets but states its capacity plainly. It is a realistic tool for light sheet metal.\n\nOwnership means matching it to thin gauge work. Keep electrodes clean, test on scrap, and avoid pushing it toward thicker steel. A realistic expectation avoids cold welds and burn-through. It is a good match for steel enclosures and ductwork, where thickness is predictable.",
+   "bestFor": "Thin sheet assemblies such as cabinets and ductwork.",
+   "pros": [
+    "Honest 1.2+1.2 mm capacity rating",
+    "8 kW input for sheet work",
+    "Single-phase supply",
+    "Suits thin gauge assemblies"
+   ],
+   "cons": [
+    "Thinnest capacity of the group",
+    "Not for body panels over two sheets",
+    "Brand support is unknown"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0F3WQLVR8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31cj2LcLTtL._SL500_.jpg"
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Input capacity (kVA)",
+   "explanation": "Input capacity in kilovolt-amperes is the electrical power the transformer can draw, and it limits how much current the welder can sustain. The VEVOR and Stark 2.5 kVA machines have far more headroom than the 1.5 kVA models. A bigger transformer also runs cooler during repeat welds. Match capacity to the thickest sheet you weld. Two machines with the same kVA can still differ in secondary design, so look for a stated duty cycle as a tiebreaker."
+  },
+  {
+   "criterion": "Output current",
+   "explanation": "Output current such as 5500, 6000 or 6750 amps is a peak figure for a very short pulse. It indicates the transformer class but not the weld you will get. A higher peak does not help if the supply circuit sags. Compare input capacity and the supply together. A supply that sags under load cuts the delivered current, which is why long thin extension cords produce weak welds even on a strong machine."
+  },
+  {
+   "criterion": "Sheet thickness capacity",
+   "explanation": "Listings quote thickness as total combined sheet, such as 1/8 inch or 1.2 plus 1.2 millimeters. Real capacity falls with coated, rusty or dirty metal and with worn electrodes. A conservative rating, as on the Hoteche, is closer to reality. Treat a stated maximum as a ceiling. Coated, galvanized and rusty sheet each need more current or time than bare steel, so a rating given for clean metal is optimistic for real repair work."
+  },
+  {
+   "criterion": "Throat depth and reach",
+   "explanation": "Throat depth is how far the electrode arms reach from the body, and it decides whether you can weld inside a door jamb or a panel flange. The VEVOR 2.5 kVA offers 150 millimeter arms and the Stark 110V a 6 inch throat. A short throat is useless for body repair, so check reach for your work. Panels with deep flanges often need a throat longer than six inches, so measure the flange before assuming a machine will reach."
+  },
+  {
+   "criterion": "Supply voltage",
+   "explanation": "A 110 volt unit like the Stark 110V runs on any garage outlet but limits power, while a 220 volt unit like the Stark 220V delivers more current for the same line draw. Check the breaker and wiring before buying. Voltage drop on a long extension cord weakens welds. Check the plug and breaker rating on the data plate, since a unit that trips the breaker mid-weld leaves a half-formed nugget."
+  },
+  {
+   "criterion": "Duty cycle and cooling",
+   "explanation": "A spot welder transformer heats quickly, and duty cycle limits how many welds you can make per minute. Units with overheat protection, like the preset-mode 110V machine, shut down to protect the transformer. If you weld hundreds of spots in a session, choose a larger transformer. Spot welders heat up fast, so a pause between welds is normal and not a sign of a fault."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "kVA input capacity",
+   "meaning": "The apparent power the transformer draws. It sets sustained welding ability. It also sets the breaker size you need.",
+   "watchFor": "The VEVOR and Stark 2.5 kVA machines are in a different class from the 1.5 kVA ones."
+  },
+  {
+   "spec": "Max output current (A)",
+   "meaning": "Peak secondary current during the weld pulse. It is a transformer rating. It is not the same as continuous current.",
+   "watchFor": "The Stark 220V lists 6750A, the VEVOR 1.5 kVA 6500A and the Stark 110V 5500A."
+  },
+  {
+   "spec": "Throat depth",
+   "meaning": "How far the electrode arms reach from the body. A longer throat adds resistance, which lowers current.",
+   "watchFor": "The Stark 110V lists 6 inches and the VEVOR 150 mm."
+  },
+  {
+   "spec": "Thickness capacity",
+   "meaning": "Combined sheet thickness the unit can weld under ideal conditions. Rust, paint and coatings reduce it in real use.",
+   "watchFor": "The Hoteche lists 1.2+1.2 mm, while others list 1/8 inch."
+  },
+  {
+   "spec": "No-load voltage",
+   "meaning": "Secondary voltage with no weld current. It is a design detail more than a performance promise.",
+   "watchFor": "The Hoteche lists 2.5V no-load, a transformer detail rather than a weld guide."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Power",
+   "description": "We compared input capacity and stated current. The 2.5 kVA units lead, and the 1.5 kVA units trail. It counted heavily in the final order."
+  },
+  {
+   "title": "Reach",
+   "description": "We looked at electrode arm length and throat depth. The VEVOR 6 inch arms and Stark 6 inch throat lead."
+  },
+  {
+   "title": "Realistic ratings",
+   "description": "We favored conservative thickness claims, such as the Hoteche, over optimistic ones."
+  },
+  {
+   "title": "Control",
+   "description": "We weighed presets, protection and electrodes, based on the spec sheet and owner feedback patterns."
+  },
+  {
+   "title": "Supply fit",
+   "description": "We considered voltage needs, since a strong machine on a weak circuit welds poorly."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Sheet Thickness",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Body panels up to two sheets of auto steel",
+      "VEVOR 2.5KVA",
+      "Strong transformer with reach."
+     ],
+     [
+      "Thicker sheet with 220 volt service",
+      "Stark USA 220V",
+      "Highest stated output."
+     ],
+     [
+      "Thin panels on a mid-power machine",
+      "VEVOR 1.5KVA",
+      "6500A stated output."
+     ],
+     [
+      "Thin household repair",
+      "Stark USA 110V",
+      "Runs on a standard outlet."
+     ],
+     [
+      "Cabinet and duct assemblies",
+      "Hoteche",
+      "1.2+1.2 mm realistic rating."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost",
+      "Stark USA 110V",
+      "Basic 110 volt unit."
+     ],
+     [
+      "Low tier",
+      "Hoteche",
+      "Thin sheet specialist."
+     ],
+     [
+      "Low-mid tier",
+      "Preset 110V unit",
+      "Presets and protection."
+     ],
+     [
+      "Mid tier",
+      "VEVOR 1.5KVA",
+      "More current."
+     ],
+     [
+      "Upper tier",
+      "VEVOR 2.5KVA",
+      "Reach and capacity."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "110V vs 220V",
+   "cards": [
+    {
+     "label": "110 volt",
+     "text": "The Stark 110V, the preset unit and the VEVOR 1.5 kVA run on household circuits. They are easy to set up but limited in sustained current, so they suit thin sheet."
+    },
+    {
+     "label": "220 volt",
+     "text": "The Stark 220V delivers more current for the same line draw. It needs proper service, but handles thicker sheet and longer runs."
+    }
+   ],
+   "note": "Pick 110 volt for home repair and 220 volt for steady shop use."
+  },
+  {
+   "subheading": "By Operator Experience",
+   "table": {
+    "headers": [
+     "Preference",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Beginner wants presets",
+      "Preset 110V unit",
+      "One-click thickness and time."
+     ],
+     [
+      "Experienced, wants power",
+      "Stark USA 220V",
+      "High stated output."
+     ],
+     [
+      "Wants reach",
+      "VEVOR 2.5KVA",
+      "Extended arms."
+     ],
+     [
+      "Wants honest ratings",
+      "Hoteche",
+      "Conservative thickness claim."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Auto Body Repair Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Reach into jambs, a strong transformer, replaceable electrodes and a way to test welds on coupons. Panel coatings and rust change results, so clean the metal first. Photograph the original weld pattern before you drill out old spots."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The VEVOR 2.5KVA gives reach and power, the Stark 110V suits light repairs, and the Stark 220V suits shops with strong service."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You weld daily or weld thicker sheet. The VEVOR 2.5KVA and Stark 220V justify their tier through transformer size and reach."
+    },
+    {
+     "label": "Save if",
+     "text": "You weld a few panels a year. The Stark 110V or Hoteche do the job for less. Spend the savings on spare electrodes and a good pair of gloves."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Dress electrode tips",
+   "interval": "Every few dozen welds",
+   "why": "Mushroomed tips spread current and make weak welds. A file restores the shape. Keep a spare pair on hand."
+  },
+  {
+   "task": "Check cables and connections",
+   "interval": "Each session",
+   "why": "Loose connections create heat and lose current. Tighten them. Check the cable lugs for discoloration."
+  },
+  {
+   "task": "Clean the metal surfaces",
+   "interval": "Before every weld",
+   "why": "Paint, rust and oil raise resistance. Bare, tight metal welds best. A flap disc cleans the weld zone fast."
+  },
+  {
+   "task": "Inspect cooling and vents",
+   "interval": "Each season",
+   "why": "Dust blocks airflow and overheats the transformer. Clean vents."
+  },
+  {
+   "task": "Test welds on coupons",
+   "interval": "Each session",
+   "why": "A peel test on scrap shows nugget size. It prevents weak welds on real parts."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a spot welder replace a MIG welder?",
+   "a": "For sheet metal lap joints, yes. A spot welder needs no filler and leaves little distortion. For thick plate, butt joints and structural work, a MIG welder is the right tool. For mixed work, many shops own both and choose by joint type."
+  },
+  {
+   "q": "Why do my welds peel apart?",
+   "a": "Usually dirty metal, worn electrodes or too short a weld time. Clean the surfaces, dress the tips and test on scrap. Gaps between sheets also cause cold welds. A peel test on a scrap coupon shows a clean button pulled from one sheet when the weld is good."
+  },
+  {
+   "q": "Can I weld galvanized steel?",
+   "a": "Yes, but zinc raises resistance and fumes are hazardous. Use ventilation and expect to adjust settings. Test on scrap of the same coating. Use a respirator rated for metal fumes when welding coated steel indoors."
+  },
+  {
+   "q": "Is a battery spot welder the same thing?",
+   "a": "No. Battery spot welders join thin nickel strip on battery packs. They cannot weld car panels. Sheet metal welders use a mains transformer. Battery pack welders are rated in mAh and nickel strip thickness, which is how you tell them apart from panel welders."
+  },
+  {
+   "q": "What circuit do I need?",
+   "a": "A 110 volt unit needs a proper outlet and breaker. A 220 volt unit needs a dedicated circuit. Avoid long extension cords, which cause voltage drop. Check the breaker size against the nameplate current before the first weld."
+  },
+  {
+   "q": "What safety habits matter?",
+   "a": "Wear eye protection, gloves and fire-resistant clothing, ventilate the area and keep flammables away from sparks. Unplug before changing tips. Follow the manual. Keep a bucket of sand or an extinguisher close by when working near trim and carpet."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41f4u3irW5L._SL500_.jpg"
+}

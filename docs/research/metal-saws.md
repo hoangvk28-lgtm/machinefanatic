@@ -1,0 +1,13 @@
+# metal-saws (band saws, cut-off, cold cut)
+- Portable band saws: TPI choose by wall thickness, need at least 3 teeth in the cut; 14 to 18 TPI for thin tube, 10/14 bi-metal general.
+- Bi-metal blades last far longer than carbon in steel; blade speed (SFPM) should drop for harder metal.
+- Horizontal band saws: pivoting bow, hydraulic or spring feed control; a bow that drops free causes blade breakage.
+- Mitre capacity at 45 degrees is smaller than at 90 degrees; spec lists both.
+- Blade tracking and guide bearing setup control cut squareness; a wandering cut is nearly always a guide issue.
+- Coolant or drip lubrication extends blade life on steel and cuts heat on stainless.
+- Abrasive chop (cut-off) saws: 14 inch wheel, 15 amp typical, 3800 rpm; wheels wear and shrink, leave burr and heat blue the cut.
+- Wheel rated rpm must exceed saw rpm; wheels expire and absorb moisture; sparks and heavy dust.
+- Cold cut saws: slow toothed carbide or HSS blade, near burr-free, cool cut, low spark; much more costly than abrasive saws; different from abrasive chop saws.
+- Carbide dry-cut saws (metal-cutting circular saws) are a separate class; do not call them cold cut unless slow-rpm toothed blade.
+- Clamp the work; a loose piece kicks in a chop saw and jams in a band saw.
+- Year-three: replace blades by cut quality not by calendar, check vise jaw alignment, replace wheel flange wear.
