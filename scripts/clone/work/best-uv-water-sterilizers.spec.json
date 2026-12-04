@@ -1,0 +1,594 @@
+{
+ "guideSlug": "best-uv-water-sterilizers",
+ "categorySlug": "home-machines",
+ "mainKeyword": "uv water sterilizers",
+ "guideTitle": "Best UV Water Sterilizers (2026)",
+ "metaTitle": "Best UV Water Sterilizers for Home and Travel",
+ "metaDescription": "Six UV water sterilizers compared, from whole-house 12 and 13 GPM systems to a portable pen, on lamp type, flow rate, plumbing size and upkeep.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "13 min",
+ "expertTake": "The iSpring UVF20 LED system is the best whole-house pick for most well owners because its automatic flow sensor and long-life LED cut upkeep. The APEC add-on kit is the value pick for a single drinking-water line, and the SteriPen is the only sensible choice for travel. Anyone with cloudy, iron-stained or hard water should fix that first, because UV does nothing for water it cannot see through.",
+ "introParagraphs": [
+  "A UV water sterilizer shines ultraviolet-C light through flowing water to scramble the DNA of bacteria, viruses and cysts so they cannot reproduce. It adds nothing to the water, leaves no taste and works in seconds, which is why private well owners and travelers lean on it.",
+  "It only works when the water is clear and the lamp is strong enough for the flow. It does not filter sediment, chemicals or minerals, so most systems pair it with a sediment filter upstream and a plan for lamp replacement."
+ ],
+ "products": [
+  {
+   "id": "B0GS1F5831",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "iSpring UVF20 Whole House LED UV Water System, 12 GPM",
+   "price": "",
+   "specs": [
+    "12 GPM",
+    "LED, mercury-free",
+    "Flow sensor",
+    "3/4 inch ports"
+   ],
+   "specList": [
+    {
+     "label": "Flow rate",
+     "value": "Up to 12 GPM"
+    },
+    {
+     "label": "Lamp type",
+     "value": "LED UV, mercury-free"
+    },
+    {
+     "label": "Lamp life",
+     "value": "Up to 11 years claimed"
+    },
+    {
+     "label": "Sensor",
+     "value": "Automatic flow sensor"
+    },
+    {
+     "label": "Ports",
+     "value": "3/4 inch MNPT"
+    }
+   ],
+   "description": "The UVF20 replaces the traditional mercury lamp with an LED UV source that the maker claims lasts up to 11 years with no bulb change. It is built for whole-house use at up to 12 GPM through 3/4 inch MNPT ports, and an automatic flow sensor turns the UV on only when water flows, instead of running the lamp all the time.\n\nThe flow sensor and LED combination cut both power use and maintenance, which is the main reason to choose it. Compared with the HQUA mercury unit, it needs no annual lamp swap, and compared with the iSpring UVF50, it handles slightly less flow but uses the common 3/4 inch plumbing that most homes have. LED systems also run cool and have no warm-up time.\n\nOwnership is mostly about water quality. Install a 5 micron sediment filter upstream so particles cannot shade microbes from the light, and make sure the water is clear. Clean the quartz sleeve or chamber as the manual says if scale forms, and check the power supply and sensor each year. The listing is for a complete system, but confirm the electrical requirements and mounting before you order.",
+   "bestFor": "Well owners wanting low-maintenance whole-house disinfection.",
+   "pros": [
+    "LED source claims up to 11 years of life",
+    "Flow sensor saves power and wear",
+    "12 GPM suits most homes",
+    "No mercury in the lamp"
+   ],
+   "cons": [
+    "Needs a sediment pre-filter for clear water",
+    "Higher upfront tier than lamp-based units"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GS1F5831?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41mdPQXnGhL._SL500_.jpg"
+  },
+  {
+   "id": "B0G3PMHT4F",
+   "rank": 2,
+   "badge": "Best High Flow",
+   "name": "iSpring UVF50 Whole House LED UV System, 13 GPM",
+   "price": "",
+   "specs": [
+    "13 GPM",
+    "LED UV",
+    "1 inch NPT",
+    "8,000+ hours"
+   ],
+   "specList": [
+    {
+     "label": "Flow rate",
+     "value": "13 GPM"
+    },
+    {
+     "label": "Lamp type",
+     "value": "LED UV"
+    },
+    {
+     "label": "Ports",
+     "value": "1 inch NPT"
+    },
+    {
+     "label": "LED life",
+     "value": "Over 8,000 hours"
+    },
+    {
+     "label": "Claimed service",
+     "value": "Up to 11 years"
+    }
+   ],
+   "description": "The UVF50 is the larger sibling, rated for 13 GPM with 1 inch NPT ports. Like the UVF20, it uses a long-life LED UV design that runs cool with no warm-up time, and the listing quotes over 8,000 hours of LED life and up to 11 years of service.\n\nThe 1 inch connection matters if your main line is 1 inch pipe, because reducing to 3/4 inch to fit a smaller unit adds restriction. Compared with the UVF20, it passes a little more water and fits larger plumbing. Compared with the mercury-lamp units, it avoids annual bulb swaps.\n\nOwnership requires the same pre-filtration as any UV system. Use a sediment filter to keep the water clear, check the chamber and sleeve for scale, and confirm that the maximum flow of 13 GPM exceeds your peak demand. If your household uses more than that with several fixtures open, size up or add a bypass.",
+   "bestFor": "Larger homes with 1 inch plumbing and higher peak demand.",
+   "pros": [
+    "13 GPM suits larger homes",
+    "1 inch NPT ports",
+    "LED needs no yearly bulb",
+    "Cool operation with no warm-up"
+   ],
+   "cons": [
+    "Highest tier in the group",
+    "Needs matching 1 inch plumbing"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0G3PMHT4F?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41UfoTmcOsL._SL500_.jpg"
+  },
+  {
+   "id": "B01N2YMU3O",
+   "rank": 3,
+   "badge": "Best Mercury Lamp Value",
+   "name": "HQUA-OWS-12 40W Whole House UV Purifier, 12 GPM",
+   "price": "",
+   "specs": [
+    "40W lamp",
+    "12 GPM",
+    "37.2 inch chamber",
+    "Spare bulb"
+   ],
+   "specList": [
+    {
+     "label": "Lamp power",
+     "value": "40W"
+    },
+    {
+     "label": "Flow rate",
+     "value": "12 GPM"
+    },
+    {
+     "label": "Chamber",
+     "value": "37.2 by 2.5 inch stainless"
+    },
+    {
+     "label": "Ports",
+     "value": "3/4 inch MNPT"
+    },
+    {
+     "label": "Included",
+     "value": "One extra UV bulb"
+    }
+   ],
+   "description": "The HQUA-OWS-12 is a traditional 40 watt UV lamp system in a 37.2 inch stainless steel chamber rated at 12 GPM, with 3/4 inch MNPT ports and a spare bulb included. It uses a standard lamp that needs replacement about once a year.\n\nIts value lies in the lower tier price and the extra bulb in the box. Compared with the iSpring UVF20, it does not have a flow sensor, so the lamp stays on all the time and uses more power. Compared with the 55W unit, it has a smaller lamp, but the flow rating is the same.\n\nOwnership centers on the annual lamp change. Set a calendar reminder, since a dead lamp gives no warning in many models. Keep the quartz sleeve clean and install horizontally with metal connectors as the listing advises. The system adds no chlorine and does not change taste or odor.",
+   "bestFor": "Budget whole-house disinfection with an included spare lamp.",
+   "pros": [
+    "Spare UV bulb included",
+    "12 GPM stainless chamber",
+    "No chemicals added",
+    "Lower tier than LED units"
+   ],
+   "cons": [
+    "Lamp must be replaced yearly",
+    "No flow sensor in the listing"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B01N2YMU3O?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41AE1zr3n0L._SL500_.jpg"
+  },
+  {
+   "id": "B0GQSJ4CTC",
+   "rank": 4,
+   "badge": "Best High Power Lamp",
+   "name": "55W Whole House UV Water System, 12 GPM",
+   "price": "",
+   "specs": [
+    "55W lamp",
+    "12 GPM",
+    "3/4 inch MNPT",
+    "Stainless steel"
+   ],
+   "specList": [
+    {
+     "label": "Lamp power",
+     "value": "55W, 120V"
+    },
+    {
+     "label": "Flow rate",
+     "value": "12 GPM"
+    },
+    {
+     "label": "Ports",
+     "value": "3/4 inch MNPT"
+    },
+    {
+     "label": "Body",
+     "value": "Corrosion-resistant stainless"
+    },
+    {
+     "label": "Extra",
+     "value": "Includes spare UV lamp"
+    }
+   ],
+   "description": "This 55 watt whole-house system lists a 12 GPM flow, 3/4 inch MNPT ports and corrosion-resistant stainless steel construction, with an extra UV lamp included. The higher lamp wattage gives more UV output than the 40 watt HQUA at the same flow rating.\n\nExtra wattage means more dose margin, which helps if your water is not perfectly clear or flow runs at the top of its rated range. Compared with the iSpring units, it uses a conventional lamp that needs yearly replacement. Compared with the HQUA, it uses more power but adds margin.\n\nOwnership is the usual lamp routine: replace annually, clean the sleeve and keep the water pre-filtered. Check the listing for the lamp model so you can buy replacements, and mount it where you can slide the lamp out.",
+   "bestFor": "Homes wanting extra UV margin from a conventional lamp.",
+   "pros": [
+    "55W gives dose margin",
+    "Stainless chamber",
+    "Spare lamp included",
+    "12 GPM rating"
+   ],
+   "cons": [
+    "Yearly lamp change",
+    "Uses more power than LED systems"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0GQSJ4CTC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/4137bqNNKML._SL500_.jpg"
+  },
+  {
+   "id": "B07MNXWRR2",
+   "rank": 5,
+   "badge": "Best Add-On Kit",
+   "name": "APEC UG-UVSET-1-4-SS UV Sterilizer Add-On Kit",
+   "price": "",
+   "specs": [
+    "Add-on kit",
+    "Quartz sleeve",
+    "99.99 percent claim",
+    "Stainless"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Add-on UV kit"
+    },
+    {
+     "label": "Claim",
+     "value": "Up to 99.99 percent of microbes"
+    },
+    {
+     "label": "Sleeve",
+     "value": "Natural quartz"
+    },
+    {
+     "label": "Body",
+     "value": "Stainless steel"
+    },
+    {
+     "label": "Use",
+     "value": "Drinking water line"
+    }
+   ],
+   "description": "The APEC UG-UVSET-1-4-SS is a complete add-on kit built to attach to an existing water system, with a UV lamp that the maker says eliminates up to 99.99 percent of bacteria, viruses and micro-organisms in non-chlorinated water. It uses a natural quartz sleeve to protect the lamp and pass UV light.\n\nIt is a lower-tier unit aimed at a single drinking-water line or small system rather than a whole house. Compared with the 12 GPM systems, its flow capacity is lower, so check its rated GPM before using it on a main line. Compared with the SteriPen, it treats water continuously instead of by the glass.\n\nOwnership is the usual UV routine: replace the lamp yearly, clean the sleeve and keep the water pre-filtered. Confirm the flow rating and fittings before ordering.",
+   "bestFor": "Drinking water lines and small systems.",
+   "pros": [
+    "Complete add-on kit",
+    "Quartz sleeve protects the lamp",
+    "Stainless construction",
+    "Lowest tier among fixed systems"
+   ],
+   "cons": [
+    "Not sized for whole-house flow",
+    "Yearly lamp change"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07MNXWRR2?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41nmeUSFFVL._SL500_.jpg"
+  },
+  {
+   "id": "B00M3SOJIG",
+   "rank": 6,
+   "badge": "Best Portable",
+   "name": "SteriPen Adventurer Opti UV Water Purifier",
+   "price": "",
+   "specs": [
+    "CR123 batteries",
+    "Optical sensor",
+    "Portable pen",
+    "Clear water only"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Handheld UV pen"
+    },
+    {
+     "label": "Power",
+     "value": "Two CR123 lithium batteries"
+    },
+    {
+     "label": "Sensor",
+     "value": "Optical, activates in water"
+    },
+    {
+     "label": "Use",
+     "value": "Backpacking and emergency kits"
+    },
+    {
+     "label": "Water",
+     "value": "Clear drinking water"
+    }
+   ],
+   "description": "The SteriPen is a handheld pen that you stir through a bottle of water to treat it. It uses two CR123 lithium batteries, which come in the box, and an optical sensor that activates when the lamp is submerged. It is marketed for backpacking, travel and emergency kits.\n\nIt is a different class from the fixed systems: it treats one bottle at a time and does nothing about sediment, chemicals or taste. Compared with the whole-house units, it handles volume far less but fits in a pocket. Compared with the APEC kit, it needs no plumbing at all.\n\nOwnership is simple. Keep spare batteries, stir the water as directed, pre-filter cloudy water through a cloth and treat only clear water. Keep the lamp clean and dry.",
+   "bestFor": "Travel, camping and emergency kits.",
+   "pros": [
+    "Pocket size",
+    "Optical sensor starts on contact",
+    "Batteries included",
+    "No plumbing needed"
+   ],
+   "cons": [
+    "One bottle at a time",
+    "Needs clear water"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B00M3SOJIG?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/217M1ePprmL._SL500_.jpg"
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Flow rate versus household demand",
+   "explanation": "UV dose depends on how long the water stays in the light. The whole-house units are rated for 12 to 13 GPM, which covers a typical home with a couple of fixtures open. If your peak demand runs higher, add a larger unit or two in parallel. A system sized for less than your peak under-doses at that moment. Peak flow is usually higher than people think: a shower, a running washing machine and a dishwasher together can exceed 8 GPM. If the unit is undersized, water passes through faster than the dose requires, so size to the busiest minute of your day, not the average."
+  },
+  {
+   "criterion": "LED or mercury lamp",
+   "explanation": "LED systems like the iSpring UVF20 and UVF50 claim up to 11 years of life and run cool, while mercury lamps in the HQUA and 55W units need replacement about yearly. Mercury lamps are cheap but need a reminder. LED systems cost more upfront and avoid the yearly task. Mercury lamps need a short warm-up and lose output as they age, which is why makers advise replacing them on a calendar. LED sources avoid the warm-up and the mercury but cost more upfront, so weigh the ten-year cost, not the day-one price."
+  },
+  {
+   "criterion": "Water clarity and pre-filtration",
+   "explanation": "UV works only when light reaches the microbes. Cloudy, iron-stained or tannin-stained water blocks light, and particles shade bacteria. A 5 micron sediment filter upstream is the standard. Test your water for turbidity, hardness and iron before you buy. If your water has more than a trace of iron, manganese or hardness, install a softener or iron filter ahead of the UV. Minerals foul the quartz sleeve and cut the dose, and a fouled sleeve is the most common reason a UV system stops working in practice."
+  },
+  {
+   "criterion": "Dose and wattage",
+   "explanation": "The usual drinking-water design dose is 40 millijoules per square centimeter. More lamp wattage or a longer chamber gives more dose at a given flow. The 55W unit offers more margin than the 40W HQUA at the same 12 GPM rating. A dose figure on the box only holds when water is clear and flow is at or below the rating. Ask the maker for the rated UV transmittance of the water, and treat any claim that ignores water quality with suspicion."
+  },
+  {
+   "criterion": "Plumbing size and fit",
+   "explanation": "Match the unit's ports to your main line. Most homes use 3/4 inch plumbing, but larger homes often use 1 inch, like the UVF50. Mount horizontally or vertically as the manual says, and leave space to slide out the lamp. Measure your plumbing before you shop and plan the bypass loop. A bypass with three valves lets you service the unit without shutting off the house, and it is cheaper than a plumber call-out each time a lamp is changed."
+  },
+  {
+   "criterion": "Power, sensors and monitoring",
+   "explanation": "A flow sensor turns the lamp off when water stops, saving power. Look for a lamp-failure indicator, since a dead lamp gives no warning without one. Plan an outlet near the unit and consider a battery backup for outages. Pick a spot with an outlet, space to pull the lamp and protection from freezing. A unit left in an unheated garage can crack its chamber, and a lamp hidden behind a water heater tends to be forgotten until it fails."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "GPM",
+   "meaning": "The maximum flow the system disinfects at its rated dose. Above that flow the dose drops.",
+   "watchFor": "The iSpring UVF50 lists 13 GPM, the others 12. For well water, a unit rated above peak demand has margin if clarity slips."
+  },
+  {
+   "spec": "UV-C wavelength",
+   "meaning": "UV light around 254 nanometers damages microbe DNA. LED systems use similar wavelengths.",
+   "watchFor": "Check that the lamp is a UV-C type. Check what UV dose the maker states, and under what water transmittance."
+  },
+  {
+   "spec": "Lamp life",
+   "meaning": "How long the lamp keeps its UV output before it needs replacement.",
+   "watchFor": "The UVF50 LED lists over 8,000 hours. LED life is a claim, so look at the warranty length for confidence."
+  },
+  {
+   "spec": "Quartz sleeve",
+   "meaning": "A clear tube that protects the lamp from water while passing UV light.",
+   "watchFor": "Scale on the sleeve lowers dose, so clean it. A cracked or fogged sleeve means replace it, not wipe it."
+  },
+  {
+   "spec": "MNPT ports",
+   "meaning": "Male national pipe thread connections. Size must match your plumbing.",
+   "watchFor": "The UVF20, HQUA and 55W units use 3/4 inch. Reducers and adapters can restrict flow, so buy the right port size."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Flow and sizing",
+   "description": "We compared the 12 and 13 GPM ratings and the port sizes against typical home plumbing. We also read warranty and replacement-lamp availability where the listing states them."
+  },
+  {
+   "title": "Lamp technology",
+   "description": "LED versus mercury lamps were compared for maintenance load, from the UVF20's claimed 11 years to a yearly lamp swap. We assumed clear, pre-filtered water, since no UV unit performs well otherwise."
+  },
+  {
+   "title": "Monitoring and controls",
+   "description": "Flow sensors and lamp status features were weighed. We noted which models include spare lamps, which saves a year-two purchase."
+  },
+  {
+   "title": "Build",
+   "description": "Stainless chambers, quartz sleeves and included spares were noted. Portable and fixed units were judged against their own use, not against each other."
+  },
+  {
+   "title": "Use fit",
+   "description": "Whole-house, add-on and portable designs were matched to their use. We marked down any listing that left out basic specs such as port size."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Home Size",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Typical home, 3/4 inch plumbing",
+      "iSpring UVF20",
+      "12 GPM with flow sensor"
+     ],
+     [
+      "Large home, 1 inch plumbing",
+      "iSpring UVF50",
+      "13 GPM and 1 inch NPT"
+     ],
+     [
+      "Budget whole house",
+      "HQUA 40W",
+      "Spare bulb included"
+     ],
+     [
+      "Need extra dose margin",
+      "55W 12 GPM system",
+      "Higher lamp power"
+     ],
+     [
+      "Drinking line only",
+      "APEC add-on kit",
+      "Small system"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest spend",
+      "APEC kit",
+      "Lowest tier"
+     ],
+     [
+      "Low spend, portable",
+      "SteriPen",
+      "Low tier"
+     ],
+     [
+      "Mid spend, whole house",
+      "55W 12 GPM system",
+      "Mid tier with spare lamp"
+     ],
+     [
+      "Mid-high, lamp unit",
+      "HQUA 40W",
+      "Included bulb"
+     ],
+     [
+      "Higher spend, LED",
+      "iSpring UVF20 and UVF50",
+      "Long lamp life"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "LED vs Mercury Lamp",
+   "cards": [
+    {
+     "label": "LED UV",
+     "text": "Long life, no warm-up and no mercury. Higher upfront cost. The iSpring UVF20 and UVF50 are the examples."
+    },
+    {
+     "label": "Mercury lamp",
+     "text": "Cheaper but needs a yearly bulb and runs hotter. The HQUA 40W and 55W units use it."
+    }
+   ],
+   "note": "LED for low upkeep; mercury for low upfront cost."
+  },
+  {
+   "subheading": "By Water Problem",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Well water with bacteria",
+      "iSpring UVF20",
+      "Whole-house disinfection"
+     ],
+     [
+      "Cloudy water",
+      "Fix filtration first",
+      "UV needs clear water"
+     ],
+     [
+      "Travel water",
+      "SteriPen",
+      "Portable and optical sensor"
+     ],
+     [
+      "Single tap",
+      "APEC kit",
+      "Add-on to one line"
+     ],
+     [
+      "Peak flow above 12 GPM",
+      "iSpring UVF50",
+      "13 GPM"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Private Wells Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A flow rating above your peak demand, a sediment pre-filter and a lamp-failure indicator. Test your well water for bacteria yearly."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The iSpring UVF20 is the best fit for a typical well, and the UVF50 for large homes."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want years without lamp changes and a sensor. The LED iSpring units earn it."
+    },
+    {
+     "label": "Save if",
+     "text": "You do not mind a yearly lamp swap. The HQUA or 55W unit is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Replace the UV lamp",
+   "interval": "Every 12 months (mercury)",
+   "why": "UV output fades long before the lamp goes dark. Replace on a schedule, not on appearance. Set a phone reminder, since most units give no audible warning."
+  },
+  {
+   "task": "Clean the quartz sleeve",
+   "interval": "Every 6 to 12 months",
+   "why": "Scale and film lower the UV dose. Wipe with a vinegar solution. A soft cloth and white vinegar handle most scale without damage."
+  },
+  {
+   "task": "Change the sediment filter",
+   "interval": "Every 3 to 6 months",
+   "why": "A clogged pre-filter lowers flow and clarity. Replace it on schedule. Keep the housing and spare cartridges in the same cabinet."
+  },
+  {
+   "task": "Check the power supply",
+   "interval": "Every year",
+   "why": "A failing ballast or driver gives low output. Check indicator lights. A flickering light on the ballast is an early warning sign."
+  },
+  {
+   "task": "Test water for bacteria",
+   "interval": "Every year",
+   "why": "A lab test confirms the system works. Test before and after if possible. Take the sample from the tap furthest from the unit for a fair result."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does UV remove chemicals or minerals?",
+   "a": "No. UV only inactivates microbes. It does not remove chemicals, metals, salt or sediment, so pair it with filtration if those are a concern. A cheap water test kit from a lab tells you far more than a brochure about whether UV is the right tool for your well."
+  },
+  {
+   "q": "What flow rate do I need?",
+   "a": "Choose a unit rated above your peak demand. A typical home needs about 8 to 12 GPM at peak. The iSpring UVF50 offers 13 GPM. Replace the sediment cartridge on schedule, since a plugged filter cuts flow and stresses the pump."
+  },
+  {
+   "q": "How often do I replace the lamp?",
+   "a": "Mercury lamps need replacement about every year. LED systems claim up to 11 years, but check the maker's schedule. If the power goes out, the unit stops treating water, so consider a battery backup or boil water until power returns."
+  },
+  {
+   "q": "Can I use UV on cloudy water?",
+   "a": "Not effectively. Particles shade microbes. Filter first with a sediment cartridge. Mark the lamp change date on the chamber with a permanent marker to avoid guessing next year."
+  },
+  {
+   "q": "Is UV safe?",
+   "a": "Yes, it adds no chemicals and the lamp is sealed. Never look at an exposed lamp. Keep a spare lamp or a spare sleeve gasket in the cabinet if your unit is a mercury model."
+  },
+  {
+   "q": "Do I need a plumber?",
+   "a": "For whole-house units, usually. Some listings say no plumber is needed, but a correct install with bypass valves is wise. Shock chlorination of a new or contaminated well should come first, and UV is the ongoing protection afterward."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41mdPQXnGhL._SL500_.jpg"
+}

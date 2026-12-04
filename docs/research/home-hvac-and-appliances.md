@@ -1,0 +1,15 @@
+# Baseboard and wall heaters, PTAC, HRV/ERV, central vacuum, portable dryers
+- Electric resistance heat is about 100 percent efficient; 1500 W gives about 5,120 BTU/hr. Rule of thumb 10 W per sq ft. Hardwired baseboards at 240 V give the same watts on a lower amperage than 120 V; at 208 V output drops (1250 W at 240 V becomes about 938 W at 208 V).
+- Baseboards heat by convection, silent and even; thermostats on the unit are less accurate than wall-mounted line-voltage thermostats; keep curtains 2 inches or more off the unit and furniture clear.
+- Portable plug-in baseboards ride on a cord but should never run through an extension cord; permanent hardwired units need a licensed electrician and a dedicated circuit (max 80 percent of breaker).
+- Wall heaters (PTC ceramic fan-forced) warm fast and oscillate; they can run noisier and must clear 3 ft of items; wall mount needs a stud or proper anchors.
+- PTAC: through-wall 42 by 16 inch sleeve standard; 7,000 to 15,000 BTU cooling; electric resistance heat strips (3.5 kW or 5 kW) or heat pump; 208/230V models need correct plug (15A, 20A, or 30A) and breaker; heat pump models lose capacity below about 35 F outdoor so strips take over.
+- Check EER (higher is better), R-32 vs R-410A refrigerant, condensate handling, and whether the unit fits an existing sleeve; replacing a PTAC with a different width means a new sleeve.
+- Size cooling at about 20 BTU per sq ft; oversizing short cycles and fails to dehumidify.
+- HRV vs ERV: HRV recovers heat only and exhausts humid air (best cold dry-winter climates); ERV also moves moisture and suits humid or mixed climates. Cold climates need cold-weather certified or defrost cycles.
+- HRV sizing: ASHRAE 62.2 style 7.5 CFM per person plus 0.03 CFM per sq ft (older method 0.01 times area plus 7.5 per person); match CFM to code and real pressure drop, not the nameplate.
+- Ducted vs ductless single-room ERVs (30 to 50 CFM): single-room units suit retrofits and rooms; whole-house ducted units 100 to 230 CFM need duct design. Filters need cleaning or replacing, core cleaning twice a year, condensate drain.
+- Central vacuum: power unit in garage or basement with 2-inch tubing in walls; airwatts (not amps) rate suction; HEPA or bag filtration; exhaust outside is better; max hose lengths depend on motor; inlets every 600 sq ft rule.
+- Cyclonic bagless units shed dirt without a filter bag but can lose suction when the cyclone fills; bagged units hold fine dust better.
+- Portable dryers: 120V vented (1.5 cu ft, 850 W up to 3.5 cu ft, 1500 W) draw heavily; 120V dryers at about 1500 W take longer than 240V full-size; condenser vs vented; need an exhaust window hose; lint trap cleaning every load; capacity 5.5 to 13 lb; avoid overloading; place on level floor.
+- Dryer vent safety: clean lint, use short rigid or semi-rigid ducting, avoid long flexible foil runs; never run unattended.

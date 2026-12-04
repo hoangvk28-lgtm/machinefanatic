@@ -1,0 +1,13 @@
+# welding positioners, fume extractors, rework stations, reflow ovens, bench buffers, tapping machines, cnc mills
+- Positioner capacity assumes the load sits centered; check horizontal and vertical ratings separately and include fixtures; off-center loads cut the rating sharply.
+- Rotation speed should be steady and slow for TIG and MIG circles; variable speed with foot pedal helps; a ground brush or ground clamp path through the table is needed or the bearing arcs.
+- Turning rolls suit pipe and tanks; tilt-and-turn tables suit small parts and flanges.
+- Fume extractor CFM is rated at the blower, not at the hood; capture drops fast with distance, so arm reach and hood placement matter.
+- Welding fume needs filters rated for submicron particles (MERV 15 or H13 class); solder fume extractors with carbon filters are not welding rated.
+- Stainless and galvanized work need higher capture; local extraction does not replace ventilation or respiratory protection when ventilation is poor.
+- Hot air rework: airflow and temperature stability matter; too much airflow blows small parts away; preheat boards for lead-free; use flux and the right nozzle.
+- 2-in-1 stations pair a soldering iron with hot air; separate units give better thermal performance.
+- T962 style IR reflow ovens suit batch SMD boards and use lead-free profiles but have uneven heating, tune with a thermocouple; they are not for single-part repair.
+- Bench buffers: slow speeds (1725 rpm) suit compounds on large wheels; 3450 rpm runs hot and flings compound; wheel size and shaft taper matter; wear eye protection and never wrap cloth.
+- Tapping machines: arm-type tappers hold the tap perpendicular and reverse automatically; torque limit and tap-size range matter; use cutting fluid.
+- Desktop CNC mills: rigidity limits metal cutting; aluminum fine with light cuts and small endmills; spindle runout and enclosure matter; steel is out of range for hobby routers.

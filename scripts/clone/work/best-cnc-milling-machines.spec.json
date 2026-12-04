@@ -1,0 +1,589 @@
+{
+ "guideSlug": "best-cnc-milling-machines",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "cnc milling machines",
+ "guideTitle": "Best CNC Milling Machines (2026)",
+ "metaTitle": "Best CNC Milling Machines in 2026",
+ "metaDescription": "Six desktop CNC mills and metal-capable routers compared by rigidity, spindle power, work area and enclosure, with honest limits on aluminum and steel cutting.",
+ "lastUpdated": "2026-12-04",
+ "readTime": "14 min",
+ "expertTake": "The enclosed Carvera Air is the pick for people who want to mill aluminum and make circuit boards in a living space, because its enclosure and tool changer help most. The Genmitsu PROVerXL 4030S is the value pick for wood, plastics and light aluminum on a bigger bed. Anyone who needs to cut steel should look at a benchtop knee mill, not any machine in this guide.",
+ "introParagraphs": [
+  "Desktop CNC machines turn a digital toolpath into cut parts. A spindle spins a small cutter while three motors move it along X, Y and Z, so the machine can carve pockets, profiles and engraved details from a block of material that you clamp to the bed. Whichever you choose, workholding and sharp cutters decide the result far more than the brand on the frame.",
+  "This guide covers genuine desktop CNC mills and metal-capable routers, and it is honest about the difference. A router frame is built for wood and plastic, and can cut aluminum only with light passes and small cutters. A true mill is stiffer and enclosed, and suits harder metals, but still has hobby-scale limits. Budget for cutters, clamps, a vacuum and ear protection on top of the machine itself, since the accessories add up quickly."
+ ],
+ "products": [
+  {
+   "id": "B0F7LJ66BW",
+   "badge": "Best Overall",
+   "name": "Makera Carvera Air enclosed desktop CNC mill with CAM software",
+   "specs": [
+    "Enclosed mill",
+    "Desktop CNC",
+    "CAM software",
+    "Mill, carve, engrave"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Enclosed desktop CNC mill"
+    },
+    {
+     "label": "Software",
+     "value": "Included CAM workflow"
+    },
+    {
+     "label": "Uses",
+     "value": "Milling, carving, engraving"
+    },
+    {
+     "label": "Enclosure",
+     "value": "Full enclosure"
+    },
+    {
+     "label": "Materials",
+     "value": "Wood, plastics, aluminum, PCBs"
+    }
+   ],
+   "description": "The Carvera Air is a self-contained enclosed desktop mill designed for people who are not machinists. The enclosure contains chips and noise, which matters in a home or apartment shop, and a bundled workflow takes you from a design to a toolpath without third-party CAM. It handles milling, carving and engraving, and the machine is aimed at aluminum, plastics, wood and printed circuit boards.\n\nThe tradeoff is that it is still a small machine. Cutting capacity is bounded by the compact frame and spindle, so steel and deep aluminum cuts are slow and need light passes. Compared with the large-bed FoxAlien and Genmitsu routers, the working area is smaller, but the enclosure and integrated tooling make it more complete. Compared with the Makera Z1, it shares the same brand and ecosystem but sits as the more mature model.\n\nExpect to learn feeds, speeds and workholding, since good results depend on clamping the part rigidly and using sharp cutters. Vacuum the enclosure after each session and keep the linear motion clean. Use coolant mist or air blast on aluminum to clear chips. For makers who want a clean, quiet and capable mill at home, it is the strongest overall choice.",
+   "bestFor": "Makers milling aluminum and PCBs in a home or apartment shop.",
+   "pros": [
+    "Full enclosure contains chips and noise",
+    "Integrated CAM workflow for beginners",
+    "Mills aluminum, plastics, wood and PCBs",
+    "Compact desktop footprint"
+   ],
+   "cons": [
+    "Small work area compared with router frames",
+    "Steel cutting is slow and limited"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0F7LJ66BW?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41fZipzDhAL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HNSQRGWL",
+   "badge": "Best Entry Enclosed",
+   "name": "Makera Z1 and Z1 Pro enclosed desktop CNC mill, standard set",
+   "specs": [
+    "Enclosed mill",
+    "Beginner friendly",
+    "Makera workflow",
+    "Desktop"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Enclosed desktop CNC mill"
+    },
+    {
+     "label": "Audience",
+     "value": "First-time CNC users"
+    },
+    {
+     "label": "Software",
+     "value": "Makera CAM workflow"
+    },
+    {
+     "label": "Enclosure",
+     "value": "Yes"
+    },
+    {
+     "label": "Use",
+     "value": "Small parts in wood, plastic, soft metals"
+    }
+   ],
+   "description": "The Z1 and Z1 Pro are positioned as easy-to-learn enclosed desktop CNC mills, aimed at someone starting their first project with confidence. An enclosure and a guided workflow reduce the chance of a crashed cutter or a flying chip, which are the usual early frustrations with an open router. The standard set includes what you need to begin.\n\nIts compromise is capability. It is an entry-level machine, so it is not a replacement for a Carvera Air in aluminum work, and its working area is limited. Compared with the PROVerXL 4030S, it is far more contained and beginner-friendly but cuts fewer large parts, and compared with the AnoleX it trades rigidity for ease of use.\n\nLearn with soft materials first, such as wood, plastics and wax, and move to thin aluminum with sharp small cutters. Keep the enclosure clean and the lead screws lightly lubricated. For a user who wants guidance rather than raw size, it is a reasonable first machine.",
+   "bestFor": "First-time CNC users who want an enclosed, guided machine.",
+   "pros": [
+    "Enclosure and guided workflow",
+    "Suits first projects",
+    "Compact and quiet",
+    "Included standard set"
+   ],
+   "cons": [
+    "Limited work area and power",
+    "Less rigid than metal-frame routers"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0HNSQRGWL?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41jzytKc5DL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0G3P6QFS7",
+   "badge": "Best Value Mid Size",
+   "name": "Genmitsu PROVerXL 4030S CNC router, 710W spindle, 130 mm Z height",
+   "specs": [
+    "710W spindle",
+    "130 mm Z height",
+    "Linear guideway Z",
+    "3-axis"
+   ],
+   "specList": [
+    {
+     "label": "Spindle",
+     "value": "710W"
+    },
+    {
+     "label": "Z height",
+     "value": "130 mm"
+    },
+    {
+     "label": "Z axis",
+     "value": "Upgraded linear guideway"
+    },
+    {
+     "label": "Axes",
+     "value": "3-axis desktop router"
+    },
+    {
+     "label": "Use",
+     "value": "Wood, plastic, light aluminum"
+    }
+   ],
+   "description": "The PROVerXL 4030S combines a 710W spindle with a 130 mm Z height, which gives it room for thick stock that most desktop frames cannot hold. An upgraded Z-axis linear guideway and a heavy-duty structure improve stiffness over entry routers, which matters when you cut aluminum and want to avoid chatter. It is a 3-axis desktop machine meant for wood, plastics and soft metals.\n\nThe weakness is that it is a router architecture. A gantry with open sides flexes more than an enclosed mill, so aluminum needs shallow passes, small cutters and good workholding. Compared with the Carvera, it has a bigger bed and a more powerful spindle, but no enclosure, and compared with the 4040-PRO it adds Z height and a stronger spindle.\n\nUse a vacuum or shop vac for chips, wear hearing protection and keep rails lubricated. Home-made enclosures can help with noise and dust. It is a capable value pick for wood work and light metal.",
+   "bestFor": "Hobbyists cutting wood, plastics and light aluminum on a mid size bed.",
+   "pros": [
+    "710W spindle for more cutting power",
+    "130 mm Z height fits thick stock",
+    "Linear guideway Z axis adds stiffness",
+    "Mid price tier"
+   ],
+   "cons": [
+    "Open frame is noisy and dusty",
+    "Aluminum needs shallow passes"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0G3P6QFS7?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/410fAUh729L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0BKSJJS34",
+   "badge": "Best for Metal Starters",
+   "name": "Genmitsu 4040-PRO CNC router for metal and acrylic, reinforced hybrid spoilboard",
+   "specs": [
+    "4040 bed",
+    "Metal and acrylic",
+    "Hybrid spoilboard",
+    "GRBL"
+   ],
+   "specList": [
+    {
+     "label": "Bed size",
+     "value": "Approx. 400 x 400 mm"
+    },
+    {
+     "label": "Control",
+     "value": "GRBL"
+    },
+    {
+     "label": "Table",
+     "value": "Reinforced hybrid spoilboard"
+    },
+    {
+     "label": "Use",
+     "value": "Acrylic, wood, soft metals"
+    },
+    {
+     "label": "Version",
+     "value": "Upgraded"
+    }
+   ],
+   "description": "The 4040-PRO is the upgraded version of a popular desktop router, advertised for cutting metal and acrylic. A reinforced hybrid spoilboard resists bed flex, which causes inconsistent depths across the cut and ruins precision. GRBL control means a huge ecosystem of free software and tutorials.\n\nThe limit is stiffness for metal. The 4040 is a hobby gantry, so aluminum cuts are light, and it will not cut steel. Compared with the PROVerXL 4030S, it has a lower spindle rating and Z height, and compared with the Carvera it lacks an enclosure and auto tool change.\n\nTake small cuts at moderate feed rates, use sharp single flute cutters in aluminum and clamp parts firmly. Keep the V-slot wheels adjusted and the lead screws oiled. It is a solid starter for makers who want to try aluminum.",
+   "bestFor": "Hobbyists trying aluminum and acrylic on a 400 mm bed.",
+   "pros": [
+    "Reinforced spoilboard reduces bed flex",
+    "GRBL has free software support",
+    "Large community and parts",
+    "Low price tier"
+   ],
+   "cons": [
+    "Light-duty for metal",
+    "Open frame throws chips"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0BKSJJS34?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41eu4kiynCL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DSRVWDSL",
+   "badge": "Best Rigid Router",
+   "name": "AnoleX 3030-Evo Max CNC router, all-metal frame, dual steel linear guides, 800W spindle",
+   "specs": [
+    "800W spindle",
+    "Dual steel guides",
+    "All-metal XYZ",
+    "±0.01 mm repeatability"
+   ],
+   "specList": [
+    {
+     "label": "Spindle",
+     "value": "800W"
+    },
+    {
+     "label": "Guides",
+     "value": "Dual steel linear guides"
+    },
+    {
+     "label": "Frame",
+     "value": "All-metal XYZ axis"
+    },
+    {
+     "label": "Repeatability",
+     "value": "±0.01 mm"
+    },
+    {
+     "label": "Use",
+     "value": "Light-duty home machining"
+    }
+   ],
+   "description": "The AnoleX 3030-Evo Max uses an all-metal XYZ structure with dual steel linear guides and an 800W spindle, which makes it the most rigid router in this group. Dual guides on the axes resist twisting under cutting load, and the listing claims ±0.01 mm repeatability, a figure useful for parts that must be cut consistently. An 800W spindle gives more power than smaller routers.\n\nThe tradeoff is bed size. A 3030 frame cuts a roughly 300 mm square area, smaller than the 4030S and 4040. Compared with the FoxAlien, the AnoleX trades size for stiffness, and compared with the Carvera it lacks an enclosure but offers a stronger spindle.\n\nIt rewards good setup: tram the spindle, clamp parts solidly and use proper feeds. Keep guides greased and chip-free. It suits users wanting light metal machining in a small footprint.",
+   "bestFor": "Home machinists wanting a stiff frame for aluminum on a small bed.",
+   "pros": [
+    "All-metal frame with dual steel guides",
+    "800W spindle",
+    "±0.01 mm repeatability claimed",
+    "Compact 3030 footprint"
+   ],
+   "cons": [
+    "Small cutting area",
+    "No enclosure"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0DSRVWDSL?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41HN7RIek0L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FJ88LMG5",
+   "badge": "Best Large Bed",
+   "name": "FoxAlien XE-Ultra 8080 CNC router, NEMA 23 closed-loop steppers, 33 x 33 in",
+   "specs": [
+    "33 x 33 x 4.72 in",
+    "NEMA 23 closed loop",
+    "Large bed",
+    "3-axis"
+   ],
+   "specList": [
+    {
+     "label": "Work area",
+     "value": "33 x 33 x 4.72 in"
+    },
+    {
+     "label": "Motors",
+     "value": "NEMA 23 closed-loop steppers"
+    },
+    {
+     "label": "Axes",
+     "value": "3-axis"
+    },
+    {
+     "label": "Use",
+     "value": "Large wood and plastic projects"
+    },
+    {
+     "label": "Type",
+     "value": "Bench or stand"
+    }
+   ],
+   "description": "The XE-Ultra 8080 has a 33 x 33 x 4.72 in working volume, the largest bed in the group, with NEMA 23 closed-loop steppers that correct for lost steps. Closed-loop feedback keeps the position accurate when a cut loads the motor, which prevents the ruined parts that open-loop steppers produce. A big bed handles signs, furniture parts and large panels.\n\nThe weakness for metal is rigidity over distance. A large gantry flexes more than a small one, so aluminum is possible only with light passes in a small area. Compared with the AnoleX, it has far more space but less stiffness, and compared with the Carvera it is a woodworking machine at heart.\n\nSecure it on a stable bench, wear dust protection and use a spoilboard. Check the belts or screws. It suits makers who prioritize size over metal cutting.",
+   "bestFor": "Makers cutting large wood and plastic parts, with occasional light aluminum.",
+   "pros": [
+    "Largest work area in the group",
+    "Closed-loop steppers prevent lost steps",
+    "NEMA 23 motors for torque",
+    "Handles sign and furniture work"
+   ],
+   "cons": [
+    "Large gantry flexes in metal",
+    "Needs a big bench and dust control"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0FJ88LMG5?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/412nfnxZA4L._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Rigidity and frame type",
+   "explanation": "Rigidity decides what you can cut. Enclosed mills like the Carvera and Z1 and all-metal routers like the AnoleX flex less than open gantry frames. Aluminum needs a stiff frame, while wood tolerates flex. Do not rely on spindle power alone. Check frame stiffness by pressing the spindle sideways by hand with the power off, because play you can feel will show up as ripples on the part."
+  },
+  {
+   "criterion": "Spindle power and speed",
+   "explanation": "The AnoleX lists an 800W spindle and the PROVerXL 710W, while entry routers use smaller spindles. Power helps with larger cutters, but small cutters and sharp tools matter more in aluminum. Speed range matters for different cutter diameters. A machine marketed for metal still depends on cutter choice, since a two flute wood bit loads up in aluminum within seconds."
+  },
+  {
+   "criterion": "Work area and Z height",
+   "explanation": "The XE-Ultra covers 33 x 33 in while the 3030 covers about 300 mm square. Z height, such as the PROVerXL 130 mm, decides how thick the stock can be. Buy size for the biggest part you plan, but note that large frames lose stiffness. Software choice also affects limits, so confirm that your CAM tool outputs the right post-processor for the controller."
+  },
+  {
+   "criterion": "Enclosure and dust control",
+   "explanation": "Chips and noise are real nuisances, especially in a house. Enclosed machines contain both, while open routers need a dust shoe and shop vac. Enclosures also protect from flying cutters. Dust collection is not optional on a router, because fine plastic and wood dust gets into rails and bearings and shortens their life."
+  },
+  {
+   "criterion": "Controller and software",
+   "explanation": "GRBL controllers are common and have broad free support, while the Carvera and Z1 use their own workflow. Pick a workflow you can learn, because software friction wastes more time than machine limits. Look at how the workpiece is held, since a spoilboard with threaded inserts or T-slots allows rigid clamping that a flat table does not."
+  },
+  {
+   "criterion": "Metal capability honesty",
+   "explanation": "Desktop machines cut aluminum with light passes and small cutters, but steel is beyond all of them. Check manufacturer claims against real use, and plan for slow cuts and good workholding. A small lathe or knee mill will outperform every machine here on steel, so treat these as part-making tools for softer materials."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Spindle power",
+   "meaning": "The motor power available to the cutter. More power helps larger tools but does not replace rigidity. Spindle runout matters more than peak power for small cutters.",
+   "watchFor": "The AnoleX lists 800W and the PROVerXL 710W."
+  },
+  {
+   "spec": "Work area",
+   "meaning": "The X, Y and Z travel, which sets the largest part. Check whether the number refers to usable travel or frame size.",
+   "watchFor": "The FoxAlien lists 33 x 33 x 4.72 in."
+  },
+  {
+   "spec": "Closed-loop steppers",
+   "meaning": "Motors with feedback that correct for lost steps. Open-loop motors can lose steps silently.",
+   "watchFor": "The FoxAlien lists NEMA 23 closed-loop motors."
+  },
+  {
+   "spec": "Linear guides",
+   "meaning": "Hardened rails that guide each axis. They improve stiffness and accuracy. Rails differ in stiffness by size.",
+   "watchFor": "The AnoleX lists dual steel linear guides."
+  },
+  {
+   "spec": "Repeatability",
+   "meaning": "How closely the machine returns to the same point. Repeatability is a claim and should be verified.",
+   "watchFor": "The AnoleX lists ±0.01 mm."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Rigidity",
+   "description": "We compared enclosed mills, all-metal frames and open gantries because stiffness decides metal cutting. Claims of metal capability were checked against frame style and stated spindle power. Real owners usually report that the first month is spent learning workholding rather than fighting the machine."
+  },
+  {
+   "title": "Spindle and Z height",
+   "description": "We compared the 800W and 710W spindles and the 130 mm Z height against typical stock. Closed-loop steppers were credited because they prevent silent position errors. Software friction, from design to toolpath, was weighed as a genuine cost of ownership."
+  },
+  {
+   "title": "Work area",
+   "description": "We compared bed sizes from about 300 mm to 33 in. Enclosures were weighed as a real benefit for noise and chips. Warranty and parts availability were considered where the listing documented them."
+  },
+  {
+   "title": "Usability",
+   "description": "We weighed enclosures, included workflows and controller ecosystems. Stock capacity was compared through Z height rather than bed size alone. Noise and dust were treated as practical limits for a home shop."
+  },
+  {
+   "title": "Metal honesty",
+   "description": "We marked down overstated metal claims and gave credit to machines with realistic positioning. Price tiers were compared within the router class and the mill class separately. No machine was credited with capabilities the frame cannot support."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Material",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Aluminum and PCBs at home",
+      "Carvera Air",
+      "Enclosed mill with CAM"
+     ],
+     [
+      "Light aluminum on a bigger bed",
+      "Genmitsu PROVerXL 4030S",
+      "710W spindle and 130 mm Z"
+     ],
+     [
+      "Acrylic and soft metals",
+      "Genmitsu 4040-PRO",
+      "Reinforced spoilboard"
+     ],
+     [
+      "Stiff light metal work",
+      "AnoleX 3030-Evo Max",
+      "All-metal frame and dual guides"
+     ],
+     [
+      "Large wood panels",
+      "FoxAlien XE-Ultra 8080",
+      "33 x 33 in bed"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest price tier",
+      "Genmitsu 4040-PRO",
+      "Popular entry router"
+     ],
+     [
+      "Mid tier value",
+      "PROVerXL 4030S",
+      "More spindle and Z height"
+     ],
+     [
+      "Mid tier stiff",
+      "AnoleX 3030-Evo Max",
+      "Metal frame"
+     ],
+     [
+      "Large bed tier",
+      "FoxAlien XE-Ultra",
+      "Biggest work area"
+     ],
+     [
+      "Top tier",
+      "Carvera Air",
+      "Enclosed mill with software"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Enclosed Mill vs Open Router",
+   "cards": [
+    {
+     "label": "Enclosed mill",
+     "text": "The Carvera Air and Makera Z1 contain chips and noise and give a guided workflow. They suit apartments and beginners, but work areas are smaller."
+    },
+    {
+     "label": "Open router",
+     "text": "The Genmitsu, AnoleX and FoxAlien routers offer larger beds and cost less per area, but are noisy and messy, and flex more."
+    }
+   ],
+   "note": "Pick enclosed for aluminum and home use; pick open for size and low cost."
+  },
+  {
+   "subheading": "By Bed Size",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Small parts",
+      "AnoleX 3030-Evo Max",
+      "About 300 mm square"
+     ],
+     [
+      "Medium parts",
+      "Genmitsu 4040-PRO",
+      "About 400 mm square"
+     ],
+     [
+      "Thick medium stock",
+      "PROVerXL 4030S",
+      "130 mm Z height"
+     ],
+     [
+      "Large panels",
+      "FoxAlien XE-Ultra",
+      "33 x 33 in"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Aluminum Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A stiff frame, a rigid spindle mount, sharp single flute cutters and workholding. Light passes and air blast clear chips."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Carvera Air and AnoleX are the stiffest, and the PROVerXL 4030S adds spindle power."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You mill aluminum regularly or live in a shared space. The Carvera Air offers an enclosure and workflow."
+    },
+    {
+     "label": "Save if",
+     "text": "You cut mostly wood and plastic. The 4040-PRO or PROVerXL covers that."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Vacuum chips and dust",
+   "interval": "After every job",
+   "why": "Chips jam rails and screws. Clean the machine before the next run. Check the spindle collet for wear because runout shows up as a rough finish."
+  },
+  {
+   "task": "Lubricate rails and screws",
+   "interval": "Monthly",
+   "why": "Dry guides wear and lose accuracy. Use light oil or grease. Wipe chips from the lead screws with a brush."
+  },
+  {
+   "task": "Check belts and couplers",
+   "interval": "Every few months",
+   "why": "Loose couplers cause lost steps and wobble. Inspect cables at moving joints."
+  },
+  {
+   "task": "Replace worn cutters",
+   "interval": "When cutting noise changes",
+   "why": "Dull cutters load the spindle and damage parts. Verify limit switches work."
+  },
+  {
+   "task": "Re-square and tram",
+   "interval": "Every few months",
+   "why": "A tilted spindle cuts uneven depths. Keep the controller firmware current only if the maker recommends."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a desktop CNC cut steel?",
+   "a": "Not realistically. These machines cut wood, plastics and aluminum, with small cuts. Steel needs a stiff benchtop mill. Wear safety glasses at all times, because a snapped cutter throws fragments."
+  },
+  {
+   "q": "Is a CNC router the same as a mill?",
+   "a": "No. A router is lighter and faster, built for wood. A mill is stiffer for metal. Some desktop machines blur the line. Never leave a running machine unattended, since fires from dust or overheating are a real risk."
+  },
+  {
+   "q": "How much should I spend?",
+   "a": "Entry routers sit at low price tiers, and the enclosed Carvera costs more. Spend for stiffness if you cut metal. Start with feeds and speeds from the cutter maker and adjust by sound."
+  },
+  {
+   "q": "Do I need CAM software?",
+   "a": "Yes. CAM converts a design to a toolpath. Some machines bundle a workflow, while GRBL routers use free tools. A probe and a tool setter greatly improve accuracy once you are past the beginner stage."
+  },
+  {
+   "q": "How do I keep aluminum from sticking to cutters?",
+   "a": "Use sharp single flute cutters, light passes and air blast or mist coolant. Chips that weld to the cutter ruin the finish. Surface the spoilboard before cutting a precision part so the bed is flat to the cutter."
+  },
+  {
+   "q": "Is it noisy?",
+   "a": "Open routers are loud. Enclosures reduce noise, and hearing protection helps. Keep a log of settings for each material to avoid repeating mistakes."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41fZipzDhAL._SL500_.jpg"
+}

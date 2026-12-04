@@ -1,0 +1,13 @@
+# scissor, four-post and motorcycle lifts (cluster notes)
+- Mid-rise scissor lifts raise a vehicle to roughly 4 feet; they suit low garages because there are no tall columns or overhead crossbar. Wheels-off work is possible; drive-on four-post ramps keep wheels on.
+- Four-post lifts need more ceiling: a typical install wants about 9 to 10 feet minimum for storage use, more for tall vehicles; check door tracks, openers and lights.
+- Slab: roughly 4 inches of sound concrete is the usual minimum for 8,500 to 10,000 lb class; heavier capacities ask for thicker slabs. Confirm against the manual and never anchor into cracked concrete.
+- Rated capacity is for evenly distributed loads; shorter trucks and heavy front engines shift weight, so leave margin.
+- Mechanical safety locks hold the load; hydraulics only raise. Always lower onto the locks.
+- Power: 110V units are slower than 220V; check circuit before buying.
+- Casters on four-post lifts let you move them but add height and cost; locking the casters before loading matters.
+- Four-post lifts suit storage (parking one car over another) and drivetrain work, less so wheels-off work without add-on jacks.
+- Motorcycle lifts: hydraulic foot pump, pneumatic (needs shop air) or hand-crank scissor; deck width and wheel clamp matter more than headline capacity.
+- Motorcycle lifts: tie-down straps and a wheel chock are essential; a bike on a narrow deck is a tip risk.
+- Lift height range matters for dirt bikes and ATVs (low minimum height to slide under).
+- Annual cable, pin and anchor checks; keep floor clean around lift.

@@ -1,0 +1,545 @@
+{
+ "guideSlug": "best-english-wheels",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "english wheels",
+ "guideTitle": "Best English Wheels (2026)",
+ "metaTitle": "Best English Wheels in 2026",
+ "metaDescription": "Six English wheels from 8 in benchtop to full floor stand compared by throat depth, frame, anvil wheels and gauge, for shaping compound curves in sheet metal.",
+ "lastUpdated": "2026-12-04",
+ "readTime": "13 min",
+ "expertTake": "The Eastwood floor stand wheel is the pick for anyone who will shape fenders and panels regularly, because a welded frame and anvil rack beat any benchtop unit for rigidity. The KASTFORCE 12 in is the value pick for tanks and small panels. Buyers who only need to smooth a few flat patches should hammer and dolly instead of buying a wheel. Whatever you pick, plan to practice on scrap aluminum before touching a panel you care about.",
+ "introParagraphs": [
+  "An English wheel shapes sheet metal by squeezing it between a flat upper wheel and a curved lower anvil. Each pass stretches the metal a little, and repeated passes in crossing directions build smooth compound curves that a hammer and dolly would take hours to match.",
+  "The machine looks simple, but quality depends on frame rigidity, wheel alignment and the range of anvil wheels. Throat depth limits panel width, and the screw that sets pressure must hold a precise gap. A flexible frame wastes effort, so the right size and stiffness matter more than any single headline spec."
+ ],
+ "products": [
+  {
+   "id": "B0FKTN9377",
+   "badge": "Best Overall",
+   "name": "Eastwood full size English wheel with floor stand and anvil rack",
+   "specs": [
+    "Floor stand",
+    "Welded frame",
+    "Anvil rack",
+    "Full-size throat"
+   ],
+   "specList": [
+    {
+     "label": "Frame",
+     "value": "Fully welded steel"
+    },
+    {
+     "label": "Mount",
+     "value": "Integrated floor stand"
+    },
+    {
+     "label": "Storage",
+     "value": "Anvil rack included"
+    },
+    {
+     "label": "Size",
+     "value": "Full-size wheel"
+    },
+    {
+     "label": "Use",
+     "value": "Fenders, hoods, body panels"
+    }
+   ],
+   "description": "The Eastwood floor model is the machine that makes serious panel shaping practical. A welded frame holds the upper and lower wheels in line, which is the main reason a full size wheel can build smooth curves on big panels where a benchtop unit would flex. An integrated floor stand removes the need to bolt the wheel to a heavy bench, and an anvil rack stores the lower wheels where they are easy to swap.\n\nThe tradeoff is space and price tier. A floor wheel needs a spot in the shop and a firm floor, and it costs well above the benchtop units in this lineup. Compared with the KAKA 28 in wheel, which also targets large panels, the Eastwood adds the stand and storage, so it is more of a complete package for people starting from scratch. Ownership is mostly care for the wheels.\n\nKeep the faces polished and free of rust, wipe them after use, and swap the anvil to suit the curve. Adjust the pressure screw gently, because over-tightening dents the wheel faces and the panel. Expect to practice on scrap before committing to a fender, since wheeling is a skill that rewards patience.",
+   "bestFor": "Shops shaping fenders, hoods and large compound panels.",
+   "pros": [
+    "Welded frame keeps wheels aligned",
+    "Integrated stand and anvil rack included",
+    "Full size throat suits large panels",
+    "Easy anvil swaps for different curves"
+   ],
+   "cons": [
+    "Takes floor space and costs more",
+    "Skill needed to avoid over-stretching"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0FKTN9377?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31v6HJTiEvL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B015SNPH9W",
+   "badge": "Best Large Throat",
+   "name": "KAKA Industrial F1.2X710 English wheel, 28 in throat, 18 gauge",
+   "specs": [
+    "28 in throat",
+    "18 gauge steel",
+    "6 anvil wheels",
+    "8 x 2 in upper"
+   ],
+   "specList": [
+    {
+     "label": "Throat depth",
+     "value": "28 in (710 mm)"
+    },
+    {
+     "label": "Capacity",
+     "value": "18 gauge (1.2 mm) mild steel"
+    },
+    {
+     "label": "Upper wheel",
+     "value": "8 x 2 in"
+    },
+    {
+     "label": "Anvil wheels",
+     "value": "6 hardened"
+    },
+    {
+     "label": "Use",
+     "value": "Panel and fender forming"
+    }
+   ],
+   "description": "The KAKA F1.2X710 has a 28 in throat, which lets you work on a panel up to roughly twice that width, since you can reach in from either side. It is rated for 18 gauge mild steel and ships with six hardened anvil wheels, a bigger set than most benchtop units include. The 8 x 2 in upper wheel is a standard flat profile for smoothing and stretching. Its compromise is the frame.\n\nA deep throat leverages the arm, so any flex shows up as uneven pressure across the panel. It is a free-standing machine and wants a stand or heavy bench. Compared with the Eastwood floor model, it has similar reach but less included hardware, while compared with the 12 in benchtop units it handles larger panels such as hoods and doors.\n\nAfter assembly, check the wheel faces for alignment with a light and a piece of scrap. Keep the lower anvils oiled and the pressure screw threads greased. The six anvils let you build a range of curves, but you will likely add a flatter and a tighter radius over time. Expect practice before clean results.",
+   "bestFor": "Fabricators who need depth for doors, fenders and large panels.",
+   "pros": [
+    "28 in throat reaches large panels",
+    "Six hardened anvil wheels included",
+    "Rated for 18 gauge mild steel",
+    "Standard 8 x 2 in upper wheel"
+   ],
+   "cons": [
+    "Needs a stand or very heavy bench",
+    "Deep throat magnifies any frame flex"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B015SNPH9W?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31UShkf-+jL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DRYZDZCY",
+   "badge": "Best Mid Size Mini",
+   "name": "Quaintfab 20 in throat mini English wheel with 7 anvil wheels",
+   "specs": [
+    "20 in throat",
+    "Vise or bench mount",
+    "7 anvil wheels",
+    "Micro adjust"
+   ],
+   "specList": [
+    {
+     "label": "Throat depth",
+     "value": "20 in"
+    },
+    {
+     "label": "Anvil wheels",
+     "value": "7 pieces"
+    },
+    {
+     "label": "Mount",
+     "value": "Vise or table mount"
+    },
+    {
+     "label": "Adjustment",
+     "value": "Micro-adjustable anvil wheel"
+    },
+    {
+     "label": "Use",
+     "value": "Mid size panels"
+    }
+   ],
+   "description": "The Quaintfab 20 in wheel bridges the gap between small benchtop units and full machines. A 20 in throat can form panels roughly 40 in wide, which covers door skins, fender sections and motorcycle parts. Seven anvil wheels are included, so you can test several radii straight away.\n\nIt mounts in a vise or on a table, which makes it easy to store. The weakness of a mini wheel is stiffness. A 20 in arm made for vise mounting flexes more than a floor frame, so heavy panels or aggressive pressure will produce uneven curves. Compared with the Quaintfab 8 in, it reaches much farther, and compared with the Eastwood floor model it costs less and needs less room but demands lighter gauges.\n\nTo get good results, bolt it to a heavy bench rather than relying on a vise alone, and keep to 18 gauge or thinner. Wipe the wheels after use and avoid dropping them, because a dent in a wheel face prints into every panel. The micro adjustment gives fine control, which is a real help while learning.",
+   "bestFor": "Hobbyists forming door skins and motorcycle bodywork.",
+   "pros": [
+    "20 in throat for mid size panels",
+    "Seven anvil wheels included",
+    "Vise or bench mounting",
+    "Micro adjustment for fine pressure"
+   ],
+   "cons": [
+    "Arm flexes more than a floor frame",
+    "Best on thinner gauges only"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0DRYZDZCY?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31QWoAvkF8L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B01MQQ766E",
+   "badge": "Best for Tanks",
+   "name": "Stark USA benchtop English wheel for small sheet shaping",
+   "specs": [
+    "Benchtop",
+    "Bench or vise mount",
+    "Heavy duty",
+    "Small jobs"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Benchtop"
+    },
+    {
+     "label": "Mount",
+     "value": "Bench or clamp"
+    },
+    {
+     "label": "Use",
+     "value": "Motorcycle tanks, cowls, seat covers"
+    },
+    {
+     "label": "Material",
+     "value": "Sheet steel and aluminum"
+    },
+    {
+     "label": "Panel size",
+     "value": "Small to medium"
+    }
+   ],
+   "description": "The Stark benchtop wheel is aimed at small jobs: motorcycle tank covers, seat cowls and aircraft parts. It mounts on a bench or clamps in a vise, and its compact size means you can set it up in a small garage. Because the arm is short, flex is lower than a deep-throat unit, which helps when you are learning to shape thin aluminum and steel.\n\nThe limit is panel size. A benchtop wheel cannot reach the middle of a hood, so larger work has to be done on a floor wheel or in sections. Compared with the KASTFORCE 12 in, the Stark has a similar footprint, and compared with the Quaintfab 20 in, it is smaller and stiffer but with less reach.\n\nKeep the wheel faces free of rust and oil them lightly. Clamp it down firmly, since a wheel that walks while you work ruins accuracy. Start with soft aluminum or 20 gauge steel, and build skill before moving to heavier metal.",
+   "bestFor": "Hobbyists shaping tank covers, cowls and small aircraft parts.",
+   "pros": [
+    "Compact footprint for small shops",
+    "Short arm stays rigid on small panels",
+    "Bench or vise mounting",
+    "Suited to aluminum and thin steel"
+   ],
+   "cons": [
+    "Cannot reach the middle of large panels",
+    "Limited anvil range at this size"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B01MQQ766E?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41NXGydj1KL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CKR93RDK",
+   "badge": "Best Value",
+   "name": "KASTFORCE KF5018 12 in throat benchtop English wheel, 16 gauge",
+   "specs": [
+    "12 in throat",
+    "16 gauge steel",
+    "Benchtop",
+    "Pro style"
+   ],
+   "specList": [
+    {
+     "label": "Throat depth",
+     "value": "12 in (305 mm)"
+    },
+    {
+     "label": "Capacity",
+     "value": "16 gauge (1.5 mm) mild steel"
+    },
+    {
+     "label": "Type",
+     "value": "Benchtop"
+    },
+    {
+     "label": "Mount",
+     "value": "Bench"
+    },
+    {
+     "label": "Use",
+     "value": "Small panels and brackets"
+    }
+   ],
+   "description": "The KASTFORCE KF5018 offers a 12 in throat and a 16 gauge mild steel rating. That makes it one of the better-rated benchtop options: 16 gauge is thicker than the thin sheet most small wheels are meant for. Bench mounting gives a stable base compared with a clamp and the throat is deep enough for motorcycle fenders and small patch panels.\n\nIts limit is reach. A 12 in throat forms a panel up to about 24 in wide, so cowls and tanks are fine and doors are not. Compared with the AELIVET 12 in or the Quaintfab 8 in, the KASTFORCE has a higher gauge rating and a proper bench mount, and its value comes from that stiffness at a low price tier.\n\nMount it on a solid bench with through bolts, wipe the wheels after use and keep a rag of light oil nearby. Over time you may want a second set of anvils for flatter or tighter curves. It is a good first wheel for learning how many passes and what pressure produce a smooth curve.",
+   "bestFor": "Beginners who want a stiff, affordable first wheel.",
+   "pros": [
+    "16 gauge rating above most benchtop units",
+    "12 in throat for small panels",
+    "Stable bench mounting",
+    "Low price tier"
+   ],
+   "cons": [
+    "Panel width limited to about 24 in",
+    "Only a few anvil radii included"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0CKR93RDK?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41IwkPjcyAL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Throat depth and panel width",
+   "explanation": "Throat depth is the reach from the wheels to the frame, and a panel can be about twice that wide because you can work from either side. The Quaintfab 8 in forms roughly 16 in panels, the KASTFORCE 12 in about 24 in, and the KAKA 28 in reaches about 56 in. Match depth to your widest panel. Wide panels also make the throat limit visible, because a fender that is 30 in across cannot be worked on a 12 in wheel without awkward repositioning that leaves tracking marks."
+  },
+  {
+   "criterion": "Frame rigidity",
+   "explanation": "The frame holds the upper and lower wheels in line. A flexible arm spreads the wheels apart under load, giving uneven curves. The welded Eastwood frame is the stiffest in this group, while vise-mounted minis flex more. If you plan to work thicker steel, choose a floor frame over a benchtop. A practical test is to press the upper wheel down by hand with the pressure screw loose and see whether the frame twists. Mounting matters too: a wheel that rocks on a bench ruins accuracy, so through bolt benchtops to a heavy base. Many owners learn this the hard way when a nominally 16 gauge machine produces uneven crown, which is the signal that the frame, not the wheels, is the limit."
+  },
+  {
+   "criterion": "Wheel hardness and finish",
+   "explanation": "Wheel faces transfer every scratch and dent into the panel. Hardened and polished wheels, such as the KAKA six-wheel set or the HRC40 wheels listed on the Quaintfab 15 in, hold their finish. Soft or pitted wheels will leave marks that cost hours to remove, so inspect faces and store them oiled. If you can, inspect the wheels in a bright light for chatter lines or flat spots before first use, since a flaw on a wheel face prints into every sheet it touches."
+  },
+  {
+   "criterion": "Anvil wheel selection",
+   "explanation": "Different lower anvils give different curve radii. A flat anvil smooths, a tight radius builds crown. The Quaintfab 20 in and KAKA 28 in include seven and six wheels, while basic units include fewer. Plan to add anvils, and check that the shaft fit is compatible before buying aftermarket sets. Buying a starter set and adding one flatter and one tighter anvil within the first year is the usual path, and it costs far less than choosing a larger machine than you need."
+  },
+  {
+   "criterion": "Gauge capacity",
+   "explanation": "The 16 gauge on the KASTFORCE and 18 gauge on the KAKA indicate how thick the machine will form. Wheeling thick steel needs far more pressure and a stiff frame, and mini wheels will flex. For aluminum and thin steel, any of these works, but anything above 16 gauge calls for a floor frame. In practice, aluminum and 20 gauge steel are the friendliest materials to learn on, because they stretch easily and forgive a heavy hand."
+  },
+  {
+   "criterion": "Upper wheel and crown choice",
+   "explanation": "The flat upper wheel and the curved lower anvil work as a pair, and the ratio of their radii decides how aggressively the metal stretches. A wide flat wheel such as the 8 x 2 in on the KAKA spreads the load for smooth surfaces, while a narrower wheel stretches faster but marks more. Buyers often overlook that the upper wheel is not always swappable on cheaper frames. Check whether the machine accepts different upper wheels, because a fixed wheel limits you to one style of finish and forces extra planishing work later. Check the frame for loose welds and the pressure screw for smooth travel before you commit to a project, because a gritty screw makes fine adjustment nearly impossible."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Throat depth",
+   "meaning": "The distance from the wheel contact to the frame, which limits panel width.",
+   "watchFor": "Quaintfab lists 8, 15 and 20 in, KASTFORCE 12 in and KAKA 28 in, so compare like for like."
+  },
+  {
+   "spec": "Gauge rating",
+   "meaning": "The thickest mild steel the wheel can shape with its frame.",
+   "watchFor": "The KASTFORCE lists 16 gauge and the KAKA 18 gauge, so benchtops are not all equal."
+  },
+  {
+   "spec": "Wheel hardness",
+   "meaning": "The Rockwell hardness of the wheel face. Harder faces hold polish longer.",
+   "watchFor": "A Quaintfab listing cites HRC40 wheels in #45 steel, which is a useful figure to compare."
+  },
+  {
+   "spec": "Upper wheel size",
+   "meaning": "The diameter and width of the flat upper wheel. Wider faces spread the load.",
+   "watchFor": "The KAKA lists an 8 x 2 in upper wheel."
+  },
+  {
+   "spec": "Anvil count",
+   "meaning": "How many lower wheels ship in the box. More anvils mean more curve choices.",
+   "watchFor": "The Quaintfab 20 in lists seven, the KAKA six, and some benchtops list fewer."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Throat depth and reach",
+   "description": "We compared depths from 8 to 28 in against panel sizes, because reach decides whether a wheel suits tanks, fenders or hoods. This keeps the comparison grounded in the spec sheet instead of marketing language. Where two machines had similar rated gauge, the one with the stiffer frame ranked higher."
+  },
+  {
+   "title": "Frame rigidity",
+   "description": "We evaluated welded versus vise-mounted designs. The Eastwood floor frame set the benchmark, with benchtops ranked on how stiff the short arm stays. Reach was weighed against rigidity, since extra throat is wasted if the arm flexes."
+  },
+  {
+   "title": "Wheel quality",
+   "description": "We looked at listed wheel hardness and finish, including HRC40 claims and hardened anvil sets, since wheel faces print into the panel. Hardness figures were taken from the listings and treated as claims to verify on arrival."
+  },
+  {
+   "title": "Anvil variety",
+   "description": "We counted included anvils and checked how well each accepts add-ons, from the six on the KAKA to the seven on the Quaintfab 20 in. The Eastwood kit was credited for including a stand and rack, which save buying them separately."
+  },
+  {
+   "title": "Value by size class",
+   "description": "We compared machines inside the same size class, then ranked them by relative price tier. Price tier was compared inside each size class, not across them."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Panel Size",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Motorcycle tanks and cowls",
+      "Stark benchtop",
+      "Short rigid arm suits small curved panels"
+     ],
+     [
+      "Small patch panels",
+      "KASTFORCE KF5018",
+      "12 in throat with 16 gauge rating"
+     ],
+     [
+      "Door skins and fender sections",
+      "Quaintfab 20 in",
+      "20 in throat forms panels about 40 in wide"
+     ],
+     [
+      "Hoods and large panels",
+      "KAKA 28 in",
+      "28 in throat reaches panels over 50 in"
+     ],
+     [
+      "Full body work",
+      "Eastwood floor model",
+      "Welded frame and stand for repeated large work"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest price tier",
+      "KASTFORCE KF5018",
+      "Stiff bench frame at a modest cost"
+     ],
+     [
+      "Entry small panels",
+      "Stark benchtop",
+      "Small, stable tool for light work"
+     ],
+     [
+      "Mid tier reach",
+      "Quaintfab 20 in",
+      "More throat without a big price jump"
+     ],
+     [
+      "Upper mid tier",
+      "KAKA 28 in",
+      "Deep throat and six hardened anvils"
+     ],
+     [
+      "Top tier",
+      "Eastwood floor model",
+      "Stand, rack and welded frame included"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Benchtop vs Floor Stand",
+   "cards": [
+    {
+     "label": "Benchtop",
+     "text": "The Stark, KASTFORCE and Quaintfab units bolt to a bench. They cost less, store easily and suit small panels, but flex under heavy work and reach only limited widths."
+    },
+    {
+     "label": "Floor stand",
+     "text": "The Eastwood floor machine and the KAKA 28 in stand on the shop floor. They offer rigid frames and deeper reach, at the cost of space and price tier."
+    }
+   ],
+   "note": "Choose a benchtop for tanks and patches; choose a floor wheel if fenders and hoods are on your list."
+  },
+  {
+   "subheading": "By Skill and Practice",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "First wheel, learning",
+      "KASTFORCE KF5018",
+      "Small panels make mistakes cheap"
+     ],
+     [
+      "Building skill on aluminum",
+      "Stark benchtop",
+      "Light work on soft metal"
+     ],
+     [
+      "Ready for bigger panels",
+      "Quaintfab 20 in",
+      "Larger work on a manageable frame"
+     ],
+     [
+      "Regular production",
+      "Eastwood floor model",
+      "Stiff frame repeats curves"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Motorcycle Tanks Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A short stiff arm, a fine anvil set and smooth wheel faces. Tanks need tight radii, so anvil variety matters."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Stark benchtop and Quaintfab 8 in match this work, and the KASTFORCE adds higher gauge capacity."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You form large panels, thick steel or repeat jobs. The Eastwood and KAKA 28 in offer stiffness that benchtops lack."
+    },
+    {
+     "label": "Save if",
+     "text": "You shape tanks and small patches. The KASTFORCE or Stark covers those jobs for a lower price tier."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Wipe and oil wheels",
+   "interval": "After each use",
+   "why": "Moisture rusts wheel faces, and rust prints into panels. Oil keeps them smooth."
+  },
+  {
+   "task": "Polish wheel faces",
+   "interval": "As needed",
+   "why": "A fine abrasive pad removes light marks. Smooth faces give smooth panels."
+  },
+  {
+   "task": "Grease the pressure screw",
+   "interval": "Monthly",
+   "why": "A dry screw binds and gives uneven pressure. Grease keeps adjustments smooth."
+  },
+  {
+   "task": "Check frame bolts and mount",
+   "interval": "Every few months",
+   "why": "A loose mount lets the machine rock. Retighten bolts."
+  },
+  {
+   "task": "Store anvils in a rack",
+   "interval": "When not in use",
+   "why": "Loose wheels get dented. A rack protects the faces."
+  },
+  {
+   "task": "Check wheel alignment with a light",
+   "interval": "Every few months",
+   "why": "Hold a light behind the closed wheels and look for gaps. Uneven contact shows up as streaks on the panel before you notice it by eye."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much throat do I need?",
+   "a": "A panel can be about twice the throat depth wide because you work from both sides. A 12 in throat forms roughly 24 in panels, and a 28 in throat reaches over 50 in. Practice on a scrap of the same metal and thickness before working the real piece."
+  },
+  {
+   "q": "Can I use an English wheel on thick steel?",
+   "a": "Thin sheet from 16 to 20 gauge is the sweet spot. Thicker steel needs a rigid frame and much more effort, and will bend a benchtop arm."
+  },
+  {
+   "q": "Is the English wheel hard to learn?",
+   "a": "It takes practice. Start on scrap, make light passes in crossing directions and check shape often. Over-stretching is easier than correcting it."
+  },
+  {
+   "q": "Can I shape aluminum on the same wheel as steel?",
+   "a": "Yes, but keep the faces clean. Steel dust embedded in a wheel will scratch soft aluminum, so many fabricators keep a dedicated set of anvils or at least wipe and polish the faces between metals. Aluminum also work hardens quickly, so anneal it between heavy passes rather than forcing it."
+  },
+  {
+   "q": "What is the difference between wheeling and planishing?",
+   "a": "Wheeling stretches the metal to build crown, while planishing uses lighter, evenly overlapping passes to smooth the surface and remove marks. Most jobs use both, starting with heavier pressure and finishing with a lighter, flatter pass. The pressure screw is what separates the two."
+  },
+  {
+   "q": "Why does my panel go flat or wavy?",
+   "a": "Usually the passes were too heavy or uneven, which stretches one area more than another. Work in overlapping parallel tracks, change direction between sets, and check shape against a template often. Light pressure with more passes is safer than a few heavy ones."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/31v6HJTiEvL._SL500_.jpg"
+}

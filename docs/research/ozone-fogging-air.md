@@ -1,0 +1,12 @@
+# ozone generators, fog machines, electrostatic sprayers, air movers (cluster notes)
+- Ozone generators: EPA says do not run them in occupied spaces. Vent the area before people, pets and plants return. Ozone at levels safe to breathe does little to clean air; use for unoccupied odor treatment only.
+- EPA does not certify air cleaners; mg/h output claims are not tied to a safe room concentration by any federal figure and are not independently verified on marketplace units.
+- Ozone damages rubber, some plastics, elastics and fabrics over repeated exposure; keep run times short and use timers.
+- Ozone is for smoke, mildew and pet odors after source removal; it does not replace cleaning or fixing the moisture problem.
+- Air movers (carpet dryers): centrifugal blowers move air at low angle across a wet surface; CFM headline numbers are free-air figures, and amps and stackability matter on a restoration job.
+- Air movers: axial vs centrifugal, daisy-chain outlets, carry-handle and stackable housing, GFCI and amp draw on one circuit.
+- Fog machines: wattage drives heat-up and output; fog fluid is water-glycol based and must match the machine (do not run oil-based juice).
+- Fog machines need a warm-up of a few minutes; low-lying fog needs chilling and dry ice, not a heated unit alone.
+- Keep fluid reservoirs clean; clogged heat exchanger from residue is the usual failure.
+- Electrostatic sprayers charge droplets so they wrap around surfaces; they need compatible low-viscosity liquid and a label-approved disinfectant; follow the product label for dwell time.
+- Electrostatic sprayers: droplet size and flow rate set coverage speed; battery runtime matters for backpack units.

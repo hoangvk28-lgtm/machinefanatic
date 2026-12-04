@@ -1,0 +1,13 @@
+# hvac service tools (vacuum pumps, recovery machines)
+- Vacuum pump CFM sets evacuation time; 3 to 5 CFM single-stage suits residential and auto AC, 6 to 8 CFM two-stage suits larger systems and commercial work.
+- Single-stage pumps reach roughly 50 to 100 microns on a clean pump; two-stage reach 15 to 35 microns; the rating means nothing with dirty oil.
+- Always judge evacuation with a micron gauge on the system, not the pump dial; the common target is below 500 microns with a decay test, verify against equipment maker spec.
+- Change pump oil after every deep evacuation job when the oil looks milky; contaminated oil raises ultimate vacuum.
+- Use large-bore hoses and remove valve cores; hose restrictions slow evacuation more than pump CFM.
+- Gas ballast and oil sight glass matter on moisture-heavy jobs.
+- A2L refrigerants (R32, R454B) are mildly flammable: pumps and recovery machines should be explicitly rated for A2L, with spark-free components and brushless motors; multi-refrigerant is not the same as A2L-rated.
+- Recovery machine speed depends on cylinder count, compressor design and liquid push-pull method; twin cylinder machines recover faster than single cylinder.
+- Oil-less compressors avoid contaminating recovered refrigerant; check duty cycle and thermal protection.
+- Recovery tanks must be DOT-approved, never filled past 80 percent by weight; a scale is required.
+- Technicians recovering refrigerant must hold EPA 608 certification in the US and use certified equipment.
+- Year-three: replace filter driers, check hose gaskets, store pump capped, change oil.

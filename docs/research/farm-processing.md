@@ -1,0 +1,13 @@
+# farm processing machines (round 65)
+- Honey extractors: tangential holds frames with one face outward; radial holds frames like wheel spokes and extracts both sides without flipping. Most small extractors are tangential.
+- Frame count labels like 4/8 mean 4 deep or 8 shallow/medium frames; match hive count: roughly 2 to 4 frames for 1 to 4 hives, 8 for larger.
+- Balance: load frames of equal weight opposite each other; uneven loads shake the machine. Ramp speed slowly to avoid blowing out comb.
+- Uncap frames first; warm honey (about 90 F) spins easier; stand and bolt-down matter for bigger drums.
+- Hammer mills: screen size sets final grind (e.g. 3 to 10 mm); throughput falls as screen gets finer; moisture above roughly 14 percent grain clogs screens.
+- Hammer mill feed must be free of stones and metal; sparks and wear on hammers; wear parts are hammers and screens.
+- Herb or grain mills at 1 to 2 kW run on 110V; stone/rock crushers are a different machine, do not confuse them.
+- Corn shellers: dry shelled corn needs moisture around 15 to 20 percent for clean shelling; very dry or very wet kernels crack; bladeless designs tear less.
+- Feed mixers: tumble or ribbon; fill about 60 to 70 percent; liquid additions (molasses, oil) need a wet-capable mixer; mixing time a few minutes.
+- Egg washers: use water warmer than the egg (about 90 to 110 F) so pores do not draw in bacteria; wash then dry; washed eggs lose bloom so refrigerate them.
+- Brush egg washers need sanitizing cycle; rollers wear; capacity claims per hour assume uniform eggs.
+- Never wash eggs with cold water; check local rules on selling washed eggs.

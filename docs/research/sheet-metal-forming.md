@@ -1,0 +1,15 @@
+# sheet metal forming (slip rolls, bead rollers, english wheels, 3-in-1, shears, nibblers, tube notchers, arbor presses)
+- Slip roll: three rollers bend flat sheet to cylinders and cones; width and gauge are the key specs, gauge ratings are for mild steel, stainless and aluminum need derating.
+- Three-roll slip rolls leave a flat unrolled lead edge of roughly an inch; pre-bend or leave trim allowance.
+- Removable top roller lets you slide off a finished closed cylinder; wire grooves roll hems around wire.
+- Bead roller: ribs stiffen panels; throat depth sets max distance from edge; tooling (die sets, step sizes) matters as much as the frame; hand crank vs motor drive with foot pedal.
+- Tubing bead rollers (vise-mounted, 5/8 in OD and up) only roll a retaining bead on pipe ends for silicone couplers on intake and intercooler piping.
+- English wheel: stretches metal between a flat upper wheel and a crowned anvil to form compound curves; throat depth limits panel width roughly 2x; frame rigidity and wheel alignment control quality.
+- Benchtop English wheels suit motorcycle tanks and patch panels; full-size stand-mounted wheels suit fenders and hoods.
+- 3-in-1 machines: shear, box-and-pan brake and slip roll in one frame; each function is a compromise, capacity is for mild steel at rated width, rolling is limited to small diameter.
+- Throatless shears: leverage-driven, cut straight and curved lines in any sheet width; 14 ga mild is typical limit; blade gap and handle length matter; they curl the offcut.
+- Electric nibbler: punches a small slot and leaves a narrow chip strip, no heat, minimal distortion; good for corrugated and curved cuts; shear leaves one long curl and cuts faster.
+- Electric shears: double-cut heads waste a thin strip but keep the sheet flat; swivel head helps curves; cordless platform choice matters.
+- Tube notchers: hole-saw based notchers cut fishmouth joints for roll cages; check tube OD range, angle range and that the hole saw size matches tube OD; clamp rigidity prevents chatter.
+- Arbor press: a rack-and-pinion lever press for bearings, bushings and broaching; tonnage rating is maximum at the end of the lever; ram alignment and stroke height matter more than headline tonnage.
+- Year-three: oil rollers and gears, keep wheels rust free, check set screws, replace worn die bushings.

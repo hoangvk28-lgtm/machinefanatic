@@ -1,0 +1,15 @@
+# Deep well, rainwater, solar pumps and UV sterilizers research
+- Submersible pumps provide lift, not pressure: pick by total dynamic head (static lift from water level plus friction loss plus pressure needs, 1 psi = 2.31 ft of head) at your required GPM from the pump curve.
+- Use depth to water and pumping level, not total well depth; keep the pump above the well bottom to avoid sand; a 4 inch pump body needs 4 inch or larger casing.
+- A pump that moves more than the well yields will run dry; a pressure tank and pressure switch plus a control box matter for 2-wire vs 3-wire pumps. 3-wire motors need a control box; 2-wire have the start components in the motor.
+- Pump max head figures are shut-off head; real delivery at useful flow is far lower. Compare 1 HP at 207 ft vs 3 HP at 640 ft head quoted for lineups.
+- Stainless steel bodies resist corrosion; sand and gravel wear impellers; a drop pipe, torque arrestor and safety rope are needed; use a pitless adapter.
+- Convertible jet pumps work from 0 to 90 ft (shallow single pipe to 25 ft; two pipe deeper) and sit above ground, are easier to service but lose capacity with depth.
+- Rain barrel pumps are submersible transfer pumps (500 to 1,050 GPH class) good for watering cans and hoses, not high pressure; pressure booster or diaphragm pumps need a tank feed and on-demand switch.
+- Utility pumps leave a small water layer; they are not rated for potable use unless stated; filter rainwater before house use because roof debris and bird droppings carry contamination.
+- Rainwater collection: first-flush diverter, screen the inlet, keep tanks closed to mosquitoes.
+- Solar well pumps run DC (12V or 24V) at low flow (about 1.6 to 3.2 GPM) with max lift about 230 ft; flow drops with head and with cloud; a battery and controller smooth the supply; panel wattage should exceed pump draw.
+- Solar fountain pumps (1.5 to 25 W) are for decorative water, not irrigation; dry-run protection saves the impeller.
+- Whole-house UV: dose target 40 mJ/cm2 (NSF/ANSI 55 Class A); size to peak flow; lamp life about 9,000 hours (about 1 year) for mercury lamps; LED UV claims much longer life; needs 5 micron pre-filter and clear water; power must stay on during use; UV kills microbes but does not remove chemicals.
+- Quartz sleeve fouls with hardness minerals; wipe annually; some units have flow sensors and auto shutoff.
+- Portable UV pens (SteriPen) need clear water, stirring, a charged battery; treat 1 liter in about 90 seconds for Opti models.

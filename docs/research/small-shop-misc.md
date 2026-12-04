@@ -1,0 +1,11 @@
+# brake bleeders, oil extractors, paint mixers, line stripers, sharpeners (cluster notes)
+- Brake bleeders: vacuum draws fluid through the bleeder screw and can pull air past threads; pressure bleeders push fluid from the master cylinder and avoid that. One-way check-valve kits are the cheapest one-person method.
+- Brake fluid is hygroscopic and strips paint; match DOT type and keep reservoir topped during a bleed so air is not introduced.
+- Master cylinder adapters must fit the reservoir cap; check coverage for your vehicle.
+- Oil extractors: dipstick-tube extraction avoids lifting the car; pneumatic mode is faster but needs air; electric 12V pumps depend on hose diameter and oil viscosity warmth.
+- Extraction through the dipstick tube leaves some oil in the pan; warm oil flows better; pump suction is limited by hose length and diameter.
+- Paint mixers: stirring without whipping air in matters; hobby paints need vortex or small stirrers, gallon cans need a drill paddle, IBC mixers need long shafts.
+- Line stripers: airless pump pressure, tip size, and gun type define line quality; hand-push cold paint units are for turf and light marking.
+- Airless striper: clean the pump and gun after each use; flush with the right solvent.
+- Lawn mower blade sharpeners: balance the blade after grinding; bench grinder style removes metal fast but can overheat and ruin temper; a 30 degree edge angle is common.
+- Blade sharpening: remove blade, disconnect spark plug, grind equal amounts each side, check balance.

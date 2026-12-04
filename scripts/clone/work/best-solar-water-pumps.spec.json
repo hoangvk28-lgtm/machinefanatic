@@ -1,0 +1,594 @@
+{
+ "guideSlug": "best-solar-water-pumps",
+ "categorySlug": "outdoor-power",
+ "mainKeyword": "solar water pumps",
+ "guideTitle": "Best Solar Water Pumps (2026)",
+ "metaTitle": "Best Solar Water Pumps for Wells and Ponds 2026",
+ "metaDescription": "Six solar water pump kits and pumps compared on voltage, panel watts, flow, lift and well or pond use for off-grid water at a cabin, farm or garden.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "13 min",
+ "expertTake": "The ECO-WORTHY 200W 12V kit is the best complete system for a well because it bundles two panels, a controller and a stainless pump with 230 feet of lift. The 24V kit is the pick for more stable running with a battery bank, and the Antfraer 25W is only for ponds and fountains. Anyone who needs household pressure or heavy irrigation should skip small DC pumps and look at a larger solar pump system or a grid pump.",
+ "introParagraphs": [
+  "A solar water pump runs from sunlight instead of the grid. The panel feeds a DC motor, directly or through a controller and a battery, and the pump lifts water from a well, pond or tank without any fuel or utility bill. It is a good fit wherever power is miles away.",
+  "Flow is small compared with a grid pump, so the design question is how much water you need in a sunny day. Lift, panel size and voltage all trade against flow, and a pump that looks strong on paper can deliver a trickle at the depth of your well."
+ ],
+ "products": [
+  {
+   "id": "B0FK4WH8HL",
+   "rank": 1,
+   "badge": "Best Overall Kit",
+   "name": "ECO-WORTHY 200W 12V Solar Well Pump Kit with Two Panels",
+   "price": "",
+   "specs": [
+    "Two 100W panels",
+    "12V stainless pump",
+    "230 ft lift",
+    "3.2 GPM"
+   ],
+   "specList": [
+    {
+     "label": "Panels",
+     "value": "Two 100W monocrystalline"
+    },
+    {
+     "label": "Pump voltage",
+     "value": "12V DC"
+    },
+    {
+     "label": "Max head",
+     "value": "230 feet"
+    },
+    {
+     "label": "Max flow",
+     "value": "3.2 GPM"
+    },
+    {
+     "label": "Controller",
+     "value": "20A with LCD"
+    }
+   ],
+   "description": "This kit is a ready-made solar well system. It includes two 100 watt monocrystalline panels, a 12 volt stainless steel pump with a 304 housing, a 20 amp charge controller with a clear LCD and the wiring needed to connect them. The pump is rated for up to 230 feet of head and 3.2 GPM of flow.\n\nThe 200 watt array gives the pump headroom, which matters because solar output varies with cloud, angle and season. Compared with the 100 watt kit, it has twice the panel capacity and a more informative controller. Compared with the 24V kit, it is a 12 volt system, so it pairs with a 12 volt battery and runs on lower voltage.\n\nOwnership requires matching the system to your need. Water output is inversely proportional to head and directly related to sunlight, so a 200 foot lift gives a fraction of 3.2 GPM. Keep the panels clean and facing the sun, and add a storage tank so the pump can run when the sun is strong and you can draw water later. Use thick wire for the run from panels to controller to keep voltage drop low. Check cable length against your well depth and the 100 foot maximum submersion where listed.",
+   "bestFor": "Off-grid cabins and farms needing a complete well system.",
+   "pros": [
+    "Two 100W panels give headroom",
+    "12V stainless pump with 230 ft head",
+    "20A controller with LCD readout",
+    "Kit includes the needed wiring"
+   ],
+   "cons": [
+    "Flow of 3.2 GPM is a maximum, not typical",
+    "Output falls sharply at deep lifts"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0FK4WH8HL?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51jl1Eq263L._SL500_.jpg"
+  },
+  {
+   "id": "B0FK566SVC",
+   "rank": 2,
+   "badge": "Best 24V Kit",
+   "name": "ECO-WORTHY 24V Solar Water Pump Kit, 3.2 GPM",
+   "price": "",
+   "specs": [
+    "24V pump",
+    "200W panels",
+    "3.2 GPM",
+    "20A controller"
+   ],
+   "specList": [
+    {
+     "label": "Panels",
+     "value": "Two 100W"
+    },
+    {
+     "label": "Pump voltage",
+     "value": "24V DC"
+    },
+    {
+     "label": "Max flow",
+     "value": "3.2 GPM"
+    },
+    {
+     "label": "Controller",
+     "value": "20A"
+    },
+    {
+     "label": "Cable",
+     "value": "10 ft extension included"
+    }
+   ],
+   "description": "The 24 volt kit pairs a 24 volt submersible pump with a 200 watt panel array and a 20 amp controller. The listing recommends connecting a 24 volt battery to the controller first to make the pump run more steadily, though you can run it without a battery in some setups.\n\nA 24 volt system draws half the current of a 12 volt system at the same power, so wire losses are lower and long cable runs are easier. Compared with the 12 volt kit, it needs a 24 volt battery bank if you want stable operation, which adds cost. Compared with the 100 watt kits, it has more power in reserve.\n\nOwnership centers on the battery decision. Without a battery, the pump runs only in direct sun and its speed follows the sunlight. With a battery, it runs steadily and you can pump on cloudy days. Add a tank, protect the controller from weather and keep the panels clean.",
+   "bestFor": "Larger systems with a 24V battery bank and long cable runs.",
+   "pros": [
+    "24V halves current and wire loss",
+    "200W array has headroom",
+    "Includes controller and extension wire",
+    "3.2 GPM maximum flow"
+   ],
+   "cons": [
+    "Needs a 24V battery for steady running",
+    "More complex than the 12V kit"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0FK566SVC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51NqjQH82BL._SL500_.jpg"
+  },
+  {
+   "id": "B09D7QMRJK",
+   "rank": 3,
+   "badge": "Best Shallow Well Kit",
+   "name": "ECO-WORTHY 100W Solar Submersible Pump Kit, 100 ft",
+   "price": "",
+   "specs": [
+    "100W panel",
+    "12V pump",
+    "100 ft/30 m listing",
+    "Controller included"
+   ],
+   "specList": [
+    {
+     "label": "Panel",
+     "value": "100W"
+    },
+    {
+     "label": "Pump",
+     "value": "12V DC deep well"
+    },
+    {
+     "label": "Lift in listing",
+     "value": "100 ft (30 m)"
+    },
+    {
+     "label": "Includes",
+     "value": "Controller and wiring"
+    },
+    {
+     "label": "Use",
+     "value": "Remote watering"
+    }
+   ],
+   "description": "This all-in-one kit includes a 100 watt panel, a controller and a 12 volt deep well pump, with a listed lift of 100 feet or 30 metres in the title. The listing sells it as a complete solution for remote watering without electric power.\n\nIt is the smaller, simpler sibling of the 200 watt kit. A single 100 watt panel keeps cost down but offers less margin, so the pump will slow in poor light. Compared with the 200 watt kit, you give up capacity and a stronger controller. Compared with the Antfraer, it moves water from a well rather than a pond.\n\nOwnership requires a clear sunny spot and a tank. Mount the panel facing the sun and clean it regularly. The listing notes that the panels are sensitive and must be kept clean and exposed. Use short, thick wires and check the cable length against your well depth.",
+   "bestFor": "Shallow wells and stock tanks with modest water needs.",
+   "pros": [
+    "Complete kit with panel and controller",
+    "100 ft lift listing suits shallow wells",
+    "Lowest panel cost in the kits",
+    "Simple 12V setup"
+   ],
+   "cons": [
+    "One 100W panel limits output in poor light",
+    "Lift is lower than the 230 ft kits"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B09D7QMRJK?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-ZOw1yLSL._SL500_.jpg"
+  },
+  {
+   "id": "B07Q37ZG8H",
+   "rank": 4,
+   "badge": "Best Entry Kit",
+   "name": "ECO-WORTHY 100W Solar Well Pump Kit, 1.6 GPM",
+   "price": "",
+   "specs": [
+    "100W panel",
+    "12V pump",
+    "230 ft max lift",
+    "1.6 GPM"
+   ],
+   "specList": [
+    {
+     "label": "Panel",
+     "value": "100W"
+    },
+    {
+     "label": "Max lift",
+     "value": "230 feet (70 m)"
+    },
+    {
+     "label": "Max flow",
+     "value": "1.6 GPM"
+    },
+    {
+     "label": "Connection",
+     "value": "Direct to panel or via battery"
+    },
+    {
+     "label": "Controller",
+     "value": "Included for battery use"
+    }
+   ],
+   "description": "This kit lists a maximum lift of 230 feet and a maximum flow of 1.6 GPM, with the maker noting that output is inversely proportional to head and directly proportional to sunlight. You can connect the pump directly to the solar panel or add a 12 volt battery and controller.\n\nIts 1.6 GPM maximum is half that of the 200 watt kit, so it is the choice for light duty such as filling a small tank or watering a few animals. Compared with the 100 foot kit, it has the same panel but a higher lift rating. Compared with the 200 watt kit, it costs less but delivers less water.\n\nOwnership is simple. Keep the panels clean and fully exposed to sunlight, and use a tank to store water. Direct connection means the pump runs only when the sun shines, which is fine for tank filling. Check the cable length and submersion depth in the listing.",
+   "bestFor": "Light-duty tank filling and small livestock water.",
+   "pros": [
+    "230 ft maximum lift",
+    "Direct to panel or battery",
+    "100W panel kit",
+    "Simple setup"
+   ],
+   "cons": [
+    "Only 1.6 GPM maximum",
+    "Slow in cloudy weather"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07Q37ZG8H?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-ZOw1yLSL._SL500_.jpg"
+  },
+  {
+   "id": "B073Y8H3LC",
+   "rank": 5,
+   "badge": "Best Pump Only",
+   "name": "ECO-WORTHY 24V 3.2 GPM Deep Well Pump, Pump Only",
+   "price": "",
+   "specs": [
+    "24V, 5A max",
+    "3.2 GPM",
+    "230 ft lift",
+    "100 ft submersion"
+   ],
+   "specList": [
+    {
+     "label": "Voltage",
+     "value": "24V DC, 5A max"
+    },
+    {
+     "label": "Flow",
+     "value": "3.2 GPM (12 LPM)"
+    },
+    {
+     "label": "Max lift",
+     "value": "230 feet (70 m)"
+    },
+    {
+     "label": "Max submersion",
+     "value": "100 feet (30 m)"
+    },
+    {
+     "label": "Casing",
+     "value": "4 inch"
+    }
+   ],
+   "description": "This is the pump alone, with no panels or controller. It is a 24 volt DC unit drawing up to 5 amps with a flow of 3.2 GPM, a maximum lift of 230 feet and a maximum submersion of 100 feet. It fits a 4 inch casing.\n\nBuy it if you already own panels, a battery bank and a controller, or if you are building a custom system. Compared with the 24V kit, you save the cost of the panels but must supply everything else. Compared with the 12V pump, it works at a higher voltage, which cuts wire loss.\n\nOwnership is a build job. Size the panel array so its output exceeds the pump's draw, add a controller and battery for stable running and use proper wire. Check the maximum submersion depth, since placing the pump deeper than 100 feet can damage it.",
+   "bestFor": "Builders who already have panels and a 24V battery bank.",
+   "pros": [
+    "Pump only for custom systems",
+    "24V with a 5A max draw",
+    "230 ft maximum lift",
+    "Fits 4 inch casing"
+   ],
+   "cons": [
+    "No panels or controller",
+    "Needs system design knowledge"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B073Y8H3LC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41VdaqNhEyL._SL500_.jpg"
+  },
+  {
+   "id": "B0HJ2G3WBJ",
+   "rank": 6,
+   "badge": "Best for Ponds",
+   "name": "Antfraer 25W Solar Pond Pump, 320 GPH",
+   "price": "",
+   "specs": [
+    "25W panel",
+    "320 GPH",
+    "7 nozzles",
+    "Dry-run protection"
+   ],
+   "specList": [
+    {
+     "label": "Panel power",
+     "value": "25W"
+    },
+    {
+     "label": "Flow",
+     "value": "320 GPH adjustable"
+    },
+    {
+     "label": "Nozzles",
+     "value": "7 interchangeable"
+    },
+    {
+     "label": "Protection",
+     "value": "Dry-run shutoff"
+    },
+    {
+     "label": "Use",
+     "value": "Ponds and fountains"
+    }
+   ],
+   "description": "The Antfraer is the one pond and fountain pump here, with a 25 watt solar panel, a 320 GPH adjustable flow and seven interchangeable nozzles. Dry-run protection shuts it off when the water level drops.\n\nIt is a different tool from the well kits: it moves water in a loop for aeration and decoration, not up a well. At 320 GPH it moves much more water than the 3.2 GPM well pumps, but with almost no lift. Compared with the ECO-WORTHY kits, it cannot pump uphill or from a well.\n\nOwnership is easy. Place the panel in full sun, clean the pump intake and rinse the nozzles. Remove it before freezing weather.",
+   "bestFor": "Ponds, water features and fountains.",
+   "pros": [
+    "320 GPH adjustable flow",
+    "Seven nozzles",
+    "Dry-run protection",
+    "25W panel in the box"
+   ],
+   "cons": [
+    "Not for wells or lift",
+    "Low head"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0HJ2G3WBJ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/611i6qLOvnL._SL500_.jpg"
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Flow versus lift",
+   "explanation": "Solar pumps trade flow for lift. The ECO-WORTHY pumps list a maximum of 3.2 GPM at 230 feet of head, but you never get both at once. At the full 230 feet of lift, the flow falls to a trickle; at 50 feet it approaches the maximum. Know your static level and friction losses before you choose. A rough planning figure: a pump moving 2 GPM through five good sun hours delivers about 600 gallons, minus losses, so compare that with a herd's daily drinking needs, which for a cow in summer can approach 15 to 20 gallons per head. Build in a margin so a cloudy week does not leave the tank dry."
+  },
+  {
+   "criterion": "12V or 24V",
+   "explanation": "A 24 volt pump draws half the current of a 12 volt pump at the same power, so cable and controller losses are smaller. A 12 volt system suits short runs and simple setups; a 24 volt system suits longer runs and larger arrays but needs a 24 volt battery for steady operation. Remember that the 12 volt and 24 volt kits are not interchangeable, and swapping panels between them is a mistake that burns controllers. Ask which one your existing batteries and inverter use before buying, and keep every part of one system at the same nominal voltage."
+  },
+  {
+   "criterion": "Panel wattage and sun",
+   "explanation": "A 100 watt panel gives the pump limited power in poor light, while two 100 watt panels, as in the 200 watt kit, give margin. Solar output varies with season and clouds, so size panels above the pump's peak draw and allow for dirty glass. Panels should face true south in the northern hemisphere at a tilt close to your latitude for year-round use, steeper in winter if you rely on the pump then. Even partial shade from a post or branch on one cell can cut output a lot, so clear the site first."
+  },
+  {
+   "criterion": "Direct drive or battery",
+   "explanation": "Direct-drive systems run only when the sun shines, with speed following light. A battery and controller allow steady operation and night pumping but add cost and maintenance. For tank filling, direct drive plus a storage tank is often enough. Where wells are deeper than a few hundred feet, solar DC pumps hit their limit and a positive displacement or AC helical pump on a larger array becomes the sensible option. Treat the listed 230 foot maximum as a ceiling and plan for a working lift well below it."
+  },
+  {
+   "criterion": "Storage tank",
+   "explanation": "Because flow is low, a storage tank lets you pump all day and draw water at a higher rate in the evening. Size the tank to your daily use, and add a float to stop the pump when full. A float switch in the storage tank prevents overflow and also saves wear, since the pump stops instead of fighting a full line. Pair it with a check valve at the top of the well pipe so water does not drain back each time the sun sets."
+  },
+  {
+   "criterion": "Well fit and cable length",
+   "explanation": "Check casing diameter, the maximum submersion depth, and the cable length. The 24V pump lists a maximum submersion of 100 feet and fits a 4 inch casing. A longer cable adds resistance, so use thick wire. For the cable, use the gauge the maker lists for the run length and keep joints sealed with waterproof connectors. A loose or corroded joint in the well is the single most common cause of a solar pump that suddenly stops."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Max head",
+   "meaning": "The highest lift the pump can create at zero flow. Real lift at useful flow is lower.",
+   "watchFor": "The ECO-WORTHY pumps list 230 feet."
+  },
+  {
+   "spec": "GPM",
+   "meaning": "Gallons per minute at the best point. It falls with lift and with weak sun.",
+   "watchFor": "Kit flow ranges from 1.6 to 3.2 GPM."
+  },
+  {
+   "spec": "Controller amps",
+   "meaning": "The current rating of the charge controller. It must exceed panel current.",
+   "watchFor": "The 200W kits list a 20 amp controller."
+  },
+  {
+   "spec": "Max submersion",
+   "meaning": "The deepest the pump can sit underwater. Deeper placement can crush seals.",
+   "watchFor": "The 24V pump lists 100 feet."
+  },
+  {
+   "spec": "Dry-run protection",
+   "meaning": "A feature that shuts the pump off if water is not present. It prevents overheating.",
+   "watchFor": "The Antfraer lists it."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "System completeness",
+   "description": "We favoured kits with panels, controller and wiring, such as the 200W ECO-WORTHY, over pump-only listings. Where listings differ on panel count, we compared the whole bundle."
+  },
+  {
+   "title": "Flow and lift",
+   "description": "Stated maximum flow and head, from 1.6 to 3.2 GPM and 230 feet, were compared. Real flow depends on sun and lift, so we treated maximum figures as ceilings."
+  },
+  {
+   "title": "Voltage",
+   "description": "12V and 24V options were compared for wire loss and battery needs. The pump-only listing was judged as a component, not a system."
+  },
+  {
+   "title": "Panel margin",
+   "description": "One 100W panel was weighed against two for reliability in poor light. We noted the extra cost of a battery bank where a kit recommends one."
+  },
+  {
+   "title": "Use fit",
+   "description": "Wells and ponds were kept separate. The pond pump was ranked separately because its job is different."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Water Source",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Deep well, off-grid",
+      "ECO-WORTHY 200W kit",
+      "Two panels and 230 ft lift"
+     ],
+     [
+      "Shallow well",
+      "ECO-WORTHY 100W 100 ft",
+      "Complete small kit"
+     ],
+     [
+      "Light tank filling",
+      "ECO-WORTHY 100W 1.6 GPM",
+      "Entry kit"
+     ],
+     [
+      "Existing 24V system",
+      "ECO-WORTHY 24V pump",
+      "Pump only"
+     ],
+     [
+      "Pond or fountain",
+      "Antfraer 25W",
+      "Dedicated pond pump"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest spend, pond",
+      "Antfraer 25W",
+      "Low tier"
+     ],
+     [
+      "Pump only",
+      "ECO-WORTHY 24V pump",
+      "Mid-low tier"
+     ],
+     [
+      "Entry kit",
+      "ECO-WORTHY 100W 1.6 GPM",
+      "Mid tier kit"
+     ],
+     [
+      "Mid kit",
+      "ECO-WORTHY 100W 100 ft",
+      "Mid-high tier"
+     ],
+     [
+      "Top kits",
+      "ECO-WORTHY 200W and 24V",
+      "Highest tiers"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "12V vs 24V",
+   "cards": [
+    {
+     "label": "12V",
+     "text": "Simple, works with common 12V batteries and short runs. The 200W and 100W kits use it."
+    },
+    {
+     "label": "24V",
+     "text": "Half the current, so less wire loss over long runs. Needs a 24V battery. The 24V kit and pump use it."
+    }
+   ],
+   "note": "12V for simplicity; 24V for long cable runs."
+  },
+  {
+   "subheading": "By Panel Setup",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Direct to panel",
+      "ECO-WORTHY 100W 1.6 GPM",
+      "Direct connection allowed"
+     ],
+     [
+      "Battery bank",
+      "ECO-WORTHY 24V kit",
+      "24V controller"
+     ],
+     [
+      "Cloudy region",
+      "ECO-WORTHY 200W kit",
+      "Two panels"
+     ],
+     [
+      "Custom build",
+      "ECO-WORTHY 24V pump",
+      "Pump only"
+     ],
+     [
+      "Pond sun",
+      "Antfraer 25W",
+      "Own panel"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Off-Grid Livestock Water Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Enough daily water, a tank with a float and a system that keeps working on cloudy days. Plan for peak summer demand."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The ECO-WORTHY 200W kit is the best livestock system; the 100W kits suit small herds."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You need steady water on cloudy days or have a deep well. The 200W and 24V kits earn it."
+    },
+    {
+     "label": "Save if",
+     "text": "You fill a tank in sun. A 100W kit is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the panels",
+   "interval": "Every month",
+   "why": "Dust and bird droppings cut output. Wipe with water and a soft cloth. Do it early in the morning to avoid thermal shock on hot glass."
+  },
+  {
+   "task": "Check wiring and connectors",
+   "interval": "Every season",
+   "why": "Corroded connectors cause voltage drop. Clean and seal them. Replace any connector with green or white crust rather than cleaning it."
+  },
+  {
+   "task": "Inspect the controller",
+   "interval": "Every season",
+   "why": "Check the display and terminals. A failed controller can drain a battery. Check the display for error codes and clean dust from the vents."
+  },
+  {
+   "task": "Check the battery",
+   "interval": "Every few months",
+   "why": "Battery health decides night and cloudy-day pumping. Test the voltage after a rest period to see how it holds."
+  },
+  {
+   "task": "Pull and inspect the pump",
+   "interval": "Every few years",
+   "why": "Sediment wears seals. Clean the intake and inspect the cable. Replace the cable if the jacket shows cracks or abrasion."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much water will a solar pump deliver?",
+   "a": "It depends on sun and lift. A 3.2 GPM pump gives up to about 190 gallons per hour at low head in strong sun, but far less at 200 feet. Estimate daily water by sun hours. Doing a bucket test at the tank tells you the real flow, which is usually well below the listing."
+  },
+  {
+   "q": "Do I need a battery?",
+   "a": "Not always. Direct-drive pumps run only in daylight, which suits tank filling. A battery gives steady flow and night pumping. Adding panels later is possible if the controller has spare current capacity, so check its limits first."
+  },
+  {
+   "q": "Can a solar pump supply a house?",
+   "a": "Not usually. These pumps give low flow and no pressure. For a house, use a larger solar system or a grid pump. Dirty glass can cost 10 percent or more of output, so a quick monthly rinse pays off."
+  },
+  {
+   "q": "How long do the panels last?",
+   "a": "Panels often last decades. Pumps and controllers wear faster, so plan to replace those. A shade-free site matters more than a larger panel in a bad spot."
+  },
+  {
+   "q": "Can I run it on a generator?",
+   "a": "Only if the controller or power supply matches the pump voltage. Check the maker's instructions. Mark the cable at the wellhead so you can confirm the pump depth the next time you pull it."
+  },
+  {
+   "q": "What about winter?",
+   "a": "Pull pumps from ponds before freezing and protect exposed pipes. Panels work in cold but produce less in short days. Pumps left in a freezing pond crack their housings, so remove them in late autumn."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/51jl1Eq263L._SL500_.jpg"
+}

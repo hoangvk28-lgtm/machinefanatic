@@ -1,0 +1,15 @@
+# commercial kitchen machines (round 65)
+- Pressure fryers cook in oil plus the steam released by the food; sealed lid holds roughly 8 to 12 PSI so oil can run lower (about 300 to 350 F) and chicken stays juicy.
+- Size by batch: 16L tank holds 3 to 5 chickens basket; frequency of batches matters more than tank volume.
+- Never open lid until pressure gauge reads zero; weighted valve, relief valve and gauge are the three safety layers; check sealing ring yearly.
+- Oil filtration daily extends oil life; thermostat accuracy drifts, verify with a probe thermometer.
+- 110V 3kW units trip shared 15A circuits; need dedicated 20A circuit. 220V units heat faster but need a proper outlet.
+- Conveyor toasters are rated in slices per hour at a given belt speed; real output depends on thickness and belt speed setting; bun and thin bread throughput differs.
+- Belt width and opening height decide whether thick bagels or sandwich bread pass; check slot height.
+- Warmers hold food already at serving temperature; they do not reheat cold food. Safe hold temperature is above 140 F.
+- Soup kettles: inset (insert) plus water bath or direct heated well; direct-heat units scorch thick soups if not stirred; adjustable thermostat range matters.
+- Vegetable cutters: output in lb/h depends on cut thickness; conveyor belt feed handles long items (scallions, carrots), pusher hopper handles round items.
+- Juicers: centrifugal fast but lower yield and foam; masticating slow, higher yield; orange auto-squeezers need uniform fruit size.
+- Pizza dough presses: heated plates (hot press) relax gluten; cold presses need rested dough; sheeters need 2 to 3 passes for thick dough.
+- Stainless grade 201 vs 304: 304 resists corrosion better with acidic food; check listing.
+- Commercial use in a licensed kitchen may require NSF or ETL listing; most budget imports lack it.

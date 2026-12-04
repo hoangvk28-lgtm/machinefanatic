@@ -1,0 +1,13 @@
+# ATV and UTV sprayers and spreaders research
+- ATV sprayers run a 12V diaphragm pump off the vehicle battery; flow is 1.0 to 2.2 GPM for spot sprayers and 2.2 to 5.5 GPM for boomless or boom setups. Pressure around 60 to 70 PSI max.
+- Tank weight: water is about 8.3 lb per gallon, so a 25 gallon tank adds over 200 lb of load; check the rack and hitch rating of the ATV and keep the load low and forward over the rear axle.
+- Spot sprayers with a hose and gun suit targeted weeds and fence lines; boomless nozzles cover 10 to 40 ft swaths with uneven edge rates; booms give even coverage.
+- Chemical compatibility: Viton seals resist herbicides; plain EPDM suits water and some fertilizers. Rinse the pump and lines after each use, and winterize with RV antifreeze to avoid cracked diaphragms.
+- Strainer on the suction side prevents nozzle clogs; clean it often. Wettable powders settle without agitation.
+- Calibrate: measure ground speed, swath width and flow to find gallons per acre; walking speed vs ATV speed changes the rate.
+- Wiring: use fused leads and a switch; the pump pulls about 5 to 8 amps; a weak battery lowers pressure.
+- Broadcast spreaders for ATVs: 12V motor spins a spinner plate; hopper capacity 80 to 200 lb; spread width 10 to 30 ft depending on material and speed.
+- Material matters: fine seed throws shorter than granular fertilizer; rock salt and ice melt corrode; rinse and dry the hopper and rinse the spinner after salt.
+- Rain covers keep fertilizer from caking; feed gate setting must be tested on a tarp for rate; adjustable gates vary by material density.
+- Hitch (2 inch receiver) mount is easy but hangs the load behind the axle; rack mount sits higher and can overload racks; stay within the rack's rated weight.
+- Overlap passes by about 10 to 20 percent; ground speed consistency drives even coverage.

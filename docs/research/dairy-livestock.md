@@ -1,0 +1,12 @@
+# dairy and livestock machines (round 65)
+- Milker parts: vacuum pump, pulsator, claw/cluster, teat-cup liners, milk bucket. Pulsation alternates vacuum and rest so the teat is massaged.
+- Typical working vacuum: about 12 to 15 inHg goats, 12 to 15 inHg cows (roughly 40 to 50 kPa); too high causes teat damage and mastitis risk. Check for adjustable regulator and gauge.
+- Pulsation about 50 to 60 per minute for cows, 80 to 90 for goats in commercial standards; many budget units run 40 to 60 or oddly labelled ranges, so check the claim.
+- Liners wear out and should be replaced about every 1,000 to 1,500 milkings or yearly; worn liners slip and spread bacteria.
+- Cleaning: rinse with cool water, wash with hot detergent water, sanitize; bucket and hose care decides milk quality.
+- Cream separators: centrifugal disk stack; milk should be warm (about 90 to 100 F, body temperature) for best separation; cold milk clogs and gives poor skim.
+- Cream separator disk stack must be reassembled in exact order; cream screw adjusts fat content.
+- Sheep shears: comb and cutter, tension spring; too tight overheats, too loose chatters. Oil blades often. Always keep sheep dry; wet wool dulls blades.
+- Sheep shears 13 tooth cutter standard; combs for wool vs heavy breeds; hanging (motor on frame) shears vs handpiece motor.
+- Horse clippers: T-84 blade is a common general blade; #10 blade for close body clip; heavy coats need rotary or heavy duty clippers; pet clippers overheat on horse coat.
+- Clipper overheating: clean vents, check blade tension, cool blade with spray; cordless run time matters for a full body clip.

@@ -1,0 +1,15 @@
+# Power brooms, flame weeders, ice augers, stock tank heaters research
+- Handheld gas power brooms use a 2-stroke 52cc engine (about 2.3 hp, 1.7 kW) driving a rotating nylon brush; they need a fuel/oil mix, are loud, and suit artificial turf, gravel and decks. Electric turf brooms are quieter but weaker on wet debris.
+- Walk-behind gas sweepers (Stark style 31 inch with a 7 hp engine) cover driveways and lots; brush wear is the main ongoing cost; for turf a brush too stiff will tear fibers.
+- Artificial turf: use a soft nylon brush, sweep against the pile, and never sweep wet infill; avoid metal bristles.
+- Flame weeders burn weeds by heating plant cells until they burst; they do not need to char the plant. A quick pass at a slow walking pace is enough; roots of perennials survive and regrow.
+- Propane torch output ranges 24,000 to 500,000 BTU (some listings claim 1,000,000+); big BTU ratings need a large tank and a high-flow regulator, and 20 lb tanks can freeze up at high draw. Hose length 10 ft typical.
+- Fire safety: keep a hose or extinguisher nearby; avoid dry grass, mulch, wood fences and drought periods; never use near gas lines or on windy days; check local burn bans.
+- Regulator and hose: use a CSA or UL rated regulator, soap-test for leaks, store the tank upright outside.
+- Ice augers: 8 inch is the common size for panfish and walleye; 10 inch suits larger fish and easier fish landing but needs more torque. Electric lithium augers drill dozens of holes per charge; cold cuts battery capacity noticeably, so keep batteries warm.
+- Auger bit: steel blades hold edge longer; replace dull blades to avoid stalls; drill-adaptive bits need a high-torque drill with a side handle and stabilizer arm.
+- Never lay an auger bit tip onto a hard floor; blades dull and chip; cover blades in transport.
+- Stock tank de-icers: wattage 250 to 1,500 W; sized by tank volume, climate and wind. Floating units suit top-down freezing; submersible and drain plug units hide the cord.
+- A thermostat cuts power above roughly 35 to 40 F water and ambient; check that the cord is grounded and use a GFCI outlet; chewing animals can bite cords, so protect the cord with conduit or a guard.
+- Plastic and rubber tanks: use a unit rated for plastic or one with a guard so the hot body does not melt the tank; drain-plug versions need the right plug size.
+- Long thin extension cords drop voltage and heat; use a heavy-gauge outdoor cord; keep plugs out of water.

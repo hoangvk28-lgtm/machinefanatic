@@ -1,0 +1,14 @@
+# Tractor 3-point and PTO implements research
+- Match implement to PTO horsepower, not engine horsepower; PTO hp is typically 10 to 15 percent below engine hp. Use the maker's stated PTO range as the deciding number.
+- Category 1 hitch is the compact and sub-compact tractor standard (about 20 to 45 PTO hp); Category 0 is for the smallest sub-compacts; Category 2 starts around 40 to 100 hp. Always check the tractor manual.
+- Standard PTO runs 540 rpm; shaft needs correct length at full lift and full extension so it does not bottom out or pull apart; shaft shields must stay in place.
+- Rough cutter rule: about 20 PTO hp for a 5 ft rotary cutter and 30 PTO hp for a 6 ft; a cutter wider than the tractor rear track makes tire tracks and tips on slopes.
+- Rotary tillers: 4 or 6 tines per flange; more tines gives finer tilth but needs more lift capacity and PTO power. Stated depth usually needs several passes; skid shoes and the top link set depth.
+- Gearbox quality matters most; cast iron gearbox and chain-drive versus gear-drive are the main build splits. Gearbox oil level checks before every season.
+- Shear bolt or slip clutch on the PTO shaft protects the gearbox from rock strikes; keep spare shear bolts of the correct grade; never substitute a harder bolt.
+- Rotary cutter (brush hog) swings blades by centrifugal force, shatters brush up to about 2 to 3 inches thick; flail mowers shred finer, throw less and suit ditches and roadsides but cost more in blade upkeep.
+- Slip clutch needs loosening and re-tightening after storage so friction discs do not seize.
+- Offset flail ditch mowers move the cutter sideways of the tractor line to reach banks.
+- Post hole diggers: auger sizes 6, 9, 12 inch; torque through a gearbox; digging depth limited by auger length (about 48 inches typical); raise often to clear spoil.
+- PTO generators: output limited by PTO hp (about 1.5 to 2 hp per kW delivered); run at 540 rpm with a governed tractor throttle; frequency 60 Hz depends on holding steady rpm, so use a tractor with good rpm hold; use a proper transfer switch and never backfeed.
+- Single-phase 120/240V output; check starting watts for motors; ground the frame.
