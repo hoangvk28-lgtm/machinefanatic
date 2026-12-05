@@ -876,3 +876,14 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Review items: sausage-stuffers-under-100 (manual crank stuffers kept as machines), transfer-pumps-under-200 (2 water + 2 12V fuel pumps). Lineup overlap with the parent non-cap guide kept (budget subset): vinyl-cutting-machines 4/5, drywall-screw-guns 4/5, electric-hot-pots 4/6, beverage-refrigerators, snow-cone-machines, metal-detectors-under-100, gas-post-hole-diggers, cut-off-saws, portable-band-saws 3 each.
 - Lean brief fix: the "4-product guide: add a 7th buyingCriteria" line contradicted selfcheck (exactly 6). Rewritten, plus a note that writers draft 2,000 to 2,800 words at the bracket budgets.
 - Checks: neardup 0, audit ok on 116, no 【, 4-word openers max 1, tsc + build (see commit).
+
+### Prefilter skips (2026-12-05)
+| Skipped slug | Reason |
+|---|---|
+| best-hollow-chisel-mortisers-under-500 | prefilter: only 2 distinct items match price <= 500 after extra searches |
+
+## Round 72 (2026-12-05): 50 under-N budget guides (2 Sonnet writers)
+- 62 invented `-under-N` topics (scripts/clone/r72-topics.txt), neardup 0. Prefilter skip: hollow-chisel-mortisers-under-500. Coordinator skips: knitting-machines-under-200 (hand-crank looms), post-drivers-under-300 (manual pounders and false hits), cordless-rivet-guns-under-200 (2 of 3 the same listing).
+- Writers: A r72a.txt (27/31), B r72b.txt (23/27). Writer skips: atv-spreaders-under-200 and mosquito-foggers-under-100 (all real units already in the parent guide), pond-skimmers-under-200, rebar-cutters-under-300 (manual only), metal-cutting-circular-saws-under-200 (2), electric-nibblers-under-150 (same 3 as parent), pipe-threaders-under-300 (1), knife-belt-grinders-under-500 (2).
+- Review items: spot-welders-under-300 (2 of 5 are MIG welders with a spot mode, stated), air-scrubbers-under-300 (2 home air cleaners, labelled), wood-stoves-under-1000 (2 tent stoves, camping only), core-drills-under-300 (1 magnetic drill, steel only), electric-concrete-mixers-under-400 (2 paddle mixers), wall-chasers-under-300 (inflated wattage claims called out). 3-product: cordless-grease-guns-under-150, cordless-ratchets-under-100. Parent overlap kept: water-distillers-under-200 4/6 with best-water-distillers.
+- Checks: neardup 0, audit ok on 50, no 【, repeat.mjs clean, openers max 1.

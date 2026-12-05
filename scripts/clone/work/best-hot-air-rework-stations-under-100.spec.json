@@ -1,0 +1,595 @@
+{
+ "guideSlug": "best-hot-air-rework-stations-under-100",
+ "categorySlug": "power-tools",
+ "mainKeyword": "hot air rework stations under 100",
+ "guideTitle": "Best Hot Air Rework Stations Under $100 (2026)",
+ "metaTitle": "Best Hot Air Rework Stations Under $100 (2026)",
+ "metaDescription": "Six hot air rework stations at or under $100, from 2-in-1 soldering combos to a palm-sized gun, compared on airflow control, memories and nozzles.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "expertTake": "The YIHUA 8786D-I is the pick for most benches because it pairs a PID hot air gun with a soldering iron and ten tips in one box. The WEP 858D is the value choice if you only need hot air and want adjustable airflow with auto standby. Anyone reworking large BGA chips weekly should step up to a preheater and a higher-power station.",
+ "introParagraphs": [
+  "A rework station heats a part from above with a stream of controlled hot air, so you can lift a surface-mount chip, a connector or a shrink sleeve without touching it with a tip. The core job is thermal control: enough heat to melt the solder on every pin at once, and low enough airflow that small resistors do not blow off the board.",
+  "Under the cap, you are choosing among separate hot air guns, palm-sized units and 2-in-1 combos that add a soldering iron. Listing prices move, so the cap reflects Amazon listing prices when this guide was updated. The numbers that matter are temperature range, airflow adjustment, PID or closed-loop control and how many nozzles come in the box."
+ ],
+ "products": [
+  {
+   "id": "B07SCPZJYS",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "YIHUA 8786D-I 2-in-1 Hot Air Rework and Soldering Station, 10 Tips",
+   "amazonUrl": "https://www.amazon.com/dp/B07SCPZJYS?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51KWqnIjiHL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "2-in-1 station",
+    "PID control",
+    "10 solder tips",
+    "4 hot air nozzles"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Soldering iron plus hot air gun"
+    },
+    {
+     "label": "Control",
+     "value": "PID temperature control"
+    },
+    {
+     "label": "Solder tips",
+     "value": "10 included"
+    },
+    {
+     "label": "Nozzles",
+     "value": "4 hot air nozzles"
+    },
+    {
+     "label": "Use",
+     "value": "SMD and through-hole repair"
+    }
+   ],
+   "description": "The 8786D-I is a dual-station that combines a hot air gun and a soldering iron in one cabinet, and that is why it leads. A bench that handles both through-hole joints and SMD chips needs only one footprint and one power cord, and ten tips plus four nozzles come in the box. PID temperature control holds the setpoint steadier than simple thermostat control, which matters when lead-free solder needs a narrow window.\n\nThe compromise is that a 2-in-1 shares a cabinet and a power supply, so thermal performance is lower than that of separate stations. The iron is adequate for general work and the hot air gun suits small SMD parts, but neither is as strong as a dedicated unit. Compared with the WEP 858D, it adds an iron and tips, and compared with the 959D it trades a single-purpose gun for versatility.\n\nCalibrate the temperature display against a thermocouple if you need precision, and keep nozzles matched to the part size. Replace the iron tip when it pits, and clean the hot air filter if airflow weakens. It makes a good first station for a hobbyist or a small repair bench.",
+   "bestFor": "Hobbyists and small repair benches that need an iron and a hot air gun.",
+   "pros": [
+    "Iron and hot air gun in one cabinet",
+    "PID control holds temperature steadily",
+    "Ten tips and four nozzles in the box",
+    "Handles SMD and through-hole work"
+   ],
+   "cons": [
+    "Shared cabinet limits peak power",
+    "Dedicated stations perform better",
+    "Included tips vary in quality"
+   ]
+  },
+  {
+   "id": "B0BXN5JD3T",
+   "rank": 2,
+   "badge": "Best Hot Air Only",
+   "name": "WEP 858D Hot Air Rework Station, Adjustable Airflow, Auto Standby",
+   "amazonUrl": "https://www.amazon.com/dp/B0BXN5JD3T?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51xb-eB0vrL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "Hot air only",
+    "Adjustable airflow",
+    "Auto standby",
+    "Digital display"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Hot air gun station"
+    },
+    {
+     "label": "Control",
+     "value": "Digital temperature display"
+    },
+    {
+     "label": "Airflow",
+     "value": "Adjustable air volume"
+    },
+    {
+     "label": "Safety",
+     "value": "Auto standby in holder"
+    },
+    {
+     "label": "Heating",
+     "value": "Fast heat-up to set temperature"
+    }
+   ],
+   "description": "The WEP 858D is a straightforward hot air station with a digital display, adjustable airflow and auto standby. The ability to adjust airflow independently of temperature is the key feature for SMD work, since high airflow blows small components off the board while low airflow can fail to heat a large part evenly. Auto standby cuts the heater when the gun sits in the holder, which extends the life of the element.\n\nIt does not include a soldering iron, so you need a separate one for through-hole work. Compared with the 8786D-I, it focuses on one job, and compared with the 8858-V it is a full-size station with more airflow control. Stability depends on its control circuit, which is thermostat based on this class of tool.\n\nKeep the nozzle clean, use a sensible airflow for each part and let the gun cool before switching off. Replace the filter if airflow weakens. It is a good, simple choice for hot air jobs.",
+   "bestFor": "Benches that already have an iron and want a dedicated hot air gun.",
+   "pros": [
+    "Adjustable airflow protects small parts",
+    "Auto standby saves the element",
+    "Digital display shows set and actual",
+    "Simple, focused design"
+   ],
+   "cons": [
+    "No soldering iron included",
+    "Less temperature stability than PID",
+    "Few accessories in the box"
+   ]
+  },
+  {
+   "id": "B0BWJPTBNZ",
+   "rank": 3,
+   "badge": "Most Compact",
+   "name": "WEP 8858-V Compact Hot Air Rework Kit, 3 Nozzles",
+   "amazonUrl": "https://www.amazon.com/dp/B0BWJPTBNZ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41unMKteB+L._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "Palm-sized body",
+    "Integrated gun",
+    "3 nozzles",
+    "Nozzle holder"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Compact hot air kit"
+    },
+    {
+     "label": "Body",
+     "value": "Palm-sized main unit"
+    },
+    {
+     "label": "Nozzles",
+     "value": "3 included"
+    },
+    {
+     "label": "Holder",
+     "value": "Integrated nozzle holder"
+    },
+    {
+     "label": "Element",
+     "value": "Powerful heating element"
+    }
+   ],
+   "description": "The 8858-V is a palm-sized hot air kit with the gun built into the main unit and a holder for the three included nozzles. The compact body is what sets it apart: it stores in a drawer and sits on a crowded bench, which suits phone repair and hobby use. A built-in nozzle holder keeps small parts organized.\n\nSize brings limits. A palm-sized unit has less power and less airflow control than a full-size station, so it is not suited to large components or continuous use. Compared with the WEP 858D, it is smaller and simpler, and compared with the YIHUA 8786D-I it has no iron. It suits light rework and shrink tubing.\n\nKeep the nozzle matched to the part, avoid overheating, and let the unit cool before storing. The compact body means less thermal mass, so temperature control may swing. It is a decent compact tool for casual repairs.",
+   "bestFor": "Phone and small electronics repair on a crowded bench.",
+   "pros": [
+    "Palm-sized body saves bench space",
+    "Integrated nozzle holder keeps parts organized",
+    "Three nozzles in the kit",
+    "Easy to store"
+   ],
+   "cons": [
+    "Limited power for large parts",
+    "Less control than full-size stations",
+    "Not for continuous use"
+   ]
+  },
+  {
+   "id": "B08BK3M6YW",
+   "rank": 4,
+   "badge": "Best Memories",
+   "name": "YIHUA 959D Digital Hot Air Rework Station with 3 Memories",
+   "amazonUrl": "https://www.amazon.com/dp/B08BK3M6YW?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51G2lmFV4rL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "3 memory channels",
+    "High power",
+    "F/C display",
+    "Quick heating"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Hot air gun station"
+    },
+    {
+     "label": "Memories",
+     "value": "3 preset channels"
+    },
+    {
+     "label": "Display",
+     "value": "Fahrenheit and Celsius"
+    },
+    {
+     "label": "Heating",
+     "value": "Quick heat from holder"
+    },
+    {
+     "label": "Power",
+     "value": "High-power gun"
+    }
+   ],
+   "description": "The 959D stores three preset channels, so you can recall common settings with a button instead of dialing in temperature and airflow each time. A user who reworks the same parts repeatedly, such as phone chips or LEDs, gains speed and consistency. The gun heats quickly when lifted from its holder and offers a digital Fahrenheit or Celsius display.\n\nIt is a hot air gun only, so you need a separate iron. Compared with the WEP 858D, it adds memories and a higher power rating, and compared with the 8786D-I it drops the iron but gives a more powerful gun. It is among the older, more common designs, with parts and nozzles easy to find.\n\nStore settings for your common parts and use nozzles matched to chip size. Keep the intake filter clean and avoid pointing the gun at plastic. For a repeat-use bench it is a good tool.",
+   "bestFor": "Repeat rework on the same parts where saved settings save time.",
+   "pros": [
+    "Three preset memories speed repeat work",
+    "Quick heating from the holder",
+    "F/C display is easy to read",
+    "Common design with easy nozzles"
+   ],
+   "cons": [
+    "No soldering iron included",
+    "Older design lacks newer features",
+    "Needs a separate iron"
+   ]
+  },
+  {
+   "id": "B07RY5XWVG",
+   "rank": 5,
+   "badge": "Best ESD Safe",
+   "name": "YIHUA 862BD+ SMD ESD Safe 2-in-1 Soldering and Hot Air Station",
+   "amazonUrl": "https://www.amazon.com/dp/B07RY5XWVG?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41qWeNdkEQL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "ESD safe",
+    "2-in-1",
+    "PID control",
+    "ETL certified"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Soldering plus hot air"
+    },
+    {
+     "label": "Safety",
+     "value": "ETL-certified, ESD safe"
+    },
+    {
+     "label": "Control",
+     "value": "PID temperature control"
+    },
+    {
+     "label": "Display",
+     "value": "Fahrenheit and Celsius"
+    },
+    {
+     "label": "Included",
+     "value": "Solder wire"
+    }
+   ],
+   "description": "The 862BD+ is an ETL-certified, ESD-safe 2-in-1 with PID control. ESD safety matters for any station that touches modern boards, since static damage can destroy a chip without visible signs. The listing includes a roll of lead-free solder, and the Fahrenheit and Celsius display suits international users.\n\nThe tradeoff is the shared cabinet of a 2-in-1, so both the iron and the gun are limited in power. Compared with the 8786D-I, it offers ESD protection and ETL certification but fewer included tips. Compared with the WEP 882D, it is a more established design with a longer track record.\n\nGround the station properly and keep the iron tip tinned. Use the nozzle that fits the part and avoid blowing parts away. It is a safe choice for electronics work.",
+   "bestFor": "Electronics benches working with static-sensitive parts.",
+   "pros": [
+    "ESD-safe design protects sensitive chips",
+    "ETL certification for safety",
+    "PID control holds temperature",
+    "Includes solder wire to start"
+   ],
+   "cons": [
+    "Shared cabinet limits power",
+    "Few extra tips in the listing",
+    "Heavier than compact units"
+   ]
+  },
+  {
+   "id": "B0BX5KXBPD",
+   "rank": 6,
+   "badge": "Best Compact 2-in-1",
+   "name": "WEP 882D 2-in-1 Soldering and Hot Air Rework Station with Solder",
+   "amazonUrl": "https://www.amazon.com/dp/B0BX5KXBPD?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51K1RG-ctWL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "2-in-1",
+    "PID program",
+    "Compact cabinet",
+    "Solder included"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Soldering and hot air combo"
+    },
+    {
+     "label": "Control",
+     "value": "Built-in PID program"
+    },
+    {
+     "label": "Size",
+     "value": "Super compact"
+    },
+    {
+     "label": "Included",
+     "value": "Two spools of solder wire"
+    },
+    {
+     "label": "Use",
+     "value": "SMD and general rework"
+    }
+   ],
+   "description": "The WEP 882D packs an iron and a hot air gun into a very compact cabinet and uses a PID program for temperature control. Two spools of solder wire come in the kit, so you can start work immediately. For a hobbyist with a limited bench, a small station that does both jobs is attractive.\n\nA small cabinet means a small transformer and limited power. It will handle SMD parts and general repair, but it is not suited to large boards or heavy ground planes. Compared with the YIHUA 8786D-I, it is smaller and cheaper, with fewer tips, and compared with the 862BD+ it lacks the ESD certification.\n\nKeep the tips tinned and nozzle clean, and let the unit cool after use. It is an affordable first station for light repair.",
+   "bestFor": "Hobbyists with limited bench space who need an iron and hot air.",
+   "pros": [
+    "Very compact 2-in-1 cabinet",
+    "PID program holds temperature",
+    "Two spools of solder included",
+    "Handles SMD and general repair"
+   ],
+   "cons": [
+    "Limited power for large boards",
+    "No ESD certification in the listing",
+    "Fewer extras than larger kits"
+   ]
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "2-in-1 vs hot air only",
+   "explanation": "A 2-in-1 like the YIHUA 8786D-I gives you an iron and a hot air gun in one box and one footprint, which suits a small bench. A dedicated unit like the WEP 858D shares nothing and can run a stronger gun. Separate stations give better thermal performance, but cost more space and money. If you already own a good iron, buy the gun alone. Buyers often pay for a combo and then never use the iron, or buy a bare gun and wish they had a second tool. Count the through-hole and wire jobs you do in a month before choosing."
+  },
+  {
+   "criterion": "Temperature control quality",
+   "explanation": "PID control, used on the YIHUA 8786D-I and 862BD+, holds temperature steadier than simple on-off control. Lead-free solder melts at higher temperatures than leaded and needs tighter control to avoid burning boards. Typical rework setpoints run from about 300 to 400 C depending on the part. A display that shows actual temperature, not just set temperature, is worth having. Use a thermocouple or a known-melt test to check the display once, since cheap stations can read off by 10 to 20 degrees. An honest correction saves a lifted pad and wasted evening."
+  },
+  {
+   "criterion": "Airflow adjustment",
+   "explanation": "Airflow decides whether you lift a part or blow it across the board. The WEP 858D has adjustable air volume, and the 959D stores airflow with its memories. Too much airflow scatters small resistors, while too little fails to heat large chips evenly. Start low, raise slowly and use a nozzle sized to the part. Preheating the board from below with a hotplate or preheater lets you use less air and lower temperature on top, which protects neighbors. Hot air alone on a large board warps it."
+  },
+  {
+   "criterion": "Nozzle selection",
+   "explanation": "Nozzles direct air to the part. The 8786D-I includes four hot air nozzles and the 8858-V includes three. A nozzle that is too wide heats neighbors and a nozzle that is too narrow heats unevenly. Extra nozzles are cheap and help you match common chip sizes. Check that replacements are available. Always check which nozzle sizes match your common parts before ordering, because the wrong size means heat leaks onto adjacent components and they desolder too."
+  },
+  {
+   "criterion": "ESD safety and grounding",
+   "explanation": "Electrostatic discharge can kill a chip without a visible mark. The 862BD+ lists ESD-safe design and ETL certification, which is worth paying for if you work on modern boards. Always ground the bench, wear a wrist strap and keep plastics away from sensitive parts. If you handle phones or tablets, a grounded mat and wrist strap cost little compared with a single dead board. Treat ESD as a habit, not an accessory."
+  },
+  {
+   "criterion": "Power and part size",
+   "explanation": "A small station can heat a small SMD chip but struggles with large connectors and ground planes that pull heat away. A palm-sized unit like the 8858-V is best for small parts, and larger cabinets handle bigger boards. A preheater is the next step for large BGA chips. Match power to the largest part you will heat. Place a heat-resistant mat under the work, since hot air at the setpoints used for rework will scorch a wooden bench in seconds if the gun is left aimed at it."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Temperature range",
+   "meaning": "The minimum and maximum hot air temperature. Rework typically needs 300 to 400 C.",
+   "watchFor": "Check the listing for the maximum, and for a display of actual temperature."
+  },
+  {
+   "spec": "PID control",
+   "meaning": "A control method that anticipates temperature changes for steadier heat.",
+   "watchFor": "The YIHUA 8786D-I and 862BD+ and the WEP 882D list PID."
+  },
+  {
+   "spec": "Memories",
+   "meaning": "Saved presets that recall temperature and airflow settings.",
+   "watchFor": "The 959D lists three preset channels."
+  },
+  {
+   "spec": "Nozzle count",
+   "meaning": "The number of included nozzles, which sets what part sizes you can heat.",
+   "watchFor": "The 8786D-I lists four, the 8858-V lists three."
+  },
+  {
+   "spec": "ESD safe",
+   "meaning": "Design that dissipates static charges to protect electronics.",
+   "watchFor": "The 862BD+ lists ESD safe and ETL certified."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Temperature control",
+   "description": "We compared PID and thermostat designs. The YIHUA 8786D-I, 862BD+ and WEP 882D list PID, and scored higher than basic control. We also looked at how easily a beginner can set up and start work from the box."
+  },
+  {
+   "title": "Airflow control",
+   "description": "We reviewed airflow adjustment and presets. The WEP 858D's adjustable airflow and the 959D's memories scored well."
+  },
+  {
+   "title": "Accessories",
+   "description": "We counted nozzles, tips and solder in the box. The 8786D-I's ten tips and four nozzles led."
+  },
+  {
+   "title": "Safety and build",
+   "description": "We checked ESD design, auto standby and certifications. The 862BD+ and 858D scored high."
+  },
+  {
+   "title": "Value under the cap",
+   "description": "Every pick is at or under the cap at listing price. We weighed features against price and owner feedback patterns."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Bench Setup",
+   "table": {
+    "headers": [
+     "Setup",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "No iron yet",
+      "YIHUA 8786D-I",
+      "Iron and gun in one box."
+     ],
+     [
+      "Already own an iron",
+      "WEP 858D",
+      "Dedicated gun with adjustable airflow."
+     ],
+     [
+      "Small bench",
+      "WEP 8858-V",
+      "Palm-sized body and nozzle holder."
+     ],
+     [
+      "Repeat rework",
+      "YIHUA 959D",
+      "Three memory channels."
+     ],
+     [
+      "Static-sensitive boards",
+      "YIHUA 862BD+",
+      "ESD-safe and ETL certified."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost",
+      "WEP 8858-V",
+      "Compact gun with nozzles."
+     ],
+     [
+      "Compact combo",
+      "WEP 882D",
+      "Iron and gun in a small cabinet."
+     ],
+     [
+      "Mid tier",
+      "WEP 858D",
+      "Adjustable airflow and auto standby."
+     ],
+     [
+      "Upper tier",
+      "YIHUA 959D",
+      "Memories and a stronger gun."
+     ],
+     [
+      "Top of the cap",
+      "YIHUA 8786D-I",
+      "Most accessories and PID."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "2-in-1 vs Separate",
+   "cards": [
+    {
+     "label": "2-in-1",
+     "text": "The YIHUA 8786D-I and 862BD+ combine an iron and a gun in one cabinet, saving space and money but sharing power."
+    },
+    {
+     "label": "Separate",
+     "text": "The WEP 858D and 959D are dedicated guns with stronger thermal performance, but you need a separate iron."
+    }
+   ],
+   "note": "Pick a combo for a small bench and a dedicated gun for heavier rework."
+  },
+  {
+   "subheading": "Part Size",
+   "table": {
+    "headers": [
+     "Part",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Small SMD chips",
+      "WEP 8858-V",
+      "Compact gun with matching nozzles."
+     ],
+     [
+      "Medium chips",
+      "WEP 858D",
+      "Adjustable airflow protects neighbors."
+     ],
+     [
+      "Large connectors",
+      "YIHUA 959D",
+      "High-power gun heats bigger parts."
+     ],
+     [
+      "Mixed repair",
+      "YIHUA 8786D-I",
+      "Iron handles through-hole parts."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Phone and Small Board Repair Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Fine airflow control, small nozzles and PID control, since phone boards are tiny and thermally sensitive."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The WEP 858D and YIHUA 862BD+ fit best, with the 8858-V as a compact add-on."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You rework BGA or large boards weekly. A higher-power station with a preheater is a better tool."
+    },
+    {
+     "label": "Save if",
+     "text": "You repair occasionally. The WEP 8858-V or WEP 882D covers light work."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Let the gun cool",
+   "interval": "After every use",
+   "why": "Switching off while hot damages the element. Run the fan until the nozzle is cool."
+  },
+  {
+   "task": "Clean the air filter",
+   "interval": "Every few months",
+   "why": "A clogged filter reduces airflow and overheats the element."
+  },
+  {
+   "task": "Clean nozzles",
+   "interval": "After use",
+   "why": "Flux residue builds up and blocks airflow. Wipe nozzles with isopropyl alcohol."
+  },
+  {
+   "task": "Replace the iron tip",
+   "interval": "When pitted",
+   "why": "A worn tip cannot carry heat. Spare tips are cheap."
+  },
+  {
+   "task": "Check grounding",
+   "interval": "Each season",
+   "why": "A faulty ground defeats ESD protection. Test continuity with a multimeter."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need hot air or just an iron?",
+   "a": "Hot air is needed for surface-mount chips with pins under the body, for connectors with many pins and for heat shrink. An iron is better for through-hole parts and wire. Many benches use both, so a 2-in-1 is a good start."
+  },
+  {
+   "q": "What temperature should I use?",
+   "a": "Rework typically runs about 300 to 400 C depending on the part and the solder. Start low and raise slowly. Lead-free solder needs more heat than leaded. Always use flux to help the solder flow."
+  },
+  {
+   "q": "Why do small parts blow away?",
+   "a": "Airflow is too high. Lower the air volume and use a nozzle sized to the part. Hold the gun slightly above the board and move in small circles. Tape or tweezers can hold tiny parts in place."
+  },
+  {
+   "q": "Is a 2-in-1 station good enough?",
+   "a": "For hobby and light repair, yes. A shared cabinet limits peak power, so large boards and heavy ground planes are harder. Professionals use separate stations, but a 2-in-1 is an economical start."
+  },
+  {
+   "q": "Do I need ESD protection?",
+   "a": "If you work on modern electronics, yes. Static can damage chips invisibly. An ESD-safe station like the 862BD+ plus a wrist strap and a grounded mat is good practice."
+  },
+  {
+   "q": "How long do these stations last?",
+   "a": "With reasonable care, several years of hobby use. The weak points are the heating element and the fan. Let the gun cool before switching off and keep the filter clean. Replacing heating elements is possible on these designs but rarely economical, so treat the station as a consumable and budget for it."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/51KWqnIjiHL._SL500_.jpg"
+}

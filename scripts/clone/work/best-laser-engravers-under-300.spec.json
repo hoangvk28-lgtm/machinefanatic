@@ -1,0 +1,585 @@
+{
+ "guideSlug": "best-laser-engravers-under-300",
+ "categorySlug": "fabrication-machines",
+ "mainKeyword": "laser engravers under 300",
+ "guideTitle": "Best Laser Engravers Under $300 (2026)",
+ "metaTitle": "Best Laser Engravers Under $300 (2026)",
+ "metaDescription": "Six diode laser engravers under $300 compared on optical power, spot size, work area and air assist, with safety and ventilation notes for home shops.",
+ "lastUpdated": "2026-12-05",
+ "readTime": "13 min",
+ "heroImage": "https://m.media-amazon.com/images/I/51bEDZrWvNL._SL500_.jpg",
+ "expertTake": "ACMER S2 is the best overall because its 12 W optical class module and 300 by 300 mm bed give the most cutting range in this price band. Twotrees TTS-55 Pro is the value pick for engraving wood and leather, and ELIDOR is the fine-detail pick. Anyone who wants to cut clear acrylic or mark bare metal should skip diode lasers altogether.",
+ "introParagraphs": [
+  "An open-frame diode laser is a gantry that moves a small blue light module across a bed, burning or cutting wood, leather, paper and dark acrylic by concentrating energy into a tiny spot. It is the cheapest way into laser work, and also the easiest to misuse, because the beam is an eye hazard and a fire source.",
+  "Listings stack watt figures that mean different things, so the number to find is optical output, not the larger electrical input. Fumes, air assist and enclosure choices matter as much as the module. Prices move, so the $300 cap reflects listing prices when this guide was updated, and every pick below sat at or under it."
+ ],
+ "products": [
+  {
+   "id": "B0GZNRD65R",
+   "badge": "Best Overall",
+   "name": "ACMER S2 12W Diode Laser Engraver 300x300mm",
+   "specs": [
+    "12W class module",
+    "300x300mm bed",
+    "0.01mm precision claim",
+    "10000 mm/min"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "12000 mW listed"
+    },
+    {
+     "label": "Work area",
+     "value": "300 x 300 mm"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 10000 mm/min"
+    },
+    {
+     "label": "Software",
+     "value": "ACMER Studio"
+    },
+    {
+     "label": "Cuts",
+     "value": "Wood and dark acrylic"
+    }
+   ],
+   "description": "The ACMER S2 is the most capable machine in this lineup on paper, with a listed 12000 mW diode module and a full 300 by 300 mm bed. Treat the 72 W figure on some listings as electrical input rather than beam power, since the real cutting output is the 12 W optical number. ACMER Studio handles design editing and material settings, which suits first-time users.\n\nThe tradeoff is that a 12 W blue diode still cuts thick wood slowly and in several passes, and it cannot cut clear acrylic or mark bare metal. Compared with the TTS-10 Pro's 10 W module, the S2 adds a little more power and a similar bed, so the gap is modest rather than dramatic. Compared with the Wizmaker, the S2 is a more common platform, which helps when you search for settings and tutorials.\n\nOwnership comes down to air assist, ventilation and focus discipline. Run an inline fan to the outdoors, keep a fire extinguisher nearby and never leave it running unattended. Clean the lens regularly because soot reduces power faster than you would expect. For a first machine that can still grow into small business work, the S2 gives the most headroom for the cap.",
+   "bestFor": "Beginners who want the most cutting range at this cap.",
+   "pros": [
+    "12 W class module gives the most power here",
+    "Full 300 x 300 mm bed for signs and layered work",
+    "ACMER Studio software is beginner friendly",
+    "Common platform with plenty of community settings"
+   ],
+   "cons": [
+    "Cannot cut clear acrylic or mark bare metal",
+    "Thick wood needs several passes",
+    "Open frame needs eye protection and ventilation"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0GZNRD65R?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51bEDZrWvNL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GJC2CCZB",
+   "badge": "Best Value for Wood and Leather",
+   "name": "Twotrees TTS-55 Pro 5.5W Laser Engraver",
+   "specs": [
+    "5500mW Class II",
+    "Metal air nozzle",
+    "0.08x0.46mm spot",
+    "300x300mm bed"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "5500 mW"
+    },
+    {
+     "label": "Spot size",
+     "value": "0.08 x 0.46 mm"
+    },
+    {
+     "label": "Work area",
+     "value": "300 x 300 mm"
+    },
+    {
+     "label": "Air assist",
+     "value": "Metal nozzle added"
+    },
+    {
+     "label": "Price position",
+     "value": "Third cheapest"
+    }
+   ],
+   "description": "Twotrees builds the TTS-55 Pro around a 5.5 W laser with a metal air-assisted nozzle, a new addition that is the key to cleaner cuts and fewer flare-ups. The spot is listed at 0.08 by 0.46 mm, a longer, narrower footprint than the finer ELIDOR spot, so detail work is acceptable but not sharp. Assembly videos from the maker help first-time buyers.\n\nThe tradeoff is power. At 5.5 W it handles engraving on wood, leather and paper and light cutting of thin stock, but it will not cut 6 mm plywood without many passes. Compared with the ACMER S2 and the TTS-10 Pro, the TTS-55 Pro sits lower on the power ladder and also lower on the price ladder. The air nozzle is a rare feature at this level.\n\nTreat it as an engraver first and a cutter second. Keep the lens clean, check belts for tension and wear eye protection rated for 450 nm light. For a hobbyist who mainly engraves coasters, signs and leather patches, the TTS-55 Pro is a sensible value pick.",
+   "bestFor": "Engraving wood, leather and paper on a tight budget.",
+   "pros": [
+    "Metal air-assist nozzle included",
+    "Full 300 x 300 mm bed at a low position on the price ladder",
+    "Assembly videos help new owners",
+    "Class II module is easier to handle than higher power units"
+   ],
+   "cons": [
+    "Cuts only thin stock in several passes",
+    "Spot is longer than finer competitors",
+    "Open frame needs ventilation and goggles"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0GJC2CCZB?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51NzNWIxyZL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H33FJ9QK",
+   "badge": "Best for Fine Detail",
+   "name": "ELIDOR 6W Laser Engraver 0.04x0.14mm Spot",
+   "specs": [
+    "6000mW module",
+    "0.04x0.14mm spot",
+    "300x300mm bed",
+    "Portable frame"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "6000 mW"
+    },
+    {
+     "label": "Spot size",
+     "value": "0.04 x 0.14 mm"
+    },
+    {
+     "label": "Work area",
+     "value": "300 x 300 mm"
+    },
+    {
+     "label": "Format",
+     "value": "Compact portable frame"
+    },
+    {
+     "label": "Price position",
+     "value": "Cheapest here"
+    }
+   ],
+   "description": "ELIDOR is the cheapest machine in the lineup, and its standout is a fine 0.04 by 0.14 mm spot, the smallest listed in this guide. A smaller spot concentrates the beam into a tighter point, which yields sharper lines on text, logos and photo engraving. It also has the usual 300 by 300 mm bed in a compact frame.\n\nThe tradeoff is that spot size alone does not make power. At 6 W it engraves well but cuts only thin material, and its budget price comes with a shorter support history than Twotrees or ACMER. Compared with the TTS-55 Pro's 0.08 x 0.46 mm spot, the ELIDOR gives noticeably sharper detail but lacks the metal air nozzle.\n\nBudget extra for an air assist pump and a ventilation fan because those matter more than the module. Check focus before each job and keep the bed clear of debris. For detail-heavy engraving where cutting is secondary, the ELIDOR is the sharpest choice here at the lowest cost.",
+   "bestFor": "Fine text and logos on wood and leather.",
+   "pros": [
+    "Smallest listed spot gives sharper detail",
+    "Lowest cost in this lineup",
+    "Full 300 x 300 mm bed",
+    "Compact frame stores easily"
+   ],
+   "cons": [
+    "Only 6 W so cutting is limited",
+    "Air assist is not listed",
+    "Shorter support history"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0H33FJ9QK?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51XvSItsQ0L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0G58Y97ZJ",
+   "badge": "Best for Coated Metals",
+   "name": "WIZMAKER Wand 12W Diode Laser Engraver",
+   "specs": [
+    "12W diode",
+    "0.1mm repeatability",
+    "10000 mm/min",
+    "Coated metal marking"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "12 W"
+    },
+    {
+     "label": "Positioning",
+     "value": "0.1 mm repeatable"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 10000 mm/min"
+    },
+    {
+     "label": "Work area",
+     "value": "300 x 300 mm"
+    },
+    {
+     "label": "Materials",
+     "value": "Wood, leather, coated metals"
+    }
+   ],
+   "description": "Wizmaker's Wand targets serious makers and small businesses with a 12 W diode, a 300 by 300 mm bed and a listed 0.1 mm repeatable positioning accuracy. It is rated for engraving on wood, bamboo, leather, MDF, fabric, coated metals and select dark opaque materials. The speed ceiling of 10000 mm/min matches the ACMER S2.\n\nThe tradeoff is that it is not a metal engraver. Coated metals and anodized surfaces mark because the beam burns the coating, not the base metal. Compared with the ACMER S2 it is similar in power but has a smaller support base, so settings and tutorials are thinner. Against the TTS-10 Pro, it gives a bit more power.\n\nPlan on a ventilation fan, goggles and a fire extinguisher, as with any diode laser. Test settings on scrap before a real job, especially for coated metals. For makers who want a 12 W machine with a slightly different build, the Wand is a competent alternative.",
+   "bestFor": "Makers who want a 12 W machine and coated metal marking.",
+   "pros": [
+    "12 W module cuts thicker stock than 5-6 W units",
+    "Marks coated and anodized metal surfaces",
+    "10000 mm/min speed ceiling",
+    "Full 300 x 300 mm bed"
+   ],
+   "cons": [
+    "Does not engrave bare metal",
+    "Thinner community support than ACMER",
+    "Open frame needs eye protection"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0G58Y97ZJ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51D11XpXGjL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HDNCZL8V",
+   "badge": "Best Controller Board",
+   "name": "Twotrees TTS-10 Pro 10W Laser Engraver 450nm",
+   "specs": [
+    "10000mW optical",
+    "450nm blue diode",
+    "32-bit dual-core MCU",
+    "30000 mm/min"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "10000 mW optical"
+    },
+    {
+     "label": "Wavelength",
+     "value": "450 nm blue"
+    },
+    {
+     "label": "Controller",
+     "value": "32-bit dual-core MCU"
+    },
+    {
+     "label": "Work area",
+     "value": "300 x 300 mm"
+    },
+    {
+     "label": "Max speed",
+     "value": "30000 mm/min"
+    }
+   ],
+   "description": "The TTS-10 Pro lists a 10000 mW optical output with a 450 nm blue diode, which is the real cutting figure rather than an input wattage. A 32-bit dual-core controller promises faster processing than basic boards, and a top speed of 30000 mm/min is the highest here. It is described as suited to coasters, jewelry and signs on a 300 by 300 mm bed.\n\nThe tradeoff is that it sits upper in this cap, and its power is a step below the 12 W units. Compared with the TTS-55 Pro, it nearly doubles the optical power, but costs more. It cannot cut clear acrylic, and thick wood still needs passes. Because the same model also appears in a higher-cap guide, treat it as the shared option.\n\nBudget for ventilation and a proper enclosure if you work indoors. Check that the frame is square before first use and keep the lens clean. For buyers who value a faster controller and a proven 10 W module, the TTS-10 Pro is a solid mid-range pick.",
+   "bestFor": "Users who want a fast controller and a true 10 W output.",
+   "pros": [
+    "10 W optical output is honestly stated",
+    "32-bit dual-core controller speeds processing",
+    "Highest listed speed in this lineup",
+    "Full 300 x 300 mm bed"
+   ],
+   "cons": [
+    "Still cannot cut clear acrylic",
+    "Costs more than the 5-6 W options",
+    "Open frame needs enclosure and ventilation"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0HDNCZL8V?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/515aVnXF5oL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GM9G98D8",
+   "badge": "Best for Beginners",
+   "name": "Carverall K15 Pro 7W Laser Engraver 200x300mm",
+   "specs": [
+    "7W diode",
+    "200x300mm bed",
+    "Visible alignment beam",
+    "CutLabX app"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "7 W"
+    },
+    {
+     "label": "Work area",
+     "value": "200 x 300 mm"
+    },
+    {
+     "label": "Positioning",
+     "value": "0.01 mm repeatable claim"
+    },
+    {
+     "label": "Software",
+     "value": "CutLabX on phone and desktop"
+    },
+    {
+     "label": "Alignment",
+     "value": "Visible blue beam"
+    }
+   ],
+   "description": "Carverall's K15 Pro is aimed at beginners, with a 7 W laser, a 200 by 300 mm work area and the free CutLabX app that runs on iOS, Android, Windows and Mac. A bright visible blue alignment beam helps you position the cut accurately, and the maker claims it outperforms standard 5 W models.\n\nThe tradeoff is bed size and ceiling. The smaller bed fits A4-size pieces but not the larger signs that fit a 300 by 300 mm area. Compared with the ELIDOR's 6 W module, it adds a little power but the smaller area is the cost. It is also the one with a phone app, which is a convenience for beginners.\n\nStart with scrap, learn power and speed settings and keep a ventilation fan running. For learners who want an easy app and do not need a large bed, the K15 Pro is the friendliest pick.",
+   "bestFor": "First-time users who want an app and an alignment beam.",
+   "pros": [
+    "Free app works on phone and desktop",
+    "Visible alignment beam eases positioning",
+    "7 W cuts a bit more than 5 W units",
+    "Compact frame for a desk"
+   ],
+   "cons": [
+    "Smaller 200 x 300 mm bed",
+    "Cannot cut clear acrylic",
+    "Open frame needs ventilation and goggles"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0GM9G98D8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51GN7uYO8xL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Optical versus electrical watts",
+   "explanation": "Listings mix optical output with electrical input, so a 72 W label can hide a 12 W beam. Optical power decides what you can cut, and 10 W typically handles several passes through 6 to 8 mm plywood. Always find the optical figure. ACMER S2 lists 12000 mW, Twotrees TTS-10 Pro lists 10000 mW, and the ELIDOR lists 6000 mW. Plywood glue layers can stall a diode, so choose laser-safe plywood for cutting."
+  },
+  {
+   "criterion": "Spot size and detail",
+   "explanation": "A smaller spot concentrates the beam, producing sharper lines on text and photos. A larger spot cuts thicker stock but engraves softer lines. Pick based on whether you engrave detail or cut parts. ELIDOR lists 0.04 x 0.14 mm while the TTS-55 Pro lists 0.08 x 0.46 mm. Clean the lens before judging a sharpness complaint, because soot is the usual cause."
+  },
+  {
+   "criterion": "Air assist",
+   "explanation": "A small pump blowing at the cut reduces flare-ups, soot and charred edges, and it is close to mandatory for cutting. Without it, wood chars heavily. Look for a metal nozzle and a supply hose. The TTS-55 Pro lists a metal air-assist nozzle, and the others usually need a separate pump. Check that the pump can run continuously, since overheating pumps cause uneven airflow."
+  },
+  {
+   "criterion": "Eye safety and enclosure",
+   "explanation": "Open-frame diode lasers are Class 4 hazards where even reflected light can damage eyes. Wear 450 nm rated goggles and never run unattended. An enclosure with an interlock lowers the risk. None of the machines here is enclosed, so budget for goggles and a cover. A fire extinguisher within reach is not optional, and a smoke detector in the room is wise."
+  },
+  {
+   "criterion": "Ventilation",
+   "explanation": "Engraving wood and acrylic produces smoke and fine particulates that damage lungs and the machine. Duct an inline fan to the outdoors rather than relying on a small internal filter. Never laser PVC or vinyl because it releases corrosive chlorine gas. A short duct and a sealed joint beat a long, loose one for clearing smoke."
+  },
+  {
+   "criterion": "Bed size and software",
+   "explanation": "A 300 x 300 mm bed fits most signs and layered designs, while 200 x 300 mm is tighter. Free vendor apps are easy, and LightBurn is the common third-party option. Carverall's K15 Pro uses CutLabX, and ACMER uses ACMER Studio. LightBurn offers a trial before you pay, so try it with any of these machines."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Laser power (mW)",
+   "meaning": "Milliwatts of optical output set cutting ability. 10000 mW equals 10 W.",
+   "watchFor": "Ignore larger electrical figures like ACMER's 72 W."
+  },
+  {
+   "spec": "Spot size",
+   "meaning": "Spot dimensions control line sharpness. Smaller means finer lines but slower cutting.",
+   "watchFor": "ELIDOR's 0.04 x 0.14 mm is the finest here."
+  },
+  {
+   "spec": "Work area",
+   "meaning": "Bed dimensions limit the largest piece. Most here are 300 x 300 mm.",
+   "watchFor": "Carverall K15 Pro is only 200 x 300 mm."
+  },
+  {
+   "spec": "Max speed",
+   "meaning": "Travel speed shows frame stiffness and controller quality, not cut speed.",
+   "watchFor": "Twotrees TTS-10 Pro lists 30000 mm/min, but real cut speeds are far lower."
+  },
+  {
+   "spec": "Wavelength",
+   "meaning": "450 nm blue diodes are standard and absorbed well by dark materials.",
+   "watchFor": "Blue light is reflected by clear acrylic and bare metal."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Real power",
+   "description": "We evaluated optical output rather than electrical claims, based on the spec sheet. ACMER S2 and Wizmaker Wand led at 12 W, ahead of the TTS-10 Pro at 10 W. Listing claims were treated as maker figures and not verified measurements."
+  },
+  {
+   "title": "Detail and spot",
+   "description": "Spot size and positioning precision were compared. ELIDOR's 0.04 x 0.14 mm spot was the finest."
+  },
+  {
+   "title": "Safety and air handling",
+   "description": "Air assist, eye protection guidance and fire risk were weighed. The TTS-55 Pro's metal nozzle was a plus."
+  },
+  {
+   "title": "Software and ease",
+   "description": "We compared bundled apps and community support, where ACMER and Carverall were friendliest."
+  },
+  {
+   "title": "Value",
+   "description": "Capability was weighed against position on the price ladder across the cap."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Material",
+   "table": {
+    "headers": [
+     "Material",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Thick plywood",
+      "ACMER S2 12W",
+      "Highest optical power here for multi-pass cuts."
+     ],
+     [
+      "Leather and paper",
+      "Twotrees TTS-55 Pro",
+      "Air-assist nozzle keeps edges clean at low power."
+     ],
+     [
+      "Fine text and logos",
+      "ELIDOR 6W",
+      "Smallest listed spot gives sharper lines."
+     ],
+     [
+      "Coated metals",
+      "Wizmaker Wand 12W",
+      "Rated for coated and anodized surfaces."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Budget tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost",
+      "ELIDOR 6W",
+      "Cheapest here with a fine spot."
+     ],
+     [
+      "Low cost",
+      "Carverall K15 Pro",
+      "Second cheapest with an app and alignment beam."
+     ],
+     [
+      "Lower mid",
+      "Twotrees TTS-55 Pro",
+      "Air assist and full bed."
+     ],
+     [
+      "Upper band",
+      "ACMER S2 12W",
+      "Most power for the cap."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "5-7 W vs 10-12 W",
+   "cards": [
+    {
+     "label": "5 to 7 W",
+     "text": "Lower power units engrave well and cut thin stock, and they heat less. ELIDOR, TTS-55 Pro and Carverall fit here."
+    },
+    {
+     "label": "10 to 12 W",
+     "text": "Higher power cuts thicker wood in fewer passes. ACMER S2, Wizmaker Wand and TTS-10 Pro are in this class, with more heat and more fire risk."
+    }
+   ],
+   "note": "Choose lower power for engraving and higher power if you plan to cut."
+  },
+  {
+   "subheading": "Bed and Software",
+   "table": {
+    "headers": [
+     "Preference",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Large signs",
+      "ACMER S2",
+      "300 x 300 mm bed."
+     ],
+     [
+      "Phone app",
+      "Carverall K15 Pro",
+      "CutLabX on iOS and Android."
+     ],
+     [
+      "Fast controller",
+      "Twotrees TTS-10 Pro",
+      "32-bit dual-core MCU."
+     ],
+     [
+      "Compact frame",
+      "ELIDOR",
+      "Portable design."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Beginners Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "An easy app, an alignment aid, air assist and clear safety guidance. Avoid unknown materials."
+    },
+    {
+     "label": "In this comparison",
+     "text": "Carverall K15 Pro offers an app and visible beam, while ACMER S2 gives the most room to grow."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want to cut thicker wood or run small batches. ACMER S2 or Wizmaker Wand give 12 W."
+    },
+    {
+     "label": "Save if",
+     "text": "You mostly engrave. ELIDOR or TTS-55 Pro cover that at lower cost."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the lens",
+   "interval": "Every few hours of use",
+   "why": "Soot cuts power and heats the lens. Use lens wipes and a gentle motion. Use isopropyl alcohol on a lint-free wipe and let it dry fully before restarting."
+  },
+  {
+   "task": "Check belts and rails",
+   "interval": "Monthly",
+   "why": "Loose belts blur engraving. Tighten and wipe rails. Run the machine empty for one pass to watch for belt skips."
+  },
+  {
+   "task": "Test focus",
+   "interval": "Each job",
+   "why": "Focus distance decides spot size. Re-measure for new thicknesses. Use the focus gauge or autofocus tool the maker supplies."
+  },
+  {
+   "task": "Empty and clean the bed",
+   "interval": "After each job",
+   "why": "Debris and soot cause fires. Clear the bed before starting. Vacuum fine ash off the bed and honeycomb to keep fires from starting."
+  },
+  {
+   "task": "Inspect air hose and fan",
+   "interval": "Quarterly",
+   "why": "Blocked airflow causes charring. Clear the hose and fan. Check the fan blades for soot and replace worn tubing."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a diode laser cut clear acrylic?",
+   "a": "No. Blue diode light passes through clear acrylic and reflects off bare metal, so these machines cut dark or opaque material. Clear acrylic needs a CO2 laser. Many owners add a laser cutting honeycomb bed for cleaner backs and fewer flare-ups."
+  },
+  {
+   "q": "How much should I spend on a laser engraver?",
+   "a": "The $300 cap in this guide covers diode lasers from 5 W to 12 W. Prices move, so check the listing before you buy. Spend more only for higher optical power. Check for cheaper alternatives such as a used machine only if you can verify its lens and diode condition."
+  },
+  {
+   "q": "Is the 72 W label real power?",
+   "a": "No. It is usually electrical input for a 12 W optical module. Cutting depends on optical output. Look for the optical figure in the spec table, or in the module label if the listing is vague."
+  },
+  {
+   "q": "Do I need an enclosure?",
+   "a": "For safety, yes if you work around others or pets. Class 4 beams can injure eyes. Use 450 nm rated goggles. A simple cover made from laser-safe orange acrylic filters the beam and cuts glare."
+  },
+  {
+   "q": "How long do these machines last?",
+   "a": "The diode module lasts for thousands of hours with clean optics, while belts and boards wear sooner. Keep the lens clean and avoid overheating. Replace the diode only when power visibly drops, and expect belts and fans to need attention first."
+  },
+  {
+   "q": "What materials are unsafe to laser?",
+   "a": "Avoid PVC, vinyl and anything with chlorine, plus fiberglass and unknown plastics. These release harmful fumes or corrosive gas. When in doubt, test a scrap piece outdoors and check the maker's materials list."
+  }
+ ],
+ "relatedGuides": []
+}
