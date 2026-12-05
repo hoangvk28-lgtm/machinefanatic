@@ -887,3 +887,17 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Writers: A r72a.txt (27/31), B r72b.txt (23/27). Writer skips: atv-spreaders-under-200 and mosquito-foggers-under-100 (all real units already in the parent guide), pond-skimmers-under-200, rebar-cutters-under-300 (manual only), metal-cutting-circular-saws-under-200 (2), electric-nibblers-under-150 (same 3 as parent), pipe-threaders-under-300 (1), knife-belt-grinders-under-500 (2).
 - Review items: spot-welders-under-300 (2 of 5 are MIG welders with a spot mode, stated), air-scrubbers-under-300 (2 home air cleaners, labelled), wood-stoves-under-1000 (2 tent stoves, camping only), core-drills-under-300 (1 magnetic drill, steel only), electric-concrete-mixers-under-400 (2 paddle mixers), wall-chasers-under-300 (inflated wattage claims called out). 3-product: cordless-grease-guns-under-150, cordless-ratchets-under-100. Parent overlap kept: water-distillers-under-200 4/6 with best-water-distillers.
 - Checks: neardup 0, audit ok on 50, no 【, repeat.mjs clean, openers max 1.
+
+### Prefilter skips (2026-12-05)
+| Skipped slug | Reason |
+|---|---|
+| best-ryobi-lawn-mowers | prefilter: only 1 distinct items match brand ryobi after extra searches |
+| best-makita-chainsaws | prefilter: only 1 distinct items match brand makita after extra searches |
+| best-hobart-welders | prefilter: only 2 distinct items match brand hobart after extra searches |
+| best-instant-pot-air-fryer-combos | prefilter: only 0 distinct items match brand instant after extra searches |
+
+## Round 73 (2026-12-05): 45 brand guides
+- Source: 80 invented brand + machine topics (Bing shows brand queries get impressions). neardup 0; dropped irobot-roomba-vacuums (= roomba-robot-vacuums), traeger-smokers (= traeger-pellet-grills). Prefilter skips: ryobi-lawn-mowers, makita-chainsaws, hobart-welders, instant-pot-air-fryer-combos, breville-sous-vide. 14 deferred back to todo (scripts/clone/work/r73.defer.txt).
+- Writers (2 Sonnet): 45 written, skipped dewalt-generators, toro-lawn-mowers, wen-table-saws (2 or fewer real machines), eufy-cordless-vacuums (only robots), bissell-robot-vacuums (2 machines).
+- Lineup overlap kept (different intent): ego-leaf-blowers/56v-leaf-blowers 5/6, ego-chainsaws/cordless-chainsaw-under-500 4/5, westinghouse-inverter-generators/generators-for-coffee-trailer 4/5, bambu-lab-3d-printers/3d-printers-with-ams 4/5.
+- tsc + build green.

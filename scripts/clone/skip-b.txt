@@ -105,3 +105,5 @@ best-snapmaker-3d-printers: only 2 Snapmaker machines (Artisan, U1)
 best-ultimaker-3d-printers: no Ultimaker machines in data
 best-uv-label-printers: no UV label printers, only 1 UV DTF printer
 best-voxelab-3d-printers: no Voxelab machines in data
+best-eufy-cordless-vacuums: only eufy robot vacuums (C10, C30, C28, E25, E35) exist in data and after 1 extra search; no eufy cordless stick vacuums, rest are other brands
+best-bissell-robot-vacuums: only 2 distinct Bissell robot machines (FlexClean FurForce 4270/4270L variants, SpinWave Pet Robot) after 1 extra search; rest are accessories, cordless sticks or other brands

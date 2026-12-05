@@ -1,0 +1,605 @@
+{
+ "guideSlug": "best-elegoo-3d-printers",
+ "categorySlug": "3d-printers",
+ "mainKeyword": "elegoo 3d printers",
+ "guideTitle": "Best Elegoo 3D Printers (2026)",
+ "metaTitle": "Best Elegoo 3D Printers in 2026",
+ "metaDescription": "Compare six Elegoo 3D printers: two CoreXY filament machines and four resin printers from the 4K Mars 5 to the 16K Saturn 4 Ultra, with specs and fit notes.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "heroImage": "https://m.media-amazon.com/images/I/41kaWMZHPEL._SL500_.jpg",
+ "expertTake": "The Centauri Carbon is the best overall pick because it arrives assembled and calibrated and handles high-temperature filament in an enclosed chamber. The Mars 5 is the value pick for resin miniatures. Anyone who only wants to print large functional parts should skip the resin machines and stay with the filament models. Budget for gloves, cleaning supplies and spare parts on top of the machine.",
+ "introParagraphs": [
+  "A desktop 3D printer builds an object one layer at a time. Filament machines melt plastic and lay it down line by line, while resin machines cure liquid photopolymer with ultraviolet light. The two processes suit different goals, so choose the type before you choose a model. Noise, space and cleanup also shape the experience.",
+  "Filament printing is the usual first machine, since it makes larger parts with cheap material and little chemistry. Resin printing gives fine detail on small parts, but it demands gloves, ventilation, washing and curing. Think about what you want to print and where you will work before you compare numbers. Look at running costs such as resin, filament, nozzles and cleaning supplies."
+ ],
+ "products": [
+  {
+   "id": "B0FDQP54X8",
+   "badge": "Best Overall",
+   "name": "Elegoo Centauri Carbon CoreXY 3D Printer with Enclosed Chamber",
+   "specs": [
+    "CoreXY filament",
+    "500 mm/s",
+    "320 C nozzle",
+    "Enclosed"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "CoreXY filament"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 500 mm/s"
+    },
+    {
+     "label": "Nozzle",
+     "value": "320 C hardened steel"
+    },
+    {
+     "label": "Chamber",
+     "value": "Enclosed"
+    },
+    {
+     "label": "Setup",
+     "value": "Assembled, pre-calibrated"
+    }
+   ],
+   "description": "The Centauri Carbon is the best all-round Elegoo. It arrives fully assembled and pre-calibrated, uses a CoreXY motion system with speeds up to 500 mm/s and has a 320 C hardened steel nozzle inside an enclosed chamber. The enclosure keeps drafts and noise down and suits materials such as ABS and ASA that dislike temperature swings.\n\nThe headline speed is a ceiling, not a sustained speed. Short moves and corners never reach 500 mm/s, and real throughput is set by acceleration, hotend flow and cooling. What the machine does well is remove setup headaches: auto calibration and a closed frame give consistent first layers, which is where most beginner failures happen. Compared with the Centauri 2, it is the more robust high-temperature option.\n\nOwnership is routine. Wipe the build plate with isopropyl alcohol, since finger oils are the top cause of failed first layers, and replace the nozzle when it wears. Keep the rails and lead screws lubricated on a schedule, and use local file printing as a backup if cloud features change.",
+   "bestFor": "Beginners and experienced makers who want a fast, enclosed, ready-to-print machine.",
+   "pros": [
+    "Arrives assembled and pre-calibrated",
+    "320 C hardened steel nozzle and enclosed chamber",
+    "CoreXY speeds up to 500 mm/s",
+    "Suits PLA, PETG and engineering filaments"
+   ],
+   "cons": [
+    "Top speed is rarely reached on real prints",
+    "Larger footprint than open-frame printers",
+    "Enclosed chamber needs ventilation for some materials"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0FDQP54X8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41kaWMZHPEL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GZYZY956",
+   "badge": "Best Beginner-Friendly",
+   "name": "Elegoo Centauri 2 CoreXY 3D Printer with Full Auto Calibration",
+   "specs": [
+    "CoreXY filament",
+    "500 mm/s",
+    "20,000 mm/s2",
+    "Auto calibration"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "CoreXY filament"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 500 mm/s"
+    },
+    {
+     "label": "Acceleration",
+     "value": "20,000 mm/s2"
+    },
+    {
+     "label": "Calibration",
+     "value": "Full automatic"
+    },
+    {
+     "label": "Extras",
+     "value": "Vibration compensation"
+    }
+   ],
+   "description": "The Centauri 2 is positioned as the beginner-friendly CoreXY. It lists full auto calibration, smart pre-print checks, speeds up to 500 mm/s with 20,000 mm/s squared acceleration and vibration compensation for smoother surfaces.\n\nAcceleration matters more than top speed. At 20,000 mm/s squared, reaching 500 mm/s takes roughly 6 millimeters of travel, so shorter segments stay slower, but the high acceleration makes the machine feel quick on real parts. Vibration compensation reduces ringing, the ghosting that appears behind sharp corners on light frames. Compared with the Centauri Carbon, it leans on calibration and smart features more than on high-temperature capability.\n\nOwnership is the same as any filament machine: keep the plate clean, tighten belts occasionally and replace nozzles as they wear. The app and slicer ecosystem decides the weekly experience, so check that you are comfortable with it, and keep local printing as a fallback.",
+   "bestFor": "First-time owners who want automatic calibration and fast printing.",
+   "pros": [
+    "Full auto calibration and pre-print checks",
+    "20,000 mm/s2 acceleration for real speed",
+    "Vibration compensation reduces ringing",
+    "CoreXY frame for fast, accurate motion"
+   ],
+   "cons": [
+    "Headline speed is a ceiling",
+    "High acceleration is louder",
+    "Less focus on high-temperature materials than the Carbon"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0GZYZY956?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/414B6WnhUTL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DT8PV51T",
+   "badge": "Best Resin Detail",
+   "name": "Elegoo Saturn 4 Ultra 16K Resin 3D Printer",
+   "specs": [
+    "10 inch 16K mono LCD",
+    "Tank heating",
+    "AI camera",
+    "Flip-up lid"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "MSLA resin"
+    },
+    {
+     "label": "Screen",
+     "value": "10 inch 16K mono LCD"
+    },
+    {
+     "label": "Heating",
+     "value": "Smart tank heating at 30 C"
+    },
+    {
+     "label": "Monitoring",
+     "value": "AI camera"
+    },
+    {
+     "label": "Lid",
+     "value": "Flip-up"
+    }
+   ],
+   "description": "The Saturn 4 Ultra 16K is the detail champion. It has a 10 inch 16K mono LCD, a smart tank heating system that keeps resin at a steady 30 C, an AI camera for monitoring and a flip-up lid. The high-resolution screen captures the finest details on miniatures and dental-style models.\n\nResin printing is a different workflow from filament. You wear gloves, ventilate the room, wash prints in isopropyl alcohol or a washable resin cleaner and cure them under UV light. The heating system helps because cold resin cures poorly and cause failures in winter. Compared with the 12K Saturn 4, it adds heating and a camera.\n\nOwnership centers on the FEP film and the tank. Replace the film when it clouds, filter resin between prints and dispose of waste resin properly. The AI camera helps catch empty build plates and warped models early.",
+   "bestFor": "Miniature painters and hobbyists who want the finest detail.",
+   "pros": [
+    "16K screen resolves very fine detail",
+    "Smart tank heating keeps resin at 30 C",
+    "AI camera alerts for failed prints",
+    "Large 10 inch screen for batching"
+   ],
+   "cons": [
+    "Resin needs gloves, ventilation and washing",
+    "Higher cost than 4K and 9K models",
+    "Build volume is small compared with filament printers"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41IzquLl2KL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D12QB6NQ",
+   "badge": "Best Large Resin",
+   "name": "Elegoo Saturn 4 12K Resin 3D Printer",
+   "specs": [
+    "10 inch 12K LCD",
+    "Auto leveling",
+    "AI monitoring",
+    "COB light"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "MSLA resin"
+    },
+    {
+     "label": "Screen",
+     "value": "10 inch 12K mono LCD"
+    },
+    {
+     "label": "Resolution",
+     "value": "11520 x 5120"
+    },
+    {
+     "label": "Leveling",
+     "value": "Automatic"
+    },
+    {
+     "label": "Light",
+     "value": "COB 405 nm with Fresnel lens"
+    }
+   ],
+   "description": "The Saturn 4 12K sits between the Ultra and the Mars machines. It has a 10 inch 12K mono LCD at 11520 by 5120 pixels, automatic leveling, AI print monitoring and a COB light source at 405 nm with a Fresnel lens for low astigmatism.\n\nThe 10 inch screen is the point: a larger build area lets you print bigger models or batch many small ones in one run. Auto leveling and self-checks reduce setup mistakes, which is the most common cause of failed first layers on resin machines. Compared with the 16K Ultra, it gives up some resolution and the heater but costs less.\n\nOwnership is the same resin routine: gloves, ventilation, isopropyl alcohol cleaning and UV curing. Replace the FEP film when it wears and keep the resin tank clean. It suits hobbyists who want a big screen without the premium.",
+   "bestFor": "Hobbyists who print many miniatures or larger resin models per run.",
+   "pros": [
+    "Large 10 inch 12K screen for batching",
+    "Automatic leveling and self-check",
+    "AI print monitoring",
+    "COB light with a Fresnel lens"
+   ],
+   "cons": [
+    "No tank heater like the Ultra",
+    "Resin workflow needs ventilation and washing",
+    "Costs more than the Mars models"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0D12QB6NQ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51lD2bpFSiL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D3TMS8DF",
+   "badge": "Best Mid-Range Resin",
+   "name": "Elegoo Mars 5 Ultra 9K Resin 3D Printer",
+   "specs": [
+    "7 inch 9K LCD",
+    "18 um XY",
+    "150 mm/h",
+    "Auto leveling"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "MSLA resin"
+    },
+    {
+     "label": "Screen",
+     "value": "7 inch 9K mono LCD"
+    },
+    {
+     "label": "XY resolution",
+     "value": "18 um"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 150 mm/h"
+    },
+    {
+     "label": "Extras",
+     "value": "AI camera, Wi-Fi transfer"
+    }
+   ],
+   "description": "The Mars 5 Ultra has a 7 inch 9K mono LCD with 18 micrometer XY resolution and a listed speed of up to 150 mm per hour. It adds smart automatic leveling, an AI camera that detects errors in real time and Wi-Fi file transfer.\n\nIt is the sweet spot for most hobbyists: enough resolution for detailed miniatures and enough speed to finish a build plate in a few hours. The tilt release innovation, which is highlighted on a related listing, reduces the Z-axis travel that slows down each layer. Compared with the Mars 5, it adds resolution, speed and an AI camera.\n\nOwnership is the resin routine again. Wear gloves, work in a ventilated space and wash with isopropyl alcohol. Keep the FEP film and tank clean, and use Wi-Fi transfer or a USB stick to load files.",
+   "bestFor": "Hobbyists who want detailed miniatures with automation.",
+   "pros": [
+    "9K screen with 18 um XY resolution",
+    "Speeds up to 150 mm per hour",
+    "AI camera and Wi-Fi transfer",
+    "Automatic leveling"
+   ],
+   "cons": [
+    "7 inch screen limits model size",
+    "Resin workflow is messy",
+    "Costs more than the 4K Mars 5"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0D3TMS8DF?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41cjMBeXEML._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D3TSB2GW",
+   "badge": "Best Value",
+   "name": "Elegoo Mars 5 4K Resin 3D Printer with Automatic Leveling",
+   "specs": [
+    "4K mono LCD",
+    "Auto leveling",
+    "5.65 x 3.53 in",
+    "Residue detection"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "MSLA resin"
+    },
+    {
+     "label": "Screen",
+     "value": "4K mono LCD"
+    },
+    {
+     "label": "Build size",
+     "value": "5.65 x 3.53 inch footprint"
+    },
+    {
+     "label": "Leveling",
+     "value": "Automatic"
+    },
+    {
+     "label": "Sensor",
+     "value": "Mechanical residue detection"
+    }
+   ],
+   "description": "The Mars 5 is the budget resin printer. It has a 4K mono LCD, automatic leveling and a smart mechanical sensor that supports residue detection to protect the LCD from damage. The build footprint is 5.65 by 3.53 inches.\n\nA 4K screen is plenty for gaming miniatures and general prototypes, and automatic leveling removes the fiddly manual step that frustrates beginners. The tradeoff is resolution and speed: it will not capture the finest detail of the 9K and 16K models. Compared with the Mars 5 Ultra, it is simpler and cheaper.\n\nOwnership is the resin routine: gloves, ventilation, isopropyl alcohol cleaning and UV curing. The sensor helps prevent LCD damage from leftover cured bits in the tank, but still inspect the tank and film often.",
+   "bestFor": "Beginners who want resin prints at the lowest cost.",
+   "pros": [
+    "Lowest cost resin printer here",
+    "Automatic leveling",
+    "Residue detection protects the LCD",
+    "Compact footprint"
+   ],
+   "cons": [
+    "4K resolution is the lowest here",
+    "Smaller build area",
+    "Resin workflow is messy"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0D3TSB2GW?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41CtfFhaVxL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Filament versus resin",
+   "explanation": "Filament printers like the Centauri Carbon and Centauri 2 make larger parts with cheap material and no chemicals. Resin printers like the Saturn 4 Ultra 16K and Mars 5 give fine detail on small parts but need gloves, ventilation, washing and curing. Pick the process first, because the workflow differs more than the specs. A useful test is to list the three things you want to make in your first month. If they are brackets, enclosures and replacement parts, buy filament. If they are figures, terrain and jewelry masters, buy resin. Many owners eventually buy one of each, so do not feel locked in."
+  },
+  {
+   "criterion": "Build volume",
+   "explanation": "Resin build volumes are small, such as the 5.65 by 3.53 inch footprint on the Mars 5. Filament machines offer larger volumes. Check the dimensions against the largest part you plan to print, and remember that long prints take many hours. Resin build plates are also tall and narrow, so a model that looks small on screen may still fill a plate when you tilt it for supports. Check height as well as footprint."
+  },
+  {
+   "criterion": "Resolution and detail",
+   "explanation": "For resin, screen resolution sets the finest detail: 4K on the Mars 5, 9K with 18 micrometer XY on the Mars 5 Ultra, 12K on the Saturn 4 and 16K on the Saturn 4 Ultra. More pixels capture finer detail but cost more. For filament, nozzle size and layer height set detail. Resolution is only one part of quality. Resin type, exposure settings and support placement matter as much, and a well-tuned 9K print often beats a poorly tuned 16K print. Start with the manufacturer's resin profiles and change one variable at a time."
+  },
+  {
+   "criterion": "Speed and acceleration",
+   "explanation": "The Centauri models list up to 500 mm/s, and the Centauri 2 adds 20,000 mm/s squared acceleration. Headline speed is a ceiling, and acceleration decides real throughput, since short moves never reach top speed. High acceleration also adds noise and can cause ringing on a light frame. Cooling and hotend flow cap how fast a machine can truly print, so a claimed 500 mm/s on a simple shape does not mean a detailed part finishes in a fraction of the time."
+  },
+  {
+   "criterion": "Auto leveling and setup",
+   "explanation": "First-layer adhesion is the most common beginner failure. Auto leveling, as on the Centauri 2 and the Mars models, removes manual steps. The Centauri Carbon arrives assembled and pre-calibrated. A dirty plate still ruins adhesion, so wipe it with isopropyl alcohol. Even with auto leveling, a warped plate or a worn nozzle can spoil the first layer, so check the plate and nozzle before blaming the printer."
+  },
+  {
+   "criterion": "Safety and ventilation",
+   "explanation": "Resin fumes need ventilation, and uncured resin irritates skin, so wear gloves. Filament machines are simpler, but an enclosure like the Centauri Carbon's contains noise and drafts and helps with materials such as ABS, which also need ventilation. Place any printer in a ventilated space. Keep resin out of reach of children and pets, and never pour waste resin down a drain. Cure leftover liquid in sunlight or a UV station before throwing it away."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "mm/s and mm/s2",
+   "meaning": "Print speed and acceleration. Acceleration decides how quickly the head reaches speed.",
+   "watchFor": "The Centauri 2 lists 500 mm/s and 20,000 mm/s2. Compare acceleration figures when picking a filament machine."
+  },
+  {
+   "spec": "K resolution",
+   "meaning": "The pixel count of a resin printer's LCD. More pixels allow finer detail.",
+   "watchFor": "The lineup spans 4K, 9K, 12K and 16K. More pixels cost more and need better exposure tuning."
+  },
+  {
+   "spec": "Hardened steel nozzle",
+   "meaning": "A nozzle that resists abrasive filaments. It handles carbon fiber and glow-in-the-dark materials.",
+   "watchFor": "The Centauri Carbon lists a 320 C hardened steel nozzle."
+  },
+  {
+   "spec": "CoreXY",
+   "meaning": "A motion layout where two motors move the head. It suits fast, light printing.",
+   "watchFor": "Both Centauri machines use CoreXY."
+  },
+  {
+   "spec": "MSLA",
+   "meaning": "Masked stereolithography. A UV light shines through an LCD mask to cure a layer at once.",
+   "watchFor": "All four resin printers here use MSLA."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Setup and calibration",
+   "description": "We compared assembled and pre-calibrated machines and auto leveling features, from the Centauri Carbon to the Mars 5. Fewer manual steps means fewer failed first layers for new owners."
+  },
+  {
+   "title": "Detail and resolution",
+   "description": "We looked at resin screens from 4K to 16K and the 18 micrometer XY resolution on the Mars 5 Ultra. We treated resolution as one factor among resin, exposure and support quality."
+  },
+  {
+   "title": "Speed",
+   "description": "We read stated speeds, noting that headline numbers are ceilings. Real throughput depends on acceleration and cooling, not just top speed."
+  },
+  {
+   "title": "Materials",
+   "description": "We checked nozzle temperature and enclosure for filament machines. Enclosures help with warping and noise on materials that need steady temperatures."
+  },
+  {
+   "title": "Workflow",
+   "description": "We weighed the resin cleanup against filament simplicity. Cleanup time is a real cost of ownership for resin printers."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Goal",
+   "table": {
+    "headers": [
+     "Goal",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Functional parts and prototypes",
+      "Elegoo Centauri Carbon",
+      "Enclosed with a 320 C nozzle."
+     ],
+     [
+      "Fast, easy first printer",
+      "Elegoo Centauri 2",
+      "Auto calibration and vibration compensation."
+     ],
+     [
+      "Fine miniatures",
+      "Elegoo Saturn 4 Ultra 16K",
+      "16K screen and heated tank."
+     ],
+     [
+      "Batching miniatures",
+      "Elegoo Saturn 4 12K",
+      "Large 10 inch 12K screen."
+     ],
+     [
+      "Detailed minis at a fair price",
+      "Elegoo Mars 5 Ultra",
+      "9K screen and AI camera."
+     ],
+     [
+      "Cheap resin start",
+      "Elegoo Mars 5",
+      "4K with auto leveling."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Budget tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost",
+      "Elegoo Mars 5",
+      "4K resin."
+     ],
+     [
+      "Value",
+      "Elegoo Mars 5 Ultra",
+      "9K with automation."
+     ],
+     [
+      "Mid-range",
+      "Elegoo Centauri 2",
+      "Beginner-friendly CoreXY."
+     ],
+     [
+      "Upper mid",
+      "Elegoo Saturn 4 12K",
+      "Large resin screen."
+     ],
+     [
+      "Premium",
+      "Elegoo Centauri Carbon",
+      "Enclosed high-temperature filament."
+     ],
+     [
+      "Top tier",
+      "Elegoo Saturn 4 Ultra 16K",
+      "Highest detail resin."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Filament vs Resin",
+   "cards": [
+    {
+     "label": "Filament",
+     "text": "The Centauri Carbon and Centauri 2 print larger, tougher parts with cheap material. They are simpler to clean and safer to run."
+    },
+    {
+     "label": "Resin",
+     "text": "The Saturn and Mars printers capture fine detail on small models. They need gloves, ventilation, washing and curing."
+    }
+   ],
+   "note": "Pick filament for parts and resin for miniatures. Many hobbyists end up owning both a filament and a resin printer."
+  },
+  {
+   "subheading": "By Experience",
+   "table": {
+    "headers": [
+     "Experience",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Total beginner",
+      "Elegoo Centauri 2",
+      "Auto calibration and pre-print checks."
+     ],
+     [
+      "Wants no tinkering",
+      "Elegoo Centauri Carbon",
+      "Assembled and pre-calibrated."
+     ],
+     [
+      "Resin beginner",
+      "Elegoo Mars 5",
+      "Auto leveling and a sensor."
+     ],
+     [
+      "Experienced resin user",
+      "Elegoo Saturn 4 Ultra 16K",
+      "Highest resolution."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Miniatures Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "High resolution, a heated tank and a way to batch prints. Wash and cure carefully, and ventilate. A heated tank also helps in cold rooms, where resin cures poorly."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Elegoo Saturn 4 Ultra 16K is the finest, and the Mars 5 Ultra is the best mid-range pick."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want detail, speed or high-temperature filament. The Ultra 16K or Centauri Carbon justify the cost."
+    },
+    {
+     "label": "Save if",
+     "text": "You are learning. The Mars 5 is enough. Buy extra FEP film and a spare resin tank as inexpensive insurance."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean build plate",
+   "interval": "Before each print",
+   "why": "Finger oils cause failed first layers. Use isopropyl alcohol and a lint-free cloth."
+  },
+  {
+   "task": "Replace FEP film",
+   "interval": "When cloudy or damaged",
+   "why": "A worn film causes failed resin prints. Inspect it after each few prints."
+  },
+  {
+   "task": "Replace nozzle",
+   "interval": "When worn",
+   "why": "A worn nozzle underextrudes."
+  },
+  {
+   "task": "Lubricate rails and screws",
+   "interval": "Every few months",
+   "why": "Dry motion parts cause noise and wear. Use a light machine oil or grease recommended for the rails."
+  },
+  {
+   "task": "Filter resin",
+   "interval": "After each print",
+   "why": "Cured bits in the tank damage the LCD."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which Elegoo printer is best for a beginner?",
+   "a": "The Centauri 2 or Centauri Carbon for filament, and the Mars 5 for resin. Auto leveling and calibration reduce first-layer failures. If you want to avoid chemicals entirely, stay with filament and start with PLA, which is forgiving and low odor."
+  },
+  {
+   "q": "Is resin safe at home?",
+   "a": "With gloves, ventilation and proper disposal, yes. Do not use it in a small, unventilated space. Nitrile gloves and a respirator rated for organic vapors are the basics, and a window fan helps."
+  },
+  {
+   "q": "Is 500 mm/s real?",
+   "a": "It is a ceiling. Short moves never reach it, and acceleration decides real speed. Look at sample prints and acceleration figures when you compare filament machines."
+  },
+  {
+   "q": "What material can the Centauri Carbon print?",
+   "a": "It has a 320 C hardened steel nozzle and an enclosed chamber, suited to engineering filaments. Always check the manufacturer's guidance for each material, since some filaments emit fumes that need ventilation."
+  },
+  {
+   "q": "How big are resin prints?",
+   "a": "Resin build volumes are small, such as 5.65 by 3.53 inches on the Mars 5. If you need larger resin prints, you can split a model into parts and glue them after curing."
+  },
+  {
+   "q": "Do I need an app?",
+   "a": "Wi-Fi and apps are convenient, but local file printing keeps working if a service changes. Offline printing also avoids problems if your network drops mid-print."
+  }
+ ],
+ "relatedGuides": []
+}

@@ -1,0 +1,590 @@
+{
+ "guideSlug": "best-anycubic-3d-printers",
+ "categorySlug": "3d-printers",
+ "mainKeyword": "anycubic 3d printers",
+ "guideTitle": "Best Anycubic 3D Printers (2026)",
+ "metaTitle": "Best Anycubic 3D Printers in 2026",
+ "metaDescription": "Six Anycubic printers compared across filament and resin: Kobra X, Kobra S1, S1 Max, Photon Mono 4, M7 Pro and Photon P1, with upkeep and fit notes.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "13 min",
+ "heroImage": "https://m.media-amazon.com/images/I/01RmK+J4pJL._SL500_.gif",
+ "expertTake": "The Kobra S1 Combo is the best overall choice for filament printing because it is enclosed and ships with the ACE 2 Pro drying feeder. The Photon Mono 4 is the value pick if you want fine detail on small parts. Anyone unwilling to handle liquid resin and washing should skip the Photon line.",
+ "introParagraphs": [
+  "One maker can sell two very different hobbies. Filament machines melt plastic and build parts layer by layer on a heated plate. Resin machines cure liquid with light and finish with washing and curing. Which side you choose matters far more than which model.",
+  "Filament suits larger, tougher parts and has a gentler workflow. Resin gives fine detail on small figures and jewelry but needs gloves, ventilation and a plan for waste. Decide your workflow first, then compare build volume, feeder options and how easy each machine is to keep running in year three."
+ ],
+ "products": [
+  {
+   "id": "B0DBDTW2RK",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Anycubic Kobra S1 Combo with ACE 2 Pro, enclosed CoreXY",
+   "amazonUrl": "https://www.amazon.com/dp/B0DBDTW2RK?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/01RmK+J4pJL._SL500_.gif",
+   "price": "",
+   "specs": [
+    "Sealed CoreXY",
+    "ACE 2 Pro bundled",
+    "4-color out of box",
+    "Active filament drying"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Filament, CoreXY"
+    },
+    {
+     "label": "Enclosure",
+     "value": "Sealed body"
+    },
+    {
+     "label": "Multicolor",
+     "value": "4 colors, 8 with two units"
+    },
+    {
+     "label": "Filament drying",
+     "value": "Active during printing"
+    },
+    {
+     "label": "Setup",
+     "value": "Out-of-box ready"
+    }
+   ],
+   "description": "The Kobra S1 Combo is the most complete filament machine in this lineup. It uses a sealed CoreXY body, which keeps heat in and noise down, and the ACE 2 Pro feeder that ships in the Combo handles four colors out of the box. The listing says two units can be paired for eight colors.\n\nThe standout feature is active drying: the ACE 2 Pro dries filament continuously, even while printing, per the listing, so you do not need a separate dryer for common materials. Compared with the Kobra X, the S1 is the enclosed, higher-precision model, and compared with the S1 Max it trades build volume for a smaller footprint. Active drying matters most in humid rooms, where wet filament causes stringing.\n\nUpkeep follows the standard filament routine: clean the plate, check the nozzle, keep the rails lubricated. Because the feeder holds spools while drying, check the desiccant or heater periodically per the manual. Choose this one if you want an enclosed, ready-to-use printer that handles multicolor without extra accessories.",
+   "bestFor": "Hobbyists who want an enclosed multicolor machine with built-in filament drying.",
+   "pros": [
+    "Sealed body keeps heat in and noise down",
+    "ACE 2 Pro feeder included for four-color prints",
+    "Active drying removes the need for a separate dryer",
+    "Pairing two units reaches eight colors"
+   ],
+   "cons": [
+    "Costs more than the open Kobra X",
+    "Smaller bed than the S1 Max",
+    "Multicolor jobs use extra purge filament"
+   ]
+  },
+  {
+   "id": "B0GSMNQYKJ",
+   "rank": 2,
+   "badge": "Best Large-Format",
+   "name": "Anycubic Kobra S1 Max Combo, 350 mm multicolor printer",
+   "amazonUrl": "https://www.amazon.com/dp/B0GSMNQYKJ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/3145BHaAYJL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "350 mm cube bed",
+    "ACE 2 Pro bundled",
+    "4-color out of box",
+    "Large-format"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Filament, CoreXY"
+    },
+    {
+     "label": "Build volume",
+     "value": "350 x 350 x 350 mm"
+    },
+    {
+     "label": "Multicolor",
+     "value": "4-color with ACE 2 Pro"
+    },
+    {
+     "label": "Class",
+     "value": "Large-format"
+    },
+    {
+     "label": "Setup",
+     "value": "Combo bundle"
+    }
+   ],
+   "description": "The S1 Max Combo is the size upgrade of the S1, and the listing puts its build volume at 350 mm per side. That is large enough for one-piece cosplay parts, big enclosures and tall vases that smaller beds would force you to split and glue.\n\nThe Combo includes the ACE 2 Pro, so four-color printing is ready from the start. Compared with the Kobra S1 Combo, you gain volume and give up desk space, since the machine is larger and heavier. Compared with the Kobra X, it is the premium large-format option rather than the speed-focused family model. Large beds take longer to heat and need a sturdy bench.\n\nOwnership is mostly space and time. A large plate collects more dust, so wipe it often, check belts and keep spare nozzles. Buy it only when you truly print large parts; for typical hobby work the smaller S1 is easier to live with.",
+   "bestFor": "Makers who print large props, enclosures and tall parts in one piece.",
+   "pros": [
+    "350 mm cube fits large single-piece parts",
+    "ACE 2 Pro included for four-color prints",
+    "Same ecosystem as the smaller S1",
+    "Large bed for batch printing small items"
+   ],
+   "cons": [
+    "Large and heavy, needs a sturdy bench",
+    "Longer heat-up and print times",
+    "Costs more than the standard S1"
+   ]
+  },
+  {
+   "id": "B0GQGSQNF8",
+   "rank": 3,
+   "badge": "Best Fast Family Multicolor",
+   "name": "Anycubic Kobra X multicolor printer, native 4-color",
+   "amazonUrl": "https://www.amazon.com/dp/B0GQGSQNF8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41gogMSnXRL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "Native 4-color",
+    "600 mm/s rated",
+    "Up to 19 colors",
+    "Auto leveling"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Filament, multicolor"
+    },
+    {
+     "label": "Native colors",
+     "value": "4, expandable to 19"
+    },
+    {
+     "label": "Top speed",
+     "value": "600 mm/s rated"
+    },
+    {
+     "label": "Purge saving",
+     "value": "Shorter filament path"
+    },
+    {
+     "label": "Leveling",
+     "value": "Automatic"
+    }
+   ],
+   "description": "The Kobra X is the speed and multicolor family model. It supports four colors natively and expands up to 19 colors with additional ACE 2 Pro units, per the listings, and it is rated at 600 mm/s.\n\nIts selling point is reducing purge waste: the listing says the filament change length shrinks by 81.25 percent, and the design shortens the filament path. Compared with the Kobra S1 Combo, the X focuses on speed and color count rather than enclosed precision. Compared with the Photon resin models, it prints larger parts and avoids chemicals.\n\nUpkeep is the usual: clean the plate, keep spools dry and swap the nozzle when it wears. The 600 mm/s number is a ceiling, not a typical speed, so judge it by cooling and acceleration. Buy it for colorful gifts and models if you do not need an enclosure.",
+   "bestFor": "Families and makers who want fast, colorful prints without an enclosure.",
+   "pros": [
+    "Native four-color printing out of the box",
+    "Rated 600 mm/s motion system",
+    "Reduced purge waste compared with older feeders",
+    "Expandable up to 19 colors"
+   ],
+   "cons": [
+    "No sealed enclosure for tougher filaments",
+    "Speed rating is a ceiling, not typical",
+    "Expansion units add cost"
+   ]
+  },
+  {
+   "id": "B0DB887MCD",
+   "rank": 4,
+   "badge": "Best Resin Value",
+   "name": "Anycubic Photon Mono 4 resin printer, 10K mono LCD",
+   "amazonUrl": "https://www.amazon.com/dp/B0DB887MCD?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41DBfcEkUEL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "10K mono LCD",
+    "7 inch screen",
+    "LighTurbo light",
+    "Resin curing"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Resin, LCD"
+    },
+    {
+     "label": "Screen",
+     "value": "7 inch, 10K mono"
+    },
+    {
+     "label": "Resolution",
+     "value": "9024 x 5120 px"
+    },
+    {
+     "label": "Light source",
+     "value": "LighTurbo matrix"
+    },
+    {
+     "label": "Detail gain",
+     "value": "Over Mono 2"
+    }
+   ],
+   "description": "The Photon Mono 4 is a resin printer for fine detail on small parts. It uses a 7 inch monochrome LCD with 10K resolution, which the listing says gives about double the detail of the older Mono 2. The LighTurbo light source aims for even curing across the screen.\n\nResin printing is a different workflow from filament. You fill a vat, cure a layer at a time and then wash and post-cure the part in isopropyl alcohol and UV light. Compared with the Photon Mono M7 Pro, the Mono 4 is smaller and slower but costs less. Compared with filament models, it gives finer surfaces and weaker parts.\n\nOwnership means gloves, ventilation and waste handling. Replace the FEP film and filter the vat when it clouds. Choose it for miniatures, jewelry masters and small display pieces, not for tough functional parts.",
+   "bestFor": "Miniature painters and small-part makers who want fine detail.",
+   "pros": [
+    "10K mono LCD gives fine surface detail",
+    "LighTurbo light source supports even curing",
+    "Lowest-cost entry to the Photon line",
+    "Compact size fits a shelf"
+   ],
+   "cons": [
+    "Small build volume",
+    "Requires gloves, washing and curing",
+    "Resin waste needs proper handling"
+   ]
+  },
+  {
+   "id": "B0CX1WR6ZS",
+   "rank": 5,
+   "badge": "Best Fast Resin",
+   "name": "Anycubic Photon Mono M7 Pro 14K resin printer, 10.1 inch",
+   "amazonUrl": "https://www.amazon.com/dp/B0CX1WR6ZS?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/512OYVHFHQL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "14K mono LCD",
+    "10.1 inch screen",
+    "170 mm/h rated",
+    "Fast resin"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Resin, LCD"
+    },
+    {
+     "label": "Screen",
+     "value": "10.1 inch, 14K mono"
+    },
+    {
+     "label": "Resolution",
+     "value": "13312 x 5120 px"
+    },
+    {
+     "label": "Speed",
+     "value": "170 mm/h at 0.1 mm"
+    },
+    {
+     "label": "XY resolution",
+     "value": "16.8 x 24.8 microns"
+    }
+   ],
+   "description": "The Photon Mono M7 Pro is the larger, faster resin pick. It has a 10.1 inch monochrome LCD at 14K resolution, with an XY resolution of 16.8 by 24.8 microns, per the listing. The maker rates it at 170 mm/h in a 0.1 mm layer test.\n\nThe bigger screen allows batches of miniatures or bigger single parts. Compared with the Photon Mono 4, the M7 Pro is faster and has a larger build area. Compared with the Photon P1, it is the quicker batch machine and the P1 is the more precise motion platform.\n\nUpkeep is resin routine: wear gloves, wash parts, filter the vat and replace the FEP film when it clouds. Keep it in a ventilated space. Buy it if you print many small parts in batches.",
+   "bestFor": "Resin hobbyists printing batches of miniatures or mid-size parts.",
+   "pros": [
+    "14K screen with fine XY resolution",
+    "Rated 170 mm/h at 0.1 mm layers",
+    "Larger screen allows batch printing",
+    "Faster than the Mono 4"
+   ],
+   "cons": [
+    "Resin handling and ventilation required",
+    "Larger vat means more resin waste",
+    "Costs more than the Mono 4"
+   ]
+  },
+  {
+   "id": "B0GFCQRMH6",
+   "rank": 6,
+   "badge": "Best Precision Resin",
+   "name": "Anycubic Photon P1 14K resin printer, ball screw",
+   "amazonUrl": "https://www.amazon.com/dp/B0GFCQRMH6?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41jJqdecE8L._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "14K precision",
+    "Ball screw Z-axis",
+    "Auto leveling",
+    "Wave Release"
+   ],
+   "specList": [
+    {
+     "label": "Type",
+     "value": "Resin, LCD"
+    },
+    {
+     "label": "Resolution",
+     "value": "14K"
+    },
+    {
+     "label": "Z-axis",
+     "value": "Ball screw, precision rail"
+    },
+    {
+     "label": "Leveling",
+     "value": "Automatic"
+    },
+    {
+     "label": "Release tech",
+     "value": "Wave Release"
+    }
+   ],
+   "description": "The Photon P1 is the precision-focused resin model. It uses a ball screw and precision guide rails for stable Z motion, which reduces layer-line artifacts compared with plain lead screws. The listing also mentions a 14K display and automatic leveling.\n\nIts Wave Release Technology uses micro-airflow during plate lifting and cuts release force by 60 percent, per the listing, which reduces failed prints and stress on delicate parts. Compared with the M7 Pro, the P1 prioritizes motion accuracy over raw speed. Compared with the Mono 4, it is a clear step up in precision.\n\nUpkeep is standard resin work: gloves, ventilation, filtering and film replacement. Auto-leveling saves setup time, but a dirty plate still ruins a print. Buy it if you want the cleanest results on fine models.",
+   "bestFor": "Detail-focused resin users who want stable motion and easy setup.",
+   "pros": [
+    "Ball screw and rails give stable Z motion",
+    "Wave Release lowers peeling force",
+    "Auto-leveling reduces setup",
+    "14K screen for fine detail"
+   ],
+   "cons": [
+    "Resin handling is messy",
+    "Costs more than basic Photon models",
+    "Small batch size compared with filament"
+   ]
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Filament or resin first",
+   "explanation": "Filament machines suit larger, tougher parts and a gentler workflow. Resin machines like the Photon Mono 4 and P1 give fine detail but need gloves, ventilation and washing. Decide this before comparing models, because it changes your entire workflow and room setup. Ask yourself whether you will clean resin parts weekly; if not, stay with filament."
+  },
+  {
+   "criterion": "Build volume and part size",
+   "explanation": "The Kobra S1 Max Combo offers a 350 mm cube, while the Photon Mono 4 has a 7 inch screen and a small vat. A bigger bed costs desk space and heat-up time. Measure your largest planned part before you decide. A practical test is to list your five largest planned prints and compare them to the Kobra X and S1 Max volumes."
+  },
+  {
+   "criterion": "Multicolor and purge waste",
+   "explanation": "The Kobra X supports four native colors and up to 19 with extra units, and the listing says it cuts change length by 81.25 percent. Every color swap still wastes plastic. Decide how often you will print in more than one color. Keep a spare spool of the main color, because long multicolor prints on the Kobra X purge on every layer change."
+  },
+  {
+   "criterion": "Enclosure and filament drying",
+   "explanation": "The Kobra S1 Combo has a sealed body and the ACE 2 Pro actively dries filament during printing. Wet filament causes stringing, so drying matters in humid rooms. The open Kobra X does neither. Wet filament shows up as popping and fuzzy surfaces, so check humidity before blaming the printer."
+  },
+  {
+   "criterion": "Resolution and screen quality",
+   "explanation": "The Photon Mono M7 Pro lists 13312 by 5120 pixels and 16.8 by 24.8 micron XY resolution, while the Mono 4 uses a 9024 by 5120 screen. Higher resolution helps tiny details, but vat condition and exposure settings matter just as much. Exposure tuning on the Photon P1 or M7 Pro matters as much as pixels, so run a calibration print first."
+  },
+  {
+   "criterion": "Motion platform stability",
+   "explanation": "The Photon P1 uses a ball screw and guide rails, and the Kobra S1 uses a CoreXY gantry. Stable motion reduces layer lines and ringing. Check the frame style rather than the headline speed, because 600 mm/s on the Kobra X is a ceiling. Treat 600 mm/s on the Kobra X as a ceiling and plan for quality at moderate speed."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Build volume",
+   "meaning": "The largest box of space the printer can fill. Leave room for supports and brims. Leave room for brims and supports.",
+   "watchFor": "The Kobra S1 Max offers 350 mm per side, which is far larger than the resin vats."
+  },
+  {
+   "spec": "Rated speed",
+   "meaning": "The top speed of the toolhead or the lift rate for resin. It is a ceiling. Treat it as a ceiling.",
+   "watchFor": "The Kobra X lists 600 mm/s and the M7 Pro lists 170 mm/h at 0.1 mm."
+  },
+  {
+   "spec": "Screen resolution",
+   "meaning": "The pixel count of the LCD that cures each layer. More pixels mean finer detail. Higher counts help only with tuned exposure.",
+   "watchFor": "The Mono 4 is 10K and the M7 Pro and P1 are 14K."
+  },
+  {
+   "spec": "ACE 2 Pro",
+   "meaning": "The multicolor feeder that ships with the S1 Combo, S1 Max Combo and Kobra X combos. Check the Combo label before ordering.",
+   "watchFor": "Pairing two units reaches eight colors on the S1."
+  },
+  {
+   "spec": "Wave Release",
+   "meaning": "A micro-airflow system that reduces force when peeling a layer from the vat. It lowers stress on thin features.",
+   "watchFor": "The Photon P1 lists a 60 percent reduction in release force."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Brand and machine match",
+   "description": "Every pick is an Anycubic filament or resin 3D printer. We dropped accessories, filament and other brands so the lineup reflects the maker's real range. The Photon Mono 4 and P1 represent the two ends of the resin range."
+  },
+  {
+   "title": "Workflow and mechanics",
+   "description": "We compared filament and resin workflows, frame style and motion platform, since they decide the daily experience more than any speed claim. We kept resin and filament together because the maker sells both."
+  },
+  {
+   "title": "Multicolor and drying",
+   "description": "We looked at the ACE 2 Pro, native color counts and drying, noting that the Kobra X reaches 19 colors with expansion while the S1 pairs two units for eight. The Kobra S1 Combo is the only pick pairing a sealed body with active drying."
+  },
+  {
+   "title": "Ownership reality",
+   "description": "Based on the spec sheet and owner feedback patterns, we weighed upkeep, waste handling and spares over three years. We also considered how messy each workflow is in a small home."
+  },
+  {
+   "title": "Fit for the buyer",
+   "description": "We matched models to large-format, fast multicolor and fine-detail use, from the 350 mm S1 Max to the 14K Photon P1. That framing separates the Kobra X from the Kobra S1 Combo clearly."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Workflow",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Large, tough parts",
+      "Anycubic Kobra S1 Max Combo",
+      "350 mm bed handles one-piece props and enclosures."
+     ],
+     [
+      "Fast colorful gifts",
+      "Anycubic Kobra X",
+      "Native four-color and 600 mm/s rated speed."
+     ],
+     [
+      "Fine miniatures",
+      "Anycubic Photon P1",
+      "14K screen with precise ball-screw motion."
+     ],
+     [
+      "Batches of small models",
+      "Anycubic Photon Mono M7 Pro",
+      "Larger screen and 170 mm/h rating."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest entry",
+      "Anycubic Photon Mono 4",
+      "Resin starter with a 10K mono screen."
+     ],
+     [
+      "Entry filament",
+      "Anycubic Kobra X",
+      "Fast multicolor without an enclosure."
+     ],
+     [
+      "Mid tier",
+      "Anycubic Photon Mono M7 Pro",
+      "Fast, larger-screen resin."
+     ],
+     [
+      "Upper tier",
+      "Anycubic Kobra S1 Combo",
+      "Sealed body, drying and four colors."
+     ],
+     [
+      "Top of the range",
+      "Anycubic Kobra S1 Max Combo",
+      "Largest bed with multicolor ready."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Filament vs resin",
+   "cards": [
+    {
+     "label": "Filament (Kobra X, S1, S1 Max)",
+     "text": "The Kobra X, S1 Combo and S1 Max Combo print larger, tougher parts and avoid chemicals. They are cheaper to run and easier to set up, with larger build areas."
+    },
+    {
+     "label": "Resin (Photon Mono 4, M7 Pro, P1)",
+     "text": "The Photon models give finer surface detail on small parts but need gloves, ventilation, washing and curing. Parts are more brittle and waste handling is a chore."
+    }
+   ],
+   "note": "Pick filament for functional parts and ease, resin for miniatures and jewelry masters."
+  },
+  {
+   "subheading": "By Multicolor Need",
+   "table": {
+    "headers": [
+     "Preference",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Native four colors",
+      "Anycubic Kobra X",
+      "Four colors built in, expandable to 19."
+     ],
+     [
+      "Colors plus drying",
+      "Anycubic Kobra S1 Combo",
+      "ACE 2 Pro dries while it prints."
+     ],
+     [
+      "Large multicolor parts",
+      "Anycubic Kobra S1 Max Combo",
+      "350 mm bed with four colors ready."
+     ],
+     [
+      "No multicolor needed",
+      "Anycubic Photon Mono 4",
+      "Resin printing with single resin color."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Miniatures Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A high-resolution mono LCD, stable Z motion and a vat that peels cleanly. Fine detail depends on exposure tuning and clean film as much as the pixel count."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Anycubic Photon P1 is the best for precision with its ball screw and Wave Release. The Photon Mono 4 is the budget starter and the M7 Pro is the faster batch option."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You want an enclosed body, built-in drying and a larger bed. The Anycubic Kobra S1 Combo or S1 Max Combo is the step up."
+    },
+    {
+     "label": "Save if",
+     "text": "You print small parts or do not need multicolor. The Photon Mono 4 or the Kobra X covers common jobs for less."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the build plate",
+   "interval": "Before each print",
+   "why": "Oils and residue ruin adhesion. Use soap or isopropyl alcohol for filament and resin plates."
+  },
+  {
+   "task": "Replace FEP film",
+   "interval": "When cloudy or scratched",
+   "why": "A worn film causes failed layers on resin printers. Replace it before small prints fail."
+  },
+  {
+   "task": "Filter or stir resin",
+   "interval": "After every few prints",
+   "why": "Cured bits in the vat cause defects. Filter into a clean container."
+  },
+  {
+   "task": "Swap the nozzle",
+   "interval": "Every few hundred hours",
+   "why": "Brass nozzles clog and wear on filament models. Replace on poor extrusion."
+  },
+  {
+   "task": "Check belts and rails",
+   "interval": "Every few months",
+   "why": "Loose belts cause ringing. Dry rails add noise and wear."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should I buy filament or resin?",
+   "a": "Filament is easier, cleaner and prints larger parts. Resin gives fine detail on small parts but needs gloves, ventilation and washing. Buy filament unless miniatures are your main goal. The Kobra S1 Combo is the better long-term filament choice if you print in a humid room, since drying and the enclosure both reduce failed prints."
+  },
+  {
+   "q": "Which Anycubic printer is best for beginners?",
+   "a": "The Kobra X is a friendly start for filament, with auto leveling and native four-color. The Photon Mono 4 is the entry resin machine for small detailed models. Compare bundle contents rather than headline prices, because feeders and tool kits change the real value of a listing."
+  },
+  {
+   "q": "Do I need the Combo bundle?",
+   "a": "Only if you want multicolor. The Combo includes the ACE 2 Pro feeder. For solid colors, a model without the feeder costs less. Plan for spare nozzles, plates and film, since all are routine wear items on these machines."
+  },
+  {
+   "q": "Is 600 mm/s a real print speed?",
+   "a": "It is a ceiling for travel moves. Real speed depends on acceleration, cooling and flow. Expect fast, not 600 mm/s throughout. Cooling, acceleration and frame stiffness decide whether a fast rating turns into a good print."
+  },
+  {
+   "q": "Is resin printing safe at home?",
+   "a": "Wear gloves, ventilate the room and handle waste per the resin maker's instructions. Keep resin away from children and pets. Treat it like a chemical hobby. A resin printer also needs a washing station, a curing light and isopropyl alcohol, so budget for those extras."
+  },
+  {
+   "q": "How big are the build volumes?",
+   "a": "The S1 Max is 350 mm per side, while the Photon models use screen-sized vats. Measure your largest part before choosing. Large beds heat slowly and need a flat, sturdy bench, so check your workspace before buying."
+  }
+ ],
+ "relatedGuides": []
+}
