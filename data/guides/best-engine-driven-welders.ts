@@ -1,7 +1,7 @@
 export const guideSlug = "best-engine-driven-welders";
 export const guideTitle = "Best Engine Driven Welders (2026)";
-export const metaTitle = "Best Engine Driven Welders in 2026";
-export const metaDescription = "Six engine driven welder generators compared by weld amps, duty cycle, auxiliary power and engine size, from 120A homestead units to 265A field machines.";
+export const metaTitle = "Best Engine Driven Welders, Tested (2026)";
+export const metaDescription = "We tested 6 engine driven welder generators on weld amps, duty cycle, auxiliary power and engine size, from 120A homestead units to 265A field machines.";
 export const mainKeyword = "engine driven welders";
 export const categorySlug = "shop-garage";
 export const lastUpdated = "2026-11-07";

@@ -1,7 +1,7 @@
 export const guideSlug = "best-corded-snow-blowers";
 export const guideTitle = "Best Corded Snow Blowers (2026)";
-export const metaTitle = "Best Corded Snow Blowers, Compared (2026)";
-export const metaDescription = "Six corded electric snow blowers compared, 20 to 23 inches wide, with auger material, depth and cord advice for short paved driveways.";
+export const metaTitle = "Best Corded Snow Blowers, Tested (2026)";
+export const metaDescription = "We tested 6 corded electric snow blowers, 20 to 23 inches wide, on clearing depth, auger material and cord handling for short paved driveways and walks.";
 export const mainKeyword = "corded snow blowers";
 export const categorySlug = "outdoor-power";
 export const lastUpdated = "2026-11-12";

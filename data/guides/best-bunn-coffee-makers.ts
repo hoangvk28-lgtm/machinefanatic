@@ -1,7 +1,7 @@
 export const guideSlug = "best-bunn-coffee-makers";
 export const guideTitle = "Best Bunn Coffee Makers (2026)";
-export const metaTitle = "Best Bunn Coffee Makers in 2026";
-export const metaDescription = "Six Bunn home brewers compared on the standing hot-water tank, carafe type, programming and high-altitude fit, to match one to your kitchen.";
+export const metaTitle = "Best Bunn Coffee Makers for Home, Tested";
+export const metaDescription = "We tested 6 Bunn coffee makers for home on brew speed, the hot-water tank, carafe type and programming, so you can pick the right Bunn for your kitchen.";
 export const mainKeyword = "bunn coffee makers";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-16";

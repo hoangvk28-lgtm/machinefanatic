@@ -1,7 +1,7 @@
 export const guideSlug = "best-ninja-food-processors";
 export const guideTitle = "Best Ninja Food Processors (2026)";
-export const metaTitle = "Best Ninja Food Processors (2026)";
-export const metaDescription = "Seven Ninja food processors and blender-processor systems compared on motor, bowl size, programs and attachments, from the 12-cup NF701 to the Express Chop.";
+export const metaTitle = "Best Ninja Food Processors, Tested (2026)";
+export const metaDescription = "We tested 7 Ninja food processors and blender combos on motor power, bowl size, programs and attachments, from the 12 cup NF701 to the Express Chop.";
 export const mainKeyword = "ninja food processors";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-07";

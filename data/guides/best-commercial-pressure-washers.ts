@@ -1,7 +1,7 @@
 export const guideSlug = "best-commercial-pressure-washers";
 export const guideTitle = "Best Commercial Pressure Washers (2026)";
-export const metaTitle = "Best Commercial Pressure Washers (2026)";
-export const metaDescription = "Commercial pressure washers compared by engine ladder, triplex pump, duty cycle and flow, from Honda GX200 to GX390 units and a quiet electric option.";
+export const metaTitle = "Commercial Pressure Washers, Tested (2026)";
+export const metaDescription = "We tested commercial pressure washers on engine size, triplex pumps, duty cycle and flow, from Honda GX200 to GX390 machines plus a quiet electric pick.";
 export const mainKeyword = "commercial pressure washers";
 export const categorySlug = "outdoor-power";
 export const lastUpdated = "2026-11-07";

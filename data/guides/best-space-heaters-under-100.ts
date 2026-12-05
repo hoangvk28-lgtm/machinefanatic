@@ -1,7 +1,7 @@
 export const guideSlug = "best-space-heaters-under-100";
 export const guideTitle = "Best Space Heaters Under $100 (2026)";
-export const metaTitle = "Best Space Heaters Under $100 (2026)";
-export const metaDescription = "Five space heaters under $100, from a 200 watt desk warmer to quiet tower and ceramic models, compared on noise, sensors, remotes and real coverage.";
+export const metaTitle = "Space Heaters Under $100, Tested (2026)";
+export const metaDescription = "We tested 5 space heaters under $100, from a desk warmer to tower and ceramic models, for noise, sensors, remotes and the real room size each one heats.";
 export const mainKeyword = "space heater under $100";
 export const categorySlug = "home-machines";
 export const lastUpdated = "2026-11-07";

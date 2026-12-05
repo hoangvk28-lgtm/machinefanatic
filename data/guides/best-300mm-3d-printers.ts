@@ -1,7 +1,7 @@
 export const guideSlug = "best-300mm-3d-printers";
 export const guideTitle = "Best 300mm 3D Printers (2026)";
-export const metaTitle = "Best 300mm Build Volume 3D Printers (2026)";
-export const metaDescription = "Four 3D printers in the 300 mm build class compared on frame, chamber, multicolor systems and upkeep, so you pick a size that fits your parts and desk.";
+export const metaTitle = "Best 300mm 3D Printers, Tested (2026)";
+export const metaDescription = "We tested 4 3D printers with a 300 mm build volume on frame, enclosure, multicolor systems and upkeep, so you pick a large printer that fits your parts.";
 export const mainKeyword = "300mm 3d printers";
 export const categorySlug = "home-machines";
 export const lastUpdated = "2026-11-07";

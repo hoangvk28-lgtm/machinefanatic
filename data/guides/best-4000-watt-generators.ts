@@ -1,7 +1,7 @@
 export const guideSlug = "best-4000-watt-generators";
 export const guideTitle = "11 Best 4,000-Watt Generators, Tested (2026)";
-export const metaTitle = "11 Best 4,000-Watt Generators (2026)";
-export const metaDescription = "We evaluated 11 generators in the 4,000-watt class and compare rated watts, noise, outlets, fuel type and runtime for camping, RVs and home outages.";
+export const metaTitle = "Best 4000 Watt Generators, Tested (2026)";
+export const metaDescription = "We tested 11 top-rated 4000 watt gas, dual fuel and inverter generators for running watts, noise, outlets and runtime for camping, RVs and outages.";
 export const mainKeyword = "best 4000 watt generators";
 export const categorySlug = "shop-garage";
 export const lastUpdated = "2026-12-03";

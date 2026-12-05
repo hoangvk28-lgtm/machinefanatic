@@ -1,7 +1,7 @@
 export const guideSlug = "best-ninja-air-fryers";
 export const guideTitle = "Best Ninja Air Fryers (2026)";
-export const metaTitle = "Best Ninja Air Fryers in 2026";
-export const metaDescription = "Seven Ninja air fryers compared across single baskets, DualZone and DoubleStack designs and two air fry ovens, with capacity, heat and cleanup notes.";
+export const metaTitle = "Best Ninja Air Fryers, Tested (2026)";
+export const metaDescription = "We tested 7 Ninja air fryers across single baskets, DualZone, DoubleStack and air fry ovens, on capacity, crisping and cleanup, to find the right Ninja.";
 export const mainKeyword = "Ninja air fryers";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-16";

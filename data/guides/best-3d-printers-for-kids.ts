@@ -1,7 +1,7 @@
 export const guideSlug = "best-3d-printers-for-kids";
 export const guideTitle = "Best 3D Printers for Kids (2026)";
-export const metaTitle = "Best 3D Printers for Kids (2026)";
-export const metaDescription = "Five 3D printers for kids and families compared on enclosure, hot-part safety, app libraries and setup, so a young maker gets prints without the frustration.";
+export const metaTitle = "Best 3D Printers for Kids, Tested (2026)";
+export const metaDescription = "We tested 5 3D printers for kids and families on enclosures, hot-part safety, app libraries and setup, so a young maker gets good prints without frustration.";
 export const mainKeyword = "3d printers for kids";
 export const categorySlug = "home-machines";
 export const lastUpdated = "2026-11-07";

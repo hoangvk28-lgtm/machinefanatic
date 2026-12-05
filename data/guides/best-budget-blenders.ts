@@ -1,7 +1,7 @@
 export const guideSlug = "best-budget-blenders";
 export const guideTitle = "Best Budget Blenders (2026)";
-export const metaTitle = "Best Budget Blenders in 2026, Reviewed";
-export const metaDescription = "Six low-cost blenders compared honestly: what each one handles, where it struggles and which compromises are worth making to save money.";
+export const metaTitle = "Best Budget Blenders, Tested (2026)";
+export const metaDescription = "We tested 6 budget blenders on ice, frozen fruit and smoothies to show what each cheap blender handles, where it struggles and which compromise is worth it.";
 export const mainKeyword = "best budget blenders";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-07";

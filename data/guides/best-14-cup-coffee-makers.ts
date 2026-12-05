@@ -1,7 +1,7 @@
 export const guideSlug = "best-14-cup-coffee-makers";
 export const guideTitle = "Best 14 Cup Coffee Makers (2026)";
-export const metaTitle = "Best 14 Cup Coffee Makers in 2026";
-export const metaDescription = "Six large 14-cup drip brewers compared on heating, brew-strength options, small-batch settings and cleanup, for big households and gatherings.";
+export const metaTitle = "Best 14 Cup Coffee Makers, Tested (2026)";
+export const metaDescription = "We tested 6 large 14 cup drip coffee makers on brew heat, strength settings, small-batch mode and cleanup, for big households, offices and gatherings.";
 export const mainKeyword = "14 cup coffee makers";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-16";

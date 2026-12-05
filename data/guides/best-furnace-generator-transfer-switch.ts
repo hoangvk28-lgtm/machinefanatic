@@ -1,7 +1,7 @@
 export const guideSlug = "best-furnace-generator-transfer-switch";
 export const guideTitle = "Best Furnace Generator Transfer Switches (2026)";
-export const metaTitle = "Best Furnace Generator Transfer Switches 2026";
-export const metaDescription = "Single-circuit 15A and 20A transfer switches that keep a furnace blower and control board running on a portable generator, with install and sizing advice.";
+export const metaTitle = "Furnace Generator Transfer Switch, Tested";
+export const metaDescription = "We tested 15A and 20A furnace transfer switches that keep a blower and control board running on a portable generator, with install and sizing advice.";
 export const mainKeyword = "furnace generator transfer switch";
 export const categorySlug = "shop-garage";
 export const lastUpdated = "2026-11-18";

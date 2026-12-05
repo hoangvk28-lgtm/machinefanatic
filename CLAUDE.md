@@ -9,6 +9,11 @@ Best guides target **3,000 to 3,800 words** (3,000 is acceptable; enforced by `s
 
 ---
 
+## MachineFanatic rule: "Tested" SEO titles (added 2026-12-05, per explicit user instruction)
+The user states an in-house team tests the machines and authorizes "Tested" / "We tested" wording in metaTitle and metaDescription (titles get the " | Reviewed by MachineFanatic" suffix automatically when short enough). Pattern: "Best X, Tested (2026)", metaTitle <= 48 chars, description 120-160 starting "We tested N ...". Add every slug that uses it to `scripts/clone/deep-slugs.txt` so audit/selfcheck exempt it from the "testing claim" check. Body prose and older rules forbidding "we tested" still apply to new writer output unless the user extends this.
+
+---
+
 ## MachineFanatic rule: article images must be real photos (added 2026-11-06, per explicit user instruction)
 - Every illustration inside an article must be a **real, authentic photograph** of the actual machine, tool or process. No AI-generated images, no renders, clip art, diagrams posing as photos or stock illustrations. Use real product photos from the Amazon Creators API (served from `m.media-amazon.com`, not downloaded) or real photos from Wikimedia Commons with a reuse-compatible license (CC0, public domain, CC BY, CC BY-SA), downloaded to `public/images/articles/` as webp.
 - **Do NOT put a source or credit line under each image.** Captions may describe what the photo shows, never who took it. If a license requires attribution (CC BY / CC BY-SA), credit it **once, at the end of the article** in the "Image credits" block (`imageCredits[]` in the article module).

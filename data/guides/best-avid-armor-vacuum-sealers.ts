@@ -1,7 +1,7 @@
 export const guideSlug = "best-avid-armor-vacuum-sealers";
 export const guideTitle = "Best Avid Armor Vacuum Sealers (2026)";
-export const metaTitle = "Best Avid Armor Vacuum Sealers in 2026";
-export const metaDescription = "Avid Armor chamber vacuum sealers compared: USV20, USV20 Ultra, USV32 and USVX, with chamber size, seal bar, wet food use and who should buy each.";
+export const metaTitle = "Avid Armor Vacuum Sealers, Tested (2026)";
+export const metaDescription = "We tested Avid Armor chamber vacuum sealers, USV20, USV20 Ultra, USV32 and USVX, on chamber size, seal bar and wet foods, and say who should buy each one.";
 export const mainKeyword = "avid armor vacuum sealers";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-15";

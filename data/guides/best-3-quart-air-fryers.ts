@@ -1,7 +1,7 @@
 export const guideSlug = "best-3-quart-air-fryers";
 export const guideTitle = "Best 3-Quart Air Fryers (2026)";
-export const metaTitle = "Best 3-Quart Air Fryers in 2026";
-export const metaDescription = "Three genuine 3 to 3.5 quart compact air fryers compared on square baskets, peak heat, controls and cleanup for singles, couples and small kitchens.";
+export const metaTitle = "Best 3 Quart Air Fryers, Tested (2026)";
+export const metaDescription = "We tested 3 compact 3 to 3.5 quart air fryers on basket shape, peak heat, controls and cleanup, the right size for singles, couples and small kitchens.";
 export const mainKeyword = "3-quart air fryers";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-16";

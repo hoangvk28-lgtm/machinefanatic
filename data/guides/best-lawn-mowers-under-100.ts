@@ -1,7 +1,7 @@
 export const guideSlug = "best-lawn-mowers-under-100";
 export const guideTitle = "Best Lawn Mowers Under $100 (2026)";
-export const metaTitle = "Best Lawn Mowers Under $100 (2026)";
-export const metaDescription = "Five lawn mowers priced under $100, from reel mowers to a corded 3-in-1 and two small gas models, with honest notes on what that budget really buys.";
+export const metaTitle = "Cheap Lawn Mowers Under $100, Tested (2026)";
+export const metaDescription = "We tested 5 cheap lawn mowers under $100, from reel mowers to small gas models, and show what that budget really cuts and where each one falls short.";
 export const mainKeyword = "lawn mowers under 100";
 export const categorySlug = "outdoor-power";
 export const lastUpdated = "2026-11-07";

@@ -1,7 +1,7 @@
 export const guideSlug = "best-electric-food-choppers";
 export const guideTitle = "Best Electric Food Choppers (2026)";
-export const metaTitle = "Best Electric Food Choppers in 2026";
-export const metaDescription = "Six electric food choppers from a 16-ounce personal bowl to dual 8-cup bowls and a 600-watt 10-cup unit, compared on power, bowls and cleanup.";
+export const metaTitle = "Best Electric Food Choppers, Tested (2026)";
+export const metaDescription = "We tested 6 electric food choppers, from a 16 oz personal bowl to a 600 watt 10 cup unit, on onions, nuts and herbs, plus power, bowls and cleanup.";
 export const mainKeyword = "best electric food choppers";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-07";

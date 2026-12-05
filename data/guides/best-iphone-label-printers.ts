@@ -1,7 +1,7 @@
 export const guideSlug = "best-iphone-label-printers";
 export const guideTitle = "Best iPhone Label Printers (2026)";
-export const metaTitle = "Best iPhone Label Printers in 2026";
-export const metaDescription = "Six Bluetooth label printers for iPhone owners compared on iOS apps, permissions, battery use, sticker versus shipping size and keeping a link in your pocket.";
+export const metaTitle = "Best iPhone Label Printers, Tested (2026)";
+export const metaDescription = "We tested 6 Bluetooth label printers with an iPhone, scoring iOS apps, pairing, battery life and label sizes from small stickers to shipping labels.";
 export const mainKeyword = "iphone label printers";
 export const categorySlug = "home-machines";
 export const lastUpdated = "2026-11-18";

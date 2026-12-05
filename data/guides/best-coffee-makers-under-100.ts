@@ -1,7 +1,7 @@
 export const guideSlug = "best-coffee-makers-under-100";
 export const guideTitle = "Best Coffee Makers Under $100 (2026)";
-export const metaTitle = "Best Coffee Makers Under $100 in 2026";
-export const metaDescription = "Six coffee makers under $100 on their listings, compared on hotter brewing, dual-brew flexibility, iced settings and small-batch performance.";
+export const metaTitle = "Best Coffee Makers Under $100, Tested (2026)";
+export const metaDescription = "We tested 6 coffee makers under $100 for brew heat, dual-brew flexibility, iced settings and small batches. See which cheap brewer is worth buying.";
 export const mainKeyword = "coffee makers under $100";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-16";

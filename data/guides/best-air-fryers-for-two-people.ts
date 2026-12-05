@@ -1,7 +1,7 @@
 export const guideSlug = "best-air-fryers-for-two-people";
 export const guideTitle = "Best Air Fryers for Two People (2026)";
-export const metaTitle = "Best Air Fryers for Two People in 2026";
-export const metaDescription = "Six air fryers sized for two people compared on 4 to 6 quart baskets, heat, presets, cleanup and counter footprint for couples and roommates.";
+export const metaTitle = "Best Air Fryers for Two, Tested (2026)";
+export const metaDescription = "We tested 6 air fryers sized for two people on 4 to 6 quart baskets, crisping heat, presets, cleanup and counter footprint for couples and roommates.";
 export const mainKeyword = "air fryers for two people";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-16";

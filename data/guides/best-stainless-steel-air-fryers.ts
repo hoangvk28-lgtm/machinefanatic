@@ -1,7 +1,7 @@
 export const guideSlug = "best-stainless-steel-air-fryers";
 export const guideTitle = "Best Stainless Steel Air Fryers (2026)";
-export const metaTitle = "Best Stainless Steel Air Fryers in 2026";
-export const metaDescription = "Six air fryers with stainless steel bodies compared, from compact baskets to French-door ovens, on what the steel covers, capacity, heat and care.";
+export const metaTitle = "Stainless Steel Air Fryers, Tested (2026)";
+export const metaDescription = "We tested 6 stainless steel air fryers, from compact baskets to French-door ovens, on what the steel covers, capacity, crisping heat and cleaning care.";
 export const mainKeyword = "stainless steel air fryers";
 export const categorySlug = "kitchen-machines";
 export const lastUpdated = "2026-11-16";

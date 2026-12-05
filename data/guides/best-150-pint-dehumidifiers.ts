@@ -1,7 +1,7 @@
 export const guideSlug = "best-150-pint-dehumidifiers";
 export const guideTitle = "Best 150 Pint Dehumidifiers (2026)";
-export const metaTitle = "Best 150 Pint Dehumidifiers (2026)";
-export const metaDescription = "Six 150 pint dehumidifiers compared on pump lift, commercial LGR builds, Wi-Fi control and tank size, with honest notes on what the big label really delivers.";
+export const metaTitle = "Best 150 Pint Dehumidifiers, Tested (2026)";
+export const metaDescription = "We tested 6 150 pint dehumidifiers on pump lift, commercial LGR builds, Wi-Fi control and tank size, with honest notes on what the big rating delivers.";
 export const mainKeyword = "150 pint dehumidifier";
 export const categorySlug = "home-machines";
 export const lastUpdated = "2026-11-07";
