@@ -1,0 +1,600 @@
+{
+ "guideSlug": "best-stick-welders-under-200",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "stick welders under 200",
+ "guideTitle": "Best Stick Welders Under $200 (2026)",
+ "metaTitle": "Best Stick Welders Under $200 (2026)",
+ "metaDescription": "Six 200 amp stick welders under $200 compared on duty cycle, input voltage, arc features and rod range for farm, shop and garage repairs.",
+ "lastUpdated": "2026-12-05",
+ "readTime": "12 min",
+ "expertTake": "The Amico ARC-200 is the best overall because its wide 100 to 250 volt input and stated duty cycle suit a real work site, not just a garage outlet. The YesRight mini is the value pick for light home repairs on 110V. Skip a 200A rating as a buying cue on its own, because the number only applies at 220V and at a short duty cycle. Check your outlet before you buy.",
+ "introParagraphs": [
+  "Stick welding uses a flux-coated electrode that melts to form both the filler metal and a gas and slag shield, which is why it works outdoors, on rusty steel and in the wind. At this cap you are buying an IGBT inverter machine, light enough to carry and cheap enough to keep in a truck, that does stick and usually lift-TIG. Prices move, so the $200 cap reflects listing prices when this guide was updated.",
+  "The numbers on the box tell only part of the story. A 200 amp rating is the maximum current, and usable current depends on input voltage and duty cycle, which is the portion of a 10 minute period the machine can run before it needs to rest. Arc starting features such as hot start and anti-stick, a voltage reduction device and a digital display matter more to a beginner than a few extra amps."
+ ],
+ "products": [
+  {
+   "id": "B096485435",
+   "badge": "Best Overall",
+   "name": "Amico ARC-200 Stick and Lift TIG Welder, 100 to 250V, 200A",
+   "specs": [
+    "200A stick/lift TIG",
+    "100 to 250V input",
+    "80% duty claim",
+    "Wide voltage"
+   ],
+   "specList": [
+    {
+     "label": "Max current",
+     "value": "200A"
+    },
+    {
+     "label": "Input",
+     "value": "100 to 250V wide voltage"
+    },
+    {
+     "label": "Processes",
+     "value": "Stick and lift TIG"
+    },
+    {
+     "label": "Duty cycle",
+     "value": "About 80%"
+    },
+    {
+     "label": "Selection",
+     "value": "Automatic voltage selection"
+    }
+   ],
+   "description": "The Amico ARC-200 is a stick and lift-TIG welder with a wide 100 to 250 volt input that selects the voltage automatically. That wide range means it will accept 110V household power, a 220V outlet or a generator, which is the most flexible input in this lineup. The listing cites an industrial-level design and a high duty cycle, which matters more than the headline current on long beads. The automatic voltage selection means no switch to flip when you move between outlets.\n\nThe tradeoff is that the stated duty cycle applies at a specific current and input, and at 110V the usable output is lower. The price is slightly higher than the generic 200A units. Against the VEVOR it is the more conservative and better-supported option. It is the pick for a work site or farm where power varies.\n\nFor ownership, keep the vents clear, use dry rods and check the cable and ground clamp. A small brush and a chipping hammer are the basic kit for slag. Keep the spare cable ends clean for best contact.",
+   "bestFor": "Farm and shop welders who need a machine that accepts wide input voltages.",
+   "pros": [
+    "Wide 100 to 250V automatic input",
+    "200A stick and lift TIG",
+    "High duty cycle claim",
+    "Works with generators"
+   ],
+   "cons": [
+    "Usable output drops at 110V",
+    "Slightly higher cost than generic units",
+    "Lift TIG is basic"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B096485435?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51SxR+EfBVL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H1H44NQR",
+   "badge": "Best Features",
+   "name": "ARCCAPTAIN 200A Pulse Stick Welder, ARC/Lift TIG, 110V/220V",
+   "specs": [
+    "200A pulse",
+    "Synergic control",
+    "110V/220V",
+    "3.2 in LED"
+   ],
+   "specList": [
+    {
+     "label": "Max current",
+     "value": "200A"
+    },
+    {
+     "label": "Pulse",
+     "value": "Pulse stick mode"
+    },
+    {
+     "label": "Display",
+     "value": "3.2 inch LED"
+    },
+    {
+     "label": "Input",
+     "value": "110V and 220V"
+    },
+    {
+     "label": "Processes",
+     "value": "ARC and lift TIG"
+    }
+   ],
+   "description": "The ARCCAPTAIN ARC200P adds a pulse stick mode, synergic control and a 3.2 inch LED display to a 200A dual-voltage machine. Pulse mode alternates between a high and low current, which cools the weld pool and helps on thin or out-of-position welds. Synergic control sets the parameters from your electrode choice, which is helpful for beginners. The pulse mode takes practice to use well, so start on scrap.\n\nThe tradeoff is complexity and the usual 110V limit. Against the Amico it adds pulse and a bigger display but less proven input range. It is the pick if you want modern features at a low price.\n\nOwnership notes: keep the vents clean, use dry rods and keep the ground clamp bright. Keep rods in a dry tube in the truck.",
+   "bestFor": "Welders who want pulse and synergic features at a low price.",
+   "pros": [
+    "Pulse stick mode for thin work",
+    "Synergic control helps beginners",
+    "Large 3.2 inch LED display",
+    "Dual voltage"
+   ],
+   "cons": [
+    "More menu options to learn",
+    "Usable output drops at 110V",
+    "Newer design"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0H1H44NQR?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Fdh2WaacL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C1SM1M1W",
+   "badge": "Best 3-in-1",
+   "name": "VEVOR 200A 3-in-1 ARC/Lift TIG Stick Welder, 110/220V",
+   "specs": [
+    "200A",
+    "110/220V auto",
+    "Hot Start",
+    "Anti-Stick"
+   ],
+   "specList": [
+    {
+     "label": "Max current",
+     "value": "200A"
+    },
+    {
+     "label": "Input",
+     "value": "110V and 220V automatic conversion"
+    },
+    {
+     "label": "Processes",
+     "value": "ARC and lift TIG"
+    },
+    {
+     "label": "Features",
+     "value": "Hot Start, Anti-Stick, Arc Force"
+    },
+    {
+     "label": "Type",
+     "value": "IGBT inverter"
+    }
+   ],
+   "description": "The VEVOR is a 200A dual-voltage inverter welder with automatic voltage conversion, Hot Start, Anti-Stick and Arc Force. Those three features are the stick welder's training wheels: Hot Start boosts the first moment of the arc, Anti-Stick cuts the current if the rod sticks and Arc Force adjusts the dig. The listing also describes a 2-in-1 mode for ARC and lift TIG. Anti-Stick prevents the rod from welding itself to the work and burning the cable.\n\nThe tradeoff is a lesser track record on parts and support. Against the Amico it has similar features at a lower price. It is the pick for beginners.\n\nOwnership notes: keep it dry, check the cable ends and use quality rods. Use the lift TIG mode only with a proper torch and gas.",
+   "bestFor": "Beginners who want Hot Start, Anti-Stick and Arc Force in one machine.",
+   "pros": [
+    "Hot Start, Anti-Stick and Arc Force",
+    "Automatic 110/220V conversion",
+    "200A with lift TIG",
+    "IGBT inverter is light"
+   ],
+   "cons": [
+    "Limited parts history",
+    "Usable output lower at 110V",
+    "Duty cycle is modest"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0C1SM1M1W?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51l4oXygPaL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GVS56RD7",
+   "badge": "Best Safety Feature",
+   "name": "HIZONE 200A 2-in-1 ARC/Lift TIG Welder with VRD, 110V/220V",
+   "specs": [
+    "200A",
+    "VRD",
+    "110V/220V",
+    "IGBT inverter"
+   ],
+   "specList": [
+    {
+     "label": "Max current",
+     "value": "200A"
+    },
+    {
+     "label": "Input",
+     "value": "110V and 220V"
+    },
+    {
+     "label": "Safety",
+     "value": "Voltage reduction device"
+    },
+    {
+     "label": "Rods",
+     "value": "E6010, E6011, E6013, E7018"
+    },
+    {
+     "label": "Type",
+     "value": "IGBT inverter"
+    }
+   ],
+   "description": "The HIZONE is a 200A dual-voltage welder that lists a voltage reduction device and compatibility with E6010, E6011, E6013 and E7018 rods up to 1/8 inch. VRD cuts the open-circuit voltage to a safer level, which is a useful safety feature in a damp or confined space. Rod compatibility across those four types covers most home and farm work. It is a sensible pick for anyone who works around damp or tight spaces.\n\nThe tradeoff is the same as other generic units: limited support. Against the TOOLIOM it adds the 220V option. It is the pick if safety matters.\n\nOwnership notes: keep rods dry, check the clamp and clean the vents. Treat VRD as a safety layer, not a license for wet work.",
+   "bestFor": "Welders who work in damp or tight spaces and want VRD.",
+   "pros": [
+    "VRD lowers open-circuit voltage",
+    "Handles E6010 through E7018 rods",
+    "Dual voltage",
+    "200A IGBT inverter"
+   ],
+   "cons": [
+    "Limited support",
+    "110V output lower",
+    "Basic lift TIG"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0GVS56RD7?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51cxEEGF5FL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GHQ5B5RD",
+   "badge": "Best Duty Cycle Claim",
+   "name": "ARCPEX 200A Stick Welder, 2-in-1 MMA/Lift TIG, 110V/220V",
+   "specs": [
+    "200A",
+    "60% duty claim",
+    "IGBT full bridge",
+    "110V/220V"
+   ],
+   "specList": [
+    {
+     "label": "Max current",
+     "value": "200A"
+    },
+    {
+     "label": "Technology",
+     "value": "IGBT full-bridge"
+    },
+    {
+     "label": "Duty cycle",
+     "value": "60%"
+    },
+    {
+     "label": "Input",
+     "value": "110V and 220V dual voltage"
+    },
+    {
+     "label": "Processes",
+     "value": "MMA and lift TIG"
+    }
+   ],
+   "description": "The ARCPEX uses IGBT full-bridge technology and lists a 60 percent duty cycle on a 200A output with dual-voltage input. A stated duty cycle is a useful number because it describes how long you can weld before the machine rests. A full-bridge design is efficient and runs cooler. Its wider design is better suited to repeated tasks than a mini welder.\n\nThe tradeoff is that the duty cycle is quoted at a specific current and input voltage. Against the Amico it states a lower duty. It is the pick for repair work with longer beads.\n\nOwnership notes: keep the vents clear, avoid long runs at full current and use dry rods. Let the fan idle after the last weld before shutting off.",
+   "bestFor": "Repair welders who run longer beads and want a stated duty cycle.",
+   "pros": [
+    "Stated 60% duty cycle",
+    "IGBT full-bridge design",
+    "Dual voltage",
+    "200A output"
+   ],
+   "cons": [
+    "Duty is quoted at specific conditions",
+    "Limited parts history",
+    "Basic lift TIG"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0GHQ5B5RD?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41NdvdS-RtL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F82QKXXM",
+   "badge": "Best Mini on 110V",
+   "name": "YesRight 200A Mini Stick Welder, 110V, with 20 Rods and Goggles",
+   "specs": [
+    "200A mini",
+    "110V",
+    "20 rods included",
+    "Portable"
+   ],
+   "specList": [
+    {
+     "label": "Current range",
+     "value": "20 to 200A adjustable"
+    },
+    {
+     "label": "Input",
+     "value": "110V"
+    },
+    {
+     "label": "Included",
+     "value": "20 rods and welding goggles"
+    },
+    {
+     "label": "Type",
+     "value": "Mini inverter"
+    },
+    {
+     "label": "Safety",
+     "value": "Built-in protections"
+    }
+   ],
+   "description": "The YesRight is a mini inverter stick welder on 110V with adjustable current from 20 to 200A, sold with 20 rods and welding goggles. The small size and the starter kit make it a good match for home repairs. A 110V machine is limited by the outlet, so the 200A is a ceiling rather than a working figure. The included rods and goggles help you start the same day.\n\nThe tradeoff is that at 110V the usable output is far below 200A, which limits it to thin steel. Against the dual-voltage units it is less flexible. It is the pick for light home repairs.\n\nOwnership notes: use a dedicated 20A outlet and keep rods dry. Replace the goggles with a proper auto-darkening helmet soon.",
+   "bestFor": "Light home repairs on a 110V outlet with a starter kit included.",
+   "pros": [
+    "Mini portable body",
+    "20 rods and goggles included",
+    "20 to 200A adjustable range",
+    "Low cost"
+   ],
+   "cons": [
+    "110V limits real output",
+    "Goggles are basic",
+    "No 220V option"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0F82QKXXM?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51srg7GyC5L._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Real output versus the 200A label",
+   "explanation": "A 200A rating is the maximum current at the best input, usually 220V. On a 110V household circuit, usable output is far lower, often below 140A. The Amico and the dual-voltage units can use 220V, while the YesRight is 110V only. Check your outlet and expect less than the label on a 15 or 20 amp circuit. A rule of thumb for stick welding is about 1 amp per 0.001 inch of rod diameter, so a 1/8 inch rod runs near 125 amps and a 3/32 inch rod near 90. That means a 140A machine on 110V is enough for most thin repairs, and the extra 60 amps of a 220V machine matter mainly for thick plate and long 7018 passes."
+  },
+  {
+   "criterion": "Duty cycle",
+   "explanation": "Duty cycle is the portion of a 10 minute period the machine can weld at a given current. The ARCPEX lists 60 percent and the Amico about 80 percent, but both numbers apply at specific currents and drop at maximum output. For long beads, favor the highest stated duty. Treat the number as a best case. Run the machine in short bursts if the fan comes on and the display shows an overheating light, because duty-cycle protection exists to save the inverter. Hot garages shorten the usable time, so a stated 60 percent duty at 104 degrees is a more honest figure than one measured at room temperature."
+  },
+  {
+   "criterion": "Arc starting features",
+   "explanation": "Hot Start boosts current at the start, Anti-Stick drops it if the rod sticks and Arc Force adjusts the dig of the arc. The VEVOR lists all three, and these help beginners. Without them, rods stick and arcs go out more often. Learn to set Arc Force on a scrap before a real weld: too high and the rod digs and spatters, too low and it sticks. If the machine has a pulse mode, use it on thin steel and out-of-position welds where heat control matters."
+  },
+  {
+   "criterion": "Voltage reduction device",
+   "explanation": "A VRD lowers the open-circuit voltage to a safer level when you are not welding. The HIZONE lists it. In damp or confined spaces it reduces shock risk, but you still need dry gloves and insulated holders. Even with VRD, you should keep the work area dry and wear dry gloves, since the VRD works only when the electrode is idle. Always replace damaged insulation on the electrode holder, and disconnect power before changing the plug or fuse."
+  },
+  {
+   "criterion": "Rod range",
+   "explanation": "Stick welders run E6010, E6011, E6013 and E7018 rods, each suited to different metal and conditions. E6013 is forgiving on clean steel, E6011 handles rust and AC, and E7018 needs dry rods and a hotter arc. Check which rods the machine supports and the maximum size. Store rods in a sealed container because moisture ruins low-hydrogen types such as E7018, which need to be kept dry or baked. If a rod coating cracks or crumbles, discard it, and never use rods stored in a damp truck bed."
+  },
+  {
+   "criterion": "Input flexibility",
+   "explanation": "A machine that accepts 100 to 250V, like the Amico, runs on a generator and varying site power. Dual-voltage units switch automatically between 110V and 220V. Single-voltage units are limited. Pick based on the power you have. A generator needs enough running watts and clean power, and inverter welders are sensitive to poor-quality output. A generator rated well above the machine's input, with a clean waveform, avoids tripping the inverter's protection."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Amps",
+   "meaning": "The maximum welding current. Usable current depends on input voltage. It does not equal the output you get on a household outlet.",
+   "watchFor": "All six list 200A but the YesRight is 110V only."
+  },
+  {
+   "spec": "Duty cycle",
+   "meaning": "The percentage of a 10 minute period the machine can run at a stated current. It is quoted at a specific current and temperature.",
+   "watchFor": "The ARCPEX lists 60% and the Amico about 80%."
+  },
+  {
+   "spec": "VRD",
+   "meaning": "A device that lowers open-circuit voltage for safety. It works only when the electrode is not in use.",
+   "watchFor": "The HIZONE lists it."
+  },
+  {
+   "spec": "Hot Start",
+   "meaning": "A current boost at arc start that helps start the weld. It helps with starts on dirty steel.",
+   "watchFor": "The VEVOR lists it with Anti-Stick."
+  },
+  {
+   "spec": "Synergic control",
+   "meaning": "A system that sets parameters from electrode choice. It is a convenience feature, not a requirement.",
+   "watchFor": "The ARCCAPTAIN lists it."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Real output",
+   "description": "We looked at input voltage and stated amps, noting that 110V limits the 200A figure. We kept 200A as a ceiling and read the real output from the input voltage."
+  },
+  {
+   "title": "Duty cycle",
+   "description": "We compared stated duty cycles from 60% to about 80%, treating them as best cases. Duty cycle claims were compared as stated by each seller, not verified."
+  },
+  {
+   "title": "Arc features",
+   "description": "We counted Hot Start, Anti-Stick, Arc Force and pulse. Arc features were weighed higher for beginners than for experienced welders."
+  },
+  {
+   "title": "Safety",
+   "description": "We weighed VRD and the other protections. Safety counted for more where the listing gave a specific device."
+  },
+  {
+   "title": "Kit value",
+   "description": "We checked rods, goggles and accessories. Kit contents were treated as a bonus that lowers the first-day cost."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Power Supply",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Generator and varying power",
+      "Amico ARC-200",
+      "100 to 250V input"
+     ],
+     [
+      "Garage 220V outlet",
+      "ARCCAPTAIN ARC200P",
+      "Full output with pulse"
+     ],
+     [
+      "110V only",
+      "YesRight 200A",
+      "Runs on household power"
+     ],
+     [
+      "Dual voltage budget",
+      "VEVOR 200A",
+      "Auto conversion"
+     ],
+     [
+      "Thick plate repairs",
+      "HIZONE 200A",
+      "Full output at 220V with VRD"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost",
+      "YesRight mini",
+      "Starter kit"
+     ],
+     [
+      "Entry dual voltage",
+      "VEVOR 200A",
+      "Hot Start features"
+     ],
+     [
+      "Mid tier safety",
+      "HIZONE",
+      "VRD and rods"
+     ],
+     [
+      "Top of the cap",
+      "Amico ARC-200",
+      "Wide input and duty"
+     ],
+     [
+      "Stretch for features",
+      "ARCCAPTAIN ARC200P",
+      "Pulse and display at the cap"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "110V vs 220V",
+   "cards": [
+    {
+     "label": "110V",
+     "text": "A household outlet limits the usable output. It welds thin steel and light repairs. The YesRight is built for it."
+    },
+    {
+     "label": "220V",
+     "text": "A dryer or welder outlet gives the full 200A. The Amico, ARCCAPTAIN and others use it for thicker steel."
+    }
+   ],
+   "note": "Choose 110V for light home repairs, 220V for real fabrication."
+  },
+  {
+   "subheading": "Feature Preference",
+   "table": {
+    "headers": [
+     "Need",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Pulse for thin metal",
+      "ARCCAPTAIN ARC200P",
+      "Pulse stick mode"
+     ],
+     [
+      "Safety",
+      "HIZONE",
+      "VRD"
+     ],
+     [
+      "Longer beads",
+      "ARCPEX",
+      "60% duty claim"
+     ],
+     [
+      "Beginner help",
+      "VEVOR",
+      "Hot Start, Anti-Stick"
+     ],
+     [
+      "Out-of-position welding",
+      "ARCCAPTAIN ARC200P",
+      "Pulse lets the pool cool between peaks"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Farm Repairs Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Look for wide input voltage, a generator-friendly design and rods that handle rust, such as E6011."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Amico ARC-200 is the best fit with its wide input. Wire-brush the surface and use 6011 rods for rusty farm steel."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "Spend more if you weld daily, since brand-name welders have better duty cycles and service."
+    },
+    {
+     "label": "Save if",
+     "text": "Save with the YesRight if you weld only small repairs. A small stick welder pays back its cost in a single repair on a farm gate or trailer."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Store rods dry",
+   "interval": "Always",
+   "why": "Damp rods cause porosity. Use a rod oven or sealed tube. A rod oven pays for itself with E7018."
+  },
+  {
+   "task": "Check the ground clamp",
+   "interval": "Each session",
+   "why": "A poor ground wastes current and overheats. Brush it bright before each weld."
+  },
+  {
+   "task": "Clean vents",
+   "interval": "Monthly",
+   "why": "Dust overheats the inverter. Never blow compressed air into a hot unit. Keep the filter if there is one clean."
+  },
+  {
+   "task": "Inspect cables",
+   "interval": "Quarterly",
+   "why": "Frayed cables are a hazard. Replace any with cracked insulation."
+  },
+  {
+   "task": "Replace the electrode holder jaws",
+   "interval": "As needed",
+   "why": "Worn jaws arc. Replace them in pairs."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is 200A real on 110V?",
+   "a": "No. A 110V circuit limits output well below 200A. The full number applies at 220V. A dedicated 20 amp breaker avoids tripping when you start the arc. Check your breaker size and receptacle before you order."
+  },
+  {
+   "q": "Do these meet the $200 cap?",
+   "a": "Each pick was at or under the cap on its listing when this guide was updated. Prices move, so confirm at checkout. Check the listing price on the day, since promotions come and go."
+  },
+  {
+   "q": "Which rods should I start with?",
+   "a": "E6013 is forgiving on clean steel, E6011 handles rust. Learn on those. E7018 needs dry rods and a hotter arc, so move to it once you are comfortable. Do not mix rod types on the same joint."
+  },
+  {
+   "q": "What is duty cycle?",
+   "a": "The portion of a 10 minute period the machine can weld at a stated current. A 60 percent duty at a given current means 6 minutes on, 4 off. A longer rest at the end of a heavy session helps the fan cool the inverter."
+  },
+  {
+   "q": "Can I weld aluminum?",
+   "a": "No. Stick on these machines is for steel and cast iron. Aluminum needs special rods or AC TIG. For aluminum, buy an AC TIG welder or a spool-gun MIG welder. Cast iron needs nickel rods and preheat."
+  },
+  {
+   "q": "Do I need a helmet?",
+   "a": "Yes. An auto-darkening helmet, gloves and long sleeves are mandatory. A welding blanket and a fire extinguisher belong in the shop."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/51SxR+EfBVL._SL500_.jpg"
+}

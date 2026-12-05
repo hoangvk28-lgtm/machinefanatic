@@ -1,0 +1,15 @@
+# Evaporative air coolers (swamp coolers, personal and room size)
+- Mechanism: a fan pulls air across a wet pad; water evaporating absorbs heat, so outlet air is cooler and more humid. No refrigerant, no compressor.
+- Works best in dry air (relative humidity under about 50 percent). In humid climates the effect is small and the room gets damp. Not an air conditioner.
+- Cooling drop depends on wet bulb limits: a 10 to 20 F drop is possible in dry heat, near zero in muggy air.
+- Needs some ventilation: crack a window or door so humid air can leave, or the room saturates.
+- CFM claims are free-air with no pad restriction; real airflow through a wet pad is lower. Rated room coverage is a marketing area, not a measured one.
+- Tank size sets runtime: small tanks (1 to 4 L) run a few hours; large tanks (3 to 5 gal) run most of the day on low.
+- Ice packs or ice in the tank increase the perceived chill but the effect lasts only until they melt.
+- Pads (cellulose, honeycomb) scale and grow slime; rinse monthly, replace each season or two. Hard water leaves white scale; use filtered or distilled water for small units.
+- Never leave water standing between seasons: drain and dry fully to prevent mold and odor.
+- Personal USB coolers are small tanks with a mist or wick; they cool the air within an arm's length, best for desks. Battery models run hours on low and much less on high.
+- Power draw is low: 7.5 W on a personal unit, around 100 W on a room unit, versus 800 to 1500 W for an AC.
+- Casters, a low water alarm and a pump shutoff are the practical features; a float and water level window prevent dry running.
+- Bladeless styling is mostly a housing design; there is still an internal impeller.
+- Humidity warning: use a hygrometer; above 60 percent, switch to fan only mode.

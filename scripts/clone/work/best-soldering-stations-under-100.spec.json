@@ -1,0 +1,540 @@
+{
+ "guideSlug": "best-soldering-stations-under-100",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "soldering stations under 100",
+ "guideTitle": "Best Soldering Stations Under $100 (2026)",
+ "metaTitle": "Best Soldering Stations Under $100 (2026)",
+ "metaDescription": "Six temperature-controlled soldering stations under $100 compared on wattage, heater design, tip supply and kit contents, with firm picks for each bench.",
+ "lastUpdated": "2026-12-05",
+ "readTime": "12 min",
+ "expertTake": "The 130W digital station with the wide 180 to 480 C range is the best all-round pick because it recovers fast on lead-free joints without a kit full of filler. The 939D+ with its built-in transformer is the value pick for anyone who just wants a steady, safe tip. Skip the category entirely if you solder once a year, because a plain 60W pencil iron does that job.",
+ "introParagraphs": [
+  "A soldering station separates the heater, the sensor and the control electronics from the pencil you hold, which is why it holds a set temperature while a bare plug-in iron swings wildly. Under the $100 cap you are buying that control loop, a replaceable ceramic heater and a tip that is cheap to swap, not brand prestige. Prices move, so the cap reflects listing prices when this guide was updated.",
+  "The things that decide whether a station is pleasant are heat recovery on large joints, tip availability, how the iron rests between joints and whether the cable stays flexible near the heater. Kits padded with helping hands, spare tips and solder spools look generous, but the station itself is the only part you will use for ten years. This list ranks the stations on those fundamentals first and the accessories second."
+ ],
+ "products": [
+  {
+   "id": "B0GY47SKH6",
+   "badge": "Best Overall",
+   "name": "130W Digital Soldering Station Kit, 180 to 480 C, Sleep Mode",
+   "specs": [
+    "130W digital",
+    "180 to 480 C",
+    "Auto sleep",
+    "Helping hands"
+   ],
+   "specList": [
+    {
+     "label": "Rated power",
+     "value": "130W"
+    },
+    {
+     "label": "Temp range",
+     "value": "180 to 480 C (356 to 896 F)"
+    },
+    {
+     "label": "Control",
+     "value": "Digital display, set point"
+    },
+    {
+     "label": "Sleep mode",
+     "value": "Yes, low-temp rest"
+    },
+    {
+     "label": "Extras",
+     "value": "Two helping hands"
+    }
+   ],
+   "description": "This station is built around a high-wattage ceramic heater and a digital set point, and the 130W rating is the headline: in a pencil iron the heater wattage is mostly a measure of how quickly the tip regains temperature after it touches a cold joint. The 180 to 480 C window covers everything from low-melt solder on delicate parts up to lead-free work on ground planes, and the sleep mode drops the tip to a rest temperature when you put the iron down so the tip does not oxidize while you hunt for a part.\n\nThe tradeoff is that wattage on paper is not the same as joint-ready heat. A 130W station feeding a small conical tip will still struggle on a heavy barrel connector, because the tip's thermal mass and contact area limit the transfer. Against the 60W 926 III here it recovers noticeably faster on lead-free joints, and it costs only a little more, which is why it ranks first.\n\nFor ownership, treat the tip as the consumable and the heater as the long-lived part. Tin the tip before shutdown, clean it with brass wool rather than a wet sponge, and replace it at the first sign of pitting. The kit's helping hands are useful for wire work but they are the part most likely to wobble, so budget for a better clamp if you do fine board repair.",
+   "bestFor": "Hobbyists doing mixed electronics and wire work who want fast recovery on lead-free joints.",
+   "pros": [
+    "130W heater recovers quickly on larger joints",
+    "Wide 180 to 480 C range covers leaded and lead-free",
+    "Sleep mode protects the tip during idle time",
+    "Digital readout makes setting a repeat temperature easy"
+   ],
+   "cons": [
+    "Included helping hands are the weak link in the kit",
+    "Unbranded tip supply means buying spares in advance",
+    "Wattage on paper still needs a chisel tip for heavy joints"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0GY47SKH6?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/512yTEDIssL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0BX2N258S",
+   "badge": "Best Complete Starter Kit",
+   "name": "WEP 926LED V3 130W Soldering Station Kit with 5 Tips",
+   "specs": [
+    "130W max",
+    "Integrated holder",
+    "5 tips included",
+    "Solder wire kit"
+   ],
+   "specList": [
+    {
+     "label": "Rated power",
+     "value": "130W maximum"
+    },
+    {
+     "label": "Holder",
+     "value": "Integrated into station"
+    },
+    {
+     "label": "Included tips",
+     "value": "5 extra tips"
+    },
+    {
+     "label": "Also included",
+     "value": "Solder wire, tweezers"
+    },
+    {
+     "label": "Display",
+     "value": "LED temperature readout"
+    }
+   ],
+   "description": "The WEP 926LED V3 is the most complete box here: station, iron, a spool of solder, five extra tips, tweezers and a tip cleaner. The station integrates the iron holder into its own chassis, so the unit occupies a single footprint on a crowded bench and the stand cannot wander away from the control box. The 130W maximum is a peak figure for the heater, and the station regulates well below that for most work.\n\nThe tradeoff is a more conventional control feel than the digital rotary units: you set the temperature with a knob and read it on an LED display, which is fine, but it is less precise at stepping by one degree. Against the 927-IV, which adds preset memory and a magnifier, the 926 is simpler and cheaper to own because there is less electronics to fail. The five included tips are a real value because tips are what wear out first.\n\nIn ownership terms, the integrated stand is wonderful in a small shop and the one thing to watch is cable strain where the iron lead meets the handle, a common failure point on any station. Coil the cord loosely instead of wrapping it around the holder. Keep a small jar of tip tinner and replace the iron's tip every few months of regular use rather than waiting for it to fail.",
+   "bestFor": "New hobbyists who want the station, tips and consumables in one box.",
+   "pros": [
+    "Five spare tips in the box, the part that wears out",
+    "Integrated holder saves bench space",
+    "Solder wire and tweezers included for day one",
+    "LED temperature readout is easy to read at a glance"
+   ],
+   "cons": [
+    "Rotary knob is less precise than digital stepping",
+    "Kit solder is entry grade",
+    "Integrated holder limits repositioning the stand"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0BX2N258S?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51CoBHFieBL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B09TXP1KDV",
+   "badge": "Best for Repeat Settings",
+   "name": "WEP 927-IV 110W Soldering Station, 3 Preset Channels",
+   "specs": [
+    "110W",
+    "3 preset channels",
+    "Sleep mode",
+    "LED magnifier"
+   ],
+   "specList": [
+    {
+     "label": "Rated power",
+     "value": "110W"
+    },
+    {
+     "label": "Presets",
+     "value": "3 saved channels"
+    },
+    {
+     "label": "Sleep mode",
+     "value": "Yes"
+    },
+    {
+     "label": "Magnifier",
+     "value": "LED magnifier"
+    },
+    {
+     "label": "Kit",
+     "value": "Iron, tips, solder"
+    }
+   ],
+   "description": "The 927-IV adds the feature the simpler stations lack: three saved preset channels, so you can switch between a leaded setting, a lead-free setting and a delicate setting with one press instead of re-dialing temperature. The 110W heater sits between the two larger-wattage units on this list, and the sleep mode protects the tip while you are working through a parts tray. The built-in LED magnifier is a gimmick for some people and a genuine help for anyone whose eyes have started to resist 0603 parts.\n\nThe tradeoff is complexity: more switches and more firmware means more places for a generic unit to misbehave, and the presets are only as good as the temperature accuracy underneath them. Against the 926LED V3 it costs a little more and gives up the integrated holder, but the presets repay that if you swap solder types often. Against the 130W station on top it is a bit slower to recover on heavy joints.\n\nFor ownership, calibrate your presets once with known solder, for example 320 to 350 C for leaded and slightly higher for lead-free, and write them on a label. Clean the magnifier lens with a dry cloth and keep flux off it. Treat the iron's cable as a wear item, since a station that swings between presets gets handled constantly.",
+   "bestFor": "Bench users who switch between leaded and lead-free work and want one-press presets.",
+   "pros": [
+    "Three saved presets avoid re-dialing temperature",
+    "110W heater is plenty for general electronics",
+    "Built-in LED magnifier helps with small parts",
+    "Sleep mode reduces tip oxidation between joints"
+   ],
+   "cons": [
+    "More electronics means more points of failure",
+    "Presets depend on baseline accuracy",
+    "Slower than the 130W units on heavy joints"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B09TXP1KDV?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51-97nkYLSL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07RVMZNYR",
+   "badge": "Best Value Pick",
+   "name": "YIHUA 939D+ Digital Soldering Station, 75W Equivalent",
+   "specs": [
+    "75W equivalent",
+    "Built-in transformer",
+    "392 to 896 F",
+    "Digital control"
+   ],
+   "specList": [
+    {
+     "label": "Power",
+     "value": "75W equivalent"
+    },
+    {
+     "label": "Temp range",
+     "value": "392 to 896 F"
+    },
+    {
+     "label": "Isolation",
+     "value": "Built-in transformer"
+    },
+    {
+     "label": "Control",
+     "value": "Digital precision"
+    },
+    {
+     "label": "Maker",
+     "value": "YIHUA"
+    }
+   ],
+   "description": "The 939D+ is the unflashy station with the best engineering for its class. A built-in transformer isolates the iron from mains, which is the electrically safe way to run a low-voltage heater and keeps the tip at a contact-safe potential, a detail that matters when you solder around sensitive chips. The 75W equivalent rating is honest: it is a station for general electronics, not a heavy-gauge wire workhorse.\n\nThe tradeoff is a smaller feature list. You get no memory presets, no integrated holder and a narrower temperature floor than the 180 C stations, since the range starts at 392 F. It is the right choice if you value a stable, well-isolated tip over spare tips and trinkets, and it is the one to buy if you are replacing a failed station and do not want to reshop.\n\nOwnership is easy: tips and heater cartridges for the 939 family are widely stocked, which is the real reason this model has lasted through several revisions. Use a wire-brass cleaner rather than a wet sponge so the tip does not suffer thermal shock. Drop the temperature when you stop working for more than a few minutes, because the 939D+ does not have an automatic sleep function.",
+   "bestFor": "Anyone who values an isolated, steady tip and widely available spare parts.",
+   "pros": [
+    "Built-in transformer isolates the iron from mains",
+    "Tips and heaters for the 939 family are widely stocked",
+    "Digital control holds temperature steadily",
+    "Simple layout with nothing to fail except the heater"
+   ],
+   "cons": [
+    "No auto sleep to protect an idle tip",
+    "Temperature floor starts at 392 F",
+    "No integrated stand or extras in the box"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B07RVMZNYR?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41l0ECVpfIL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B082F1WKP9",
+   "badge": "Best Budget Digital",
+   "name": "YIHUA 926 III 60W Digital Soldering Station Kit",
+   "specs": [
+    "60W digital",
+    "Integrated holder",
+    "6 extra tips",
+    "Helping hands"
+   ],
+   "specList": [
+    {
+     "label": "Rated power",
+     "value": "60W"
+    },
+    {
+     "label": "Holder",
+     "value": "Integrated into station"
+    },
+    {
+     "label": "Included tips",
+     "value": "6 extra iron tips"
+    },
+    {
+     "label": "Display",
+     "value": "Digital"
+    },
+    {
+     "label": "Extras",
+     "value": "Two helping hands"
+    }
+   ],
+   "description": "The 926 III is the lowest-wattage station here and the cheapest way into a digital station with an integrated holder. Sixty watts is enough heat for through-hole parts, SMD hobby work and small wire, and the six extra tips in the kit give you the shapes that matter: a conical for fine work and a chisel or bevel for connectors. The compact chassis saves bench space and keeps the iron from straying.\n\nThe tradeoff shows up on heavy joints. At 60W the heater cannot hold the tip temperature on a big ground plane or a thick-gauge wire, so you work slower and risk lifting a pad because you hold the iron longer. For an hobby bench where you build kits and fix the occasional cable it is perfectly adequate, and it is the pick if you want a digital readout without paying for headroom you do not need.\n\nAs for upkeep, six tips can last for years if you tin them properly and avoid leaving the iron at temperature when idle. Keep the helping hands away from flux, which makes the joints sticky. If you find yourself pushing against its limits within a few months, move up to the 110W or 130W units on this list rather than adding patches to a weak heater.",
+   "bestFor": "Beginners building kits and fixing small electronics who want the lowest-cost digital readout.",
+   "pros": [
+    "Six extra tips included for different joint types",
+    "Integrated holder saves bench space",
+    "Digital readout at the lowest wattage entry",
+    "Adequate heat for through-hole and light SMD work"
+   ],
+   "cons": [
+    "60W struggles on heavy ground planes and thick wire",
+    "Kit helping hands are lightweight",
+    "Outgrown quickly if you start rework on bigger boards"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B082F1WKP9?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/518z061SWZL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Wattage versus real recovery",
+   "explanation": "Heater wattage describes how fast the tip regains temperature after touching a cold joint, not how hot the tip can get, because every station here shares the same 180 to 480 C style window. A 60W heater like the YIHUA 926 III is fine for through-hole parts and small wire, while a 130W heater like the first-pick station handles large joints without a long dwell. Buyers often chase the biggest number, then use a tiny conical tip that cannot transfer the heat anyway. Match the tip size to the joint first, then pick the heater that keeps up."
+  },
+  {
+   "criterion": "Temperature range and control",
+   "explanation": "Leaded solder works in the neighborhood of 320 to 360 C while lead-free needs more, so a station that reaches 480 C leaves room above both. The 939D+ starts at 392 F, which is fine for lead-free, while the 130W digital unit start lower at 180 C for delicate parts. Digital set points are repeatable, and knob stations drift as the pot wears. If you solder across several alloys, favor a unit with presets like the 927-IV."
+  },
+  {
+   "criterion": "Isolation and safety",
+   "explanation": "A grounded or isolated heater protects static-sensitive chips, and a built-in transformer like the one in the 939D+ keeps mains voltage away from the iron. Cheap stations without isolation can leak enough potential to damage CMOS parts on rare occasions. Look for a grounded plug, a tip that reads near zero ohms to ground and a holder that does not melt when the tip is hot. Never solder a live circuit."
+  },
+  {
+   "criterion": "Tip supply and geometry",
+   "explanation": "The tip is the true consumable, so check that spare tips are available before you buy. The 926LED V3 ships with five extra tips and the 926 III with six, which will last years of occasional use. The 939 family has the broadest aftermarket supply. A chisel tip transfers more heat than a conical tip of the same wattage, which is why many hobbyists solve a weak-heater complaint with a bigger tip."
+  },
+  {
+   "criterion": "Sleep mode and idle behavior",
+   "explanation": "Tips oxidize fastest when they sit at full temperature with no solder on them. A sleep mode such as the one on the 130W digital unit lowers the tip after a quiet interval and wakes on movement, which doubles tip life in practice. Stations without it, like the 939D+, rely on you turning the dial down. If you often walk away from the bench, sleep mode is worth the small premium."
+  },
+  {
+   "criterion": "What comes in the kit",
+   "explanation": "Helping hands, solder spools and tweezers add value only if they are usable. The WEP 926LED V3 includes five tips, solder and tweezers, while the 927-IV adds a magnifier. Starter solder in these kits is often a mediocre alloy, so plan on buying a quality flux-core spool. Judge the box by the station and tips, then treat accessories as a bonus."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Watts",
+   "meaning": "Heater power, which governs tip recovery between joints. It does not set the maximum temperature, which the controller sets.",
+   "watchFor": "The 130W unit reads as big numbers but still need a chisel tip on heavy joints."
+  },
+  {
+   "spec": "Temperature range",
+   "meaning": "The set-point window of the controller. Leaded work sits around the low 300s in Celsius, lead-free a bit higher.",
+   "watchFor": "The 939D+ floor is 392 F, so it will not run delicate work as cool as the 180 C stations."
+  },
+  {
+   "spec": "Digital vs knob",
+   "meaning": "Digital stations let you set a number and see the tip temperature. Knob stations rely on a marked dial.",
+   "watchFor": "The 927-IV has presets, while the 926LED V3 uses a knob with an LED readout."
+  },
+  {
+   "spec": "Built-in transformer",
+   "meaning": "A transformer isolates the heater from mains and keeps the tip safe to touch to sensitive parts.",
+   "watchFor": "The 939D+ is the one lineup member with this listed as a core feature."
+  },
+  {
+   "spec": "Sleep mode",
+   "meaning": "The tip drops to a low rest temperature after inactivity and wakes on movement.",
+   "watchFor": "The 939D+ does not list sleep mode, unlike the 130W digital unit."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Heater and recovery",
+   "description": "We compared rated wattage across the range, from 60W on the 926 III to 130W on the top pick, and weighed what each means for large joints. We then checked whether tip geometry options exist to use that power."
+  },
+  {
+   "title": "Temperature control",
+   "description": "We looked at set-point range, digital versus knob control and whether presets are offered. The 927-IV stood out for saved channels, while the 939D+ stood out for isolation."
+  },
+  {
+   "title": "Tip and part supply",
+   "description": "Spare tips decide long-term ownership cost. We counted included tips and considered the standing of each family's aftermarket, favoring the 939 family and kits with five or six tips."
+  },
+  {
+   "title": "Bench footprint and holder",
+   "description": "A station that sprawls is annoying in a small shop. We rewarded integrated holders like the 926 III and 926LED V3 and noted the helping-hand accessories that add clutter."
+  },
+  {
+   "title": "Safety features",
+   "description": "We checked for isolation, sleep mode and vented holders, since those reduce risk and tip wear. The 939D+ and the digital sleep-mode stations scored best on these."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Soldering Job",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Mixed electronics and wire repair",
+      "130W digital station",
+      "Fast recovery covers small and large joints"
+     ],
+     [
+      "Building through-hole kits",
+      "YIHUA 926 III",
+      "Sixty watts is enough and the kit includes six tips"
+     ],
+     [
+      "Switching leaded and lead-free often",
+      "WEP 927-IV",
+      "Three presets avoid re-dialing temperature"
+     ],
+     [
+      "Replacing a failed bench station",
+      "YIHUA 939D+",
+      "Common parts and isolated heater suit long ownership"
+     ],
+     [
+      "Starting from nothing",
+      "WEP 926LED V3",
+      "Station, tips, solder and tweezers in one box"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost digital",
+      "YIHUA 926 III",
+      "Cheapest way to a digital readout with six tips"
+     ],
+     [
+      "Mid tier feature set",
+      "WEP 927-IV",
+      "Presets and sleep mode at a modest step up"
+     ],
+     [
+      "Best stretch of the cap",
+      "130W digital station",
+      "Most heater headroom under the cap"
+     ],
+     [
+      "Feature stretch",
+      "WEP 927-IV",
+      "Presets and magnifier justify a small premium"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Digital Presets vs Knob Control",
+   "cards": [
+    {
+     "label": "Digital presets",
+     "text": "The 927-IV and the 130W digital unit let you store or read a numeric set point. This matters when you switch alloys, because the same setting every time removes guesswork. The cost is more electronics and a firmware layer that can fail on a generic unit."
+    },
+    {
+     "label": "Knob control",
+     "text": "The 926LED V3 uses a marked knob with an LED readout. It is simpler and easier to repair, but less repeatable because a knob drifts with wear and a one-degree step is not possible."
+    }
+   ],
+   "note": "Choose digital if you switch alloys often, knob if you solder occasionally and want fewer moving parts."
+  },
+  {
+   "subheading": "Station Power Class",
+   "table": {
+    "headers": [
+     "Need",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Fine SMD hobby work",
+      "YIHUA 926 III",
+      "Lower power keeps small pads cooler"
+     ],
+     [
+      "General electronics",
+      "YIHUA 939D+",
+      "75W equivalent suits most bench work"
+     ],
+     [
+      "Larger joints and wire",
+      "130W digital station",
+      "Most reserve for a cold joint"
+     ],
+     [
+      "Mixed bench",
+      "WEP 927-IV",
+      "110W sits between small and large needs"
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Beginners Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Look for a station with a sleep mode or an easy temperature readout, a pack of spare tips and a stable holder. Beginners burn tips by leaving the iron hot, so protection against that matters more than raw wattage."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The WEP 926LED V3 is the strongest start because it includes five tips, solder and tweezers in one box, and the 926 III is the lowest-cost digital alternative."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "Spend beyond the cap if you do daily rework on multilayer boards, need hot air or want a calibrated Hakko-class station with a deep tip catalog. The 130W digital station here is the ceiling for what this budget can buy."
+    },
+    {
+     "label": "Save if",
+     "text": "Save with the YIHUA 926 III if you solder a few times a month on kits and small repairs, because a 60W digital station with six tips does that job well."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Tin the tip before shutdown",
+   "interval": "Every session",
+   "why": "A coating of fresh solder protects the tip from oxidation while it cools. A bare hot tip loses its plating quickly."
+  },
+  {
+   "task": "Clean with brass wool",
+   "interval": "During use",
+   "why": "Brass wool removes oxide without thermal shock. A wet sponge drops the tip temperature and shortens life."
+  },
+  {
+   "task": "Check tip fit and tightness",
+   "interval": "Monthly",
+   "why": "A loose tip transfers heat poorly and reads the wrong temperature. Tighten after the tip is cool."
+  },
+  {
+   "task": "Inspect the cable near the handle",
+   "interval": "Quarterly",
+   "why": "Flex failures occur at the strain relief. Avoid wrapping the cord around a hot holder."
+  },
+  {
+   "task": "Replace worn tips",
+   "interval": "Every 6 to 12 months of regular use",
+   "why": "Pitted tips will not wet solder, and the temptation is to raise the temperature. A fresh tip is cheaper than a lifted pad."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is a 130W station better than a 60W station?",
+   "a": "Not always. Higher wattage means faster recovery after touching a cold joint, which helps on large joints and lead-free alloys. For small through-hole parts a 60W unit like the 926 III is perfectly fine and keeps small pads cooler."
+  },
+  {
+   "q": "What temperature should I solder at?",
+   "a": "Leaded solder works around 320 to 360 C and lead-free needs a bit more. Start low and raise the temperature only until solder flows in two or three seconds. Excess heat lifts pads and burns flux."
+  },
+  {
+   "q": "Do these stations fit under a $100 budget today?",
+   "a": "Each pick was at or under the cap on its listing when this guide was updated. Prices move, so confirm at checkout. Kit contents such as tips and solder vary between listings."
+  },
+  {
+   "q": "Do I need a built-in transformer?",
+   "a": "A transformer like the one in the 939D+ isolates the iron from mains and is good practice around static-sensitive chips. Other stations here lean on grounding. If you work on delicate boards often, favor isolation."
+  },
+  {
+   "q": "How often should I replace the tip?",
+   "a": "With regular use a tip lasts months to a year. Replace it when solder no longer wets the plating, rather than raising the temperature. Keeping it tinned doubles life."
+  },
+  {
+   "q": "Is it safe to leave a station on?",
+   "a": "Do not leave the iron idle at high temperature. Stations with sleep mode lower the tip after a rest, but turn the unit off when you leave the bench. Keep it on a stable holder away from flammables."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/512yTEDIssL._SL500_.jpg"
+}
