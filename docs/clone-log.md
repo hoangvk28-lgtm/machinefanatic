@@ -861,3 +861,18 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Lineup overlap with the parent (non-cap) guide, expected for a budget subset, kept: shop-fans 5/6, bathroom-exhaust-fans 4/6, airless-paint-sprayers 4/6, gas-chainsaws-under-300, soldering-stations, tile-saws (vs 7-inch wet tile saws), router-tables (vs benchtop), sandblast-cabinets 3 each. Sibling caps share at most 1 product.
 - Lesson: re-run compact.mjs after prefilter (prefilter's extra searches change input.json; first counts were stale). A stale prefilter log line for under-desk-treadmills-under-300 was removed (16 underCap walking pads after the extra searches).
 - Checks: neardup 0, audit ok on 112, no 【, 4-word openers max 2, tsc green.
+
+### Prefilter skips (2026-12-05)
+| Skipped slug | Reason |
+|---|---|
+| best-pex-expansion-tools-under-200 | prefilter: only 0 distinct items match price <= 200 after extra searches |
+
+## Rounds 70 + 71 (2026-12-05): 116 under-N budget guides (new cap pages plus second caps for the round 68-69 machines)
+- 123 invented `-under-N` topics (scripts/clone/r70-topics.txt). neardup 0. Coordinator skips: pex-expansion-tools-under-200 (1 item), brush-cutters-under-500 (blades, trimmer line, foam cutter). prefilter wrongly skipped under-desk-treadmills-under-200 (13 underCap walking pads); reset to todo and written. prefilter's "under" parsing seems to trip on "under-desk" slugs (same in round 68): script not fixed yet.
+- Writers (Sonnet, 4 in parallel): A kitchen r70a.txt (30/31), B home r70b.txt (29/29), C outdoor + air tools r71c.txt (28/30), D shop r71d.txt (29/31).
+- Writer skips: kegerators-under-500 (1 real unit), plate-compactors-under-500 (1), air-hammers-under-100 (2), floor-jacks-under-100 (1 hydraulic jack, rest screw jacks), benchtop-jointers-under-400 (2 or 3 generic).
+- Coordinator fix: massage-guns-under-200 shared 4 of 6 products with massage-guns-under-50; extra searches added Theragun and Hypervolt units and one Sonnet agent rewrote the lineup.
+- 3-product guides: rotisserie-ovens-under-100, vibration-plates-under-300, mug-heat-presses-under-100, sublimation-printers-under-500, earth-augers-under-300, above-ground-pool-pumps-under-300, pool-cover-pumps-under-100, pond-aerators-under-200, atv-sprayers-under-200, tile-saws-under-300, demolition-hammers-under-300, plunge-routers-under-200, flooring-nailers-under-200.
+- Review items: sausage-stuffers-under-100 (manual crank stuffers kept as machines), transfer-pumps-under-200 (2 water + 2 12V fuel pumps). Lineup overlap with the parent non-cap guide kept (budget subset): vinyl-cutting-machines 4/5, drywall-screw-guns 4/5, electric-hot-pots 4/6, beverage-refrigerators, snow-cone-machines, metal-detectors-under-100, gas-post-hole-diggers, cut-off-saws, portable-band-saws 3 each.
+- Lean brief fix: the "4-product guide: add a 7th buyingCriteria" line contradicted selfcheck (exactly 6). Rewritten, plus a note that writers draft 2,000 to 2,800 words at the bracket budgets.
+- Checks: neardup 0, audit ok on 116, no 【, 4-word openers max 1, tsc + build (see commit).

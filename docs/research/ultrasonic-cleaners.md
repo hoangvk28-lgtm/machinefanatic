@@ -1,0 +1,13 @@
+# Ultrasonic cleaners (research notes)
+- A transducer bonded to the tank vibrates at ultrasonic frequency; sound waves make microscopic bubbles that collapse (cavitation) and scrub surfaces.
+- Common tank frequency is 40 kHz; higher frequency (about 48 kHz and up) gives finer bubbles for delicate items, lower gives harder scrubbing.
+- Ultrasonic power in watts, tank volume and heater watts are separate specs; heater watts do not clean.
+- Heat speeds cleaning; typical working range is warm, not boiling; check tank and solution limits.
+- Degas function runs the unit briefly to drive dissolved air out of fresh solution before cleaning.
+- Put items in a basket or beaker, never directly on the tank floor, to protect the transducer and the item.
+- Water alone cleans poorly; use a suitable cleaning solution for jewelry, parts or dental items.
+- Soft or porous stones (pearls, opals, emeralds, turquoise), glued items and some watches can be damaged; check before cleaning.
+- Dental retainer pods are small units with a basin and often UV-C; they clean appliances, not teeth.
+- Never run the unit empty; keep the water level at the fill mark; do not touch water while running.
+- Drain and dry the tank after use; stainless tanks resist wear; pitting appears over time.
+- Cycle times are short, a few minutes; repeat rather than leave running for long periods.

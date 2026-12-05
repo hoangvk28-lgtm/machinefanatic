@@ -17,7 +17,7 @@ Read ONLY this file. Do not open CLAUDE.md, the runbook, the full brief or refer
 No em/en dashes. No prices or "$". No star ratings or review counts. Never "tested", "hands-on", "we tried", "in our lab", "we measured" (use "we evaluated", "based on the spec sheet", "owner feedback patterns"). Never paste Amazon bullet text or slogans; rewrite every fact. Only facts from the compact data plus well-established engineering knowledge; never invent numbers. No hype words (amazing, game-changer, must-have, elevate, seamless).
 Voice: experienced mechanic/technician. Mechanism first, decode rated vs peak/marketing specs, year-three ownership reality, firm honest verdicts.
 
-## Spec JSON (about 3,300 words total; [word budgets] per section; 4-product guide: add a 7th buyingCriteria and write descriptions at ~280 words)
+## Spec JSON (about 3,300 words total; [word budgets] per section; selfcheck needs EXACTLY 6 buyingCriteria and 6-11 sentences per description; for a 3 or 4 product guide put the missing words into criteria, howToChoose and FAQ, since descriptions cannot grow past 11 sentences. Writers in rounds 68-71 drafted 2,000 to 2,800 words at these budgets: write to the TOP of every bracket)
 ```
 { "guideSlug","categorySlug","mainKeyword" (from compact),
   "guideTitle": "Best X (2026)", "metaTitle": "<=48 chars", "metaDescription": "120-160 chars",
