@@ -1,0 +1,595 @@
+{
+ "guideSlug": "best-elegoo-resin-3d-printers",
+ "categorySlug": "3d-printers",
+ "mainKeyword": "elegoo resin 3d printers",
+ "guideTitle": "Best Elegoo Resin 3D Printers (2026)",
+ "metaTitle": "Best Elegoo Resin 3D Printers (2026)",
+ "metaDescription": "Six Elegoo resin 3D printers compared: Saturn 4 Ultra 16K and 12K, Saturn 3 Ultra, Saturn 3, Mars 5 Ultra and Mars 5, with resolution and build volume.",
+ "lastUpdated": "2026-12-06",
+ "readTime": "14 min",
+ "expertTake": "The Saturn 4 Ultra 16K is the best overall pick because it pairs a 16K screen with resin heating, an AI camera and auto leveling. The Mars 5 is the value pick for a first resin printer. Anyone without a ventilated space and a plan for washing, curing and disposing of resin should think hard before buying any resin printer.",
+ "introParagraphs": [
+  "A resin printer cures liquid photopolymer layer by layer, using an LCD screen as a mask under a UV light. It makes much finer detail than a filament printer, which is why miniatures, jewelry patterns and dental models are made this way, but it adds chemistry to your hobby.",
+  "Screen resolution, build volume, release method and bed leveling decide how a resin printer behaves day to day. The work around the printer, wearing gloves, washing in alcohol, curing and handling waste, is as important as the printer. We evaluated each pick from published specifications, the maker's descriptions and recurring owner feedback, not from measured results."
+ ],
+ "products": [
+  {
+   "id": "B0DT8PV51T",
+   "badge": "Best Overall",
+   "name": "Elegoo Saturn 4 Ultra 16K resin 3D printer, 10 inch 16K mono LCD, tank heating, AI camera",
+   "specs": [
+    "16K 10 in LCD",
+    "Tank heating 30 C",
+    "AI camera",
+    "8.33 x 4.66 x 8.66 in"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Saturn 4 Ultra 16K"
+    },
+    {
+     "label": "Screen",
+     "value": "10 inch 16K mono LCD"
+    },
+    {
+     "label": "Build volume",
+     "value": "8.33 x 4.66 x 8.66 inches"
+    },
+    {
+     "label": "Heating",
+     "value": "Smart tank heating at 30 C"
+    },
+    {
+     "label": "Monitoring",
+     "value": "AI camera with chamber light"
+    }
+   ],
+   "description": "The Saturn 4 Ultra 16K is the most capable resin printer in the Elegoo line. A 10 inch 16K mono LCD resolves very fine detail, and the printer includes smart tank heating that holds the resin at about 30 C for better fluidity and layer adhesion, which the maker says reduces bubbles and layer separation. A new AI camera with a built-in chamber light gives real-time monitoring, alerts for an empty build plate or warped model and time-lapse capture, and the lid flips up for access.\n\nThe tradeoff is cost and complexity. A larger machine with heating and a camera is the most expensive of the six and needs space and a supply of resin and alcohol. Compared with the Saturn 4 Ultra 12K, it has a higher resolution screen and tank heating. Compared with the Mars 5 Ultra, it has a much larger build volume.\n\nOwnership is mostly about process. Wear gloves, level or confirm auto leveling, wash prints in alcohol, cure them under UV and dispose of waste resin by curing it solid. Replace the release film and the FEP when it clouds.",
+   "bestFor": "Detail-focused makers who want a large plate, heating and monitoring in one machine.",
+   "pros": [
+    "10 inch 16K mono LCD for fine detail",
+    "Smart tank heating holds the resin at 30 C",
+    "AI camera with chamber light and alerts",
+    "Large 8.33 x 4.66 x 8.66 inch volume"
+   ],
+   "cons": [
+    "Highest outlay of the six",
+    "Needs space and a ventilated area",
+    "Resin handling is messy and needs gloves"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0DT8PV51T?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41IzquLl2KL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D12Q82KC",
+   "badge": "Best Fast 12K",
+   "name": "Elegoo Saturn 4 Ultra 12K resin 3D printer, tilt release, 150mm/h, mechanical sensor, auto leveling",
+   "specs": [
+    "10 in 12K LCD",
+    "150mm/h",
+    "Tilt release",
+    "Auto leveling"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Saturn 4 Ultra 12K"
+    },
+    {
+     "label": "Screen",
+     "value": "10 inch 12K mono LCD"
+    },
+    {
+     "label": "Build volume",
+     "value": "8.62 x 4.84 x 8.66 inches"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 150mm/h"
+    },
+    {
+     "label": "Sensor",
+     "value": "Mechanical sensor for leveling and foreign object detection"
+    }
+   ],
+   "description": "The Saturn 4 Ultra 12K is the fast large-format model without the heating system. A tilt release technology peels the print off the release film by tilting the resin tank, so the machine reaches speeds up to 150mm/h, and a mechanical sensor supports one-touch automatic leveling, foreign object detection that protects the LCD and a resin shortage alarm. The 10 inch 12K mono LCD gives a build volume of 8.62 by 4.84 by 8.66 inches.\n\nThe compromise is that it lacks the 16K screen and the tank heating of the flagship. Compared with the 16K model, it costs less and has the same large build area. Compared with the Saturn 3 Ultra, it is faster and adds tilt release and a mechanical sensor.\n\nCare is routine. Wash and cure prints, check the film for cloudiness and keep the lid closed to reduce fumes. Warm the resin in cold rooms.",
+   "bestFor": "Makers who print large models or batches and want speed and auto leveling.",
+   "pros": [
+    "Tilt release up to 150mm/h",
+    "Mechanical sensor with auto leveling",
+    "Foreign object detection and resin alarm",
+    "Large 8.62 x 4.84 x 8.66 inch volume"
+   ],
+   "cons": [
+    "No tank heating",
+    "Lower resolution than the 16K model",
+    "Resin handling is messy"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0D12Q82KC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41eNA002knL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C5JM4WF6",
+   "badge": "Best Wi-Fi 12K",
+   "name": "Elegoo Saturn 3 Ultra 12K resin 3D printer, Wi-Fi transfer, ACF release film, Linux OS, 8.62 x 4.84 x 10.24 in",
+   "specs": [
+    "12K 10 in LCD",
+    "Wi-Fi",
+    "ACF film",
+    "10.24 in tall"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Saturn 3 Ultra 12K"
+    },
+    {
+     "label": "Screen",
+     "value": "10 inch 12K mono LCD, 19 x 24 micron XY"
+    },
+    {
+     "label": "Build volume",
+     "value": "8.62 x 4.84 x 10.24 inches"
+    },
+    {
+     "label": "System",
+     "value": "Linux OS with 4GB RAM"
+    },
+    {
+     "label": "Transfer",
+     "value": "Wi-Fi, ACF release liner film"
+    }
+   ],
+   "description": "The Saturn 3 Ultra 12K is the tall build volume model. A 10 inch 12K mono LCD with an XY resolution of 19 by 24 microns and 9H tempered glass above the screen gives fine detail, and the build volume is 8.62 by 4.84 by 10.24 inches. A brand new Linux OS with 4GB of RAM supports Wi-Fi file transfer and a smoother interface, and an ACF release liner film is fitted.\n\nThe tradeoff is that it is an older design than the Saturn 4 Ultra and does not have tilt release or the mechanical sensor. Compared with the Saturn 3, it adds Wi-Fi, ACF film and a taller build volume. Compared with the Saturn 4 Ultra 12K, it is slower but has more vertical room.\n\nOwnership is routine. Level the plate, wash prints in alcohol, cure them and replace the film when it clouds.",
+   "bestFor": "Makers who want a tall plate and Wi-Fi transfer without paying for the newest generation.",
+   "pros": [
+    "Tallest build volume at 10.24 inches",
+    "Wi-Fi transfer and a new Linux OS",
+    "10 inch 12K LCD with 9H glass",
+    "ACF release liner film"
+   ],
+   "cons": [
+    "Older design than the Saturn 4 Ultra",
+    "No tilt release or mechanical sensor",
+    "Manual leveling steps"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0C5JM4WF6?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51plONc-0yL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C5JK56W1",
+   "badge": "Best Value Large",
+   "name": "Elegoo Saturn 3 12K MSLA resin 3D printer, 10 inch mono LCD, up to 70mm/h, Fresnel collimating light",
+   "specs": [
+    "10 in 12K LCD",
+    "70mm/h",
+    "COB light",
+    "8.62 x 4.84 x 9.84 in"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Saturn 3"
+    },
+    {
+     "label": "Screen",
+     "value": "10 inch 12K mono LCD, 11520 x 5120"
+    },
+    {
+     "label": "Build volume",
+     "value": "8.62 x 4.84 x 9.84 inches"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 70mm/h"
+    },
+    {
+     "label": "Light",
+     "value": "COB source with Fresnel collimating lens"
+    }
+   ],
+   "description": "The Saturn 3 is the value large-format model. A 10 inch 12K mono LCD of 11520 by 5120 pixels with an XY resolution of 19 by 24 microns delivers a speed up to 70mm/h, and 9H hardness tempered glass protects the screen. The build volume is 8.62 by 4.84 by 9.84 inches, and a COB light source with a Fresnel collimating lens emits a uniform 405 nm beam with light uniformity over 90 percent and a scattering coefficient within 0.5 percent, according to the maker.\n\nThe compromise is age and features. It is slower than the Saturn 4 Ultra, has no Wi-Fi and uses manual leveling. Compared with the Saturn 3 Ultra, it has a slightly shorter build volume and a simpler system. Compared with the Mars 5, it prints larger models.\n\nCare is routine. Level the plate, wash and cure prints and keep the light source clean.",
+   "bestFor": "Hobbyists who want a large plate at a lower cost and do not need Wi-Fi.",
+   "pros": [
+    "10 inch 12K LCD at a lower cost",
+    "Up to 70mm/h printing",
+    "COB light with a collimating lens",
+    "9H tempered glass over the screen"
+   ],
+   "cons": [
+    "Slower than the newer models",
+    "No Wi-Fi and manual leveling",
+    "Older platform"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0C5JK56W1?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/411tJ1u58zL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D3TMS8DF",
+   "badge": "Best Compact Fast",
+   "name": "Elegoo Mars 5 Ultra resin 3D printer, 7 inch 9K mono LCD, 150mm/h, auto leveling, AI camera",
+   "specs": [
+    "7 in 9K LCD",
+    "150mm/h",
+    "AI camera",
+    "6.04 x 3.06 x 6.49 in"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Mars 5 Ultra"
+    },
+    {
+     "label": "Screen",
+     "value": "7 inch 9K mono LCD, 18 micron XY"
+    },
+    {
+     "label": "Build volume",
+     "value": "6.04 x 3.06 x 6.49 inches"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 150mm/h with tilt release"
+    },
+    {
+     "label": "Extras",
+     "value": "AI camera, Wi-Fi transfer, auto leveling"
+    }
+   ],
+   "description": "The Mars 5 Ultra is the compact fast model. A 7 inch 9K mono LCD gives an 18 micron XY resolution, tilt release technology peels the print quickly for speeds up to 150mm/h and smart automatic leveling saves setup time. An AI camera detects errors such as an empty build plate or a warped model in real time, and Wi-Fi transfer sends files to the machine.\n\nThe tradeoff is the small build volume of 6.04 by 3.06 by 6.49 inches, which suits miniatures and small parts but not large models. Compared with the Saturn 4 Ultra 12K, it is smaller and cheaper. Compared with the Mars 5, it adds a higher resolution screen, an AI camera and Wi-Fi.\n\nOwnership is routine. Wear gloves, wash prints, cure and replace the film when it clouds.",
+   "bestFor": "Miniature painters and jewelers who want fine detail in a small, fast machine.",
+   "pros": [
+    "9K screen with 18 micron XY resolution",
+    "Tilt release up to 150mm/h",
+    "AI camera and Wi-Fi transfer",
+    "Automatic leveling"
+   ],
+   "cons": [
+    "Small build volume",
+    "Costs more than the Mars 5",
+    "Resin handling is messy"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0D3TMS8DF?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41cjMBeXEML._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D3TSB2GW",
+   "badge": "Best First Resin",
+   "name": "Elegoo Mars 5 resin 3D printer, 4K mono LCD, automatic leveling, 5.65 x 3.53 x 5.91 in",
+   "specs": [
+    "4K mono LCD",
+    "Auto leveling",
+    "5.65 x 3.53 x 5.91 in",
+    "Self-check"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Mars 5"
+    },
+    {
+     "label": "Screen",
+     "value": "4K mono LCD"
+    },
+    {
+     "label": "Build volume",
+     "value": "5.65 x 3.53 x 5.91 inches"
+    },
+    {
+     "label": "Leveling",
+     "value": "One-click automatic leveling"
+    },
+    {
+     "label": "Safety",
+     "value": "Mechanical sensor with residue detection and alarms"
+    }
+   ],
+   "description": "The Mars 5 is the simplest resin printer of the six. A 4K mono LCD prints a build volume of 5.65 by 3.53 by 5.91 inches, one-click automatic leveling removes the usual calibration, and a smart mechanical sensor supports residue detection to protect the LCD and gives alarms for resin shortages and leveling failures. A one-click self-check verifies the main components before each print.\n\nThe compromise is detail and size. A 4K screen gives less fine detail than a 9K or 12K screen, and the build volume is the smallest in the guide. Compared with the Mars 5 Ultra, it is simpler and cheaper. Compared with the Saturn models, it prints small parts only.\n\nOwnership is routine. Level or confirm leveling, wear gloves, wash and cure prints and keep the area ventilated.",
+   "bestFor": "Beginners who want a simple first resin printer for small models.",
+   "pros": [
+    "One-click automatic leveling",
+    "Self-check before each print",
+    "Mechanical sensor protects the LCD",
+    "Lowest cost in the guide"
+   ],
+   "cons": [
+    "4K screen has less detail",
+    "Smallest build volume",
+    "No AI camera"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0D3TSB2GW?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41CtfFhaVxL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Screen resolution and pixel size",
+   "explanation": "The 16K screen on the Saturn 4 Ultra 16K, the 12K screens on the Saturn models, the 9K screen on the Mars 5 Ultra and the 4K screen on the Mars 5 give different levels of detail. XY resolution is the size of each pixel, such as 18 microns on the Mars 5 Ultra and 19 by 24 microns on the Saturn 3 models. Smaller pixels give finer detail. A very high screen resolution matters most for small figures and jewelry patterns. The Saturn 3 Ultra and Saturn 3 share the same 12K pixel count, so the screen is not what separates them."
+  },
+  {
+   "criterion": "Build volume",
+   "explanation": "The Saturn 3 Ultra lists 8.62 by 4.84 by 10.24 inches, the Saturn 4 Ultra 16K 8.33 by 4.66 by 8.66, and the Mars 5 only 5.65 by 3.53 by 5.91. A large plate prints bigger models or batches many small ones at once. A small plate is fine for miniatures. Think about the largest part you will print and whether you can split it. A tall plate lets you print a single large figure upright, which is cleaner than splitting it."
+  },
+  {
+   "criterion": "Release method and speed",
+   "explanation": "Tilt release tilts the resin tank to peel the print off the film instead of lifting the whole plate. The Saturn 4 Ultra and Mars 5 Ultra use it to reach 150mm/h, while the Saturn 3 lists 70mm/h. Faster printing saves hours on big batches. Real speed depends on layer height, exposure and the resin. Peel forces cause most print failures, which is why tilt release is such a large step."
+  },
+  {
+   "criterion": "Leveling and safety sensors",
+   "explanation": "Leveling the plate was the biggest beginner problem on older resin printers. The Saturn 4 Ultra and Mars 5 series offer automatic leveling with a mechanical sensor that also detects foreign objects and resin shortage. The Saturn 3 models use manual steps. Auto leveling is a major quality-of-life feature. Check the plate once before the first print even with auto leveling."
+  },
+  {
+   "criterion": "Heating and monitoring",
+   "explanation": "Cold resin is thick and prints badly. The Saturn 4 Ultra 16K heats the tank to 30 C, and the 16K and Mars 5 Ultra include AI cameras that watch for failures. A heated tank helps in cool rooms. A camera lets you leave a long print and still catch a failure. A camera also helps in a garage or spare room where you do not sit beside the machine."
+  },
+  {
+   "criterion": "Resin handling and ventilation",
+   "explanation": "Every resin printer needs gloves, ventilation and alcohol for washing, and a UV station to cure prints. Resin is a skin irritant and uncured resin is hazardous waste. Plan for a ventilated space, nitrile gloves and a way to cure leftover resin before disposal. Check local rules for disposal. A small tray under the printer catches drips and protects the table."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "K resolution (9K, 12K, 16K)",
+   "meaning": "The approximate pixel count across the screen. Higher numbers allow finer detail at the same screen size. Screen size matters as much as pixel count.",
+   "watchFor": "The 16K model uses a 10 inch screen, and the Mars 5 Ultra uses 9K on a 7 inch screen."
+  },
+  {
+   "spec": "XY resolution",
+   "meaning": "The size of each pixel in microns. Smaller pixels give sharper detail.",
+   "watchFor": "The Mars 5 Ultra lists 18 microns and the Saturn 3 lists 19 by 24."
+  },
+  {
+   "spec": "Tilt release",
+   "meaning": "A system that tilts the tank to peel the print off the film, reducing stress on the model.",
+   "watchFor": "The Saturn 4 Ultra and Mars 5 Ultra list it."
+  },
+  {
+   "spec": "mm/h",
+   "meaning": "Vertical print speed in millimeters of height per hour.",
+   "watchFor": "The Saturn 4 Ultra lists up to 150mm/h and the Saturn 3 lists 70."
+  },
+  {
+   "spec": "Build volume",
+   "meaning": "The largest object the printer can make in one go.",
+   "watchFor": "The Saturn 3 Ultra lists 10.24 inches in height."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Published specifications",
+   "description": "We compared resolution, build volume and speed from the maker's pages. The Saturn 4 Ultra 16K lists a 16K screen and the Mars 5 lists 4K. We did not measure results. The Saturn 3 Ultra lists a 10.24 inch tall build volume."
+  },
+  {
+   "title": "Safety and workflow",
+   "description": "We noted leveling, sensors and resin handling, since those decide how easy a printer is to live with."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We read for remarks on failed prints, film wear and screen damage over the first year. Those patterns shaped the cons and upkeep notes. Failed first layers were the commonest remark."
+  },
+  {
+   "title": "Lineup comparison",
+   "description": "We placed each printer against its nearest sibling, such as the Saturn 4 Ultra against the Saturn 3 Ultra."
+  },
+  {
+   "title": "Ownership cost",
+   "description": "We weighed resin, alcohol, film and screen replacement against purchase price."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Project",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Finest detail and large plate",
+      "Elegoo Saturn 4 Ultra 16K",
+      "16K screen with heating."
+     ],
+     [
+      "Fast large batches",
+      "Elegoo Saturn 4 Ultra 12K",
+      "150mm/h and tilt release."
+     ],
+     [
+      "Tall prints and Wi-Fi",
+      "Elegoo Saturn 3 Ultra 12K",
+      "10.24 inch height."
+     ],
+     [
+      "Large plate on a budget",
+      "Elegoo Saturn 3 12K",
+      "70mm/h at a lower cost."
+     ],
+     [
+      "Miniatures",
+      "Elegoo Mars 5 Ultra",
+      "9K screen and AI camera."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Budget tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest outlay",
+      "Elegoo Mars 5",
+      "4K with auto leveling."
+     ],
+     [
+      "Low to mid",
+      "Elegoo Saturn 3 12K",
+      "Large plate."
+     ],
+     [
+      "Mid-range",
+      "Elegoo Mars 5 Ultra",
+      "9K with tilt release."
+     ],
+     [
+      "Upper mid",
+      "Elegoo Saturn 4 Ultra 12K",
+      "Fast large format."
+     ],
+     [
+      "Highest outlay",
+      "Elegoo Saturn 4 Ultra 16K",
+      "Heating and a camera."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Small vs Large Plate",
+   "cards": [
+    {
+     "label": "Small plate",
+     "text": "The Mars 5 and Mars 5 Ultra suit miniatures, jewelry and small parts. They are cheaper and take less space."
+    },
+    {
+     "label": "Large plate",
+     "text": "The Saturn models print bigger models or batches. They cost more and take more space."
+    }
+   ],
+   "note": "Pick small for fine small work, and large for batches and big models. A small plate is also easier to keep clean."
+  },
+  {
+   "subheading": "Automation and Safety",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Auto leveling",
+      "Elegoo Saturn 4 Ultra 12K",
+      "Mechanical sensor."
+     ],
+     [
+      "AI camera",
+      "Elegoo Mars 5 Ultra",
+      "Detects empty plate and warps."
+     ],
+     [
+      "Heated tank",
+      "Elegoo Saturn 4 Ultra 16K",
+      "30 C resin."
+     ],
+     [
+      "Self-check",
+      "Elegoo Mars 5",
+      "One-click check."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Miniatures Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A high resolution screen with small pixels, a stable plate and a printer with easy leveling."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Mars 5 Ultra lists 18 micron XY resolution and a 9K screen, and the Saturn 4 Ultra 16K offers 16K."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You print large or detailed models often. The Saturn 4 Ultra 16K saves failures."
+    },
+    {
+     "label": "Save if",
+     "text": "You print small parts occasionally. The Mars 5 is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Wash and cure prints",
+   "interval": "After every print",
+   "why": "Uncured resin is a skin irritant. Wash in alcohol and cure under UV. Use fresh alcohol for the final rinse."
+  },
+  {
+   "task": "Filter or replace resin",
+   "interval": "After each print",
+   "why": "Cured bits in the vat damage the film. Filter the resin back into the bottle."
+  },
+  {
+   "task": "Replace the release film",
+   "interval": "When it clouds or tears",
+   "why": "A worn film causes failed prints and leaks. Keep a spare film on hand."
+  },
+  {
+   "task": "Clean the build plate",
+   "interval": "After every print",
+   "why": "Residue causes bad adhesion. Wipe with alcohol."
+  },
+  {
+   "task": "Check the LCD and fan",
+   "interval": "Every few months",
+   "why": "Screens wear out. Replace a screen with dead pixels."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which Elegoo resin printer is best overall?",
+   "a": "The Saturn 4 Ultra 16K is the best overall pick for its 16K screen, tank heating and AI camera. The Mars 5 is the value pick, and the Saturn 4 Ultra 12K is the fast large-format choice. Choose the Saturn 3 Ultra if you want height and Wi-Fi without the cost of the newest generation."
+  },
+  {
+   "q": "Is resin printing safe at home?",
+   "a": "Resin is a skin irritant and the fumes need ventilation. Wear nitrile gloves, work in a ventilated area and cure leftover resin before disposal. A simple respirator suited to organic vapors is a sensible addition for long sessions."
+  },
+  {
+   "q": "What do I need besides the printer?",
+   "a": "You need resin, isopropyl alcohol or a washing resin, a wash and cure station, gloves and a way to dispose of waste. These are ongoing costs. A used measuring cup and a funnel for filtering resin are small items that save mess."
+  },
+  {
+   "q": "How long do screens last?",
+   "a": "Screens wear with use and are replaceable. A mechanical sensor helps prevent damage from foreign objects. Keep a spare screen on the wish list, since prices fall over time."
+  },
+  {
+   "q": "Do I need Wi-Fi?",
+   "a": "No, but it is convenient. Most models also accept a USB drive. Check that your slicer supports your printer file format."
+  },
+  {
+   "q": "Is a large plate worth it?",
+   "a": "Only if you print big models or batches. Many users print small figures and do not need it. A big plate can also be a trap, because large prints use more resin and fail more expensively."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41IzquLl2KL._SL500_.jpg"
+}

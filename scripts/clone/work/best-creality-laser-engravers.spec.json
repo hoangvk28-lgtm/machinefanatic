@@ -1,0 +1,555 @@
+{
+ "guideSlug": "best-creality-laser-engravers",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "creality laser engravers",
+ "guideTitle": "Best Creality Laser Engravers (2026)",
+ "metaTitle": "Best Creality Laser Engravers (2026)",
+ "metaDescription": "Five Creality Falcon laser engravers compared: A1 Pro 20W, A1 10W, A1C 10W, Falcon Pro 10W and Falcon 10W, with optical power and enclosure notes.",
+ "lastUpdated": "2026-12-06",
+ "readTime": "14 min",
+ "expertTake": "The Falcon A1 Pro 20W is the best overall pick because it is an enclosed Class 1 machine with a 20W blue laser, auto focus and app control. The Falcon 10W is the value pick for an open-frame desktop engraver. Anyone who wants to mark bare metal should look at an infrared or fiber option, since a blue diode cannot mark bare metal directly. Budget for goggles, venting and a fire extinguisher in every case.",
+ "introParagraphs": [
+  "A diode laser engraver focuses a blue laser beam onto a surface to burn, mark or cut it, moving the beam with a gantry like a small plotter. It is the cheapest way to cut wood, leather and dark acrylic at home, and it is also a Class 4 laser hazard if the beam is not contained.",
+  "Optical power, enclosure, focus method and air assist decide what a machine can do and how safe it is to run. Marketing labels on the box often quote input watts, which are far above the real output. We evaluated each pick from published specifications, the maker's descriptions and recurring owner feedback, not from measured results."
+ ],
+ "products": [
+  {
+   "id": "B0FDWFXKG8",
+   "badge": "Best Overall",
+   "name": "Creality Falcon A1 Pro 20W laser engraver, fully enclosed Class 1, touch screen, auto focus, app control",
+   "specs": [
+    "20W blue laser",
+    "Class 1 enclosed",
+    "600mm/s",
+    "Auto focus"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Falcon A1 Pro 20W"
+    },
+    {
+     "label": "Laser",
+     "value": "20W blue, optional 2W 1064 nm IR module"
+    },
+    {
+     "label": "Safety",
+     "value": "Fully enclosed Class 1 with dual protective covers"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 600mm/s"
+    },
+    {
+     "label": "Control",
+     "value": "Touch screen, app, auto focus"
+    }
+   ],
+   "description": "The Falcon A1 Pro 20W is the flagship of the Creality laser line. A 20W blue laser can cut 10 mm basswood and 8 mm black acrylic according to the maker, speeds reach 600 mm/s and a fully enclosed Class 1 design with dual protective covers is described as filtering 99 percent of light so you can work without goggles. A smartphone-style touch screen, app monitoring, auto focus and pre-assembly make it easy to use, and an optional 2W 1064 nm infrared module extends it to metals.\n\nThe tradeoff is cost and the marketing power figure. The 180W output on the box is an input figure, and the real optical output is the 20W number, so judge it by that. Compared with the A1 10W, it has double the optical power and auto focus. Compared with the open-frame Falcon 10W, it is enclosed and faster but more expensive.\n\nOwnership is routine. Vent fumes outdoors, clean the lens, keep a fire extinguisher nearby and never run it unattended. Check belts and rails, and replace the air assist filter as the manual states.",
+   "bestFor": "Hobbyists and small shops who want an enclosed 20W machine with an app and auto focus.",
+   "pros": [
+    "20W blue laser cuts thicker stock",
+    "Fully enclosed Class 1 design",
+    "Auto focus, touch screen and app control",
+    "Optional IR module for metal marking"
+   ],
+   "cons": [
+    "Highest outlay of the five",
+    "The 180W box figure is not optical output",
+    "Still needs outdoor fume venting"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0FDWFXKG8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Xym1Xl1kL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DRVQNYQ1",
+   "badge": "Best Camera Enclosed",
+   "name": "Creality Falcon A1 10W enclosed laser engraver, CoreXY, smart camera, 600mm/s, air assist",
+   "specs": [
+    "10W optical",
+    "CoreXY",
+    "HD camera",
+    "600mm/s"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Falcon A1 10W"
+    },
+    {
+     "label": "Laser",
+     "value": "10W optical, 80W input label"
+    },
+    {
+     "label": "Motion",
+     "value": "CoreXY with dual motor power"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 600mm/s"
+    },
+    {
+     "label": "Features",
+     "value": "Pre-calibrated HD camera, material recognition, air assist"
+    }
+   ],
+   "description": "The Falcon A1 10W is the enclosed, camera-equipped 10W model. A CoreXY motion system with a dual motor power system reaches 600mm/s, which the maker says is three times faster than traditional models, and a pre-calibrated HD camera gives a full-frame view of the engraving area so you can lock onto the object. Pre-set parameters and smart material recognition let you skip trial and error, and the machine includes air assist and the Falcon Design Space software.\n\nThe compromise is that the 80W figure in the title is an input label for a 10W optical module, so cutting capacity matches a 10W diode. Compared with the A1 Pro 20W, it has half the optical power. Compared with the Falcon A1C, it uses a fixed module and an older design.\n\nCare is routine. Vent fumes, clean the lens, keep the camera window clean and never leave it unattended.",
+   "bestFor": "Makers who want an enclosed 10W machine with a camera at a mid price.",
+   "pros": [
+    "CoreXY motion up to 600mm/s",
+    "Pre-calibrated HD camera",
+    "Pre-set parameters and material recognition",
+    "Air assist and enclosed design"
+   ],
+   "cons": [
+    "80W label is input power, not output",
+    "Fixed 10W module",
+    "Needs outdoor fume venting"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0DRVQNYQ1?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51MhbM63j1L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H5WTQNYH",
+   "badge": "Best Modular",
+   "name": "Creality Falcon A1C 10W AI laser engraver, Class 1, interchangeable laser platform, 15,000mm/min, 0.1mm positioning",
+   "specs": [
+    "10W diode",
+    "Class 1",
+    "15,000mm/min",
+    "Swappable modules"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Falcon A1C 10W"
+    },
+    {
+     "label": "Laser",
+     "value": "10W diode, 5W and 1.2W IR modules compatible"
+    },
+    {
+     "label": "Safety",
+     "value": "Class 1 enclosed"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 15,000mm/min"
+    },
+    {
+     "label": "Camera",
+     "value": "AI HD camera with 0.1mm positioning and auto focus"
+    }
+   ],
+   "description": "The Falcon A1C is the compact modular model. An interchangeable laser platform accepts 5W, 10W and 1.2W laser modules, and a quick-swap design lets you change them in as little as 15 seconds, with additional modules sold separately. An AI HD camera positions designs with up to 0.1 mm accuracy, auto focus sets the laser height for each material and the maker lists speeds of up to 15,000 mm/min on a Class 1 enclosed body. AI tools convert photos to engraving-ready artwork.\n\nThe tradeoff is that the package includes one laser module, and each extra module costs money. Compared with the A1 10W, it is smaller and swappable. Compared with the Falcon Pro 10W, it is enclosed and has a camera.\n\nOwnership is routine. Keep the lens and camera window clean, vent fumes outdoors and store spare modules safely.",
+   "bestFor": "Hobbyists who want a compact enclosed unit that can swap laser modules later.",
+   "pros": [
+    "15 second quick-swap laser modules",
+    "AI camera with 0.1mm positioning",
+    "Auto focus",
+    "Compact Class 1 enclosed body"
+   ],
+   "cons": [
+    "Extra modules sold separately",
+    "Smaller work area than open-frame models",
+    "AI features depend on software"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0H5WTQNYH?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51GAgsqmjKL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CP97TWWH",
+   "badge": "Best Open-Frame Upgrade",
+   "name": "Creality Falcon Pro 10W laser engraver, 72W input label, air assist, control box, emergency stop",
+   "specs": [
+    "10W optical",
+    "Air assist",
+    "Control box",
+    "Emergency stop"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Falcon Pro 10W"
+    },
+    {
+     "label": "Laser",
+     "value": "10W optical, 72W input label"
+    },
+    {
+     "label": "Air",
+     "value": "Increased air assist"
+    },
+    {
+     "label": "Safety",
+     "value": "Emergency stop, protection cover, safety lock"
+    },
+    {
+     "label": "Control",
+     "value": "Offline control box with one-button preview, start, pause and stop"
+    }
+   ],
+   "description": "The Falcon Pro 10W is the upgraded open-frame model. It keeps the cutting performance of the basic 10W laser and adds more air assist, a control box that simplifies operation with a single button for preview, start, pause and stop, and easier assembly. An emergency stop button, a laser protection cover and a safety lock design are listed, and the machine is aimed at beginners.\n\nThe tradeoff is that an open-frame Class 4 laser still demands eye protection and supervision. The 72W figure is an input label, so treat cutting capacity as a 10W diode. Compared with the Falcon 10W, it adds the control box and extra air. Compared with the A1 10W, it is not enclosed and has no camera.\n\nCare is routine. Wear laser goggles rated for 450 nm, run the air assist, never leave the machine unattended and keep a fire extinguisher close.",
+   "bestFor": "Beginners who want a simple offline control box and extra air assist.",
+   "pros": [
+    "Control box with one-button operation",
+    "Increased air assist for cleaner cuts",
+    "Emergency stop and protection cover",
+    "Easy assembly"
+   ],
+   "cons": [
+    "Open frame needs goggles",
+    "72W figure is input power",
+    "No camera or enclosure"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0CP97TWWH?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51g2J4-CMXL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C9BZS3PX",
+   "badge": "Best Value",
+   "name": "Creality Falcon 10W laser engraver, 0.06mm spot, 15.7 x 16.3 inch working area, up to 10,000mm/min",
+   "specs": [
+    "10W optical",
+    "0.06mm spot",
+    "15.7 x 16.3 in",
+    "10,000mm/min"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "Falcon 10W"
+    },
+    {
+     "label": "Laser",
+     "value": "10W optical, 0.06 x 0.06mm compressed spot"
+    },
+    {
+     "label": "Work area",
+     "value": "15.7 x 16.3 inches"
+    },
+    {
+     "label": "Speed",
+     "value": "Up to 10,000mm/min"
+    },
+    {
+     "label": "Cutting",
+     "value": "5mm basswood or 3mm black acrylic in one pass"
+    }
+   ],
+   "description": "The Falcon 10W is the original desktop engraver of the line. It delivers 10W optical power with a 0.06 by 0.06 mm compressed spot, engraves at up to 10,000 mm/min and cuts 5 mm basswood or 3 mm black acrylic in a single pass. An aluminum alloy frame, steel shaft wheel guide rails and a belt tension adjustment system keep the structure stable, and the 15.7 by 16.3 inch working area handles larger designs. A separate listing bundles it with a rotary roller for tumblers.\n\nThe compromise is that it is open frame and has no camera or enclosure. Compared with the Falcon Pro 10W, it lacks the control box. Compared with the A1 10W, it is slower but has a larger work area and costs less.\n\nCare is routine. Wear goggles, ventilate and run air assist. Never leave the machine unattended, and check the belts and rails.",
+   "bestFor": "Hobbyists on a budget who want a large open work area and fine detail.",
+   "pros": [
+    "0.06mm spot for fine detail",
+    "15.7 x 16.3 inch working area",
+    "Cuts 5mm basswood in one pass",
+    "Stable aluminum frame"
+   ],
+   "cons": [
+    "Open frame needs goggles and supervision",
+    "No camera or enclosure",
+    "Slower than the CoreXY models"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0C9BZS3PX?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51JQ6rBkIEL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Optical versus input power",
+   "explanation": "Labels like 72W, 80W and 180W on Creality listings are input power for a 10W or 20W optical module. Optical power is the real cutting figure. A 10W optical diode handles roughly 5 to 8 mm plywood in several passes, and a 20W optical diode handles thicker stock with more passes. Always compare the optical number. Buyers who think 180W means more than 20W are misled by the box. The same trap applies when you compare against other brands, so always ask for the optical figure and the spot size. A good habit is to write the optical power on a sticky note on the machine so you never size a job by the box."
+  },
+  {
+   "criterion": "Enclosure and Class rating",
+   "explanation": "The A1 Pro 20W, A1 10W and A1C are enclosed machines, with the A1 Pro and A1C listed as Class 1. An enclosure contains the beam and much of the smoke, and it lets you work without goggles because the cover filters the light. The Falcon Pro and Falcon 10W are open-frame Class 4 devices that need wavelength-rated eye protection. If the machine sits in a shared room, enclosure is worth paying for. Even a Class 1 enclosure should be treated with respect when the lid is open or the interlock is bypassed."
+  },
+  {
+   "criterion": "Focus and camera",
+   "explanation": "Focus decides cut quality. The A1 Pro and A1C list auto focus, and the A1 10W uses a smart camera for positioning. The open-frame models need manual focus. A camera saves material by letting you place designs on odd pieces. Fixed-focus modules need a measured distance, so uneven items are harder. Material recognition and pre-set parameters on the A1 10W also cut the number of test pieces you burn."
+  },
+  {
+   "criterion": "Air assist",
+   "explanation": "Air assist is a small pump blowing air at the cut. It reduces flare-ups, soot and edge charring, and it is close to mandatory for cutting. The Falcon Pro lists increased air assist and the A1 10W includes it. Without it, wood chars and acrylic melts. Check that the pump and nozzle are included. A quiet compressor under the table keeps the noise down in a shared room."
+  },
+  {
+   "criterion": "Work area and speed",
+   "explanation": "The Falcon 10W lists a 15.7 by 16.3 inch area, which is large for a desktop unit, while enclosed machines have smaller beds. Speed ranges from 10,000 mm/min on the Falcon 10W to 15,000 on the A1C and 600 mm/s on the A1 models. Speed matters for batches, but cutting thick stock needs slower passes. Plan the table around the machine footprint plus clearance for the lid and the venting duct. A bigger bed is useful for batches of coasters or signs, while an enclosed bed suits personalized small gifts."
+  },
+  {
+   "criterion": "Ventilation and fire safety",
+   "explanation": "Engraving wood and acrylic makes smoke and fine particles, and the main real risk is fire. Vent fumes outdoors with an inline fan, keep a fire extinguisher nearby and never run the machine unattended. Never laser PVC or vinyl, which releases corrosive hydrogen chloride. Enclosed machines still need venting. Keep a metal bin for scraps, since small off-cuts can smolder."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Optical power (W)",
+   "meaning": "The laser output power at the beam, which decides how thick a material it can cut. A 10W diode is the sensible entry point.",
+   "watchFor": "The A1 Pro lists 20W optical and the Falcon 10W lists 10W."
+  },
+  {
+   "spec": "Input power label",
+   "meaning": "The electrical power drawn by the machine, often printed large on the box. Always check the module wattage in the spec table.",
+   "watchFor": "The 72W, 80W and 180W figures are not optical output."
+  },
+  {
+   "spec": "Class 1 versus Class 4",
+   "meaning": "Class 1 means the beam is contained by an interlocked enclosure. Class 4 means the open beam is a serious eye and fire hazard. Interlocks stop the laser when the lid opens.",
+   "watchFor": "The A1 Pro and A1C list Class 1, and the open-frame models are Class 4."
+  },
+  {
+   "spec": "Spot size",
+   "meaning": "The size of the focused beam. A smaller spot gives finer lines.",
+   "watchFor": "The Falcon 10W lists 0.06 x 0.06mm."
+  },
+  {
+   "spec": "Air assist",
+   "meaning": "A pump that blows air onto the cut to reduce flare-ups and charring.",
+   "watchFor": "The Falcon Pro and A1 10W list it."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Optical power",
+   "description": "We compared optical output, not the input labels. The A1 Pro lists 20W and the Falcon 10W lists 10W. We did not measure results. The A1C lists up to 15,000mm/min."
+  },
+  {
+   "title": "Safety design",
+   "description": "We separated enclosed Class 1 machines from open-frame Class 4 ones, since safety decides where a machine can run."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We read for remarks on focus, air assist and software behavior over the first year. Those patterns shaped the cons and upkeep notes. Focus errors were the commonest remark."
+  },
+  {
+   "title": "Lineup comparison",
+   "description": "We placed each machine against its nearest sibling, such as the A1 10W against the A1C and the Falcon Pro against the Falcon 10W. The Falcon Pro and Falcon 10W differ in control and air assist."
+  },
+  {
+   "title": "Ownership cost",
+   "description": "We weighed goggles, air assist and venting against purchase price. Safety gear is not optional."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Use",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Thick stock and metal option",
+      "Creality Falcon A1 Pro 20W",
+      "20W optical and an IR option."
+     ],
+     [
+      "Enclosed with a camera",
+      "Creality Falcon A1 10W",
+      "CoreXY and camera."
+     ],
+     [
+      "Compact and modular",
+      "Creality Falcon A1C 10W",
+      "Swappable modules."
+     ],
+     [
+      "Beginner, simple control",
+      "Creality Falcon Pro 10W",
+      "Control box and extra air."
+     ],
+     [
+      "Large open bed",
+      "Creality Falcon 10W",
+      "15.7 x 16.3 inches."
+     ],
+     [
+      "Tumblers and round items",
+      "Creality Falcon 10W",
+      "A rotary bundle listing is sold for this model."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Budget tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest outlay",
+      "Creality Falcon 10W",
+      "Open frame 10W."
+     ],
+     [
+      "Low to mid",
+      "Creality Falcon Pro 10W",
+      "Control box and air."
+     ],
+     [
+      "Mid-range",
+      "Creality Falcon A1 10W",
+      "Enclosed with a camera."
+     ],
+     [
+      "Upper mid",
+      "Creality Falcon A1C 10W",
+      "Modular and AI."
+     ],
+     [
+      "Highest outlay",
+      "Creality Falcon A1 Pro 20W",
+      "20W and Class 1."
+     ],
+     [
+      "Best for modular upgrades",
+      "Creality Falcon A1C 10W",
+      "Swap laser modules as needs change."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Open Frame vs Enclosed",
+   "cards": [
+    {
+     "label": "Open frame",
+     "text": "The Falcon 10W and Falcon Pro cost less and offer large beds. They need goggles, supervision and ventilation."
+    },
+    {
+     "label": "Enclosed",
+     "text": "The A1 models contain the beam and smoke. They cost more and have smaller beds."
+    }
+   ],
+   "note": "Pick enclosed for shared spaces and open frame for a dedicated workshop. Enclosed models also reduce noise and smoke in the room."
+  },
+  {
+   "subheading": "Power and Features",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Highest optical power",
+      "Creality Falcon A1 Pro 20W",
+      "20W blue."
+     ],
+     [
+      "Fast CoreXY",
+      "Creality Falcon A1 10W",
+      "Up to 600mm/s."
+     ],
+     [
+      "Quick module swaps",
+      "Creality Falcon A1C 10W",
+      "15 second swap."
+     ],
+     [
+      "Finest spot",
+      "Creality Falcon 10W",
+      "0.06mm spot."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Beginners Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "An enclosure or strong safety features, air assist, a simple control and clear instructions. Learn on scrap wood before you cut anything valuable."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Falcon Pro lists an emergency stop and one-button control, and the A1C and A1 Pro are enclosed."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You share the space or cut thicker stock. The A1 Pro 20W fits."
+    },
+    {
+     "label": "Save if",
+     "text": "You have a dedicated workshop. The Falcon 10W is enough. Add goggles and an inline fan to the budget."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the lens",
+   "interval": "Every few sessions",
+   "why": "Smoke film cuts power. Use lens cleaner and a soft cloth. Never use abrasive cloths on the lens."
+  },
+  {
+   "task": "Check belts and rails",
+   "interval": "Monthly",
+   "why": "Loose belts blur engraving. Tighten as the manual states. A slack belt causes ghosting in the engraving."
+  },
+  {
+   "task": "Clean the air assist nozzle",
+   "interval": "Monthly",
+   "why": "A clogged nozzle reduces airflow and causes flare-ups. Blow out the tube with clean air."
+  },
+  {
+   "task": "Test focus",
+   "interval": "Every project",
+   "why": "Wrong focus ruins cuts. Use the focus tool or auto focus. Re-check focus if you change materials mid-session."
+  },
+  {
+   "task": "Check the fire extinguisher",
+   "interval": "Every season",
+   "why": "An expired extinguisher is useless in a fire. Keep it within arm's reach of the machine."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which Creality laser engraver is best overall?",
+   "a": "The Falcon A1 Pro 20W is the best overall pick for its 20W optical power, enclosure and auto focus. The Falcon 10W is the value pick, and the A1C is the modular choice. For a first laser, a camera-equipped enclosed unit saves wasted material and reduces risk. Pick the A1C if you may want a different laser module later, and the A1 Pro if you know you want thicker cuts now."
+  },
+  {
+   "q": "What does 180W mean on the box?",
+   "a": "It is an input power label, not the laser output. The real optical power is 20W on the A1 Pro. Check the product page for the optical figure and ignore any watt number that exceeds the module power."
+  },
+  {
+   "q": "Can I engrave metal?",
+   "a": "A blue diode cannot mark bare metal directly. The A1 Pro lists an optional 2W infrared module, and coated metals engrave with a diode. Marking spray or a coating lets a diode mark bare metal temporarily, but it is not a true metal engraving process. For metal work on a diode, plan on coated or anodized stock only."
+  },
+  {
+   "q": "Do I need goggles?",
+   "a": "Open-frame machines need wavelength-rated goggles for 450 nm. Enclosed Class 1 machines contain the beam. Do not rely on tinted glasses that are not rated for the laser wavelength."
+  },
+  {
+   "q": "Is it safe indoors?",
+   "a": "Only with ventilation and fire precautions. Vent fumes outdoors, keep an extinguisher nearby and never run unattended. An inline duct fan to a window is the standard setup. Position the machine near a window so the duct can be short and straight."
+  },
+  {
+   "q": "What materials can I cut?",
+   "a": "Wood, leather, paper and dark acrylic cut with a diode. Clear acrylic and PVC are not suitable. Always test on a scrap of the same material before the real piece."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41Xym1Xl1kL._SL500_.jpg"
+}

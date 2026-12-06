@@ -1,0 +1,435 @@
+{
+ "guideSlug": "best-primeweld-welders",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "primeweld welders",
+ "guideTitle": "Best PrimeWeld Welders and Cutters (2026)",
+ "metaTitle": "Best PrimeWeld Welders and Cutters (2026)",
+ "metaDescription": "Three PrimeWeld machines compared: the CT520D and CT520DP plasma cutter, TIG and stick combos and the CUT50D 50 amp air inverter plasma cutter.",
+ "lastUpdated": "2026-12-06",
+ "readTime": "13 min",
+ "expertTake": "The CT520DP is the top pick because it adds a pilot arc to a 50 amp plasma cutter and a 200 amp TIG and stick welder, with a stated 1/2 inch clean cut in a 32 pound body. The CUT50D is the value pick for people who only want a plasma cutter. Anyone who needs to weld aluminum with AC TIG or run MIG wire should look at a different class of machine.",
+ "introParagraphs": [
+  "A combination machine packs several processes into one inverter, which saves space and money for a small shop or a mobile repair setup. The compromise is that each function is smaller than a dedicated machine, and the shared power source sets the duty cycle for all of them. The honest questions are which processes you will really use, what each one can do and what the shared limits are.",
+  "This brand sells a small line of plasma cutters and plasma and TIG combination units built around dual-voltage inverters, with a USA-based support promise and a three-year warranty on the combos. We evaluated three machines from the published listings and from patterns in owner feedback about duty cycle, air supply and the limits of DC-only TIG. Gas cylinders, extension cords, foot pedals and other brands' welders that appeared in the search were left out. With only three machines, each gets extended coverage."
+ ],
+ "products": [
+  {
+   "id": "B01AB2U0XS",
+   "badge": "Best Overall",
+   "name": "PrimeWeld CT520DP 3-in-1 pilot arc plasma cutter, TIG and stick welder combo",
+   "specs": [
+    "50A plasma, pilot arc",
+    "200A TIG and stick",
+    "1/2 in clean cut",
+    "32 lb"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "CT520DP"
+    },
+    {
+     "label": "Plasma output",
+     "value": "50 amps with pilot arc"
+    },
+    {
+     "label": "Welding output",
+     "value": "200 amps TIG and stick"
+    },
+    {
+     "label": "Duty cycle",
+     "value": "60% at maximum amps"
+    },
+    {
+     "label": "Weight",
+     "value": "32 pounds"
+    }
+   ],
+   "description": "The CT520DP combines a 50 amp plasma cutter with a pilot arc, a 200 amp TIG welder and a 200 amp stick welder, with the listing adding aluminum stick welding. It runs on 110 or 220 volts, lists a clean cut of 1/2 inch for plasma and 1/4 inch for TIG and stick, and says it cuts stainless steel, aluminum, titanium, cobalt, nickel alloys and cast iron. It weighs 32 pounds, uses an IGBT inverter with soft-switching and a full-bridge design for stable arcs at low temperatures, and carries a 60 percent duty cycle at maximum amps for all functions and a three-year warranty.\n\nThe pilot arc is what separates it from the CT520D. A pilot arc lets the torch cut expanded metal, paint and rust without losing the arc, and starts without contact. A 60 percent duty cycle at maximum current for every process is a strong figure for a 32 pound machine. The tradeoff is cost against the cut-only CUT50D, and the TIG section is DC-based, so it does not offer AC aluminum welding.\n\nUse clean, dry air for the plasma, argon for TIG and keep the consumables. It suits home and job site users who cut and weld occasionally.",
+   "bestFor": "Home and job site users who want plasma cutting with a pilot arc plus TIG and stick welding.",
+   "pros": [
+    "Pilot arc plasma cutting with a 1/2 inch clean cut",
+    "200 amp TIG and 200 amp stick welding",
+    "60 percent duty cycle at maximum amps for all functions",
+    "32 pounds with a three-year warranty"
+   ],
+   "cons": [
+    "Costs more than the cut-only unit",
+    "TIG is DC, so no AC aluminum welding is listed",
+    "Needs an air supply and argon for each process"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B01AB2U0XS?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51pTBnMs+TL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B014ECTCB2",
+   "badge": "Best Value Combo",
+   "name": "PrimeWeld CT520D 3-in-1 plasma cutter, 200A TIG and 200A stick combo",
+   "specs": [
+    "50A plasma",
+    "200A TIG",
+    "200A stick",
+    "32 lb"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "CT520D"
+    },
+    {
+     "label": "Plasma output",
+     "value": "50 amps, up to 1/2 inch"
+    },
+    {
+     "label": "TIG",
+     "value": "200 amps DC"
+    },
+    {
+     "label": "Stick",
+     "value": "200 amps"
+    },
+    {
+     "label": "Efficiency",
+     "value": "85 percent"
+    }
+   ],
+   "description": "The CT520D is the combo without the pilot arc. It lists a 50 amp plasma cutting function for metals up to 1/2 inch thick, a 200 amp TIG torch that can weld magnesium and stainless steel, a 200 amp stick welder for minor repairs, 50 or 60 hertz input power and 85 percent power efficiency. The listing says it weighs only 32 pounds, has a 60 percent duty cycle at maximum amps on all processes, switches easily from DC TIG to DC stick and carries a three-year warranty.\n\nThe case for it is the same three processes at a lower price than the pilot arc version. The cutting, TIG and stick ratings are identical on paper, so what you give up is the pilot arc and its cutting through paint and rust. An 85 percent efficiency figure means less power wasted as heat and a lower running cost. The tradeoff is that without a pilot arc the torch must touch the metal to start, and a stray bit of paint can stall the cut.\n\nPrepare the cut line by grinding the paint off, set the process and keep a spare torch tip. It suits hobbyists who clean the work before cutting.",
+   "bestFor": "Hobbyists who want cutting, TIG and stick in one box at the lower price.",
+   "pros": [
+    "Same 50 amp plasma and 200 amp TIG and stick ratings",
+    "85 percent power efficiency",
+    "60 percent duty cycle at maximum amps",
+    "32 pounds with a three-year warranty"
+   ],
+   "cons": [
+    "No pilot arc listed",
+    "Contact start struggles on paint and rust",
+    "DC TIG only, so no aluminum TIG welding"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B014ECTCB2?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/513Fsf1FwsL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B014ECTGIQ",
+   "badge": "Best Cut-Only Unit",
+   "name": "PrimeWeld CUT50D 50A air inverter plasma cutter, dual voltage 110V/220V",
+   "specs": [
+    "50A output",
+    "1/2 in clean cut",
+    "Auto dual voltage",
+    "Torch included"
+   ],
+   "specList": [
+    {
+     "label": "Model",
+     "value": "CUT50D"
+    },
+    {
+     "label": "Output",
+     "value": "50 amps"
+    },
+    {
+     "label": "Clean cut",
+     "value": "1/2 inch"
+    },
+    {
+     "label": "Input",
+     "value": "Automatic dual voltage 110V and 220V"
+    },
+    {
+     "label": "Included",
+     "value": "Plasma torch"
+    }
+   ],
+   "description": "The CUT50D is a dedicated 50 amp air inverter plasma cutter with automatic dual voltage input of 110 or 220 volts, a plasma torch in the kit and a stated 1/2 inch clean cut. The listing is brief, describing it as a portable, premium and rugged plasma cutter kit, and gives no weight, duty cycle or start method.\n\nIts logic is focus. A cutter that does one job has no shared limits and costs less than a combo, and the same 50 amps and 1/2 inch clean cut as the combos mean no loss of cutting capacity. Automatic voltage detection removes a step when moving between a home outlet and a shop circuit. The tradeoff is that you buy a separate welder for any welding, and the page gives no duty cycle, so check the manual.\n\nUse clean air, a filter and spare consumables. It suits buyers who already own a welder and want a cutter.",
+   "bestFor": "Buyers who already weld and only need a 50 amp plasma cutter.",
+   "pros": [
+    "50 amps with a stated 1/2 inch clean cut",
+    "Automatic dual voltage input",
+    "Cutting only, so no shared duty limits",
+    "Plasma torch included"
+   ],
+   "cons": [
+    "Listing gives no weight or duty cycle",
+    "No welding functions",
+    "Start method is not stated"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B014ECTGIQ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41hYkkBClKL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Combo or dedicated cutter",
+   "explanation": "The CT520D and CT520DP offer plasma cutting, TIG and stick welding in one inverter, and the CUT50D only cuts. A combo saves bench space and often money, but the processes share a power source, and a fault takes down every function at once. A dedicated cutter is simpler and cheaper, and a buyer who already owns a welder gains little from a combo. Buy for the work you will really do. A practical test is to list the last five jobs you did. If three of them were welds and two were cuts, a combo makes sense. If four were cuts, the CUT50D and a cheap stick welder will cost less and serve better. Buying a combo for a job you do twice a year is the usual mistake."
+  },
+  {
+   "criterion": "Pilot arc",
+   "explanation": "The CT520DP lists a pilot arc for plasma cutting, which lets the torch start the arc without contact and cut through paint, rust and expanded metal. The CT520D and CUT50D do not list it. If you cut dirty or painted metal, a pilot arc saves grinding and failed starts. A clean shop worker who prepares every cut line can live without it. Contact start also means the torch tip must touch clean metal, so a coat of mill scale, paint or rust under the tip can stop the arc from starting, which is a frequent complaint with non-pilot machines and is why the pilot arc matters on salvage and farm repair work."
+  },
+  {
+   "criterion": "Duty cycle",
+   "explanation": "Both combos list a 60 percent duty cycle at maximum amps on all processes, which means about six minutes of work in every ten at full current. That is a good figure for a 32 pound machine, and it is stated for plasma, TIG and stick alike. The CUT50D gives no duty cycle. A long cut on thick metal can trip the thermal protector if the duty cycle is exceeded. At six minutes in ten, a 60 percent duty cycle suits cutting a few feet of plate, then resting while you set up the next piece. Running continuous thick cuts will trip the thermal protector, so plan the work in sections."
+  },
+  {
+   "criterion": "TIG capability",
+   "explanation": "The combos list a 200 amp TIG torch that welds magnesium and stainless steel, with a DC output and an easy switch from DC TIG to DC stick. A DC TIG machine cannot weld aluminum the way an AC machine can, which is a limit many buyers miss. The CT520DP adds aluminum stick welding, which is a rough alternative. If aluminum TIG is your goal, choose an AC DC machine. A DC machine welds steel and stainless well, but aluminum forms an oxide layer that needs the cleaning action of AC. If you read that a combo welds aluminum, check whether it is stick or TIG, and whether it is AC."
+  },
+  {
+   "criterion": "Power input and efficiency",
+   "explanation": "The CT520DP lists 110 and 220 volt input within a 15 percent tolerance at 50 or 60 hertz, the CT520D lists 85 percent power efficiency and the CUT50D lists automatic dual voltage. Efficiency means less energy lost as heat and a lower cost to run. A household circuit will limit the output of any of these, so check the manual for amp limits at 110 volts. Voltage tolerance of plus or minus 15 percent on the CT520DP means it can ride through a weak shop supply, but a long extension cord still wastes power as heat, so keep the cord short and heavy."
+  },
+  {
+   "criterion": "Warranty and support",
+   "explanation": "Both combos list a three-year warranty and USA-based parts and customer service available seven days a week, with real technical specialists. For a machine that mixes electronics, torches and gas, support matters more than a small saving. The CUT50D listing says nothing about support, so ask the seller. Keep the receipt. US-based parts and phone support are a real advantage when a torch part or a board fails, since waiting weeks for an overseas replacement can idle a small shop. Ask the seller whether wear parts such as torch tips, electrodes and TIG collets are stocked, because a machine with no spares is only a short-lived investment."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Duty cycle",
+   "meaning": "The share of a ten minute period the machine can run at full current. The remainder is for cooling. A thermal protector stops the machine before damage, then resets once it cools.",
+   "watchFor": "The CT520D and CT520DP list 60 percent at maximum amps for all processes."
+  },
+  {
+   "spec": "Pilot arc",
+   "meaning": "A low-current arc kept alive between the electrode and nozzle so the cut can start without touching the metal. A pilot arc uses consumables faster if left running, so switch it off when not cutting. It also helps with cutting expanded metal and mesh.",
+   "watchFor": "Listed on the CT520DP only."
+  },
+  {
+   "spec": "Clean cut",
+   "meaning": "The thickest metal the maker says it cuts with a smooth edge. It is smaller than the severance limit. A quoted thickness is for mild steel at a steady speed, and results differ on stainless and aluminum.",
+   "watchFor": "The CT520DP and CUT50D list 1/2 inch."
+  },
+  {
+   "spec": "DC TIG",
+   "meaning": "TIG welding with direct current, suited to steel, stainless steel and similar metals. Aluminum needs AC. For aluminum, check that the machine states AC output before buying.",
+   "watchFor": "The combos list DC TIG."
+  },
+  {
+   "spec": "IGBT inverter",
+   "meaning": "A modern power circuit that makes the machine small and light compared with a transformer design. Soft-switching designs also run cooler and quieter than older inverter designs.",
+   "watchFor": "The CT520DP lists IGBT inverter technology."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Capability",
+   "description": "We compared the 50 amp plasma and 200 amp TIG and stick ratings and the stated 1/2 inch clean cut. Where a listing contained a clear typo, we used the figure given elsewhere in the same listing."
+  },
+  {
+   "title": "Features",
+   "description": "We looked at the pilot arc, duty cycle and efficiency, since they shape how the machine works in practice. The pilot arc earned credit because it expands what the cutter can start on."
+  },
+  {
+   "title": "Support",
+   "description": "We noted the three-year warranty and the US support promise on the combos. Support promises were noted but weighed lightly, since a promise is not a result."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We read patterns in remarks about air supply, DC-only TIG and the limits of 110 volt input. Complaints about weak starts on dirty metal were weighed against the pilot arc listing."
+  },
+  {
+   "title": "Scope",
+   "description": "We left out gas cylinders, extension cords, foot pedals and other brands' welders. The lineup is three PrimeWeld machines."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Need",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Cutting, TIG and stick in one box",
+      "PrimeWeld CT520DP",
+      "Adds a pilot arc to the combo."
+     ],
+     [
+      "Same processes at a lower price",
+      "PrimeWeld CT520D",
+      "No pilot arc."
+     ],
+     [
+      "Only cutting",
+      "PrimeWeld CUT50D",
+      "Dedicated 50 amp cutter."
+     ],
+     [
+      "Painted and rusty metal",
+      "PrimeWeld CT520DP",
+      "Pilot arc starts without contact."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Budget tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest outlay",
+      "PrimeWeld CUT50D",
+      "Cutter only."
+     ],
+     [
+      "Mid tier",
+      "PrimeWeld CT520D",
+      "Three processes."
+     ],
+     [
+      "Upper tier",
+      "PrimeWeld CT520DP",
+      "Adds a pilot arc."
+     ],
+     [
+      "Best long term",
+      "PrimeWeld CT520DP",
+      "Most capability in the line."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Combo vs Cutter",
+   "cards": [
+    {
+     "label": "Combo",
+     "text": "The CT520D and CT520DP cut, TIG weld and stick weld. They share a power source and cost more."
+    },
+    {
+     "label": "Cutter",
+     "text": "The CUT50D cuts only. It is simpler and cheaper with the same 1/2 inch clean cut."
+    }
+   ],
+   "note": "Choose a combo if you weld too, and the cutter if you already own a welder."
+  },
+  {
+   "subheading": "By Power",
+   "table": {
+    "headers": [
+     "Need",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Automatic dual voltage",
+      "PrimeWeld CUT50D",
+      "Switches between 110 and 220 volts automatically."
+     ],
+     [
+      "110 and 220 volt input",
+      "PrimeWeld CT520DP",
+      "Lists a plus or minus 15 percent range."
+     ],
+     [
+      "Efficiency",
+      "PrimeWeld CT520D",
+      "85 percent power efficiency."
+     ],
+     [
+      "Portability",
+      "PrimeWeld CT520D",
+      "32 pounds with a 60 percent duty cycle."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Home Shops Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A clean cut figure for your thickest metal, a pilot arc if you cut dirty metal, a clear duty cycle and a warranty. Plan the air supply and gas before you buy the machine."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The CT520DP is the do-it-all unit, the CT520D is the budget combo and the CUT50D suits owners with a welder."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You cut painted or rusty metal and want to weld too. The CT520DP buys both."
+    },
+    {
+     "label": "Save if",
+     "text": "You cut clean sheet and already weld. The CUT50D is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Drain and filter the air supply",
+   "interval": "Each use",
+   "why": "Moisture and oil shorten consumable life and spoil cuts. A filter and dryer in the line protect the torch. Replace the filter element when it turns dark or damp."
+  },
+  {
+   "task": "Replace plasma consumables",
+   "interval": "As needed",
+   "why": "Worn electrodes and nozzles make ragged cuts. Replace them together. Keep a few spare nozzles and electrodes in a labeled bag for a fast swap."
+  },
+  {
+   "task": "Check TIG electrodes and gas flow",
+   "interval": "Each use",
+   "why": "A contaminated tungsten or a gas leak ruins a weld. Regrind the tip and check the regulator. Keep a spare tungsten and collet for emergencies."
+  },
+  {
+   "task": "Blow dust from the vents",
+   "interval": "Monthly",
+   "why": "Metal dust is conductive and can short electronics. Compressed air clears the vents. A soft brush works for stubborn dust inside the case, with the unit unplugged."
+  },
+  {
+   "task": "Inspect leads and clamps",
+   "interval": "Every 6 months",
+   "why": "A nicked lead is a shock risk and a worn clamp gives a weak ground. Replace them when damaged."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which PrimeWeld machine is best?",
+   "a": "The CT520DP is the best overall pick, with a pilot arc for plasma cutting, 200 amp TIG and 200 amp stick welding and a 60 percent duty cycle. The CT520D is the cheaper combo, and the CUT50D is the cutter only. Pick by what you cut and weld. For most home shops the CT520D covers the same work for less, and the pilot arc is the upgrade to buy only if you cut dirty metal."
+  },
+  {
+   "q": "Can these weld aluminum?",
+   "a": "Not with TIG. The combos list DC TIG, which does not weld aluminum well. The CT520DP adds aluminum stick welding, a rougher alternative. For aluminum TIG, buy an AC DC machine. A used or second-hand AC DC TIG machine is often a better path to aluminum than any DC combo. Most owners who need aluminum eventually add a dedicated AC machine."
+  },
+  {
+   "q": "Do I need an air compressor?",
+   "a": "For plasma cutting, yes. The cutter needs clean compressed air at the manual's flow. None of the listings include a compressor. A filter and dryer are strongly advised. A small pancake compressor often keeps up with a 50 amp cutter for short cuts, but a larger tank makes longer cuts less stressful."
+  },
+  {
+   "q": "Is a pilot arc worth it?",
+   "a": "If you cut painted, rusty or expanded metal, yes, since the arc starts without contact. On clean sheet metal it matters less. Only the CT520DP lists it. On rusty gates, trailers and farm equipment, the pilot arc saves a lot of grinding."
+  },
+  {
+   "q": "What does 60 percent duty cycle mean?",
+   "a": "The machine can run six minutes in every ten at full current before it needs to cool. It applies to all processes on the combos. The CUT50D listing gives no figure. Treat the percentage as a planning number for long cuts and welds, not as a limit on short jobs. Duty cycle claims come from the maker under set conditions, so real shop heat and a long cord reduce the margin."
+  },
+  {
+   "q": "Does the warranty cover the whole machine?",
+   "a": "The listings state a three-year warranty on the combos and USA-based support. Read the terms for exclusions, and keep the receipt. The CUT50D listing does not mention a warranty. Ask about wear parts too, since torches and consumables are the items you will buy most often."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/51pTBnMs+TL._SL500_.jpg"
+}

@@ -938,3 +938,54 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Review items: honda-pressure-washers (Simpson machines with Honda GX engines, stated in intro), karcher-pressure-washers vs karcher-electric-pressure-washers (no shared products), metabo-angle-grinders mixes Metabo and Metabo HPT, several Ryobi/Ridgid/Bosch lineups include renewed units (flagged in text), makita-table-saws are 240V.
 - Overlap kept (brand vs generic intent): e.g. oster-blenders 5/7 with glass-jar-blenders, ego-riding-mowers 4/5 with electric-riding-lawn-mowers.
 - Checks: audit ok 189, neardup 0, no dashes/【/prices/testing claims, tsc 0, build Compiled successfully + Finished TypeScript.
+
+### Prefilter skips (2026-12-06)
+| Skipped slug | Reason |
+|---|---|
+| best-bosch-oscillating-tools | prefilter: only 2 distinct items match brand bosch after extra searches |
+| best-black-decker-jigsaws | prefilter: only 2 distinct items match brand black after extra searches |
+| best-hart-circular-saws | prefilter: only 1 distinct items match brand hart after extra searches |
+| best-kobalt-cordless-drills | prefilter: only 2 distinct items match brand kobalt after extra searches |
+| best-skil-jigsaws | prefilter: only 2 distinct items match brand skil after extra searches |
+| best-wen-oscillating-tools | prefilter: only 1 distinct items match brand wen after extra searches |
+| best-wen-heat-guns | prefilter: only 2 distinct items match brand wen after extra searches |
+| best-wen-rotary-tools | prefilter: only 0 distinct items match brand wen after extra searches |
+| best-dremel-rotary-tools | prefilter: only 0 distinct items match brand dremel after extra searches |
+| best-dremel-oscillating-tools | prefilter: only 1 distinct items match brand dremel after extra searches |
+| best-dremel-scroll-saws | prefilter: only 2 distinct items match brand dremel after extra searches |
+| best-porter-cable-random-orbit-sanders | prefilter: only 2 distinct items match brand porter after extra searches |
+| best-porter-cable-planers | prefilter: only 2 distinct items match brand porter after extra searches |
+| best-porter-cable-bench-grinders | prefilter: only 1 distinct items match brand porter after extra searches |
+| best-ryobi-tillers | prefilter: only 0 distinct items match brand ryobi after extra searches |
+| best-ego-leaf-vacuums | prefilter: only 1 distinct items match brand ego after extra searches |
+| best-ego-tillers | prefilter: only 0 distinct items match brand ego after extra searches |
+| best-worx-tillers | prefilter: only 0 distinct items match brand worx after extra searches |
+| best-stihl-backpack-blowers | prefilter: only 2 distinct items match brand stihl after extra searches |
+| best-litheli-chainsaws | prefilter: only 2 distinct items match brand litheli after extra searches |
+| best-southland-lawn-mowers | prefilter: only 1 distinct items match brand southland after extra searches |
+| best-yardmax-tillers | prefilter: only 2 distinct items match brand yardmax after extra searches |
+| best-swisher-trailer-mowers | prefilter: only 2 distinct items match brand swisher after extra searches |
+| best-ninja-waffle-makers | prefilter: only 1 distinct items match brand ninja after extra searches |
+| best-ninja-milk-frothers | prefilter: only 1 distinct items match brand ninja after extra searches |
+| best-kitchenaid-ice-cream-makers | prefilter: only 1 distinct items match brand kitchenaid after extra searches |
+| best-hamilton-beach-microwaves | prefilter: only 2 distinct items match brand hamilton after extra searches |
+| best-oster-hand-mixers | prefilter: only 1 distinct items match brand oster after extra searches |
+| best-dash-egg-cookers | prefilter: only 2 distinct items match brand dash after extra searches |
+| best-dash-rice-cookers | prefilter: only 2 distinct items match brand dash after extra searches |
+| best-presto-popcorn-machines | prefilter: only 1 distinct items match brand presto after extra searches |
+| best-presto-pizza-ovens | prefilter: only 1 distinct items match brand presto after extra searches |
+| best-nostalgia-ice-cream-makers | prefilter: only 2 distinct items match brand nostalgia after extra searches |
+| best-galanz-mini-fridges | prefilter: only 2 distinct items match brand galanz after extra searches |
+| best-emeril-lagasse-air-fryers | prefilter: only 1 distinct items match brand emeril after extra searches |
+| best-typhur-air-fryers | prefilter: only 1 distinct items match brand typhur after extra searches |
+| best-braun-hand-mixers | prefilter: only 2 distinct items match brand braun after extra searches |
+| best-bonavita-electric-kettles | prefilter: only 2 distinct items match brand bonavita after extra searches |
+
+## Round 75 (2026-12-06): 215 brand guides (6 Sonnet writers, max 4 at once)
+- 402 hand-picked brand + machine topics (scripts/clone/r75-topics.txt); dropped 12 awkward or non-existent combos and 2 same-intent (bissell-robot-vacuums-mops, dreame-wet-dry-vacuums). neardup 0. Stage A: 310 of 350 viable.
+- Writers: A power tools r75a 44/58, B outdoor r75b 23/50, C kitchen r75c 41/58, D home r75d 46/58, then carry wave E shop r75e 32/44, F mixed r75f 31/43. Skips with reasons in scripts/clone/skip-r75{a..f}.txt (93). Many brands only had accessories or 1 to 2 machines on Amazon (Kobalt, Hart, Predator, Breville rice/slow cookers, Oster, Craftsman tables/miters).
+- Writer prompts now carry the round 74 lessons; every guide passed scripts/clone/r74-repeat-check.mjs per guide (max 8%, most 0 to 2%), so no rewrite pass was needed.
+- Finish: dropped makita-hammer-drills (3/4 = makita-cordless-drills). Kept brand vs generic overlaps (anycubic-resin 3/5 with anycubic-3d-printers, husqvarna-backpack-blowers 4/6 with backpack-leaf-blowers).
+- Coordinator fixed 7 writer-flagged unsourced lines (husqvarna 560BTS "older design", briggs pump on engine shaft, greenworks tube swap, powermate "drops sharply", dewalt jump starter price claim, schumacher SL1672 sentence).
+- Review items: ryobi-polishers and ryobi-jigsaws list UK model numbers; several lineups flag renewed units; grill guides use computed BTU per sq in (nexgrill, royal-gourmet) and category area figures from docs/research (weber-griddles); health devices (omron, withings, renpho) framed as maker claims only.
+- Checks: audit ok 215, repeat ok 215, no dashes/【/prices/testing claims/"undefined", tsc 0, build Compiled successfully + Finished TypeScript.
