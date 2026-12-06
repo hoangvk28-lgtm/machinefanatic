@@ -901,3 +901,40 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Writers (2 Sonnet): 45 written, skipped dewalt-generators, toro-lawn-mowers, wen-table-saws (2 or fewer real machines), eufy-cordless-vacuums (only robots), bissell-robot-vacuums (2 machines).
 - Lineup overlap kept (different intent): ego-leaf-blowers/56v-leaf-blowers 5/6, ego-chainsaws/cordless-chainsaw-under-500 4/5, westinghouse-inverter-generators/generators-for-coffee-trailer 4/5, bambu-lab-3d-printers/3d-printers-with-ams 4/5.
 - tsc + build green.
+
+### Prefilter skips (2026-12-06)
+| Skipped slug | Reason |
+|---|---|
+| best-dewalt-jigsaws | prefilter: only 2 distinct items match brand dewalt after extra searches |
+| best-dewalt-nail-guns | prefilter: only 0 distinct items match brand dewalt after extra searches |
+| best-ryobi-nail-guns | prefilter: only 0 distinct items match brand ryobi after extra searches |
+| best-metabo-hpt-nail-guns | prefilter: only 0 distinct items match brand metabo after extra searches |
+| best-ridgid-air-compressors | prefilter: only 1 distinct items match brand ridgid after extra searches |
+| best-porter-cable-air-compressors | prefilter: only 2 distinct items match brand porter after extra searches |
+| best-porter-cable-nail-guns | prefilter: only 0 distinct items match brand porter after extra searches |
+| best-wen-log-splitters | prefilter: only 0 distinct items match brand wen after extra searches |
+| best-grizzly-table-saws | prefilter: only 2 distinct items match brand grizzly after extra searches |
+| best-husqvarna-pole-saws | prefilter: only 2 distinct items match brand husqvarna after extra searches |
+| best-stihl-hedge-trimmers | prefilter: only 1 distinct items match brand stihl after extra searches |
+| best-ego-edgers | prefilter: only 1 distinct items match brand ego after extra searches |
+| best-ego-generators | prefilter: only 2 distinct items match brand ego after extra searches |
+| best-champion-pressure-washers | prefilter: only 1 distinct items match brand champion after extra searches |
+| best-breville-milk-frothers | prefilter: only 1 distinct items match brand breville after extra searches |
+| best-cuisinart-rice-cookers | prefilter: only 2 distinct items match brand cuisinart after extra searches |
+| best-kitchenaid-electric-kettles | prefilter: only 1 distinct items match brand kitchenaid after extra searches |
+| best-instant-rice-cookers | prefilter: only 2 distinct items match brand instant after extra searches |
+| best-instant-air-purifiers | prefilter: only 0 distinct items match brand instant after extra searches |
+| best-philips-air-purifiers | prefilter: only 0 distinct items match brand philips after extra searches |
+| best-whirlpool-ice-makers | prefilter: only 0 distinct items match brand whirlpool after extra searches |
+| best-bissell-air-purifiers | prefilter: only 0 distinct items match brand bissell after extra searches |
+| best-whynter-portable-air-conditioners | prefilter: only 1 distinct items match brand whynter after extra searches |
+| best-honeywell-portable-air-conditioners | prefilter: only 0 distinct items match brand honeywell after extra searches |
+
+## Round 74 (2026-12-06): 189 brand guides (4 Sonnet writers, user instruction)
+- 307 invented brand + machine topics (scripts/clone/r74-topics.txt); dropped 32 already published and 16 same-intent (irobot = roomba, jackery/ecoflow/anker power stations = solar-generators, instant-vortex = instant-air-fryers, lincoln mig/stick, de-longhi-space-heaters, narwal, others). neardup 0 on 257. Prefilter skipped 25.
+- Writers (4 in parallel, user instruction overrides the 2-agent cap): A power tools r74a.txt 55/60, B outdoor r74b.txt 49/65, C kitchen r74c.txt 46/59, D home + shop r74d.txt 42/48. Skips with reasons in scripts/clone/skip-r74{a,b,c,d}.txt (40).
+- Finish lineup check dropped 3 (scripts/clone/work/_dropped): ge-profile-opal-ice-makers (4/4 = ge-opal-ice-makers), breville-air-fryers (3/3 = breville-toaster-ovens), champion-portable-generators (4/5 = champion-inverter-generators).
+- Repeat check: writers padded short drafts with scripts; repeat.mjs only scans generator files, so a site-wide version (scripts/clone/r74-repeat-check.mjs) was run on all 189: 18 failed (8-17%), one Sonnet agent rewrote the shared sentences, all now 0%.
+- Review items: honda-pressure-washers (Simpson machines with Honda GX engines, stated in intro), karcher-pressure-washers vs karcher-electric-pressure-washers (no shared products), metabo-angle-grinders mixes Metabo and Metabo HPT, several Ryobi/Ridgid/Bosch lineups include renewed units (flagged in text), makita-table-saws are 240V.
+- Overlap kept (brand vs generic intent): e.g. oster-blenders 5/7 with glass-jar-blenders, ego-riding-mowers 4/5 with electric-riding-lawn-mowers.
+- Checks: audit ok 189, neardup 0, no dashes/【/prices/testing claims, tsc 0, build Compiled successfully + Finished TypeScript.

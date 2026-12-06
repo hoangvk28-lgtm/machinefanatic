@@ -14651,7 +14651,7 @@
    "The Office Journal",
    "workcocoon"
   ],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-psos-dehumidifiers",
@@ -65160,7 +65160,7 @@
   "category": "outdoor-power",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-ego-lawn-mowers",
@@ -65313,7 +65313,7 @@
   "category": "outdoor-power",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-karcher-pressure-washers",
@@ -65322,7 +65322,7 @@
   "category": "outdoor-power",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-generac-pressure-washers",
@@ -65331,7 +65331,7 @@
   "category": "outdoor-power",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "skip"
  },
  {
   "slug": "best-dewalt-table-saws",
@@ -65421,7 +65421,7 @@
   "category": "shop-garage",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-craftsman-wet-dry-vacuums",
@@ -65439,7 +65439,7 @@
   "category": "shop-garage",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-singer-sewing-machines",
@@ -65520,7 +65520,7 @@
   "category": "home-machines",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "skip"
  },
  {
   "slug": "best-dyson-fans",
@@ -65547,7 +65547,7 @@
   "category": "home-machines",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-nespresso-machines",
@@ -65574,7 +65574,7 @@
   "category": "kitchen-machines",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-oxo-coffee-makers",
@@ -65592,7 +65592,7 @@
   "category": "kitchen-machines",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "inprogress"
  },
  {
   "slug": "best-cuisinart-stand-mixers",
@@ -65601,7 +65601,7 @@
   "category": "kitchen-machines",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "skip"
  },
  {
   "slug": "best-breville-juicers",
@@ -65691,7 +65691,7 @@
   "category": "kitchen-machines",
   "source": "popmech-gap",
   "asins": [],
-  "status": "todo"
+  "status": "done"
  },
  {
   "slug": "best-breville-sous-vide",
@@ -65701,5 +65701,2201 @@
   "source": "popmech-gap",
   "asins": [],
   "status": "todo"
+ },
+ {
+  "slug": "best-dewalt-cordless-drills",
+  "title": "Best DeWalt Cordless Drills (2026)",
+  "mainKeyword": "dewalt cordless drills",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dewalt-impact-drivers",
+  "title": "Best DeWalt Impact Drivers (2026)",
+  "mainKeyword": "dewalt impact drivers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dewalt-circular-saws",
+  "title": "Best DeWalt Circular Saws (2026)",
+  "mainKeyword": "dewalt circular saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dewalt-reciprocating-saws",
+  "title": "Best DeWalt Reciprocating Saws (2026)",
+  "mainKeyword": "dewalt reciprocating saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dewalt-angle-grinders",
+  "title": "Best DeWalt Angle Grinders (2026)",
+  "mainKeyword": "dewalt angle grinders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dewalt-jigsaws",
+  "title": "Best DeWalt Jigsaws (2026)",
+  "mainKeyword": "dewalt jigsaws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-dewalt-random-orbit-sanders",
+  "title": "Best DeWalt Random Orbit Sanders (2026)",
+  "mainKeyword": "dewalt random orbit sanders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dewalt-routers",
+  "title": "Best DeWalt Routers (2026)",
+  "mainKeyword": "dewalt routers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dewalt-chainsaws",
+  "title": "Best DeWalt Chainsaws (2026)",
+  "mainKeyword": "dewalt chainsaws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-dewalt-lawn-mowers",
+  "title": "Best DeWalt Lawn Mowers (2026)",
+  "mainKeyword": "dewalt lawn mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-dewalt-hedge-trimmers",
+  "title": "Best DeWalt Hedge Trimmers (2026)",
+  "mainKeyword": "dewalt hedge trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-dewalt-nail-guns",
+  "title": "Best DeWalt Nail Guns (2026)",
+  "mainKeyword": "dewalt nail guns",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-dewalt-impact-wrenches",
+  "title": "Best DeWalt Impact Wrenches (2026)",
+  "mainKeyword": "dewalt impact wrenches",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dewalt-oscillating-tools",
+  "title": "Best DeWalt Oscillating Multi-Tools (2026)",
+  "mainKeyword": "dewalt oscillating multi-tools",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-cordless-drills",
+  "title": "Best Milwaukee Cordless Drills (2026)",
+  "mainKeyword": "milwaukee cordless drills",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-impact-drivers",
+  "title": "Best Milwaukee Impact Drivers (2026)",
+  "mainKeyword": "milwaukee impact drivers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-impact-wrenches",
+  "title": "Best Milwaukee Impact Wrenches (2026)",
+  "mainKeyword": "milwaukee impact wrenches",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-circular-saws",
+  "title": "Best Milwaukee Circular Saws (2026)",
+  "mainKeyword": "milwaukee circular saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-reciprocating-saws",
+  "title": "Best Milwaukee Reciprocating Saws (2026)",
+  "mainKeyword": "milwaukee reciprocating saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-angle-grinders",
+  "title": "Best Milwaukee Angle Grinders (2026)",
+  "mainKeyword": "milwaukee angle grinders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-chainsaws",
+  "title": "Best Milwaukee Chainsaws (2026)",
+  "mainKeyword": "milwaukee chainsaws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-string-trimmers",
+  "title": "Best Milwaukee String Trimmers (2026)",
+  "mainKeyword": "milwaukee string trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-wet-dry-vacuums",
+  "title": "Best Milwaukee Wet Dry Vacuums (2026)",
+  "mainKeyword": "milwaukee wet dry vacuums",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-band-saws",
+  "title": "Best Milwaukee Portable Band Saws (2026)",
+  "mainKeyword": "milwaukee portable band saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-heat-guns",
+  "title": "Best Milwaukee Heat Guns (2026)",
+  "mainKeyword": "milwaukee heat guns",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-milwaukee-grease-guns",
+  "title": "Best Milwaukee Grease Guns (2026)",
+  "mainKeyword": "milwaukee grease guns",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-milwaukee-ratchets",
+  "title": "Best Milwaukee Cordless Ratchets (2026)",
+  "mainKeyword": "milwaukee cordless ratchets",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-milwaukee-hedge-trimmers",
+  "title": "Best Milwaukee Hedge Trimmers (2026)",
+  "mainKeyword": "milwaukee hedge trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-milwaukee-miter-saws",
+  "title": "Best Milwaukee Miter Saws (2026)",
+  "mainKeyword": "milwaukee miter saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-makita-cordless-drills",
+  "title": "Best Makita Cordless Drills (2026)",
+  "mainKeyword": "makita cordless drills",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-makita-impact-drivers",
+  "title": "Best Makita Impact Drivers (2026)",
+  "mainKeyword": "makita impact drivers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-makita-circular-saws",
+  "title": "Best Makita Circular Saws (2026)",
+  "mainKeyword": "makita circular saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-makita-angle-grinders",
+  "title": "Best Makita Angle Grinders (2026)",
+  "mainKeyword": "makita angle grinders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-makita-reciprocating-saws",
+  "title": "Best Makita Reciprocating Saws (2026)",
+  "mainKeyword": "makita reciprocating saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-makita-cordless-vacuums",
+  "title": "Best Makita Cordless Vacuums (2026)",
+  "mainKeyword": "makita cordless vacuums",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-makita-routers",
+  "title": "Best Makita Routers (2026)",
+  "mainKeyword": "makita routers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-makita-random-orbit-sanders",
+  "title": "Best Makita Random Orbit Sanders (2026)",
+  "mainKeyword": "makita random orbit sanders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-makita-impact-wrenches",
+  "title": "Best Makita Impact Wrenches (2026)",
+  "mainKeyword": "makita impact wrenches",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-makita-table-saws",
+  "title": "Best Makita Table Saws (2026)",
+  "mainKeyword": "makita table saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ryobi-cordless-drills",
+  "title": "Best Ryobi Cordless Drills (2026)",
+  "mainKeyword": "ryobi cordless drills",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ryobi-impact-drivers",
+  "title": "Best Ryobi Impact Drivers (2026)",
+  "mainKeyword": "ryobi impact drivers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ryobi-chainsaws",
+  "title": "Best Ryobi Chainsaws (2026)",
+  "mainKeyword": "ryobi chainsaws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ryobi-circular-saws",
+  "title": "Best Ryobi Circular Saws (2026)",
+  "mainKeyword": "ryobi circular saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ryobi-nail-guns",
+  "title": "Best Ryobi Nail Guns (2026)",
+  "mainKeyword": "ryobi nail guns",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ryobi-cordless-vacuums",
+  "title": "Best Ryobi Cordless Stick Vacuums (2026)",
+  "mainKeyword": "ryobi cordless stick vacuums",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ryobi-inflators",
+  "title": "Best Ryobi Cordless Inflators (2026)",
+  "mainKeyword": "ryobi cordless inflators",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ryobi-glue-guns",
+  "title": "Best Ryobi Hot Glue Guns (2026)",
+  "mainKeyword": "ryobi hot glue guns",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ryobi-generators",
+  "title": "Best Ryobi Generators (2026)",
+  "mainKeyword": "ryobi generators",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ryobi-oscillating-tools",
+  "title": "Best Ryobi Oscillating Multi-Tools (2026)",
+  "mainKeyword": "ryobi oscillating multi-tools",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ryobi-sanders",
+  "title": "Best Ryobi Sanders (2026)",
+  "mainKeyword": "ryobi sanders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bosch-cordless-drills",
+  "title": "Best Bosch Cordless Drills (2026)",
+  "mainKeyword": "bosch cordless drills",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bosch-miter-saws",
+  "title": "Best Bosch Miter Saws (2026)",
+  "mainKeyword": "bosch miter saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bosch-routers",
+  "title": "Best Bosch Routers (2026)",
+  "mainKeyword": "bosch routers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bosch-jigsaws",
+  "title": "Best Bosch Jigsaws (2026)",
+  "mainKeyword": "bosch jigsaws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bosch-rotary-hammers",
+  "title": "Best Bosch Rotary Hammers (2026)",
+  "mainKeyword": "bosch rotary hammers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bosch-dishwashers",
+  "title": "Best Bosch Dishwashers (2026)",
+  "mainKeyword": "bosch dishwashers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-bosch-random-orbit-sanders",
+  "title": "Best Bosch Random Orbit Sanders (2026)",
+  "mainKeyword": "bosch random orbit sanders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bosch-laser-levels",
+  "title": "Best Bosch Laser Levels (2026)",
+  "mainKeyword": "bosch laser levels",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-metabo-hpt-nail-guns",
+  "title": "Best Metabo HPT Nail Guns (2026)",
+  "mainKeyword": "metabo hpt nail guns",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-metabo-hpt-miter-saws",
+  "title": "Best Metabo HPT Miter Saws (2026)",
+  "mainKeyword": "metabo hpt miter saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-metabo-hpt-table-saws",
+  "title": "Best Metabo HPT Table Saws (2026)",
+  "mainKeyword": "metabo hpt table saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-metabo-angle-grinders",
+  "title": "Best Metabo Angle Grinders (2026)",
+  "mainKeyword": "metabo angle grinders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-festool-sanders",
+  "title": "Best Festool Sanders (2026)",
+  "mainKeyword": "festool sanders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-festool-track-saws",
+  "title": "Best Festool Track Saws (2026)",
+  "mainKeyword": "festool track saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-festool-dust-extractors",
+  "title": "Best Festool Dust Extractors (2026)",
+  "mainKeyword": "festool dust extractors",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-skil-circular-saws",
+  "title": "Best Skil Circular Saws (2026)",
+  "mainKeyword": "skil circular saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-skil-table-saws",
+  "title": "Best Skil Table Saws (2026)",
+  "mainKeyword": "skil table saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-skil-cordless-drills",
+  "title": "Best Skil Cordless Drills (2026)",
+  "mainKeyword": "skil cordless drills",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ridgid-wet-dry-vacuums",
+  "title": "Best Ridgid Wet Dry Vacuums (2026)",
+  "mainKeyword": "ridgid wet dry vacuums",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ridgid-cordless-drills",
+  "title": "Best Ridgid Cordless Drills (2026)",
+  "mainKeyword": "ridgid cordless drills",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ridgid-table-saws",
+  "title": "Best Ridgid Table Saws (2026)",
+  "mainKeyword": "ridgid table saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ridgid-air-compressors",
+  "title": "Best Ridgid Air Compressors (2026)",
+  "mainKeyword": "ridgid air compressors",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-porter-cable-air-compressors",
+  "title": "Best Porter-Cable Air Compressors (2026)",
+  "mainKeyword": "porter-cable air compressors",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-porter-cable-routers",
+  "title": "Best Porter-Cable Routers (2026)",
+  "mainKeyword": "porter-cable routers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-porter-cable-nail-guns",
+  "title": "Best Porter-Cable Nail Guns (2026)",
+  "mainKeyword": "porter-cable nail guns",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-craftsman-cordless-drills",
+  "title": "Best Craftsman Cordless Drills (2026)",
+  "mainKeyword": "craftsman cordless drills",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-craftsman-air-compressors",
+  "title": "Best Craftsman Air Compressors (2026)",
+  "mainKeyword": "craftsman air compressors",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-craftsman-string-trimmers",
+  "title": "Best Craftsman String Trimmers (2026)",
+  "mainKeyword": "craftsman string trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-craftsman-chainsaws",
+  "title": "Best Craftsman Chainsaws (2026)",
+  "mainKeyword": "craftsman chainsaws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-craftsman-riding-mowers",
+  "title": "Best Craftsman Riding Mowers (2026)",
+  "mainKeyword": "craftsman riding mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-black-decker-cordless-drills",
+  "title": "Best Black and Decker Cordless Drills (2026)",
+  "mainKeyword": "black and decker cordless drills",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-decker-leaf-blowers",
+  "title": "Best Black and Decker Leaf Blowers (2026)",
+  "mainKeyword": "black and decker leaf blowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-decker-chainsaws",
+  "title": "Best Black and Decker Chainsaws (2026)",
+  "mainKeyword": "black and decker chainsaws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-decker-lawn-mowers",
+  "title": "Best Black and Decker Lawn Mowers (2026)",
+  "mainKeyword": "black and decker lawn mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-decker-coffee-makers",
+  "title": "Best Black and Decker Coffee Makers (2026)",
+  "mainKeyword": "black and decker coffee makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-decker-air-fryers",
+  "title": "Best Black and Decker Air Fryers (2026)",
+  "mainKeyword": "black and decker air fryers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-decker-cordless-vacuums",
+  "title": "Best Black and Decker Cordless Stick Vacuums (2026)",
+  "mainKeyword": "black and decker cordless stick vacuums",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-black-decker-sanders",
+  "title": "Best Black and Decker Sanders (2026)",
+  "mainKeyword": "black and decker sanders",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wen-planers",
+  "title": "Best WEN Planers (2026)",
+  "mainKeyword": "wen planers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wen-band-saws",
+  "title": "Best WEN Band Saws (2026)",
+  "mainKeyword": "wen band saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wen-drill-presses",
+  "title": "Best WEN Drill Presses (2026)",
+  "mainKeyword": "wen drill presses",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wen-scroll-saws",
+  "title": "Best WEN Scroll Saws (2026)",
+  "mainKeyword": "wen scroll saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wen-wood-chippers",
+  "title": "Best WEN Wood Chippers (2026)",
+  "mainKeyword": "wen wood chippers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wen-jointers",
+  "title": "Best WEN Jointers (2026)",
+  "mainKeyword": "wen jointers",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wen-dust-collectors",
+  "title": "Best WEN Dust Collectors (2026)",
+  "mainKeyword": "wen dust collectors",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wen-pressure-washers",
+  "title": "Best WEN Pressure Washers (2026)",
+  "mainKeyword": "wen pressure washers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-wen-log-splitters",
+  "title": "Best WEN Log Splitters (2026)",
+  "mainKeyword": "wen log splitters",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-grizzly-table-saws",
+  "title": "Best Grizzly Table Saws (2026)",
+  "mainKeyword": "grizzly table saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-grizzly-band-saws",
+  "title": "Best Grizzly Band Saws (2026)",
+  "mainKeyword": "grizzly band saws",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-jet-drill-presses",
+  "title": "Best JET Drill Presses (2026)",
+  "mainKeyword": "jet drill presses",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-jet-lathes",
+  "title": "Best JET Wood Lathes (2026)",
+  "mainKeyword": "jet wood lathes",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-jet-dust-collectors",
+  "title": "Best JET Dust Collectors (2026)",
+  "mainKeyword": "jet dust collectors",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-husqvarna-string-trimmers",
+  "title": "Best Husqvarna String Trimmers (2026)",
+  "mainKeyword": "husqvarna string trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-husqvarna-riding-mowers",
+  "title": "Best Husqvarna Riding Mowers (2026)",
+  "mainKeyword": "husqvarna riding mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-husqvarna-robotic-mowers",
+  "title": "Best Husqvarna Robotic Mowers (2026)",
+  "mainKeyword": "husqvarna robotic mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-husqvarna-hedge-trimmers",
+  "title": "Best Husqvarna Hedge Trimmers (2026)",
+  "mainKeyword": "husqvarna hedge trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-husqvarna-pole-saws",
+  "title": "Best Husqvarna Pole Saws (2026)",
+  "mainKeyword": "husqvarna pole saws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-stihl-chainsaws",
+  "title": "Best Stihl Chainsaws (2026)",
+  "mainKeyword": "stihl chainsaws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-stihl-string-trimmers",
+  "title": "Best Stihl String Trimmers (2026)",
+  "mainKeyword": "stihl string trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-stihl-hedge-trimmers",
+  "title": "Best Stihl Hedge Trimmers (2026)",
+  "mainKeyword": "stihl hedge trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-echo-chainsaws",
+  "title": "Best Echo Chainsaws (2026)",
+  "mainKeyword": "echo chainsaws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-echo-string-trimmers",
+  "title": "Best Echo String Trimmers (2026)",
+  "mainKeyword": "echo string trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-echo-hedge-trimmers",
+  "title": "Best Echo Hedge Trimmers (2026)",
+  "mainKeyword": "echo hedge trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-toro-string-trimmers",
+  "title": "Best Toro String Trimmers (2026)",
+  "mainKeyword": "toro string trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-toro-leaf-vacuums",
+  "title": "Best Toro Leaf Vacuums (2026)",
+  "mainKeyword": "toro leaf vacuums",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-worx-lawn-mowers",
+  "title": "Best Worx Lawn Mowers (2026)",
+  "mainKeyword": "worx lawn mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-worx-chainsaws",
+  "title": "Best Worx Chainsaws (2026)",
+  "mainKeyword": "worx chainsaws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-worx-hedge-trimmers",
+  "title": "Best Worx Hedge Trimmers (2026)",
+  "mainKeyword": "worx hedge trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-worx-robotic-mowers",
+  "title": "Best Worx Robotic Mowers (2026)",
+  "mainKeyword": "worx robotic mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-worx-pressure-washers",
+  "title": "Best Worx Pressure Washers (2026)",
+  "mainKeyword": "worx pressure washers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-worx-leaf-vacuums",
+  "title": "Best Worx Leaf Vacuums (2026)",
+  "mainKeyword": "worx leaf vacuums",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-greenworks-hedge-trimmers",
+  "title": "Best Greenworks Hedge Trimmers (2026)",
+  "mainKeyword": "greenworks hedge trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-greenworks-tillers",
+  "title": "Best Greenworks Tillers (2026)",
+  "mainKeyword": "greenworks tillers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-greenworks-riding-mowers",
+  "title": "Best Greenworks Riding Mowers (2026)",
+  "mainKeyword": "greenworks riding mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ego-hedge-trimmers",
+  "title": "Best EGO Hedge Trimmers (2026)",
+  "mainKeyword": "ego hedge trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ego-pole-saws",
+  "title": "Best EGO Pole Saws (2026)",
+  "mainKeyword": "ego pole saws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ego-riding-mowers",
+  "title": "Best EGO Riding Mowers (2026)",
+  "mainKeyword": "ego riding mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ego-edgers",
+  "title": "Best EGO Edgers (2026)",
+  "mainKeyword": "ego edgers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ego-generators",
+  "title": "Best EGO Power Stations (2026)",
+  "mainKeyword": "ego power stations",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-cub-cadet-riding-mowers",
+  "title": "Best Cub Cadet Riding Mowers (2026)",
+  "mainKeyword": "cub cadet riding mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-troy-bilt-tillers",
+  "title": "Best Troy-Bilt Tillers (2026)",
+  "mainKeyword": "troy-bilt tillers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-troy-bilt-lawn-mowers",
+  "title": "Best Troy-Bilt Lawn Mowers (2026)",
+  "mainKeyword": "troy-bilt lawn mowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-sun-joe-leaf-blowers",
+  "title": "Best Sun Joe Leaf Blowers (2026)",
+  "mainKeyword": "sun joe leaf blowers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-sun-joe-chainsaws",
+  "title": "Best Sun Joe Chainsaws (2026)",
+  "mainKeyword": "sun joe chainsaws",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-sun-joe-string-trimmers",
+  "title": "Best Sun Joe String Trimmers (2026)",
+  "mainKeyword": "sun joe string trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-sun-joe-hedge-trimmers",
+  "title": "Best Sun Joe Hedge Trimmers (2026)",
+  "mainKeyword": "sun joe hedge trimmers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-honda-pressure-washers",
+  "title": "Best Honda Pressure Washers (2026)",
+  "mainKeyword": "honda pressure washers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-honda-tillers",
+  "title": "Best Honda Tillers (2026)",
+  "mainKeyword": "honda tillers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-champion-pressure-washers",
+  "title": "Best Champion Pressure Washers (2026)",
+  "mainKeyword": "champion pressure washers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-champion-log-splitters",
+  "title": "Best Champion Log Splitters (2026)",
+  "mainKeyword": "champion log splitters",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-champion-portable-generators",
+  "title": "Best Champion Portable Generators (2026)",
+  "mainKeyword": "champion portable generators",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-westinghouse-pressure-washers",
+  "title": "Best Westinghouse Pressure Washers (2026)",
+  "mainKeyword": "westinghouse pressure washers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-westinghouse-dual-fuel-generators",
+  "title": "Best Westinghouse Dual Fuel Generators (2026)",
+  "mainKeyword": "westinghouse dual fuel generators",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-generac-inverter-generators",
+  "title": "Best Generac Inverter Generators (2026)",
+  "mainKeyword": "generac inverter generators",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-duromax-generators",
+  "title": "Best DuroMax Generators (2026)",
+  "mainKeyword": "duromax generators",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-pulsar-generators",
+  "title": "Best Pulsar Generators (2026)",
+  "mainKeyword": "pulsar generators",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-firman-generators",
+  "title": "Best Firman Generators (2026)",
+  "mainKeyword": "firman generators",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-a-ipower-generators",
+  "title": "Best A-iPower Generators (2026)",
+  "mainKeyword": "a-ipower generators",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-goal-zero-power-stations",
+  "title": "Best Goal Zero Power Stations (2026)",
+  "mainKeyword": "goal zero power stations",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-simpson-pressure-washers",
+  "title": "Best Simpson Pressure Washers (2026)",
+  "mainKeyword": "simpson pressure washers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-karcher-electric-pressure-washers",
+  "title": "Best Karcher Electric Pressure Washers (2026)",
+  "mainKeyword": "karcher electric pressure washers",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-yeswelder-welders",
+  "title": "Best YesWelder Welders (2026)",
+  "mainKeyword": "yeswelder welders",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-everlast-welders",
+  "title": "Best Everlast Welders (2026)",
+  "mainKeyword": "everlast welders",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-forney-welders",
+  "title": "Best Forney Welders (2026)",
+  "mainKeyword": "forney welders",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-hypertherm-plasma-cutters",
+  "title": "Best Hypertherm Plasma Cutters (2026)",
+  "mainKeyword": "hypertherm plasma cutters",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-campbell-hausfeld-air-compressors",
+  "title": "Best Campbell Hausfeld Air Compressors (2026)",
+  "mainKeyword": "campbell hausfeld air compressors",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-senco-nail-guns",
+  "title": "Best Senco Nail Guns (2026)",
+  "mainKeyword": "senco nail guns",
+  "category": "power-tools",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-vevor-welders",
+  "title": "Best VEVOR Welders (2026)",
+  "mainKeyword": "vevor welders",
+  "category": "shop-garage",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-vevor-ice-makers",
+  "title": "Best VEVOR Ice Makers (2026)",
+  "mainKeyword": "vevor ice makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ninja-grills",
+  "title": "Best Ninja Indoor Grills (2026)",
+  "mainKeyword": "ninja indoor grills",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ninja-juicers",
+  "title": "Best Ninja Juicers (2026)",
+  "mainKeyword": "ninja juicers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ninja-espresso-machines",
+  "title": "Best Ninja Espresso Machines (2026)",
+  "mainKeyword": "ninja espresso machines",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-ninja-outdoor-grills",
+  "title": "Best Ninja Outdoor Grills (2026)",
+  "mainKeyword": "ninja outdoor grills",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-breville-air-fryers",
+  "title": "Best Breville Air Fryer Ovens (2026)",
+  "mainKeyword": "breville air fryer ovens",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-breville-blenders",
+  "title": "Best Breville Blenders (2026)",
+  "mainKeyword": "breville blenders",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-breville-electric-kettles",
+  "title": "Best Breville Electric Kettles (2026)",
+  "mainKeyword": "breville electric kettles",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-breville-coffee-grinders",
+  "title": "Best Breville Coffee Grinders (2026)",
+  "mainKeyword": "breville coffee grinders",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-breville-milk-frothers",
+  "title": "Best Breville Milk Frothers (2026)",
+  "mainKeyword": "breville milk frothers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-cuisinart-griddlers",
+  "title": "Best Cuisinart Griddlers (2026)",
+  "mainKeyword": "cuisinart griddlers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-cuisinart-coffee-grinders",
+  "title": "Best Cuisinart Coffee Grinders (2026)",
+  "mainKeyword": "cuisinart coffee grinders",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-cuisinart-rice-cookers",
+  "title": "Best Cuisinart Rice Cookers (2026)",
+  "mainKeyword": "cuisinart rice cookers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-cuisinart-waffle-makers",
+  "title": "Best Cuisinart Waffle Makers (2026)",
+  "mainKeyword": "cuisinart waffle makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-cuisinart-juicers",
+  "title": "Best Cuisinart Juicers (2026)",
+  "mainKeyword": "cuisinart juicers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-kitchenaid-hand-mixers",
+  "title": "Best KitchenAid Hand Mixers (2026)",
+  "mainKeyword": "kitchenaid hand mixers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-kitchenaid-coffee-makers",
+  "title": "Best KitchenAid Coffee Makers (2026)",
+  "mainKeyword": "kitchenaid coffee makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-kitchenaid-electric-kettles",
+  "title": "Best KitchenAid Electric Kettles (2026)",
+  "mainKeyword": "kitchenaid electric kettles",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-kitchenaid-food-choppers",
+  "title": "Best KitchenAid Food Choppers (2026)",
+  "mainKeyword": "kitchenaid food choppers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-kitchenaid-espresso-machines",
+  "title": "Best KitchenAid Espresso Machines (2026)",
+  "mainKeyword": "kitchenaid espresso machines",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-delonghi-coffee-makers",
+  "title": "Best De'Longhi Coffee Makers (2026)",
+  "mainKeyword": "de'longhi coffee makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-delonghi-portable-air-conditioners",
+  "title": "Best De'Longhi Portable Air Conditioners (2026)",
+  "mainKeyword": "de'longhi portable air conditioners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-delonghi-toaster-ovens",
+  "title": "Best De'Longhi Toaster Ovens (2026)",
+  "mainKeyword": "de'longhi toaster ovens",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-instant-rice-cookers",
+  "title": "Best Instant Rice Cookers (2026)",
+  "mainKeyword": "instant rice cookers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-instant-air-purifiers",
+  "title": "Best Instant Air Purifiers (2026)",
+  "mainKeyword": "instant air purifiers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-instant-slow-cookers",
+  "title": "Best Instant Slow Cookers (2026)",
+  "mainKeyword": "instant slow cookers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-hamilton-beach-air-fryers",
+  "title": "Best Hamilton Beach Air Fryers (2026)",
+  "mainKeyword": "hamilton beach air fryers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-hamilton-beach-hand-mixers",
+  "title": "Best Hamilton Beach Hand Mixers (2026)",
+  "mainKeyword": "hamilton beach hand mixers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-hamilton-beach-stand-mixers",
+  "title": "Best Hamilton Beach Stand Mixers (2026)",
+  "mainKeyword": "hamilton beach stand mixers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-hamilton-beach-juicers",
+  "title": "Best Hamilton Beach Juicers (2026)",
+  "mainKeyword": "hamilton beach juicers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-hamilton-beach-electric-kettles",
+  "title": "Best Hamilton Beach Electric Kettles (2026)",
+  "mainKeyword": "hamilton beach electric kettles",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-oster-blenders",
+  "title": "Best Oster Blenders (2026)",
+  "mainKeyword": "oster blenders",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-oster-toaster-ovens",
+  "title": "Best Oster Toaster Ovens (2026)",
+  "mainKeyword": "oster toaster ovens",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-chefman-electric-kettles",
+  "title": "Best Chefman Electric Kettles (2026)",
+  "mainKeyword": "chefman electric kettles",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-cosori-food-dehydrators",
+  "title": "Best Cosori Food Dehydrators (2026)",
+  "mainKeyword": "cosori food dehydrators",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-blendtec-blenders",
+  "title": "Best Blendtec Blenders (2026)",
+  "mainKeyword": "blendtec blenders",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-smeg-electric-kettles",
+  "title": "Best Smeg Electric Kettles (2026)",
+  "mainKeyword": "smeg electric kettles",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-smeg-toasters",
+  "title": "Best Smeg Toasters (2026)",
+  "mainKeyword": "smeg toasters",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dash-waffle-makers",
+  "title": "Best Dash Mini Waffle Makers (2026)",
+  "mainKeyword": "dash mini waffle makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-philips-air-fryers",
+  "title": "Best Philips Air Fryers (2026)",
+  "mainKeyword": "philips air fryers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-philips-pasta-makers",
+  "title": "Best Philips Pasta Makers (2026)",
+  "mainKeyword": "philips pasta makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-philips-air-purifiers",
+  "title": "Best Philips Air Purifiers (2026)",
+  "mainKeyword": "philips air purifiers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-gevi-coffee-makers",
+  "title": "Best Gevi Coffee Makers (2026)",
+  "mainKeyword": "gevi coffee makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-nostalgia-popcorn-machines",
+  "title": "Best Nostalgia Popcorn Machines (2026)",
+  "mainKeyword": "nostalgia popcorn machines",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-presto-electric-griddles",
+  "title": "Best Presto Electric Griddles (2026)",
+  "mainKeyword": "presto electric griddles",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-presto-deep-fryers",
+  "title": "Best Presto Deep Fryers (2026)",
+  "mainKeyword": "presto deep fryers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-t-fal-deep-fryers",
+  "title": "Best T-fal Deep Fryers (2026)",
+  "mainKeyword": "t-fal deep fryers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-whirlpool-ice-makers",
+  "title": "Best Whirlpool Ice Makers (2026)",
+  "mainKeyword": "whirlpool ice makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-ge-profile-opal-ice-makers",
+  "title": "Best GE Profile Opal Nugget Ice Makers (2026)",
+  "mainKeyword": "ge profile opal nugget ice makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-igloo-ice-makers",
+  "title": "Best Igloo Countertop Ice Makers (2026)",
+  "mainKeyword": "igloo countertop ice makers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-anova-sous-vide",
+  "title": "Best Anova Sous Vide Cookers (2026)",
+  "mainKeyword": "anova sous vide cookers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-camp-chef-pellet-grills",
+  "title": "Best Camp Chef Pellet Grills (2026)",
+  "mainKeyword": "camp chef pellet grills",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-camp-chef-griddles",
+  "title": "Best Camp Chef Griddles (2026)",
+  "mainKeyword": "camp chef griddles",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-weber-charcoal-grills",
+  "title": "Best Weber Charcoal Grills (2026)",
+  "mainKeyword": "weber charcoal grills",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-weber-electric-grills",
+  "title": "Best Weber Electric Grills (2026)",
+  "mainKeyword": "weber electric grills",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-pit-boss-griddles",
+  "title": "Best Pit Boss Griddles (2026)",
+  "mainKeyword": "pit boss griddles",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-blackstone-electric-griddles",
+  "title": "Best Blackstone Electric Griddles (2026)",
+  "mainKeyword": "blackstone electric griddles",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-masterbuilt-electric-smokers",
+  "title": "Best Masterbuilt Electric Smokers (2026)",
+  "mainKeyword": "masterbuilt electric smokers",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-masterbuilt-gravity-series-grills",
+  "title": "Best Masterbuilt Gravity Series Grills (2026)",
+  "mainKeyword": "masterbuilt gravity series grills",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-char-broil-gas-grills",
+  "title": "Best Char-Broil Gas Grills (2026)",
+  "mainKeyword": "char-broil gas grills",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-solo-stove-fire-pits",
+  "title": "Best Solo Stove Fire Pits (2026)",
+  "mainKeyword": "solo stove fire pits",
+  "category": "outdoor-power",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-dyson-hair-dryers",
+  "title": "Best Dyson Hair Dryers (2026)",
+  "mainKeyword": "dyson hair dryers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dyson-space-heaters",
+  "title": "Best Dyson Space Heaters (2026)",
+  "mainKeyword": "dyson space heaters",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-shark-hair-dryers",
+  "title": "Best Shark Hair Dryers (2026)",
+  "mainKeyword": "shark hair dryers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bissell-pet-vacuums",
+  "title": "Best Bissell Pet Vacuums (2026)",
+  "mainKeyword": "bissell pet vacuums",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bissell-spot-cleaners",
+  "title": "Best Bissell Spot Cleaners (2026)",
+  "mainKeyword": "bissell spot cleaners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-bissell-air-purifiers",
+  "title": "Best Bissell Air Purifiers (2026)",
+  "mainKeyword": "bissell air purifiers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-samsung-cordless-vacuums",
+  "title": "Best Samsung Cordless Vacuums (2026)",
+  "mainKeyword": "samsung cordless vacuums",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-samsung-microwaves",
+  "title": "Best Samsung Microwaves (2026)",
+  "mainKeyword": "samsung microwaves",
+  "category": "kitchen-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-lg-air-purifiers",
+  "title": "Best LG Air Purifiers (2026)",
+  "mainKeyword": "lg air purifiers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-lg-portable-air-conditioners",
+  "title": "Best LG Portable Air Conditioners (2026)",
+  "mainKeyword": "lg portable air conditioners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-lg-window-air-conditioners",
+  "title": "Best LG Window Air Conditioners (2026)",
+  "mainKeyword": "lg window air conditioners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-midea-window-air-conditioners",
+  "title": "Best Midea Window Air Conditioners (2026)",
+  "mainKeyword": "midea window air conditioners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-midea-portable-air-conditioners",
+  "title": "Best Midea Portable Air Conditioners (2026)",
+  "mainKeyword": "midea portable air conditioners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-frigidaire-window-air-conditioners",
+  "title": "Best Frigidaire Window Air Conditioners (2026)",
+  "mainKeyword": "frigidaire window air conditioners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-frigidaire-portable-air-conditioners",
+  "title": "Best Frigidaire Portable Air Conditioners (2026)",
+  "mainKeyword": "frigidaire portable air conditioners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-whynter-portable-air-conditioners",
+  "title": "Best Whynter Portable Air Conditioners (2026)",
+  "mainKeyword": "whynter portable air conditioners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-honeywell-tower-fans",
+  "title": "Best Honeywell Tower Fans (2026)",
+  "mainKeyword": "honeywell tower fans",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-honeywell-portable-air-conditioners",
+  "title": "Best Honeywell Portable Air Conditioners (2026)",
+  "mainKeyword": "honeywell portable air conditioners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "skip"
+ },
+ {
+  "slug": "best-lasko-tower-fans",
+  "title": "Best Lasko Tower Fans (2026)",
+  "mainKeyword": "lasko tower fans",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-vornado-fans",
+  "title": "Best Vornado Fans (2026)",
+  "mainKeyword": "vornado fans",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-dreo-humidifiers",
+  "title": "Best Dreo Humidifiers (2026)",
+  "mainKeyword": "dreo humidifiers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-levoit-tower-fans",
+  "title": "Best Levoit Tower Fans (2026)",
+  "mainKeyword": "levoit tower fans",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-mr-heater-propane-heaters",
+  "title": "Best Mr. Heater Propane Heaters (2026)",
+  "mainKeyword": "mr. heater propane heaters",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-xtool-laser-engravers",
+  "title": "Best xTool Laser Engravers (2026)",
+  "mainKeyword": "xtool laser engravers",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
+ },
+ {
+  "slug": "best-rug-doctor-carpet-cleaners",
+  "title": "Best Rug Doctor Carpet Cleaners (2026)",
+  "mainKeyword": "rug doctor carpet cleaners",
+  "category": "home-machines",
+  "source": "popmech-gap",
+  "asins": [],
+  "status": "done"
  }
 ]

@@ -1,0 +1,585 @@
+{
+ "guideSlug": "best-festool-sanders",
+ "categorySlug": "power-tools",
+ "mainKeyword": "festool sanders",
+ "guideTitle": "Best Festool Sanders (2026)",
+ "metaTitle": "Best Festool Sanders for 2026",
+ "metaDescription": "Compare six Festool sanders, from ETS 125 and EC brushless random orbit models and a ROTEX multi-mode sander to a Delta finish sander and a RTS 400 orbital.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "heroImage": "https://m.media-amazon.com/images/I/31+ywCg6zPL._SL500_.jpg",
+ "expertTake": "The ETS EC 125/3 brushless random orbit sander is the top pick because it pairs a small 3 mm stroke and brushless motor with the dust extraction that makes Festool worth buying. The ETS 125 REQ is the value pick for home shops. Anyone who will not connect a dust extractor should skip this category, since the whole system depends on it.",
+ "introParagraphs": [
+  "A system sander is a sander designed to work with a dust extractor, and that connection is the reason it costs more than a plain palm sander. The pad has a pattern of holes that line up with holes in the abrasive, the housing channels air into a hose and the extractor pulls dust away before it reaches your lungs or the finish.",
+  "Beyond dust, choose by stroke, pad shape and how the tool changes between aggressive and fine modes. A larger stroke removes material faster, a smaller stroke leaves a finer surface and a delta or rectangular pad reaches corners. Weight and grip matter for long sessions, and a brake on the pad prevents gouges when you lift the tool."
+ ],
+ "products": [
+  {
+   "id": "B089H1TMC2",
+   "badge": "Best Overall",
+   "name": "Festool ETS EC 125/3 EQ-Plus 5 Inch Random Orbital Sander",
+   "specs": [
+    "5 inch pad",
+    "EC brushless",
+    "3 mm stroke",
+    "Dust extraction"
+   ],
+   "specList": [
+    {
+     "label": "Pad",
+     "value": "5 inch"
+    },
+    {
+     "label": "Motor",
+     "value": "EC TEC brushless"
+    },
+    {
+     "label": "Stroke",
+     "value": "3 mm"
+    },
+    {
+     "label": "Design",
+     "value": "Compact ergonomic grip"
+    },
+    {
+     "label": "Dust",
+     "value": "Integrated extraction"
+    }
+   ],
+   "description": "The ETS EC 125/3 is the best all-round palm sander in the lineup. It has an EC TEC brushless motor that the listing says delivers constant speed under load, a compact ergonomic grip and a design built for dust extraction efficiency when connected to a Festool mobile extractor. The 3 in the model name refers to its 3 mm sanding stroke.\n\nA 3 mm stroke is a fine-finish stroke. It removes material more slowly than a 5 mm stroke but leaves a surface that needs less follow-up sanding, which is ideal for furniture, cabinet doors and pre-finish prep. The brushless motor keeps speed steady under load, so the pad does not slow when you lean on it. Compared with the ETS 125 REQ, it is more modern and adds brushless efficiency. Compared with the ETS EC150/5, it is smaller and finer, but covers less area per pass.\n\nOwnership is simple. Connect an extractor, replace the hook and loop pad when it wears and use matching multi-hole abrasives. The brushless motor has no brushes to change.",
+   "bestFor": "Furniture, cabinets and fine finishing.",
+   "pros": [
+    "Brushless motor holds speed under load",
+    "3 mm stroke leaves a fine surface",
+    "Compact grip suits long sessions",
+    "Designed for efficient dust extraction"
+   ],
+   "cons": [
+    "Costs more than a plain palm sander",
+    "Needs an extractor for best results",
+    "Small stroke is slower on rough stock"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B089H1TMC2?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31+ywCg6zPL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B084DVBHSB",
+   "badge": "Best Value",
+   "name": "Festool ETS 125 REQ-Plus 5 Inch Random Orbital Sander",
+   "specs": [
+    "5 inch pad",
+    "REQ-Plus",
+    "Lightweight",
+    "Dust extraction"
+   ],
+   "specList": [
+    {
+     "label": "Pad",
+     "value": "5 inch"
+    },
+    {
+     "label": "Model",
+     "value": "ETS 125 REQ-Plus"
+    },
+    {
+     "label": "Grip",
+     "value": "Ergonomic fit for any hand"
+    },
+    {
+     "label": "Weight class",
+     "value": "Lightweight"
+    },
+    {
+     "label": "Dust",
+     "value": "Extractor connection"
+    }
+   ],
+   "description": "The ETS 125 REQ-Plus is the established palm sander. The listing says it is ergonomically formed to fit comfortably in any size hand and is compact and light enough for extended vertical and overhead work. It is a 5 inch random orbital sander in the Festool system.\n\nA light and compact body matters when you sand a wall, a ceiling or the face of a cabinet for an hour, since arm fatigue is the usual reason people press too hard and leave swirls. The tool works with Festool extractors and abrasives that match the pad holes. The tradeoff is that it is an older design and does not use the newer EC brushless motor. Compared with the ETS EC 125/3, it is the simpler and lower-cost choice. Compared with the ROTEX RO 150, it is lighter but lacks the aggressive mode.\n\nOwnership centers on the brush motor and the pad. Replace the pad when it wears, empty the extractor often and use matching abrasives. It is a good first Festool sander.",
+   "bestFor": "Home shops that want a light palm sander for general finishing.",
+   "pros": [
+    "Light enough for vertical and overhead work",
+    "Ergonomic fit for different hand sizes",
+    "Works with Festool dust extraction",
+    "Lower cost than the EC models"
+   ],
+   "cons": [
+    "Older design with a brushed motor",
+    "Needs an extractor to shine",
+    "Less aggressive than the ROTEX"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B084DVBHSB?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41oufyYebLL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0897VFGMS",
+   "badge": "Best Large Pad",
+   "name": "Festool ETS EC150/5 EQ-Plus 6 Inch Random Orbital Sander",
+   "specs": [
+    "6 inch pad",
+    "EC brushless",
+    "5 mm stroke",
+    "Pad brake"
+   ],
+   "specList": [
+    {
+     "label": "Pad",
+     "value": "6 inch"
+    },
+    {
+     "label": "Motor",
+     "value": "EC brushless"
+    },
+    {
+     "label": "Stroke",
+     "value": "5 mm"
+    },
+    {
+     "label": "Speed",
+     "value": "Stepless pre-selection"
+    },
+    {
+     "label": "Brake",
+     "value": "Carbide-tipped pad brake"
+    }
+   ],
+   "description": "The ETS EC150/5 is the 6 inch workhorse. The listing describes stepless speed pre-selection with constant speed under load, a 5 mm sanding stroke for efficient material removal and EC technology with a sanding pad brake that has a carbide tip for longer life.\n\nA 5 mm stroke removes material faster than the 3 mm models and is the right choice for leveling, paint removal and rough work, and the 6 inch pad covers about 44 percent more area per pass. The pad brake stops the pad as you lift the tool, which prevents the swirl or gouge that can happen when a spinning pad touches the surface. The tradeoff is that a bigger stroke leaves a coarser scratch pattern, so follow it with a finer step. Compared with the ETS EC150/3, it removes faster. Compared with the ETS EC 125/3, it covers more area but is heavier.\n\nOwnership is easy. Brushless motors avoid brushes, the carbide brake tip is designed to last and abrasives are widely available. Use an extractor, and the dust will go where it should.",
+   "bestFor": "Leveling, paint removal and large surfaces.",
+   "pros": [
+    "5 mm stroke removes material efficiently",
+    "6 inch pad covers wide surfaces",
+    "Pad brake protects the surface",
+    "Constant speed under load"
+   ],
+   "cons": [
+    "Heavier than the 5 inch models",
+    "Coarser finish than a 3 mm stroke",
+    "Costs more than the 125 mm tools"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0897VFGMS?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41uvUkJvi4L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B087NBS2CC",
+   "badge": "Best Multi-Mode",
+   "name": "Festool ROTEX RO 150 FEQ-Plus 6 Inch Multi-Mode Sander",
+   "specs": [
+    "6 inch pad",
+    "Multi-mode",
+    "FastFix pad",
+    "Protector"
+   ],
+   "specList": [
+    {
+     "label": "Pad",
+     "value": "6 inch"
+    },
+    {
+     "label": "Modes",
+     "value": "Rotex gear-driven and random orbital"
+    },
+    {
+     "label": "Pad system",
+     "value": "FastFix tool-less"
+    },
+    {
+     "label": "Motion",
+     "value": "Eccentric"
+    },
+    {
+     "label": "Edge",
+     "value": "Festool Protector"
+    }
+   ],
+   "description": "The ROTEX RO 150 is a multi-mode sander. The listing describes a FastFix tool-less pad system, eccentric motion for scratch-free surfaces and sanding up to the edge thanks to the Festool Protector. It switches between a gear-driven aggressive mode and a random orbit finishing mode.\n\nThe gear-driven mode spins the pad in a fixed circle for fast material removal, similar to a grinder, which makes it an alternative to a belt sander for leveling and stripping. The random orbit mode finishes the surface with fine scratches. Having both in one tool saves buying two sanders. The tradeoffs are price, weight and the learning curve of switching modes. Compared with the ETS EC150/5, it removes more but takes more care. Compared with the ROTEX RO 90 DX, it is larger and covers more area.\n\nOwnership centers on the pad system and the extractor. FastFix pads change without tools, abrasives are readily available and an extractor keeps the dust under control.",
+   "bestFor": "Woodworkers who strip finishes and then need a fine surface.",
+   "pros": [
+    "Gear-driven and random orbit modes in one tool",
+    "Tool-less FastFix pad changes",
+    "Protector lets you sand up to the edge",
+    "Eccentric motion leaves a clean surface"
+   ],
+   "cons": [
+    "Heavier and costlier than a palm sander",
+    "Gear mode needs a careful hand",
+    "Needs an extractor for best results"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B087NBS2CC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41OmXxbzGBL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0BVC28TZ3",
+   "badge": "Best Delta Sander",
+   "name": "Festool DTS 400 REQ-Plus Finish Delta Sander",
+   "specs": [
+    "Delta pad",
+    "Variable speed",
+    "Soft grip",
+    "Tool-free paper"
+   ],
+   "specList": [
+    {
+     "label": "Pad",
+     "value": "Delta shape"
+    },
+    {
+     "label": "Speed",
+     "value": "Infinitely adjustable"
+    },
+    {
+     "label": "Electronics",
+     "value": "MMC"
+    },
+    {
+     "label": "Grip",
+     "value": "SoftGrip ergonomic"
+    },
+    {
+     "label": "Paper",
+     "value": "Changed without tools"
+    }
+   ],
+   "description": "The DTS 400 is a delta sander with a triangular pad for corners and edges. The listing describes infinitely adjustable MMC electronics, a low weight and ergonomic SoftGrip shape that makes it comfortable overhead and abrasives and pads that can be changed without tools.\n\nA delta pad reaches into corners that a round pad cannot, which is why it is the tool for louvers, window frames, stair parts and cabinet interiors. The pointed tip works into a 90 degree corner and the flat pad handles broad surfaces. The tradeoff is that an orbital motion is not random, so it can leave straight scratches if you sand across the grain. Compared with the RTS 400, it reaches corners but covers a smaller area. Compared with the round sanders, it is a detail tool, not a production tool.\n\nOwnership is simple. Replace the pad when the hook and loop wears, use an extractor and match the abrasive to the pad shape. It is a good second sander for cabinet and trim work.",
+   "bestFor": "Corners, louvers and detail sanding on furniture and trim.",
+   "pros": [
+    "Delta pad reaches into 90 degree corners",
+    "Variable speed with MMC electronics",
+    "Soft grip reduces fatigue",
+    "Tool-free paper changes"
+   ],
+   "cons": [
+    "Orbital action can leave straight scratches",
+    "Small pad is slow on flat areas",
+    "Needs an extractor to shine"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0BVC28TZ3?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41FEf2fToSL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B086GXN33K",
+   "badge": "Best Finish Orbital",
+   "name": "Festool RTS 400 REQ-Plus Finish Orbital Sander",
+   "specs": [
+    "1/3 sheet pad",
+    "250 W",
+    "MMC electronics",
+    "Rubberized grip"
+   ],
+   "specList": [
+    {
+     "label": "Pad",
+     "value": "Rectangular finish pad"
+    },
+    {
+     "label": "Motor",
+     "value": "250 watts with MMC electronics"
+    },
+    {
+     "label": "Power gain",
+     "value": "25 percent increase per maker"
+    },
+    {
+     "label": "Grip",
+     "value": "Rubberized, textured"
+    },
+    {
+     "label": "Switch",
+     "value": "Robust power switch"
+    }
+   ],
+   "description": "The RTS 400 is a rectangular finish sander. The listing describes a more powerful motor with MMC electronics and 250 watts, a 25 percent increase over the earlier model, improved ergonomics with a rubberized grip and a robust power switch for a longer lifecycle.\n\nA rectangular orbital pad is the traditional finish sander shape. It sands flat surfaces evenly and reaches into square corners, and an orbital action leaves a fine pattern that is easy to follow with a final pass. It is not a random orbit sander, so keep the grain direction in mind. Compared with the DTS 400, it covers a larger area, and compared with the ETS EC 125/3, it reaches square corners but is less random.\n\nOwnership is simple. Use sheet abrasives cut to size, connect an extractor and replace the pad when it wears. It suits finish work on veneered panels and doors where square edges matter.",
+   "bestFor": "Flat panels and square corners at the finishing stage.",
+   "pros": [
+    "Rectangular pad reaches square corners",
+    "250 W motor with MMC electronics",
+    "Rubberized grip is comfortable",
+    "Long-life switch"
+   ],
+   "cons": [
+    "Orbital pattern is less random than ETS models",
+    "Slower on rough stock",
+    "Needs an extractor for best results"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B086GXN33K?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31w0jyIKkLL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Stroke length",
+   "explanation": "Stroke is the diameter of the pad's orbit. A 3 mm stroke leaves a fine surface, and a 5 mm stroke removes material faster. The ETS EC 125/3 uses 3 mm, the ETS EC150/5 uses 5 mm. Buyers often choose a large stroke for finishing and then fix swirls. Pick the stroke by the stage of the job, and use a finer stroke for final passes."
+  },
+  {
+   "criterion": "Pad size and shape",
+   "explanation": "A 5 inch round pad suits furniture and trim, and a 6 inch pad covers more area per pass. A delta pad reaches corners and a rectangular pad suits flat panels. Buyers often own one sander and wonder why corners look bad. Many Festool owners keep a round sander and a delta sander for different jobs."
+  },
+  {
+   "criterion": "Brushless motor and constant speed",
+   "explanation": "EC TEC and EC brushless motors keep speed steady under load, so the pad does not slow when you press. They also run cooler and avoid brush wear. The ETS EC models list this feature and the older ETS 125 does not. Buyers who sand for hours benefit most. It is worth the extra cost for daily use."
+  },
+  {
+   "criterion": "Dust extraction",
+   "explanation": "The system works only when you connect an extractor. Multi-hole pads and abrasives match the sander's holes so air can carry dust away. Buyers who skip the extractor lose much of the advantage and clog discs quickly. Plan on a mobile extractor with an antistatic hose, or choose a plain sander."
+  },
+  {
+   "criterion": "Modes and pad changes",
+   "explanation": "Multi-mode sanders switch between aggressive and fine modes, and tool-less pad systems speed changes. The ROTEX RO 150 lists a FastFix pad system and two modes. Buyers who strip finishes often should look at these. A single-mode sander is simpler and cheaper for general finishing."
+  },
+  {
+   "criterion": "Weight and ergonomics",
+   "explanation": "A light grip and a low center of gravity reduce fatigue in overhead and vertical work. The ETS 125 REQ is lightweight, and the DTS 400 has a soft grip. Buyers who sand ceilings or walls should hold the tool before buying. A comfortable tool is easier to control, which means better finishes."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Stroke (mm)",
+   "meaning": "It is the width of the pad's orbit. Larger strokes remove more material.",
+   "watchFor": "The ETS EC 125/3 uses 3 mm and the ETS EC150/5 uses 5 mm."
+  },
+  {
+   "spec": "MMC electronics",
+   "meaning": "It is Festool's motor management for speed control and overload protection. It keeps the pace steady.",
+   "watchFor": "The DTS 400 and RTS 400 list MMC electronics."
+  },
+  {
+   "spec": "EC TEC",
+   "meaning": "It is a brushless motor design. It avoids brush wear and runs cooler.",
+   "watchFor": "The ETS EC models use it, and the older ETS 125 does not."
+  },
+  {
+   "spec": "Pad brake",
+   "meaning": "It stops the pad's spin when you lift the tool. It prevents gouges.",
+   "watchFor": "The ETS EC150/5 lists a carbide-tipped brake."
+  },
+  {
+   "spec": "EQ-Plus and REQ-Plus",
+   "meaning": "They are Festool kit labels that include accessories and a case. They tell you what is in the box.",
+   "watchFor": "Check the listing for hose and abrasive inclusions."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Specification review",
+   "description": "We evaluated each sander from published specifications such as stroke, pad size and motor type. Maker comparisons were treated as claims. The 25 percent power gain on the RTS 400 was noted as a claim."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We read patterns in owner feedback on dust extraction, vibration and pad wear. Repeated notes on extractor use shaped the guidance."
+  },
+  {
+   "title": "System review",
+   "description": "We looked at how each sander works with the extractor and abrasives. Models with matched hole patterns scored higher."
+  },
+  {
+   "title": "Lineup comparison",
+   "description": "We compared siblings by stroke, pad shape and mode. The 3 mm and 5 mm sanders were placed side by side."
+  },
+  {
+   "title": "Use-case fit",
+   "description": "We matched each model to furniture, cabinets and large surfaces. A sander strong in one job but weak in others was ranked by its best use."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Job",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Furniture and fine finishing",
+      "Festool ETS EC 125/3 EQ-Plus 5 Inch Random Orbital Sander",
+      "A 3 mm stroke leaves a fine surface."
+     ],
+     [
+      "Leveling and paint removal",
+      "Festool ETS EC150/5 EQ-Plus 6 Inch Random Orbital Sander",
+      "A 5 mm stroke removes material efficiently."
+     ],
+     [
+      "Corners and louvers",
+      "Festool DTS 400 REQ-Plus Finish Delta Sander",
+      "The delta pad reaches into corners."
+     ],
+     [
+      "Stripping then finishing",
+      "Festool ROTEX RO 150 FEQ-Plus 6 Inch Multi-Mode Sander",
+      "Gear and random orbit modes in one tool."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost entry",
+      "Festool ETS 125 REQ-Plus 5 Inch Random Orbital Sander",
+      "The simplest random orbit sander in the system."
+     ],
+     [
+      "Low cost for corners",
+      "Festool DTS 400 REQ-Plus Finish Delta Sander",
+      "A specialized pad at a modest price."
+     ],
+     [
+      "Mid cost brushless",
+      "Festool ETS EC 125/3 EQ-Plus 5 Inch Random Orbital Sander",
+      "Brushless efficiency for finish work."
+     ],
+     [
+      "Higher cost for multi-mode",
+      "Festool ROTEX RO 150 FEQ-Plus 6 Inch Multi-Mode Sander",
+      "Two modes raise the price."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Random Orbit vs Orbital",
+   "cards": [
+    {
+     "label": "Random orbit strengths",
+     "text": "The ETS models leave fine, non-repeating scratches. They suit furniture and most finishing."
+    },
+    {
+     "label": "Orbital strengths",
+     "text": "The RTS 400 and DTS 400 reach corners with square or delta pads. They need more care with grain direction."
+    }
+   ],
+   "note": "Pick random orbit for flat surfaces. Pick orbital or delta for corners."
+  },
+  {
+   "subheading": "3 mm vs 5 mm Stroke",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Final pass before finish",
+      "Festool ETS EC 125/3 EQ-Plus 5 Inch Random Orbital Sander",
+      "A 3 mm stroke leaves a fine pattern."
+     ],
+     [
+      "Rough leveling",
+      "Festool ETS EC150/5 EQ-Plus 6 Inch Random Orbital Sander",
+      "A 5 mm stroke removes more per pass."
+     ],
+     [
+      "Stripping old finish",
+      "Festool ROTEX RO 150 FEQ-Plus 6 Inch Multi-Mode Sander",
+      "Gear mode strips quickly."
+     ],
+     [
+      "Light overhead work",
+      "Festool ETS 125 REQ-Plus 5 Inch Random Orbital Sander",
+      "A light body reduces arm fatigue."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Cabinetmaking Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Look for a fine stroke, a dust extractor connection and a way to reach corners. A delta sander complements a round one."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The ETS EC 125/3 and the DTS 400 cover flat surfaces and corners. Together they handle most cabinet work."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You sand daily and want an extractor-based system. Brushless motors and matched abrasives save time."
+    },
+    {
+     "label": "Save if",
+     "text": "You sand occasionally. The ETS 125 REQ-Plus covers general finishing at a lower cost."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Empty the extractor and check the hose",
+   "interval": "Every session",
+   "why": "A full extractor loses suction and clogs the pad holes. Check the hose for blockages."
+  },
+  {
+   "task": "Replace the sanding pad",
+   "interval": "When discs slip",
+   "why": "A worn hook and loop face lets abrasives spin off. Replace the pad before it fails."
+  },
+  {
+   "task": "Replace abrasives",
+   "interval": "When they glaze or tear",
+   "why": "Worn abrasives burn the surface and load with dust. Fresh sheets cut cooler."
+  },
+  {
+   "task": "Clear vents",
+   "interval": "After dusty sessions",
+   "why": "Fine dust clogs motor vents and heats the tool. A soft brush or low pressure air clears them."
+  },
+  {
+   "task": "Check the pad brake",
+   "interval": "Yearly",
+   "why": "A worn brake lets the pad spin when you lift the tool. Replace it when the pad keeps spinning."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need a Festool extractor?",
+   "a": "The sanders work best with one, because the holes in the abrasive and pad line up with the extraction path. You can use another extractor with the right hose adapter. Without any extraction, you lose much of the advantage."
+  },
+  {
+   "q": "What is the difference between 3 mm and 5 mm stroke?",
+   "a": "A 3 mm stroke leaves a finer finish and removes material more slowly. A 5 mm stroke removes faster and is better for leveling. Use the larger stroke first and the smaller one last."
+  },
+  {
+   "q": "Is brushless worth it?",
+   "a": "For daily use, yes. Brushless motors keep speed under load and avoid brush wear. For occasional use, the ETS 125 REQ is fine."
+  },
+  {
+   "q": "Can I use other abrasives?",
+   "a": "Generic multi-hole discs fit the pad, but matched abrasives extract dust better. Check the hole pattern. Matched sheets also last longer."
+  },
+  {
+   "q": "What is a delta sander for?",
+   "a": "It sands into corners and tight spaces with a triangular pad. It is a detail tool and complements a round sander. Keep the grain direction in mind."
+  },
+  {
+   "q": "Which sander should I buy first?",
+   "a": "Most buyers start with a 5 inch random orbit sander such as the ETS 125 or the ETS EC 125/3. Add a delta or a larger sander later if your work needs it."
+  }
+ ],
+ "relatedGuides": []
+}
