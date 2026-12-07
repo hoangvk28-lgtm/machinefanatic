@@ -989,3 +989,74 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Coordinator fixed 7 writer-flagged unsourced lines (husqvarna 560BTS "older design", briggs pump on engine shaft, greenworks tube swap, powermate "drops sharply", dewalt jump starter price claim, schumacher SL1672 sentence).
 - Review items: ryobi-polishers and ryobi-jigsaws list UK model numbers; several lineups flag renewed units; grill guides use computed BTU per sq in (nexgrill, royal-gourmet) and category area figures from docs/research (weber-griddles); health devices (omron, withings, renpho) framed as maker claims only.
 - Checks: audit ok 215, repeat ok 215, no dashes/【/prices/testing claims/"undefined", tsc 0, build Compiled successfully + Finished TypeScript.
+
+### Prefilter skips (2026-12-07)
+| Skipped slug | Reason |
+|---|---|
+| best-craftsman-jigsaws | prefilter: only 2 distinct items match brand craftsman after extra searches |
+| best-metabo-hpt-jigsaws | prefilter: only 1 distinct items match brand metabo after extra searches |
+| best-wen-jigsaws | prefilter: only 2 distinct items match brand wen after extra searches |
+| best-wen-snow-blowers | prefilter: only 0 distinct items match brand wen after extra searches |
+| best-wen-air-compressors | prefilter: only 2 distinct items match brand wen after extra searches |
+| best-wen-shop-vacuums | prefilter: only 1 distinct items match brand wen after extra searches |
+| best-wen-hedge-trimmers | prefilter: only 2 distinct items match brand wen after extra searches |
+| best-greenworks-portable-power-stations | prefilter: only 1 distinct items match brand greenworks after extra searches |
+| best-ego-pressure-washers | prefilter: only 2 distinct items match brand ego after extra searches |
+| best-worx-orbital-sanders | prefilter: only 1 distinct items match brand worx after extra searches |
+| best-worx-oscillating-tools | prefilter: only 2 distinct items match brand worx after extra searches |
+| best-westinghouse-string-trimmers | prefilter: only 2 distinct items match brand westinghouse after extra searches |
+| best-westinghouse-lawn-mowers | prefilter: only 2 distinct items match brand westinghouse after extra searches |
+| best-westinghouse-chainsaws | prefilter: only 0 distinct items match brand westinghouse after extra searches |
+| best-westinghouse-portable-power-stations | prefilter: only 2 distinct items match brand westinghouse after extra searches |
+| best-cuisinart-microwaves | prefilter: only 0 distinct items match brand cuisinart after extra searches |
+| best-hoover-steam-mops | prefilter: only 1 distinct items match brand hoover after extra searches |
+| best-delonghi-electric-kettles | prefilter: only 1 distinct items match brand delonghi after extra searches |
+| best-midea-wine-coolers | prefilter: only 0 distinct items match brand midea after extra searches |
+| best-midea-ice-makers | prefilter: only 2 distinct items match brand midea after extra searches |
+| best-ridgid-angle-grinders | prefilter: only 2 distinct items match brand ridgid after extra searches |
+| best-ridgid-jigsaws | prefilter: only 1 distinct items match brand ridgid after extra searches |
+| best-ridgid-heat-guns | prefilter: only 1 distinct items match brand ridgid after extra searches |
+| best-porter-cable-circular-saws | prefilter: only 2 distinct items match brand porter after extra searches |
+| best-porter-cable-miter-saws | prefilter: only 2 distinct items match brand porter after extra searches |
+| best-porter-cable-table-saws | prefilter: only 2 distinct items match brand porter after extra searches |
+| best-porter-cable-reciprocating-saws | prefilter: only 2 distinct items match brand porter after extra searches |
+| best-porter-cable-jigsaws | prefilter: only 1 distinct items match brand porter after extra searches |
+| best-kobalt-circular-saws | prefilter: only 1 distinct items match brand kobalt after extra searches |
+| best-kobalt-air-compressors | prefilter: only 0 distinct items match brand kobalt after extra searches |
+| best-kobalt-reciprocating-saws | prefilter: only 1 distinct items match brand kobalt after extra searches |
+| best-kobalt-angle-grinders | prefilter: only 1 distinct items match brand kobalt after extra searches |
+| best-kobalt-jigsaws | prefilter: only 1 distinct items match brand kobalt after extra searches |
+| best-kobalt-orbital-sanders | prefilter: only 2 distinct items match brand kobalt after extra searches |
+| best-flex-jigsaws | prefilter: only 2 distinct items match brand flex after extra searches |
+| best-toro-chainsaws | prefilter: only 0 distinct items match brand toro after extra searches |
+| best-stihl-lawn-mowers | prefilter: only 1 distinct items match brand stihl after extra searches |
+| best-philips-blenders | prefilter: only 1 distinct items match brand philips after extra searches |
+| best-cosori-toaster-ovens | prefilter: only 0 distinct items match brand cosori after extra searches |
+| best-chefman-rice-cookers | prefilter: only 2 distinct items match brand chefman after extra searches |
+| best-chefman-juicers | prefilter: only 0 distinct items match brand chefman after extra searches |
+| best-chefman-slow-cookers | prefilter: only 2 distinct items match brand chefman after extra searches |
+| best-gourmia-ice-makers | prefilter: only 2 distinct items match brand gourmia after extra searches |
+| best-vitamix-food-processors | prefilter: only 2 distinct items match brand vitamix after extra searches |
+| best-nutribullet-coffee-makers | prefilter: only 1 distinct items match brand nutribullet after extra searches |
+| best-oster-food-processors | prefilter: only 2 distinct items match brand oster after extra searches |
+| best-bella-espresso-machines | prefilter: only 1 distinct items match brand bella after extra searches |
+| best-bella-electric-kettles | prefilter: only 2 distinct items match brand bella after extra searches |
+| best-dash-toaster-ovens | prefilter: only 0 distinct items match brand dash after extra searches |
+| best-zojirushi-electric-kettles | prefilter: only 0 distinct items match brand zojirushi after extra searches |
+| best-panasonic-blenders | prefilter: only 0 distinct items match brand panasonic after extra searches |
+| best-ge-toaster-ovens | prefilter: only 1 distinct items match brand ge after extra searches |
+| best-ge-hand-mixers | prefilter: only 0 distinct items match brand ge after extra searches |
+| best-ge-blenders | prefilter: only 2 distinct items match brand ge after extra searches |
+| best-whynter-dehumidifiers | prefilter: only 2 distinct items match brand whynter after extra searches |
+| best-winix-dehumidifiers | prefilter: only 0 distinct items match brand winix after extra searches |
+| best-winix-humidifiers | prefilter: only 2 distinct items match brand winix after extra searches |
+| best-dreo-dehumidifiers | prefilter: only 2 distinct items match brand dreo after extra searches |
+| best-krups-blenders | prefilter: only 0 distinct items match brand krups after extra searches |
+
+## Round 76 (2026-12-07): 57 brand guides (2 Sonnet writers, user instruction 100 topics / 2 agents)
+- 184 invented brand + machine topics (scripts/clone/r76-topics.txt) after dropping ~70 same-intent (orbital vs random-orbit sanders, stick vs cordless vacuums, metabo vs metabo-hpt, portable/inverter vs brand generators, power stations = solar generators, de-longhi vs delonghi). neardup 0.
+- Stage A: 125 viable, 59 prefilter skips; toro-riding-lawn-mowers skipped (1 item after compact). Top 100 by item count went to writers; 24 extras back to todo (scripts/clone/work/r76.rest.txt).
+- Writers: A tools/outdoor r76a.txt 29/50, B home/kitchen r76b.txt 28/49. Skips with reasons in scripts/clone/skip-r76{a,b}.txt (42): brands with only 1 to 2 machines or only accessories/parts.
+- Kept overlap: sun-joe-pole-saws shares 3/4 with sun-joe-chainsaws (pole saw intent differs). Review items: ridgid brad nailers/circular saws use renewed units (flagged), ego-portable-power-stations includes 2 small battery inverters, porter-cable-impact-drivers has 3 products.
+- Writer lesson: 3 to 5 product guides at lean-brief budgets drafted at 2,300 to 2,900 words; pad with howToChoose intro/note and ~90-word FAQ answers. "fastest", "hands-on", "tested standards" trip the testing check.
+- Checks: audit ok, repeat 0 fails, no dashes/【, neardup 0, tsc 0.
