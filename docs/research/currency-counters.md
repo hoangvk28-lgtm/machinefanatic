@@ -1,0 +1,16 @@
+# Money counters and coin sorters research notes
+- Simple bill counters count notes of one denomination by sensing each note passing; value counters and mixed-denomination counters read the denomination (usually with contact image sensors, CIS) and add the total.
+- Detection layers: UV checks paper fluorescence, MG magnetic ink, IR infrared patterns, MT magnetic thread, DD double-detect (size and thickness), CIS image comparison, SN serial number reading on high-end units.
+- Counterfeit detectors are aids; modern high-quality counterfeits can pass, and no machine replaces pen checks and manual inspection for large cash deposits.
+- Speed is quoted in notes per minute (about 1,000 to 1,500); mixed-denomination modes run slower than simple count modes; real speed drops with worn or damp bills.
+- Bills should be fanned, flat and free of staples, tape and clips; jams come from curled or damaged notes.
+- Hoppers hold roughly a few hundred bills; batch mode stops at a preset count for bundling.
+- Currency support: USD focused units are cheaper; euro and multi-currency units need upgrades or software updates.
+- Add mode accumulates several stacks into a running total; batch mode splits stacks to a set number.
+- Single-pocket units count only; two-pocket units can reject suspect notes to a second pocket.
+- Coin sorters sort by diameter and thickness; coins must be dry and free of foreign objects like washers, tokens and foreign coins that jam.
+- Coin speeds are quoted in coins per minute (about 200 to 300); hopper size ranges from about 200 to 2,000 coins.
+- Wrappers are color coded by the ABA standard: pennies orange, nickels blue, dimes green, quarters red, dollar coins gold.
+- Preformed wrappers need a rolling or crimping step; machines with tubes fill a roll then stop.
+- Jams are cleared by opening the tray and removing the stuck coin; dirty coins lubricate poorly and wear the sorting disc.
+- Noise is substantial in coin machines; use on a stable table.

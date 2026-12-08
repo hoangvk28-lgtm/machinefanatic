@@ -107,3 +107,9 @@ best-uv-label-printers: no UV label printers, only 1 UV DTF printer
 best-voxelab-3d-printers: no Voxelab machines in data
 best-eufy-cordless-vacuums: only eufy robot vacuums (C10, C30, C28, E25, E35) exist in data and after 1 extra search; no eufy cordless stick vacuums, rest are other brands
 best-bissell-robot-vacuums: only 2 distinct Bissell robot machines (FlexClean FurForce 4270/4270L variants, SpinWave Pet Robot) after 1 extra search; rest are accessories, cordless sticks or other brands
+best-black-decker-air-purifiers: only 2 real Black+Decker air purifiers (BAPT01, BAPT02) in the data; rest are other brands or an air fryer
+best-hoover-air-purifiers: no Hoover air purifiers in the data (all Levoit, Shark, Winix and other brands)
+best-philips-food-processors: no Philips food processors in the data (KitchenAid, Ninja, Hamilton Beach, baby food makers)
+best-krups-hand-mixers: no Krups hand mixers in the data (KitchenAid, Cuisinart and other brands)
+best-krups-waffle-makers: no Krups waffle makers in the data (Cuisinart, Hamilton Beach, Chefman, Dash)
+best-singer-serger-machines: only 2 real Singer sergers (Heavy Duty 0420 and 0460) after one extra search; rest are kits, oil, sewing machines or another brand

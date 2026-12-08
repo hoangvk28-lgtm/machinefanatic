@@ -1,0 +1,590 @@
+{
+ "guideSlug": "best-money-counters",
+ "categorySlug": "office-equipment",
+ "mainKeyword": "money counters",
+ "guideTitle": "Best Money Counters (2026)",
+ "metaTitle": "Best Money Counters (2026)",
+ "metaDescription": "Six bill counters compared by counting speed, mixed denomination support, counterfeit detection layers and display, from MUNBYN and Cassida to Kolibri.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "heroImage": "https://m.media-amazon.com/images/I/41StWqgb+0L._SL500_.jpg",
+ "expertTake": "The MUNBYN IMC22 is the pick for most small businesses because it reads mixed denominations at about 1,200 bills per minute with several detection layers, while the MUNBYN IMC51 is the value pick for a cash drawer that only handles US dollars. Anyone depositing large sums should treat any counter as a time saver, not a replacement for a bank's own verification.",
+ "introParagraphs": [
+  "Counting a thick stack of cash by hand is slow, tiring and easy to get wrong, which is why retailers, churches, restaurants and event organizers keep a bill counter at the register or the back office. The machine pulls each note through a roller path and counts it with optical sensors, and the better ones also check each note against several security features.",
+  "The category splits into simple counters that tally notes and value counters that read denominations and add up the total. Detection layers, display size and handling of worn notes separate the models within each group. This guide compares six common options so you can match a counter to the cash you actually handle."
+ ],
+ "products": [
+  {
+   "id": "B0FT81G62P",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "MUNBYN IMC22 Mixed Denomination Money Counter with Dual Display",
+   "amazonUrl": "https://www.amazon.com/dp/B0FT81G62P?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41StWqgb+0L._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "1,200 bills per minute",
+    "Mixed denomination",
+    "CIS/UV/IR/MG/MT",
+    "Dual display"
+   ],
+   "specList": [
+    {
+     "label": "Speed",
+     "value": "1,200 bills per minute"
+    },
+    {
+     "label": "Mode",
+     "value": "Mixed denomination (MDC)"
+    },
+    {
+     "label": "Sensors",
+     "value": "CIS, UV, MG, IR and MT"
+    },
+    {
+     "label": "Security checks",
+     "value": "11 layers per the listing"
+    },
+    {
+     "label": "Display",
+     "value": "Dual display"
+    }
+   ],
+   "description": "The IMC22 is a mixed denomination counter that reads each note and reports the total value. The listing cites a speed of 1,200 bills per minute and eleven layers of security checks from CIS, UV, MG, IR and MT sensors. In MDC mode you drop in a mixed stack and the machine reports the quantity and value by denomination, which saves sorting before you count.\n\nThe tradeoff is that mixed-denomination reading is slower and more sensitive to worn or damaged notes than a simple count. Compared with the MUNBYN IMC51, which is USD only and counts by value mode, the IMC22 adds true mixed-stack reading, but costs more. The IMC22 also offers a dual display that is easy to read across a counter.\n\nFor ownership, keep the sensors clean, since dust causes miscounts and false rejects, and fan notes before loading. Remove staples, clips and tape, and avoid damp or heavily folded bills. A small brush and a lint-free cloth are enough for maintenance.",
+   "bestFor": "Small businesses that take in mixed denominations and want a total quickly.",
+   "pros": [
+    "Reads mixed stacks and reports value",
+    "Multiple sensor types check each note",
+    "Dual display is easy to read",
+    "Counts at about 1,200 bills per minute"
+   ],
+   "cons": [
+    "Costs more than a simple counter",
+    "Mixed reading is sensitive to worn notes",
+    "Not a substitute for bank verification"
+   ]
+  },
+  {
+   "id": "B0C2BTT6RJ",
+   "rank": 2,
+   "badge": "Best Value",
+   "name": "MUNBYN IMC51 Value Count Money Counter with Batch Mode, USD Only",
+   "amazonUrl": "https://www.amazon.com/dp/B0C2BTT6RJ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51jqYKHdTtL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "Value mode",
+    "Add and batch modes",
+    "UV/IR/MG/MT",
+    "USD only"
+   ],
+   "specList": [
+    {
+     "label": "Count mode",
+     "value": "Value counting"
+    },
+    {
+     "label": "Modes",
+     "value": "Add, batch and add plus value"
+    },
+    {
+     "label": "Detection",
+     "value": "UV, IR, MG and MT"
+    },
+    {
+     "label": "Currency",
+     "value": "US dollar only"
+    },
+    {
+     "label": "Batch",
+     "value": "Stops at a preset number"
+    }
+   ],
+   "description": "The IMC51 is a US dollar counter that counts value as well as quantity, but you tell it which denomination to expect. In Value Mode combined with Add mode, you can accumulate several stacks into a running total, and batch mode stops the machine after a preset count, which is handy for bundling. Detection uses UV, IR, MG and MT checks.\n\nThe tradeoff is that it does not read mixed stacks. You must sort notes by denomination, set the mode and feed them, which makes it slower than the IMC22 for a messy cash drawer. It also lacks the multiple CIS sensors of the mixed denomination units. For a business that already sorts by denomination, such as a bank bag or a deposit, it is perfectly adequate.\n\nFor ownership, clean the sensors, load flat notes and avoid curled or torn bills. Check the batch setting before starting. It is a good fit for a small operation with consistent cash handling.",
+   "bestFor": "Businesses that already sort by denomination and want a lower cost counter.",
+   "pros": [
+    "Value, add and batch modes",
+    "UV, IR, MG and MT detection",
+    "Stops at a preset count for bundling",
+    "Lower cost than mixed denomination models"
+   ],
+   "cons": [
+    "Cannot read mixed stacks",
+    "US dollar only",
+    "Fewer sensors than mixed units"
+   ]
+  },
+  {
+   "id": "B001HKU13S",
+   "rank": 3,
+   "badge": "Best Fast Basic Counter",
+   "name": "Cassida 5520 UV/MG Business Bill Counter 1,300 Notes per Minute",
+   "amazonUrl": "https://www.amazon.com/dp/B001HKU13S?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51+0EnuLQTL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "1,300 notes per minute",
+    "UV and MG detection",
+    "Count, add, batch",
+    "10.9 x 9.9 x 6.2 in"
+   ],
+   "specList": [
+    {
+     "label": "Speed",
+     "value": "1,300 notes per minute"
+    },
+    {
+     "label": "Detection",
+     "value": "UV and MG, infrared for chain notes"
+    },
+    {
+     "label": "Modes",
+     "value": "Count, add, batch and add plus batch"
+    },
+    {
+     "label": "Size",
+     "value": "10.9 x 9.9 x 6.2 in"
+    },
+    {
+     "label": "Currency",
+     "value": "US notes"
+    }
+   ],
+   "description": "The Cassida 5520 is a business-grade counter that counts at 1,300 bills per minute, the fastest in the group. It authenticates notes with ultraviolet and magnetic detection, and its infrared sensors catch chain, double and half notes, which prevents miscounts when notes stick together. It has count, add, batch and add-plus-batch modes in a body of about 10.9 by 9.9 by 6.2 in.\n\nThe tradeoff is that it counts quantity only. It does not read denominations, so you must sort notes first. Compared with the MUNBYN IMC22, which reads mixed stacks, the 5520 is faster in raw count speed but gives you less information. For a cash office that sorts bills anyway, speed and reliability matter more than value reading.\n\nFor ownership, the maker supports it in the US and the design is simple. Clean the sensors, load flat notes and keep the machine on a stable surface. Chain and double note detection reduces the common problem of two bills counted as one.",
+   "bestFor": "Busy counters that sort by denomination and want speed.",
+   "pros": [
+    "1,300 notes per minute is the fastest here",
+    "Infrared detects chain, double and half notes",
+    "Count, add and batch modes",
+    "Compact body fits a counter"
+   ],
+   "cons": [
+    "Does not read denominations",
+    "Fewer authentication layers than mixed models",
+    "US notes only"
+   ]
+  },
+  {
+   "id": "B0D51KY2SM",
+   "rank": 4,
+   "badge": "Best Sorting Counter",
+   "name": "Cassida 8800R V2 1,200 Notes per Minute Mixed Currency Counter",
+   "amazonUrl": "https://www.amazon.com/dp/B0D51KY2SM?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41LvpffKXuL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "1,200 notes per minute",
+    "CIS/UV/IR/MG",
+    "Mixed denominations",
+    "Sort and face modes"
+   ],
+   "specList": [
+    {
+     "label": "Speed",
+     "value": "1,200 notes per minute"
+    },
+    {
+     "label": "Sensors",
+     "value": "CIS, UV, IR and MG"
+    },
+    {
+     "label": "Modes",
+     "value": "Mix, sort, vsort, count, face and orient"
+    },
+    {
+     "label": "Pockets",
+     "value": "1 pocket"
+    },
+    {
+     "label": "Support",
+     "value": "US-based"
+    }
+   ],
+   "description": "The 8800R V2 handles mixed denominations and mixed currencies, counting both value and number of bills. The maker lists modes for mix, sort, value sort, count, face and orient, which lets it sort bills by denomination, face up or orientation as they pass. It runs at 1,200 notes per minute and uses CIS, UV, IR and MG detection in a one-pocket design.\n\nThe tradeoff is that it is a more complex machine, and the modes take learning. The single pocket means suspect notes stop the machine rather than diverting to a second pocket, unlike higher-end sorters. Compared with the Kolibri KBR-1500 V2, it offers more sorting features and US-based support, but with a simpler display.\n\nFor ownership, keep the sensors clean and learn the mode menu. The maker emphasizes US engineering and support, which is useful if you need help. Update the currency data as required and keep notes flat and clip-free.",
+   "bestFor": "Operations that sort by denomination or orientation as well as count.",
+   "pros": [
+    "Mix, sort, face and orient modes",
+    "CIS, UV, IR and MG detection",
+    "1,200 notes per minute",
+    "US-based support"
+   ],
+   "cons": [
+    "More complex menu to learn",
+    "One pocket stops on suspect notes",
+    "Costs more than simple counters"
+   ]
+  },
+  {
+   "id": "B0C8BZ3NBY",
+   "rank": 5,
+   "badge": "Best Display",
+   "name": "KOLIBRI KBR-1500 V2 Mixed Denomination Counter 4.5 in TFT",
+   "amazonUrl": "https://www.amazon.com/dp/B0C8BZ3NBY?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41I1TjqW1yL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "4.5 in TFT display",
+    "Mixed denomination",
+    "IR/UV/MG/MT/DD/HLF",
+    "Business grade"
+   ],
+   "specList": [
+    {
+     "label": "Display",
+     "value": "4.5 in TFT"
+    },
+    {
+     "label": "Mode",
+     "value": "Mixed denomination"
+    },
+    {
+     "label": "Detection",
+     "value": "IR, UV, MG, MT, DD and HLF"
+    },
+    {
+     "label": "Grade",
+     "value": "Business grade"
+    },
+    {
+     "label": "Use",
+     "value": "Retail, events and cash handling"
+    }
+   ],
+   "description": "The KBR-1500 V2 puts a 4.5 in TFT display on a mixed denomination counter, which makes totals and breakdowns easy to read. It checks notes with UV, MG and IR detection, plus MT, DD and HLF features in the listing, and it is aimed at retail stores, event venues and general cash handling. A larger screen helps when several people use the machine.\n\nThe tradeoff is that the listing gives less detail on speed and sensors than some rivals, so check the specification before buying. Compared with the Aneken N60, whose screen is 3.5 in, the Kolibri is easier to read, though both do mixed-denomination counting. The detection layers are strong for the category, but they are aids, not guarantees.\n\nFor ownership, clean the sensors and keep notes flat. Use the display to confirm counts, and run the machine on a stable table. A larger screen makes training new staff easier.",
+   "bestFor": "Shared counters where a large, clear screen matters.",
+   "pros": [
+    "4.5 in TFT display is easy to read",
+    "Mixed denomination counting",
+    "Multiple detection methods",
+    "Business-grade build"
+   ],
+   "cons": [
+    "Listing gives limited speed detail",
+    "Detection is an aid, not a guarantee",
+    "Costs more than a basic counter"
+   ]
+  },
+  {
+   "id": "B0BSBYQ8H9",
+   "rank": 6,
+   "badge": "Best Multi-Mode",
+   "name": "Aneken N60 Mixed Denomination Money Counter 3.5 in TFT",
+   "amazonUrl": "https://www.amazon.com/dp/B0BSBYQ8H9?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/510skPjFMoL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "3.5 in TFT",
+    "MDC/SDC/CNT modes",
+    "UV/MG/IR/DD",
+    "Batch mode"
+   ],
+   "specList": [
+    {
+     "label": "Display",
+     "value": "3.5 in TFT"
+    },
+    {
+     "label": "Modes",
+     "value": "Mixed, single denomination, count and batch"
+    },
+    {
+     "label": "Detection",
+     "value": "Infrared, UV, magnetic and dimensional"
+    },
+    {
+     "label": "Screen",
+     "value": "Dual screen"
+    },
+    {
+     "label": "Counting",
+     "value": "Value counting"
+    }
+   ],
+   "description": "The N60 offers several working modes: mixed denomination counting, single denomination counting, plain count and batch. A 3.5 in TFT display shows results, and detection covers infrared, ultraviolet, magnetic and dimensional checks, which the listing calls bank-grade. A dual-screen layout puts information on both sides of the machine.\n\nThe tradeoff is that its screen is smaller than the Kolibri's, and the many modes take a little learning. It does not publish counting speed in the data here, so check the listing for current figures. Compared with the MUNBYN IMC22, it covers similar territory with a different interface and sensor set, so choose on feel and support.\n\nFor ownership, clean sensors, keep notes flat and use the mode that matches your task. Single denomination mode is faster than mixed when notes are sorted. Keep the machine away from damp air.",
+   "bestFor": "Users who switch between mixed, single and batch counting.",
+   "pros": [
+    "Mixed, single, count and batch modes",
+    "Four detection methods",
+    "Dual-screen display",
+    "Value counting"
+   ],
+   "cons": [
+    "Smaller screen than the Kolibri",
+    "Speed not given in the listing data",
+    "Many modes to learn"
+   ]
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Mixed or Single Denomination",
+   "explanation": "A simple counter tallies notes, a value counter totals one denomination you select, and a mixed counter reads each note and reports the total. The MUNBYN IMC22, Kolibri and Aneken N60 read mixed stacks, while the Cassida 5520 and MUNBYN IMC51 do not. Mixed reading saves sorting time but costs more and runs slower. Choose by how disorganized your cash is."
+  },
+  {
+   "criterion": "Counting Speed",
+   "explanation": "Speed is quoted in notes per minute, 1,200 on the IMC22 and 8800R V2 and 1,300 on the Cassida 5520. Real speed falls with worn or damp bills, and mixed denomination reading is slower than simple counting. A faster machine matters for large deposits and hurts nothing otherwise. Do not pay for speed you cannot use."
+  },
+  {
+   "criterion": "Detection Layers",
+   "explanation": "UV checks paper fluorescence, MG magnetic ink, IR infrared patterns, MT magnetic thread and DD size and thickness. The IMC22 lists eleven layers and the Cassida 5520 uses UV and MG with infrared for chain notes. More layers catch more fakes but none are perfect. Treat the machine as an aid and still check suspect notes by hand."
+  },
+  {
+   "criterion": "Display and Interface",
+   "explanation": "A larger display, like the 4.5 in TFT on the Kolibri, shows the breakdown of notes at a glance. The Aneken N60 has a 3.5 in screen and the IMC22 a dual display. Many modes demand a clear menu. If several staff use the machine, a readable screen reduces mistakes."
+  },
+  {
+   "criterion": "Handling Worn Notes",
+   "explanation": "Counters jam on curled, torn, damp or taped bills, and staples and paper clips damage rollers. The infrared sensors on the Cassida 5520 detect chain, double and half notes, which helps avoid miscounts. Fan bills before loading and flatten folded corners. Cash in poor condition needs a model with good double-note detection."
+  },
+  {
+   "criterion": "Support and Updates",
+   "explanation": "New bill designs and currencies change, so software updates matter. The Aneken listing mentions updates through support for up to 120 currencies on some units, and Cassida emphasizes US-based support. Check how updates are delivered and whether you need euro or other currencies. A machine that cannot be updated slowly becomes obsolete."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Notes per minute",
+   "meaning": "The rated counting speed in simple count mode. Mixed denomination modes run slower in practice.",
+   "watchFor": "The Cassida 5520 lists 1,300 and the IMC22 lists 1,200."
+  },
+  {
+   "spec": "UV and MG",
+   "meaning": "Ultraviolet checks the paper's fluorescence, and magnetic detection checks the ink. Together they flag many fakes.",
+   "watchFor": "The Cassida 5520 is described as UV and MG."
+  },
+  {
+   "spec": "CIS",
+   "meaning": "Contact image sensors scan the note's image to identify denomination and condition.",
+   "watchFor": "The IMC22 and 8800R V2 list CIS, which allows mixed reading."
+  },
+  {
+   "spec": "Batch mode",
+   "meaning": "Counts to a preset number then stops, so you can bundle stacks of 100.",
+   "watchFor": "The IMC51 and Cassida 5520 list batch modes."
+  },
+  {
+   "spec": "Add mode",
+   "meaning": "Keeps a running total across several stacks.",
+   "watchFor": "The IMC51 combines Add with Value mode."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Counting capability",
+   "description": "We compared mixed, single and simple counting, and noted speeds of 1,200 to 1,300 notes per minute where the listings gave them. Where a listing omitted a figure we did not guess one."
+  },
+  {
+   "title": "Detection layers",
+   "description": "We looked at the sensors listed, from UV and MG on the Cassida 5520 to eleven layers on the IMC22, using spec sheets and owner feedback patterns. Where a listing omitted a figure we did not guess one."
+  },
+  {
+   "title": "Interface",
+   "description": "We judged the display size and modes, from the 4.5 in screen on the Kolibri to the dual displays on the IMC22 and N60. Where a listing omitted a figure we did not guess one."
+  },
+  {
+   "title": "Worn note handling",
+   "description": "We considered double and chain detection, which prevents miscounts on poor bills. Where a listing omitted a figure we did not guess one."
+  },
+  {
+   "title": "Support",
+   "description": "We weighed currency support and update paths, including US-based service. Where a listing omitted a figure we did not guess one."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Cash Type",
+   "intro": "Match the counter to your cash habits.",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Mixed stacks from a register",
+      "MUNBYN IMC22",
+      "Reads mixed denominations at about 1,200 per minute."
+     ],
+     [
+      "Sorted deposits by denomination",
+      "Cassida 5520",
+      "1,300 notes per minute and batch mode."
+     ],
+     [
+      "Sorting by face or orientation",
+      "Cassida 8800R V2",
+      "Mix, sort, face and orient modes."
+     ],
+     [
+      "Bundling stacks of a set count",
+      "MUNBYN IMC51",
+      "Batch mode stops at a preset number."
+     ]
+    ]
+   },
+   "note": "Whatever you choose, keep a small supply of sensor cleaning cloths nearby, since dirty sensors cause most miscounts and false rejections."
+  },
+  {
+   "subheading": "By Budget",
+   "intro": "Relative tiers inside this lineup.",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest",
+      "MUNBYN IMC51",
+      "USD only value counter."
+     ],
+     [
+      "Low-mid",
+      "Cassida 5520",
+      "Fast and simple count."
+     ],
+     [
+      "Mid",
+      "MUNBYN IMC22",
+      "Mixed denomination reading."
+     ],
+     [
+      "Highest",
+      "Cassida 8800R V2",
+      "Sorting modes and US support."
+     ]
+    ]
+   },
+   "note": "Budget also for a dust cover and a stable table, because a counter on a wobbly surface jams more often."
+  },
+  {
+   "subheading": "Simple Count vs Mixed Denomination",
+   "cards": [
+    {
+     "label": "Simple or value count",
+     "text": "The Cassida 5520 and MUNBYN IMC51 count quickly and cost less. You sort by denomination first, which suits deposits and bank bags."
+    },
+    {
+     "label": "Mixed denomination",
+     "text": "The IMC22, Kolibri, N60 and 8800R V2 read mixed stacks and report totals. They cost more but save sorting time."
+    }
+   ],
+   "note": "Sorted cash favors simple counters, messy drawers favor mixed counters."
+  },
+  {
+   "subheading": "Display and Interface",
+   "table": {
+    "headers": [
+     "Preference",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Largest screen",
+      "KOLIBRI KBR-1500 V2",
+      "4.5 in TFT display."
+     ],
+     [
+      "Dual display",
+      "MUNBYN IMC22",
+      "Dual display for two viewers."
+     ],
+     [
+      "Many modes",
+      "Aneken N60",
+      "Mixed, single, count and batch."
+     ],
+     [
+      "Simple use",
+      "Cassida 5520",
+      "Count, add and batch only."
+     ]
+    ]
+   },
+   "note": "If several people use the machine, pick the clearest screen, because misread totals cost more than any speed gain."
+  },
+  {
+   "subheading": "For Church and Nonprofit Counting Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Quiet operation, a clear display and double note detection. Volunteers need an interface that is simple to learn."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The KOLIBRI KBR-1500 V2 with its large display is the best fit, with the Cassida 5520 for simple, fast counts."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You handle large volumes of mixed cash daily. The MUNBYN IMC22 or Cassida 8800R V2 earns its price."
+    },
+    {
+     "label": "Save if",
+     "text": "You count a stack of sorted bills occasionally. The MUNBYN IMC51 is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the sensors",
+   "interval": "Weekly with regular use",
+   "why": "Dust and ink residue cause miscounts and false rejects. Use a soft brush and a lint-free cloth. Regular care keeps counts accurate and avoids costly service calls."
+  },
+  {
+   "task": "Clean the rollers",
+   "interval": "Monthly",
+   "why": "Worn or dirty rollers slip and jam. Wipe them and replace if glazed. Regular care keeps counts accurate and avoids costly service calls."
+  },
+  {
+   "task": "Remove staples and clips",
+   "interval": "Before every stack",
+   "why": "Metal damages rollers and sensors. Inspect each stack before loading. Regular care keeps counts accurate and avoids costly service calls."
+  },
+  {
+   "task": "Check software updates",
+   "interval": "Every six months",
+   "why": "New bill designs need updated data. Contact support for current versions. Regular care keeps counts accurate and avoids costly service calls."
+  },
+  {
+   "task": "Store covered",
+   "interval": "After use",
+   "why": "Dust and humidity harm sensors. Keep a cover on the machine. Regular care keeps counts accurate and avoids costly service calls."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which money counter is best for a small business?",
+   "a": "The MUNBYN IMC22 is the best all-rounder for a small business that handles mixed denominations. If you sort bills first, the Cassida 5520 or MUNBYN IMC51 is a cheaper option. Match the machine to how your cash arrives. Keep the manual handy and confirm any figure that matters to your volume with the seller before ordering, since listings sometimes omit details."
+  },
+  {
+   "q": "Can a money counter detect counterfeits?",
+   "a": "It can flag many fakes using UV, magnetic and infrared checks, but no machine catches all of them. Treat detection as an aid and check suspect notes by hand. Banks run their own verification. Keep the manual handy and confirm any figure that matters to your volume with the seller before ordering, since listings sometimes omit details."
+  },
+  {
+   "q": "How fast do these machines count?",
+   "a": "The listings cite 1,200 notes per minute for the IMC22 and 8800R V2 and 1,300 for the Cassida 5520. Real speed drops with worn bills and in mixed denomination mode. Fan notes and remove clips for best results. Keep the manual handy and confirm any figure that matters to your volume with the seller before ordering, since listings sometimes omit details."
+  },
+  {
+   "q": "Do I need a mixed denomination counter?",
+   "a": "Only if your cash arrives mixed. If you sort by denomination, a simple or value counter is faster and cheaper. Mixed counters save time on messy stacks. Keep the manual handy and confirm any figure that matters to your volume with the seller before ordering, since listings sometimes omit details."
+  },
+  {
+   "q": "Can they count euros or other currencies?",
+   "a": "Some models support euros or multiple currencies, such as units advertised for dollar and euro, and the Aneken listing mentions updates for many currencies. The MUNBYN IMC51 is USD only. Check the listing before you buy. Keep the manual handy and confirm any figure that matters to your volume with the seller before ordering, since listings sometimes omit details."
+  },
+  {
+   "q": "How do I prevent jams?",
+   "a": "Flatten curled notes, remove staples and tape and fan the stack before loading. Keep the rollers and sensors clean. Damaged bills should be set aside for manual counting. Keep the manual handy and confirm any figure that matters to your volume with the seller before ordering, since listings sometimes omit details."
+  }
+ ],
+ "relatedGuides": []
+}

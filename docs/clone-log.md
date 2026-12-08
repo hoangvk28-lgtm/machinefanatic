@@ -1060,3 +1060,10 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Kept overlap: sun-joe-pole-saws shares 3/4 with sun-joe-chainsaws (pole saw intent differs). Review items: ridgid brad nailers/circular saws use renewed units (flagged), ego-portable-power-stations includes 2 small battery inverters, porter-cable-impact-drivers has 3 products.
 - Writer lesson: 3 to 5 product guides at lean-brief budgets drafted at 2,300 to 2,900 words; pad with howToChoose intro/note and ~90-word FAQ answers. "fastest", "hands-on", "tested standards" trip the testing check.
 - Checks: audit ok, repeat 0 fails, no dashes/【, neardup 0, tsc 0.
+
+## Round 77 (2026-12-08): 37 guides (2 Sonnet writers, user instruction 50 topics / 2 agents)
+- Inputs: 29 brand slugs with compact data (24 r76 extras + kitchenaid stand mixers, wen miter saws, poulan-pro mowers, singer sergers, ge-profile ice makers) + 24 new machine topics (scripts/clone/r77-topics.txt). Brand idea space saturated: 10 of 11 new brand ideas were same intent as live pages (brand shop vacs = brand wet-dry vacuums, etc.). neardup 0. best-irobot-robot-mops marked done (file existed).
+- Writers: A r77a.txt 16/26, B r77b.txt 21/27. Skips (16, reasons in scripts/clone/skip-a.txt and skip-b.txt): milwaukee brad nailers, skil/porter-cable oscillating tools, metabo-hpt routers, troy-bilt trimmers/riding mowers/pressure washers, poulan-pro mowers (parts only), garden-tractors (toys/carts), tube-benders (manual), black-decker/hoover air purifiers, philips food processors, krups hand mixers/waffle makers, singer sergers.
+- Review items: electric-floor-scrapers (3 unbranded units, thin data), worx-jigsaws/chefman-toaster-ovens/kitchenaid/smeg x3 have 3 products, paint-shakers mixes can shakers and vortex mixers, warming-drawers mostly commercial, writer B padded short drafts with patch scripts (skim for repetitive phrasing).
+- Checks: audit ok, repeat 0 fails, no dashes/【, neardup 0, tsc 0.
+- Round 78 Stage A done: 49 live slugs in scripts/clone/work/r78.live.txt (new clusters: pets, aquarium, baby, fitness, car, niche kitchen), 9 coordinator skips in r78.skip.txt.

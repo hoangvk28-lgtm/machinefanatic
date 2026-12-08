@@ -1,0 +1,15 @@
+# Vacuum degassing chambers research notes
+- Degassing pulls trapped air out of resin, silicone and epoxy; the liquid foams and rises before collapsing. Use a mixing cup filled only a third to a half, so it does not overflow.
+- Chamber volume should be several times the cup volume; a 5 gallon chamber handles most hobby pours, 1.2 quart only small cups.
+- Vacuum is read in inHg (0 to 30). Sea level full vacuum is about 29 inHg; a gauge reading around 28 to 29 inHg indicates a good pump and seal.
+- Pump rating in CFM sets how fast the chamber evacuates; ultimate vacuum (Pa or micron) sets how deep it can go. A 3.5 to 4.5 CFM single stage pump is typical for 5 gallon chambers.
+- Two-stage pumps reach deeper vacuum than single-stage and cost more.
+- Glass lids resist scratching and hold vacuum but can fail; acrylic lids can crack or deform under repeated vacuum cycles and in larger sizes. Use rated lids only and never use a damaged one.
+- Stainless steel (304) bodies resist corrosion and warping; aluminum bodies are lighter.
+- Silicone gaskets and a bit of vacuum grease keep the seal airtight; a lid that leaks needs a gasket check before blaming the pump.
+- Pump oil must be changed when it turns cloudy; vacuum pumps need oil to seal.
+- Vent slowly after degassing to avoid popping bubbles back into the resin.
+- Resin pot life is limited; degas within the working time and use slow-cure resins when possible.
+- Stabilizing wood with resin uses a pressure or vacuum cycle to pull resin into pores.
+- Wear eye protection; a failed lid under vacuum can implode.
+- Do not degas flammable solvents in a chamber with a non-sealed motor pump.

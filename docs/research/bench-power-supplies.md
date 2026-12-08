@@ -1,0 +1,16 @@
+# Bench DC power supplies research notes
+- Constant voltage (CV) mode holds the set voltage until the load draws the set current limit; then the supply flips to constant current (CC) and lets voltage fall. The set current is the crossover point.
+- Power is voltage times current, so a 30V 10A unit is 300W only at full voltage and full current; a 0-60V 5A unit is also 300W but suits different loads.
+- Linear supplies are quiet with very low ripple but heavy and warm; switching supplies are light and efficient with more ripple and fan noise, fine for most hobby and repair work.
+- Ripple and noise (mV) matter for audio, RF and sensitive analog work; most listings do not publish it.
+- Encoder knobs with coarse and fine steps replace potentiometers and allow repeatable settings.
+- An output on/off button lets you set voltage and current before connecting the load; overcurrent (OCP) and overvoltage protection stop damage.
+- Series mode of two channels adds voltage; parallel adds current. Channels are not always isolated.
+- Memory presets recall common voltages quickly.
+- USB charging ports on a bench supply are a convenience, not a lab feature.
+- Banana jack terminals accept leads and plugs; thin leads drop voltage at high current, so use thick short wires.
+- Fans start under load; fan noise is the usual complaint with compact switching units.
+- Accuracy is typically a fraction of a percent plus a digit; check display resolution (0.01V vs 0.1V).
+- Do not assume a rating is continuous at the top end without cooling; derate for hot rooms.
+- Common mistakes: forgetting the current limit when powering LEDs, connecting reversed polarity, using a supply with too low a current range for motors.
+- Grounding and isolation: output is usually floating, but check the manual before tying it to a chassis.
