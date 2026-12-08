@@ -1,0 +1,590 @@
+{
+ "guideSlug": "best-thermal-imaging-cameras",
+ "categorySlug": "power-tools",
+ "mainKeyword": "thermal imaging cameras",
+ "guideTitle": "Best Thermal Imaging Cameras (2026)",
+ "metaTitle": "Best Thermal Imaging Cameras (2026)",
+ "metaDescription": "Six handheld and phone thermal imaging cameras compared by sensor resolution, super resolution, temperature range, screen and storage for home and trade use.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "heroImage": "https://m.media-amazon.com/images/I/41pOhPmZXDL._SL500_.jpg",
+ "expertTake": "The TOPDON TC004 with a 3.5 inch screen is the best all-round pick because a 256 by 192 sensor, a laser pointer and a wide temperature range cover most home and trade inspections. The Foxwell HT280 is the value pick for a basic handheld with large storage. Anyone who needs to see through glass or measure a shiny metal surface accurately should remember that thermal cameras read surface temperature and are fooled by reflections.",
+ "introParagraphs": [
+  "An infrared imaging camera shows heat as a color picture, so a cold draft, a hot breaker, a wet patch behind a wall or a failing bearing stands out at a glance. It reads infrared radiation from surfaces and does not see through walls or glass, which is the point most first-time buyers miss.",
+  "The cameras differ in the native sensor size, in how the picture is enhanced, in the temperature range and in whether they are handheld or phone-based. We compared the lineup on those points and on how useful each is for home inspection, electrical checks and general maintenance."
+ ],
+ "products": [
+  {
+   "id": "B0BRK4SGD2",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "TOPDON TC004 3.5 Inch Thermal Imaging Camera 512 x 384",
+   "amazonUrl": "https://www.amazon.com/dp/B0BRK4SGD2?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41pOhPmZXDL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "256x192 sensor",
+    "512x384 TISR",
+    "3.5 in display",
+    "Laser pointer"
+   ],
+   "specList": [
+    {
+     "label": "Native sensor",
+     "value": "256 x 192 infrared"
+    },
+    {
+     "label": "Enhanced image",
+     "value": "512 x 384 with TISR"
+    },
+    {
+     "label": "Display",
+     "value": "3.5 inch"
+    },
+    {
+     "label": "Temperature range",
+     "value": "-4 F to 1022 F"
+    },
+    {
+     "label": "Aiming",
+     "value": "Red laser pointer"
+    }
+   ],
+   "description": "The TOPDON TC004 has a native infrared resolution of 256 by 192 pixels that its TISR processing enhances to 512 by 384, a 3.5 inch display for a wider and more comfortable view, a temperature range of minus 4 to 1022 degrees Fahrenheit and a red laser pointer that marks the measurement area. A 256 by 192 sensor has about 49,000 measuring points, which is far more than the 4,800 on an entry-level spot camera.\n\nThe enhancement matters for readability, because it sharpens edges so a hot wire or a cold gap in insulation is easier to see. Compared with the TC005, it lacks the dual lens and the laser distance measurement, and compared with the Thermal Master Thor002, it uses the same native sensor size with a different enhancement. The tradeoff is that the super resolution improves appearance, not the number of true temperature points.\n\nKeep the lens clean and set the emissivity for shiny metals. Charge the battery before a day of inspections and save images with notes so you can compare before and after. Let the camera sit in the room for a few minutes so its sensor settles, and scan walls from a few feet back at an angle, because a head-on shot can pick up your own reflection. For insulation and air leak work, pick a day with a clear temperature difference between inside and outside, and run the heating or cooling for an hour first.",
+   "bestFor": "Home inspectors, electricians and DIY owners who want a capable handheld thermal camera.",
+   "pros": [
+    "256 x 192 native sensor with 512 x 384 enhancement",
+    "3.5 inch display is easy to read",
+    "Laser pointer marks the measured area",
+    "Wide range from -4 F to 1022 F"
+   ],
+   "cons": [
+    "Enhancement is software, not true resolution",
+    "No dual lens in this model",
+    "Shiny surfaces need emissivity care"
+   ]
+  },
+  {
+   "id": "B0BRK5DLR3",
+   "rank": 2,
+   "badge": "Best Dual-Lens",
+   "name": "TOPDON TC005 3.5 Inch Dual-Lens Thermal Camera 512 x 384",
+   "amazonUrl": "https://www.amazon.com/dp/B0BRK5DLR3?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41bPHQG-WCL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "Dual lens",
+    "Laser distance to 4 m",
+    "64 GB storage",
+    "512x384 TISR"
+   ],
+   "specList": [
+    {
+     "label": "Lenses",
+     "value": "Thermal plus visible"
+    },
+    {
+     "label": "Distance laser",
+     "value": "Up to 4 meters"
+    },
+    {
+     "label": "Storage",
+     "value": "64 GB internal"
+    },
+    {
+     "label": "Resolution",
+     "value": "512 x 384 TISR"
+    },
+    {
+     "label": "Display",
+     "value": "3.5 inch"
+    }
+   ],
+   "description": "The TOPDON TC005 is a dual-lens thermal camera with a 3.5 inch display, a laser distance measurement up to 4 meters, 64 GB of internal storage and a temperature range of minus 4 to 1022 degrees Fahrenheit. The visible light lens lets the camera blend a normal photo with the thermal image so you can see what a hot spot actually is, and the laser distance helps with scale in a report.\n\nThe dual lens is what moves it up from the TC004, since a thermal-only image can be hard to interpret in a cluttered room. Compared with the TC004, the TC005 adds the visible lens, the distance laser and a bigger storage, and compared with the FLIR One Pro, it is a standalone camera that needs no phone. The tradeoff is cost and the learning curve of the extra features.\n\nUse the visible lens to document each finding and export images to your computer for a report. Update the firmware when the maker releases it. Keep a consistent palette and temperature scale across a job so the images compare fairly, and add a short note on the conditions, such as outdoor temperature and the time of day. Because the laser measures distance rather than temperature, treat it as a scale aid for the report, and never point it at anyone's eyes.",
+   "bestFor": "Inspectors who write reports and want a visible image blended with the thermal one.",
+   "pros": [
+    "Dual lens blends visible and thermal images",
+    "Laser distance measurement up to 4 meters",
+    "64 GB storage holds large inspection jobs",
+    "3.5 inch display"
+   ],
+   "cons": [
+    "Higher cost than the TC004",
+    "More features to learn",
+    "Enhancement is software upscaling"
+   ]
+  },
+  {
+   "id": "B0FJ2BXRJ1",
+   "rank": 3,
+   "badge": "Best Super-Resolution",
+   "name": "Thermal Master Thor002 512 x 384 X3 Thermal Camera",
+   "amazonUrl": "https://www.amazon.com/dp/B0FJ2BXRJ1?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/310PdGgm7yL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "256x192 native",
+    "512x384 X3",
+    "3.5 in IPS",
+    "-4 F to 1022 F"
+   ],
+   "specList": [
+    {
+     "label": "Native sensor",
+     "value": "256 x 192"
+    },
+    {
+     "label": "Enhanced",
+     "value": "512 x 384 X3 super resolution"
+    },
+    {
+     "label": "Display",
+     "value": "3.5 inch IPS"
+    },
+    {
+     "label": "Range",
+     "value": "-4 F to 1022 F"
+    },
+    {
+     "label": "Accuracy",
+     "value": "Plus or minus 3.6 F"
+    }
+   ],
+   "description": "The Thermal Master Thor002 uses a native 256 by 192 thermal sensor upscaled to 512 by 384 with its X3 super resolution, and a 3.5 inch IPS screen with a measuring range of minus 4 to 1022 degrees Fahrenheit and an accuracy of plus or minus 3.6 degrees. A related listing notes a 2 megapixel visible light camera and a 640 by 480 display, and the camera can connect to a PC by USB.\n\nIt competes directly with the TOPDON TC004, with the same native sensor size and a similar range, so the choice often comes down to software, interface and brand preference. Compared with the TC005, it lacks the laser distance, and compared with the FLIR TG165-X, it has far more pixels. The tradeoff is that upscaling flatters the image but does not change the physics of the sensor.\n\nCalibrate it by checking a known temperature, such as ice water. Keep the lens covered when not in use. Learn the palette controls early, since an iron palette suits general work while a white-hot palette makes edges easier to see on a bright day, and lock the temperature span when you compare two rooms. Avoid pointing the lens at the sun or a welding arc, because strong sources can damage an uncooled sensor.",
+   "bestFor": "Buyers who want a 512 x 384 enhanced image and PC analysis.",
+   "pros": [
+    "256 x 192 native with 512 x 384 X3 enhancement",
+    "3.5 inch IPS screen",
+    "Range from -4 F to 1022 F",
+    "USB connection for PC analysis"
+   ],
+   "cons": [
+    "Upscaled resolution, not native",
+    "No laser distance in the listing",
+    "Less established than FLIR"
+   ]
+  },
+  {
+   "id": "B0H6ZXWYDQ",
+   "rank": 4,
+   "badge": "Best Value Handheld",
+   "name": "FOXWELL HT280 Thermal Imaging Camera 260 x 260 TISR",
+   "amazonUrl": "https://www.amazon.com/dp/B0H6ZXWYDQ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/410qA-I9kgL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "2.8 in 320x240 LCD",
+    "260x260 TISR",
+    "20,000 image storage",
+    "Windows PC transfer"
+   ],
+   "specList": [
+    {
+     "label": "Display",
+     "value": "2.8 inch, 320 x 240 LCD"
+    },
+    {
+     "label": "Enhanced image",
+     "value": "260 x 260 TISR"
+    },
+    {
+     "label": "Storage",
+     "value": "Over 20,000 images or videos"
+    },
+    {
+     "label": "Refresh",
+     "value": "25 Hz"
+    },
+    {
+     "label": "PC",
+     "value": "Windows only"
+    }
+   ],
+   "description": "The FOXWELL HT280 has a 2.8 inch 320 by 240 LCD, a 260 by 260 super resolution image, a 25 Hz refresh rate and internal memory for more than 20,000 images or videos, with image transfer to a Windows PC that is not compatible with Mac. It covers a temperature range of minus 4 to 1022 degrees Fahrenheit and is a basic handheld for general inspections.\n\nThe lower pixel count and smaller screen put it below the TOPDON and Thermal Master models, but the storage is generous for the class. Compared with the TC004, it has a smaller screen and lower resolution, and compared with the FLIR TG165-X, it gives you a full thermal picture instead of a single spot reading. The tradeoff is that Mac users cannot transfer images directly, and the screen is small for finding a faint hot spot.\n\nUse it for quick checks and keep the lens clean. Save images to a PC regularly. Because the screen is small, zoom in on a suspect spot and move closer instead of trusting the full-frame view, and keep the emissivity setting at a sensible default for painted surfaces. If you work on a Mac, plan on copying images through a card reader or a cloud app instead of the maker's Windows software.",
+   "bestFor": "Budget-minded users who want a full thermal picture for basic checks.",
+   "pros": [
+    "Stores more than 20,000 images or videos",
+    "25 Hz refresh for smooth movement",
+    "Handheld with a 2.8 inch display",
+    "260 x 260 super resolution image"
+   ],
+   "cons": [
+    "Smaller screen than the 3.5 inch models",
+    "Windows only for image transfer",
+    "Lower resolution than the TC004"
+   ]
+  },
+  {
+   "id": "B08D3YC5CW",
+   "rank": 5,
+   "badge": "Best Spot Reader",
+   "name": "FLIR TG165-X Thermal Imaging Camera with Laser 80 x 60",
+   "amazonUrl": "https://www.amazon.com/dp/B08D3YC5CW?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31RBwdiEwtL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "80x60 IR",
+    "4,800 pixels",
+    "-25 to 300 C",
+    "MSX and laser"
+   ],
+   "specList": [
+    {
+     "label": "IR resolution",
+     "value": "80 x 60, 4,800 pixels"
+    },
+    {
+     "label": "Range",
+     "value": "-25 C to 300 C (-13 F to 572 F)"
+    },
+    {
+     "label": "Imaging",
+     "value": "MSX embossed detail"
+    },
+    {
+     "label": "Aiming",
+     "value": "Bullseye laser pointer"
+    },
+    {
+     "label": "Type",
+     "value": "Handheld spot IR"
+    }
+   ],
+   "description": "The FLIR TG165-X is a 4,800 pixel infrared camera that measures temperatures from minus 25 to 300 degrees Celsius, equal to minus 13 to 572 degrees Fahrenheit, with patented MSX that embosses visual details on the thermal image and a bullseye laser pointer that shows the size of the measurement area. The listing describes it as a spot IR tool with a thermal picture, which is a simpler class of device than the larger cameras.\n\nIt is the tool for a quick check of a breaker, a bearing or a duct, where you want a number and a rough picture. Compared with the TOPDON TC004, it has far fewer pixels and a narrower range, but it carries a respected brand name and a simple interface. The tradeoff is the low resolution, which shows blocky detail, and the 300 degree ceiling, which limits use around hot machinery.\n\nAim the laser at the target and read the spot temperature. Keep the lens clean and check the emissivity setting for shiny metals. Stand close enough that the target fills the measurement area, because a small hot wire seen from across a room is averaged with the cool background and reads too low. Use black electrical tape on a shiny surface to get a better reading, and compare identical equipment side by side.",
+   "bestFor": "Quick spot checks of electrical and HVAC equipment with a trusted brand.",
+   "pros": [
+    "Respected FLIR brand and MSX imaging",
+    "Bullseye laser shows the measurement area",
+    "Simple spot reading with a thermal picture",
+    "Range from -25 C to 300 C"
+   ],
+   "cons": [
+    "80 x 60 resolution is blocky",
+    "Range tops out at 300 C",
+    "Less detail than the 256 x 192 cameras"
+   ]
+  },
+  {
+   "id": "B0DPXWFD12",
+   "rank": 6,
+   "badge": "Best Phone Add-On",
+   "name": "FLIR One Pro iOS USB-C Thermal Camera 480 x 360",
+   "amazonUrl": "https://www.amazon.com/dp/B0DPXWFD12?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Lq5mffIPL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "USB-C iPhone",
+    "160x120 sensor",
+    "480x360 Vivid IR",
+    "Inspection guides"
+   ],
+   "specList": [
+    {
+     "label": "Connection",
+     "value": "USB-C, iPhone 15 and newer"
+    },
+    {
+     "label": "Sensor",
+     "value": "160 x 120 native"
+    },
+    {
+     "label": "Enhanced",
+     "value": "480 x 360 Vivid IR"
+    },
+    {
+     "label": "Software",
+     "value": "FLIR One app with guides"
+    },
+    {
+     "label": "Form",
+     "value": "Phone attachment"
+    }
+   ],
+   "description": "The FLIR One Pro plugs into the USB-C port of an iPhone 15 or newer and uses the FLIR One app, with a 160 by 120 sensor upscaled to 480 by 360 with Vivid IR technology. The app includes step-by-step inspection guides that help you address typical faults, and the phone provides the screen, the storage and the sharing tools.\n\nA phone-based camera is compact and uses a screen you already own, which keeps the cost and the size down. Compared with the TOPDON TC004, it has a lower native resolution but a better app and guides, and compared with the FLIR TG165-X, it gives a full thermal picture. The tradeoff is that it is iPhone only, ties up your phone and has no battery of its own beyond the phone's.\n\nKeep the connector clean and use a phone case that does not block the port. Update the app for guides. Because the camera draws power through the phone, a low battery shortens an inspection quickly, so start with a full charge or carry a small power bank. Check that the camera is seated firmly before you start, since a loose connector shuts the image off in the middle of a scan.",
+   "bestFor": "iPhone owners who want a compact thermal tool with guided inspections.",
+   "pros": [
+    "Plugs into an iPhone 15 or newer",
+    "480 x 360 enhanced image",
+    "Inspection guides in the app",
+    "Compact and easy to carry"
+   ],
+   "cons": [
+    "iPhone only",
+    "Lower native resolution than handheld units",
+    "Uses the phone's battery"
+   ]
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Native sensor resolution",
+   "explanation": "The native sensor is the number of real temperature points. The TOPDON TC004 and Thermal Master Thor002 list 256 by 192 pixels, the FLIR One Pro lists 160 by 120 and the FLIR TG165-X lists 80 by 60. More pixels give clearer detail and more accurate readings on small targets. Software enhancement helps appearance but does not add real measurements."
+  },
+  {
+   "criterion": "Super resolution and image enhancement",
+   "explanation": "Enhanced resolutions such as 512 by 384 on the TC004 and Thor002, 480 by 360 on the FLIR One Pro and 260 by 260 on the HT280 come from software. The image looks sharper and edges are easier to read. Do not compare an enhanced number with a native one."
+  },
+  {
+   "criterion": "Temperature range and accuracy",
+   "explanation": "Most home tasks need only a modest range, but furnaces and machinery need more. The TC004 and Thor002 list minus 4 to 1022 degrees Fahrenheit, the FLIR TG165-X lists up to 300 degrees Celsius and the Thor002 lists an accuracy of plus or minus 3.6 degrees Fahrenheit. Check the range against your hottest target."
+  },
+  {
+   "criterion": "Display, storage and software",
+   "explanation": "A bigger screen shows detail, and storage holds a day of inspections. The TC004 and TC005 have 3.5 inch screens, the HT280 has 2.8 inches and 20,000 images of storage, and the TC005 has 64 GB. Mac compatibility varies, since the HT280 transfers only to Windows."
+  },
+  {
+   "criterion": "Visible light and laser features",
+   "explanation": "A dual lens blends a normal photo with the thermal one, as on the TC005. Laser pointers and distance lasers mark the target and help with scale. They matter most when you write reports."
+  },
+  {
+   "criterion": "Handheld vs phone-based",
+   "explanation": "A handheld camera has its own screen and battery, while a phone add-on such as the FLIR One Pro uses your phone. Phone units are compact but depend on one phone. Pick a handheld for daily trade work."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Native IR resolution",
+   "meaning": "The number of actual thermal pixels on the sensor.",
+   "watchFor": "The TC004 lists 256 x 192 and the FLIR TG165-X lists 80 x 60."
+  },
+  {
+   "spec": "TISR or super resolution",
+   "meaning": "Software that upscales the thermal image.",
+   "watchFor": "The TC004 lists 512 x 384 and the HT280 lists 260 x 260."
+  },
+  {
+   "spec": "Temperature range",
+   "meaning": "The lowest and highest surface temperatures the camera can read.",
+   "watchFor": "The Thor002 lists -4 F to 1022 F."
+  },
+  {
+   "spec": "Refresh rate",
+   "meaning": "How many times a second the image updates.",
+   "watchFor": "The HT280 lists 25 Hz."
+  },
+  {
+   "spec": "Accuracy",
+   "meaning": "How close the reading is to the real temperature.",
+   "watchFor": "The Thor002 lists plus or minus 3.6 F."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Sensor quality",
+   "description": "We compared native resolution. The 256 x 192 TOPDON and Thermal Master cameras led."
+  },
+  {
+   "title": "Image enhancement",
+   "description": "We read the enhanced sizes and noted that they are software."
+  },
+  {
+   "title": "Range and accuracy",
+   "description": "We looked at temperature spans."
+  },
+  {
+   "title": "Usability",
+   "description": "We weighed screen size, laser and storage."
+  },
+  {
+   "title": "Form factor",
+   "description": "We compared handheld and phone designs."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Use",
+   "intro": "What you inspect decides the detail you need, from electrical panels to insulation gaps.",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Home and trade inspections",
+      "TOPDON TC004",
+      "256 x 192 native sensor and a laser."
+     ],
+     [
+      "Report writing",
+      "TOPDON TC005",
+      "Dual lens and distance laser."
+     ],
+     [
+      "Detail and PC analysis",
+      "Thermal Master Thor002",
+      "512 x 384 enhanced image and USB."
+     ],
+     [
+      "Quick spot checks",
+      "FLIR TG165-X",
+      "Spot reading with a thermal picture."
+     ]
+    ]
+   },
+   "note": "More pixels help small targets."
+  },
+  {
+   "subheading": "By Budget",
+   "intro": "Prices change, so we compare tiers.",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest outlay",
+      "FOXWELL HT280",
+      "Basic handheld with storage."
+     ],
+     [
+      "Lower middle",
+      "FLIR TG165-X",
+      "Spot reader."
+     ],
+     [
+      "Middle",
+      "TOPDON TC004",
+      "Strong sensor and laser."
+     ],
+     [
+      "Upper",
+      "TOPDON TC005",
+      "Dual lens."
+     ]
+    ]
+   },
+   "note": "Resolution costs more than features."
+  },
+  {
+   "subheading": "Handheld vs Phone-Based",
+   "cards": [
+    {
+     "label": "Handheld",
+     "text": "The TOPDON, Thermal Master, Foxwell and FLIR TG165-X units have their own screens and batteries. They suit daily work."
+    },
+    {
+     "label": "Phone-based",
+     "text": "The FLIR One Pro uses an iPhone. It is compact and has guides but depends on the phone."
+    }
+   ],
+   "note": "Choose a handheld for daily use."
+  },
+  {
+   "subheading": "Resolution Tiers",
+   "table": {
+    "headers": [
+     "Preference",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Highest native sensor",
+      "TOPDON TC004",
+      "256 x 192."
+     ],
+     [
+      "Mid sensor",
+      "FLIR One Pro",
+      "160 x 120."
+     ],
+     [
+      "Basic sensor",
+      "FLIR TG165-X",
+      "80 x 60."
+     ],
+     [
+      "Most storage",
+      "TOPDON TC005",
+      "64 GB."
+     ]
+    ]
+   },
+   "note": "Native pixels matter more than enhanced numbers."
+  },
+  {
+   "subheading": "For Home Energy Checks Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A clear image, a wide temperature range and a way to record findings. Use it on a cold day with a temperature difference."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The TOPDON TC004 and Thermal Master Thor002 suit insulation and air leak checks."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You inspect professionally. The TC005's dual lens helps reports."
+    },
+    {
+     "label": "Save if",
+     "text": "You check a few things at home. The HT280 or TG165-X works."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the lens",
+   "interval": "After use",
+   "why": "Dust and fingerprints blur the image."
+  },
+  {
+   "task": "Charge the battery",
+   "interval": "Before each job",
+   "why": "A flat battery ends the day."
+  },
+  {
+   "task": "Update firmware",
+   "interval": "Quarterly",
+   "why": "Updates improve accuracy."
+  },
+  {
+   "task": "Check a known temperature",
+   "interval": "Yearly",
+   "why": "Ice water confirms the reading."
+  },
+  {
+   "task": "Store in its case",
+   "interval": "After use",
+   "why": "Protects the lens."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can a thermal camera see through walls?",
+   "a": "No. It reads surface temperature, so it shows heat patterns on the surface that reflect what lies behind. A wet patch or a missing insulation panel shows as a different temperature."
+  },
+  {
+   "q": "How accurate are they?",
+   "a": "Accuracy depends on the sensor, the emissivity setting and the surface. The Thor002 lists plus or minus 3.6 degrees Fahrenheit. Shiny metals reflect heat and read wrongly."
+  },
+  {
+   "q": "Does resolution matter?",
+   "a": "Yes. More native pixels show smaller targets. A low-resolution camera averages a small hot spot into a cooler reading."
+  },
+  {
+   "q": "Can I see through glass?",
+   "a": "No. Glass blocks infrared and reflects heat. Use a visible-light camera for that."
+  },
+  {
+   "q": "Do I need a dual lens?",
+   "a": "It helps with reports because it blends a normal photo with the thermal image. For quick checks, it is optional."
+  },
+  {
+   "q": "Which is best for finding leaks?",
+   "a": "A camera with at least 256 x 192 pixels and a temperature difference between inside and outside. Check on a cold day."
+  }
+ ],
+ "relatedGuides": []
+}

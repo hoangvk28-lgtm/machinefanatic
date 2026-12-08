@@ -1074,3 +1074,9 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Review items: vertical-climbers 5 products (one stepper-style), spin-dryers 3 products, electric-weed-burners mostly unbranded, baby-formula-makers mixes powder and water-only dispensers, beer brewing mixes automated and all-in-one kettles. Writer A did no web research (no new research files).
 - Writer lesson: lean brief budgets still draft 2,200 to 2,900 words; A needed 5 to 12 padding Edits per guide (439 tool calls for 25). Next round: raise per-product description target to ~250 words.
 - Checks: audit ok, repeat 0 fails, no dashes/【, neardup 0, tsc 0.
+
+## Round 79 (2026-12-08): 46 guides (2 Sonnet writers)
+- 48 invented topics (farm/boat, office machines, fans, personal care, kitchen, inspection tools; scripts/clone/r79-topics.txt), neardup 0. Coordinator skips: automatic-wire-strippers (manual), electric-egg-incubator-turners (= egg-incubators). Writers A r79a.txt 25/25, B r79b.txt 21/21.
+- Review items: electric-water-boilers 3 products, battery-powered-crimpers 4 (hand-hydraulic crimpers dropped), toothbrushes cite listing "ADA Accepted" with verify note, several thin-data listings (fishing reels, document cameras, window fans). No web research this round; B wrote 6 general-knowledge research files.
+- Brief: raised brackets drafted 2,500 to 3,300 (up from 2,200 to 2,900); 6 products x 270 words overshot to 4,400. Brief now scales description words by lineup size (6-7: ~230, 5: ~250, 3-4: ~280).
+- Checks: audit ok, repeat 0 fails, no dashes/【/testing claims, neardup 0, tsc 0.

@@ -17,7 +17,7 @@ Read ONLY this file. Do not open CLAUDE.md, the runbook, the full brief or refer
 No em/en dashes. No prices or "$". No star ratings or review counts. Never "tested", "hands-on", "we tried", "in our lab", "we measured" (use "we evaluated", "based on the spec sheet", "owner feedback patterns"). Never paste Amazon bullet text or slogans; rewrite every fact. Only facts from the compact data plus well-established engineering knowledge; never invent numbers. No hype words (amazing, game-changer, must-have, elevate, seamless).
 Voice: experienced mechanic/technician. Mechanism first, decode rated vs peak/marketing specs, year-three ownership reality, firm honest verdicts.
 
-## Spec JSON (about 3,300 words total; [word budgets] per section; selfcheck needs EXACTLY 6 buyingCriteria and 6-11 sentences per description; for a 3 or 4 product guide put the missing words into criteria, howToChoose and FAQ, since descriptions cannot grow past 11 sentences. Writers in rounds 68-71 drafted 2,000 to 2,800 words at these budgets: write to the TOP of every bracket)
+## Spec JSON (about 3,300 words total; [word budgets] per section; selfcheck needs EXACTLY 6 buyingCriteria and 6-11 sentences per description; for a 3 or 4 product guide put the missing words into criteria, howToChoose and FAQ, since descriptions cannot grow past 11 sentences. Writers in rounds 68-71 drafted 2,000 to 2,800 words at these budgets: write to the TOP of every bracket. Round 78 (2026-12-08) still drafted 2,200 to 2,900 at the old brackets, so the brackets were raised: aim for a 3,400-word first draft)
 ```
 { "guideSlug","categorySlug","mainKeyword" (from compact),
   "guideTitle": "Best X (2026)", "metaTitle": "<=48 chars", "metaDescription": "120-160 chars",
@@ -27,12 +27,12 @@ Voice: experienced mechanic/technician. Mechanism first, decode rated vs peak/ma
   "products": [{ "id": ASIN, "rank", "badge": "distinct e.g. Best Overall / Best Value / Best for X",
     "name": "Brand Model key-spec, <=70 chars, own wording", "amazonUrl", "imageUrl", "price": "",
     "specs": ["3-4 chips <=24 chars"], "specList": [{"label","value"} x5],
-    "description": "3 paragraphs split by \n\n, [~230 words per product] 9-10 sentences total (finish rejects more than 11): P1 engineering approach; P2 tradeoffs + fit, compare a named sibling with a number; P3 ownership (upkeep, storage, parts, battery platform, fuel, noise)",
+    "description": "3 paragraphs split by \n\n, [words per product by lineup size: 6-7 products ~230, 5 products ~250, 3-4 products ~280; round 79 showed 270 x 6 overshoots to 4,400] 10-11 sentences total (finish rejects more than 11): P1 engineering approach; P2 tradeoffs + fit, compare a named sibling with a number; P3 ownership (upkeep, storage, parts, battery platform, fuel, noise)",
     "bestFor": "1 sentence", "pros": ["4 x 50-90 chars, one clause"], "cons": ["2-3, same length, one substantive tradeoff"] }],
-  "buyingCriteria": [{"criterion":"3-6 words","explanation":"[90 words] 5 sentences: mechanism, threshold with real numbers, buyer mistake, named lineup products with numbers"} x6],
+  "buyingCriteria": [{"criterion":"3-6 words","explanation":"[100 words] 5-6 sentences: mechanism, threshold with real numbers, buyer mistake, named lineup products with numbers"} x6],
   "specDecoder": [{"spec","meaning":"2 sentences","watchFor":"1 sentence, cite lineup"} x5],
-  "howWeEvaluated": [{"title","description":"[45 words] 3-4 sentences, one entry names lineup specs"} x5],
-  "howToChoose": [  // [450 total] 6, in order; every row/card names a lineup product; 4-5 rows per table, Why cells 12-18 words
+  "howWeEvaluated": [{"title","description":"[65 words] 4 sentences, one entry names lineup specs"} x5],
+  "howToChoose": [  // [600 total: intro 40-50 words + note 30-40 words on EVERY subsection] 6, in order; every row/card names a lineup product; 4-5 rows per table, Why cells 12-18 words
     {"subheading":"By <primary attribute>","table":{"headers":["Situation","Pick","Why"],"rows":[...]}},
     {"subheading":"By Budget","table":{...relative tiers, no $}},
     {"subheading":"<A> vs <B>","cards":[{"label","text"},{"label","text"}],"note":"who picks which"},
@@ -40,7 +40,7 @@ Voice: experienced mechanic/technician. Mechanism first, decode rated vs peak/ma
     {"subheading":"For <use> Specifically","cards":[{"label":"Look for","text"},{"label":"In this comparison","text"}]},
     {"subheading":"When to Spend More","cards":[{"label":"Spend more if","text"},{"label":"Save if","text"}]} ],
   "maintenance": [{"task","interval","why":"2 sentences"} x5],
-  "faq": [{"q","a":"[55 words] 3-4 sentences"} x6],  // two-type choice, budget, durability, spec myth, safety (only if certain), category-specific
+  "faq": [{"q","a":"[70 words] 4-5 sentences"} x6],  // two-type choice, budget, durability, spec myth, safety (only if certain), category-specific
   "relatedGuides": [] }
 ```
 Final report per slug: products kept (from candidates), words, metaTitle/metaDescription length, audit result; skipped slugs with reasons.

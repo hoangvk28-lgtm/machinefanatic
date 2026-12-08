@@ -1,0 +1,11 @@
+# Hair styling heat tools research
+- Plate/barrel materials: ceramic (even heat, common), titanium (fast recovery, runs hot), tourmaline/ionic (static control claim), gold-coated (marketing finish over aluminum or ceramic core).
+- Floating plates ride on springs so pressure stays even; fixed plates can snag.
+- Plate width: 1 inch for short hair and bangs, 1.5 to 2 inch for long or thick hair.
+- Adjustable temperature beats a single fixed setting for fine or color-treated hair; thick coarse hair needs the upper range.
+- Heat-up speed depends on PTC or MCH heaters vs older resistance coils; recovery matters between sections.
+- Curling barrels: 1 inch for tight curls, 1.25 to 1.5 inch for waves; extended barrels hold more hair per wrap.
+- Automatic rotating wands trade control for ease; cool tip and clamp length matter.
+- Hot air brushes combine a dryer motor (wattage 1000 to 1200) with a barrel; oval barrels give volume, round give curl.
+- Swivel cord, auto shutoff and heat-resistant tip are the ownership features; hair buildup in vents causes overheating.
+- Always on dry hair for irons; heat protectant helps; never claim damage-free.
