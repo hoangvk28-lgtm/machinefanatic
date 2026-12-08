@@ -1,0 +1,600 @@
+{
+ "guideSlug": "best-aquarium-wave-makers",
+ "categorySlug": "home-machines",
+ "mainKeyword": "aquarium wave makers",
+ "guideTitle": "Best Aquarium Wave Makers (2026)",
+ "metaTitle": "Best Aquarium Wave Makers in 2026",
+ "metaDescription": "Six aquarium wave makers compared by flow rate, mounting, controller modes and tank size, from 5 gallon powerheads to 2300 GPH 24V controllable pumps.",
+ "lastUpdated": "2026-12-08",
+ "readTime": "12 min",
+ "expertTake": "The hygger 2300 GPH adjustable-flow wave maker is the best overall pick because its controller offers wave modes, flow rates and a 24 hour schedule for tanks up to 150 gallons. The DaToo 800 GPH is the value pick for modest tanks. Skip a wave maker in a tank with a sleepy, low-flow species such as bettas, which can be stressed by strong current.",
+ "introParagraphs": [
+  "A wave maker is a compact circulation pump, usually a powerhead, that pushes water in controlled patterns instead of one steady stream. It prevents dead spots where waste settles and gives the tank a more natural surge, which reef and planted tanks both benefit from.",
+  "The useful differences are flow rate, how the unit mounts, whether a controller offers real wave patterns and how big a tank it can serve. A wave maker that is too strong blows sand and stresses fish, while one that is too weak leaves detritus piling up behind rocks."
+ ],
+ "products": [
+  {
+   "id": "B0GR3ZXXN1",
+   "badge": "Best Overall",
+   "name": "hygger 2300 GPH Adjustable Flow Wave Maker, 24V DC",
+   "specs": [
+    "2300 GPH",
+    "32 to 150 gallons",
+    "24V DC",
+    "24/7 schedule"
+   ],
+   "specList": [
+    {
+     "label": "Flow",
+     "value": "2300 GPH"
+    },
+    {
+     "label": "Tank size",
+     "value": "32 to 150 gallons"
+    },
+    {
+     "label": "Power",
+     "value": "24V DC, quiet"
+    },
+    {
+     "label": "Control",
+     "value": "External controller with wave modes"
+    },
+    {
+     "label": "Best for",
+     "value": "Large reef and community tanks"
+    }
+   ],
+   "description": "This hygger is a 24 volt DC magnetic powerhead rated at 2300 GPH for tanks of 32 to 150 gallons. An external controller sets the wave mode, flow rate and feed pause, and a 24/7 mode divides the day into four time ranges so you can program different flow patterns for day and night. Low-voltage DC motors also keep the unit quiet and cooler than the older AC powerheads.\n\nThe tradeoff is that a large pump in a modest tank is too much, and the controller has to be placed where you can reach it and where it stays dry. A strong current can blow sand around and push shy fish into corners. You should pair the unit with a rock layout that breaks the flow rather than aiming it straight down a glass wall.\n\nAgainst the JEREPET 2100 GPH it adds a scheduling mode and a wider tank range. Against the hygger cross-flow it moves much more water but makes harder waves. Ownership means cleaning the impeller every month or two, checking the magnet mount and keeping the controller dry. The unit also needs its wiring routed with a drip loop so water cannot run along the cable to the controller.",
+   "bestFor": "Tanks from 32 to 150 gallons that benefit from programmable flow.",
+   "pros": [
+    "2300 GPH covers large tanks",
+    "24/7 mode schedules four flow patterns",
+    "24V DC motor runs quiet and cool",
+    "Feed mode pauses flow at mealtime"
+   ],
+   "cons": [
+    "Too strong for small or low-flow tanks",
+    "Controller must be kept dry",
+    "Hard current can disturb sand"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0GR3ZXXN1?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41plSUOpb5L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C33GVBGY",
+   "badge": "Best Soft Waves",
+   "name": "hygger 18W Cross Flow Wave Maker with LED Controller",
+   "specs": [
+    "Cross flow design",
+    "18W",
+    "LED controller",
+    "Magnetic mount"
+   ],
+   "specList": [
+    {
+     "label": "Power",
+     "value": "18 W, DC 24 V"
+    },
+    {
+     "label": "Design",
+     "value": "Cross flow pump"
+    },
+    {
+     "label": "Control",
+     "value": "LED display controller"
+    },
+    {
+     "label": "Mount",
+     "value": "Magnetic"
+    },
+    {
+     "label": "Best for",
+     "value": "Wide, gentle flow for fish and corals"
+    }
+   ],
+   "description": "The hygger cross-flow wave maker uses a long, drum-style impeller instead of a propeller, which spreads water over a wide, soft sheet. That gives gentle, broad waves instead of a narrow jet, which is easier on delicate fish, long-polyped corals and planted tanks. An LED controller lets you pick modes to simulate natural movement, and the unit mounts magnetically through the glass.\n\nThe tradeoff is reach. A cross-flow pump moves water in a broad but low-velocity pattern, so it will not drive water through a dense rock structure the way a high-GPH powerhead can. The long body also takes up more room on the glass and is more visible in a display tank. It is a tool for gentle surge, not for blasting detritus off a rock wall.\n\nAgainst the 2300 GPH hygger it is calmer and less powerful. Against the FREESEA it is more even but less aimable. Ownership means cleaning algae from the drum, checking the magnet pads and keeping the controller dry. It suits tanks with delicate residents.",
+   "bestFor": "Tanks with gentle fish or soft corals that need wide, soft flow.",
+   "pros": [
+    "Cross-flow drum spreads a wide soft sheet of water",
+    "LED controller offers natural flow modes",
+    "Magnetic mount through the glass",
+    "18W draw is modest"
+   ],
+   "cons": [
+    "Does not push through dense rockwork",
+    "Long body is visible in the tank",
+    "Lower velocity than a propeller pump"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0C33GVBGY?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31sZe8aSIPL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07Z4PC69M",
+   "badge": "Best Dual-Head Pick",
+   "name": "FREESEA 8W Magnetic Wave Maker, 1600 GPH Dual Heads",
+   "specs": [
+    "1600 GPH",
+    "8W",
+    "180 degree adjust",
+    "Dual heads"
+   ],
+   "specList": [
+    {
+     "label": "Flow",
+     "value": "1600 GPH"
+    },
+    {
+     "label": "Power",
+     "value": "8 W"
+    },
+    {
+     "label": "Heads",
+     "value": "Dual, 180 degree adjustable"
+    },
+    {
+     "label": "Mount",
+     "value": "Magnetic, 15 mm glass"
+    },
+    {
+     "label": "Best for",
+     "value": "55 to 125 gallon tanks"
+    }
+   ],
+   "description": "The FREESEA uses two adjustable heads on one 8 watt unit rated at 1600 GPH, with 180 degree adjustment so each head can point where you need it. It mounts to glass up to 15 millimetres thick with a magnet that slides into place, which avoids suction cups that slip. It is aimed at tanks of 55 to 125 gallons.\n\nThe tradeoff is that the dual-head layout shares a single motor, so each head delivers less than the headline rating. You also have no on-board controller for wave patterns in the way the hygger models offer, so the flow is steady rather than varied. Check the glass thickness before buying, because thick tank glass can defeat the magnet.\n\nAgainst the JEREPET it offers two heads but less control. Against the DaToo it suits larger tanks and uses a magnet instead of a suction cup. Ownership means cleaning the impellers and checking the magnet seating. It suits owners who want to aim flow at two zones.",
+   "bestFor": "55 to 125 gallon tanks needing two aimable flow points.",
+   "pros": [
+    "Two heads aim at different zones",
+    "Slides onto glass up to 15 mm",
+    "8W draw is low",
+    "180 degree adjustment"
+   ],
+   "cons": [
+    "Shared motor lowers each head's output",
+    "No wave pattern controller",
+    "Thick glass may not suit the magnet"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B07Z4PC69M?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ve6YAM8SL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0CXT626RQ",
+   "badge": "Best Compact High Flow",
+   "name": "JEREPET 2100 GPH Mini DC Wave Maker with Controller",
+   "specs": [
+    "2100 GPH",
+    "12W",
+    "24V DC",
+    "Digital display"
+   ],
+   "specList": [
+    {
+     "label": "Flow",
+     "value": "2100 GPH max"
+    },
+    {
+     "label": "Power",
+     "value": "12 W, 24 V DC"
+    },
+    {
+     "label": "Size",
+     "value": "2.7 by 2.7 by 2.2 inches"
+    },
+    {
+     "label": "Control",
+     "value": "Digital display and knob"
+    },
+    {
+     "label": "Best for",
+     "value": "Saltwater and freshwater tanks"
+    }
+   ],
+   "description": "The JEREPET packs 2100 GPH into a body about 2.7 inches square, and it runs on 12 watts at 24 volts DC. A digital display and a knob let you set modes, and the magnetic mount holds it on the glass. It is small enough to hide behind rocks, which matters in a display tank.\n\nThe tradeoff is that a compact unit with high rated flow can be harsh in a small tank, and the figure is a maximum measured without any restriction. Small impellers also collect algae and detritus faster, so cleaning is more frequent. Controller wiring needs a dry spot and careful routing.\n\nAgainst the hygger 2300 it is smaller and simpler. Against the FREESEA it adds a controller. Ownership means regular impeller cleaning and checking the magnet. It suits owners with space limits.",
+   "bestFor": "Display tanks where a small but strong pump must stay hidden.",
+   "pros": [
+    "2100 GPH from a body under three inches square",
+    "Digital display and knob control",
+    "12W DC draw is modest",
+    "Magnetic mount fits tight spaces"
+   ],
+   "cons": [
+    "Maximum flow can be harsh in small tanks",
+    "Small impeller clogs faster",
+    "Needs controller placed dry"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0CXT626RQ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41160OHaJPL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0F6C1PBPZ",
+   "badge": "Best Value",
+   "name": "DaToo 800 GPH Mini Circulation Pump with Suction Cup",
+   "specs": [
+    "800 GPH",
+    "360 degree head",
+    "Suction cup",
+    "Ultra-quiet"
+   ],
+   "specList": [
+    {
+     "label": "Flow",
+     "value": "800 GPH"
+    },
+    {
+     "label": "Head",
+     "value": "360 degree rotatable ball joint"
+    },
+    {
+     "label": "Mount",
+     "value": "Suction cup"
+    },
+    {
+     "label": "Noise",
+     "value": "Ultra-quiet claim"
+    },
+    {
+     "label": "Best for",
+     "value": "Small and medium tanks"
+    }
+   ],
+   "description": "The DaToo is a straightforward mini circulation pump rated at 800 GPH with a rotating ball joint that turns 360 degrees and a suction cup mount. It does not offer wave modes, but it creates reliable circulation, oxygenation and surface movement in a small or medium tank. The ultra-quiet claim is a maker figure.\n\nThe tradeoff is that suction cups age and can slip, and a steady stream is not a true wave. It lacks the controllers and scheduling of the hygger models, so flow is constant.\n\nAgainst the hygger 5 to 10 gallon unit style it is simpler and less adjustable. Against the FREESEA it is smaller. Ownership means replacing cups and cleaning the impeller. It suits budget setups.",
+   "bestFor": "Small to medium tanks that need simple circulation at low cost.",
+   "pros": [
+    "360 degree adjustable head",
+    "Low price tier",
+    "Suction cup mount is easy to move",
+    "Good for oxygenation near the surface"
+   ],
+   "cons": [
+    "Suction cups age and slip",
+    "No wave modes",
+    "Flow is constant, not varied"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0F6C1PBPZ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41ZZsglzeGL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FDWHCWTQ",
+   "badge": "Best for Small Tanks",
+   "name": "hygger 5 to 10 Gallon Wave Maker with Controller",
+   "specs": [
+    "5 to 10 gallons",
+    "3 wave modes",
+    "6 flow rates",
+    "3 outlets"
+   ],
+   "specList": [
+    {
+     "label": "Tank size",
+     "value": "5 to 10 gallons"
+    },
+    {
+     "label": "Modes",
+     "value": "Constant, wave, pulse"
+    },
+    {
+     "label": "Flow rates",
+     "value": "6 steps"
+    },
+    {
+     "label": "Outlets",
+     "value": "Three interchangeable"
+    },
+    {
+     "label": "Best for",
+     "value": "Nano reef and planted nanos"
+    }
+   ],
+   "description": "This hygger is scaled for 5 to 10 gallon tanks, with three interchangeable outlets that change the width of the flow and a controller with three wave modes and six flow rates. Constant, wave and pulse modes let you shape the current, and six steps keep the flow gentle enough for small fish. It brings real wave control to a nano tank.\n\nThe tradeoff is power. It is not made for larger volumes, and stacking it in a 40 gallon tank would do little. The controller adds a bit of clutter next to a small aquarium.\n\nAgainst the DaToo it adds modes and control. Against the cross-flow it is smaller and aimed. Ownership means cleaning the impeller and the outlets. It suits nano tanks.",
+   "bestFor": "Nano reef and planted tanks of 5 to 10 gallons.",
+   "pros": [
+    "Three wave modes in a nano-sized pump",
+    "Six flow rates for gentle current",
+    "Three outlets change the flow width",
+    "Designed for small tanks"
+   ],
+   "cons": [
+    "Too weak for bigger tanks",
+    "Controller clutter near a small tank",
+    "Less proven than larger models"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0FDWHCWTQ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/417JcGQG-oL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Flow rate versus tank volume",
+   "explanation": "A common reef guideline is turning the tank volume over many times an hour, but the right figure depends on livestock. The hygger 2300 GPH suits 32 to 150 gallons, while the hygger nano model suits 5 to 10 and the DaToo 800 GPH suits small and medium tanks. Listing GPH is a free-flow figure, so real flow is lower once the unit sits behind rocks. Size up one step and use a controller to turn it down."
+  },
+  {
+   "criterion": "Wave modes and controller",
+   "explanation": "A true wave maker varies the flow with constant, wave, pulse or random modes. The hygger 2300 and 5 to 10 gallon units offer wave modes, while the DaToo and FREESEA give steady flow. Variation prevents dead spots and exercises fish and corals. If you want real waves, buy a unit with a controller and a feed mode."
+  },
+  {
+   "criterion": "Mounting",
+   "explanation": "Magnetic mounts, as on the hygger, FREESEA and JEREPET, clamp through the glass without hoses or suction cups that slip. They need glass within the stated thickness, such as 15 millimetres on the FREESEA. Suction cups, as on the DaToo, are easy but age. Check your glass thickness before buying, and avoid mounting where sand can be blown into the impeller."
+  },
+  {
+   "criterion": "DC motors and noise",
+   "explanation": "Modern wave makers run on low-voltage DC motors, such as the 24 volt hygger and JEREPET. These are quieter, cooler and safer than AC units, and they allow variable speed. A noisy wave maker usually has algae or sand in the impeller, or a loose magnet. Clean it regularly."
+  },
+  {
+   "criterion": "Flow pattern and direction",
+   "explanation": "Cross-flow pumps, like the hygger 18W model, produce wide, soft sheets of water, while propeller powerheads produce narrower jets. Dual heads, like the FREESEA's, let you split flow. Choose the pattern for your livestock: soft for delicate fish and corals, narrower for blasting detritus off rocks."
+  },
+  {
+   "criterion": "Livestock needs",
+   "explanation": "A wave maker serves fish and corals differently. Reef tanks use flow to feed corals and carry waste, while planted tanks use it to move nutrients. Slow swimmers such as bettas and some shrimp can be harmed by strong current. Match the flow strength to the weakest swimmer in the tank."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "GPH",
+   "meaning": "Gallons per hour at the pump with no restriction. Real flow is lower once installed.",
+   "watchFor": "The hygger lists 2300 GPH, the JEREPET 2100 and the DaToo 800."
+  },
+  {
+   "spec": "24V DC",
+   "meaning": "A low-voltage motor that runs cooler and quieter and allows speed control.",
+   "watchFor": "The hygger and JEREPET are 24 V DC."
+  },
+  {
+   "spec": "Wave modes",
+   "meaning": "Programmed patterns such as constant, wave and pulse flow.",
+   "watchFor": "The small hygger lists three wave modes and six flow rates."
+  },
+  {
+   "spec": "Cross flow",
+   "meaning": "A drum impeller that spreads a wide, gentle sheet of water.",
+   "watchFor": "The hygger 18W is the cross-flow unit."
+  },
+  {
+   "spec": "Glass thickness limit",
+   "meaning": "The maximum glass the magnetic mount can clamp through.",
+   "watchFor": "The FREESEA lists 15 mm."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Flow and tank fit",
+   "description": "We evaluated listed GPH against rated tank sizes, from the DaToo's 800 GPH to the hygger's 2300."
+  },
+  {
+   "title": "Control",
+   "description": "Based on the spec sheet, we compared wave modes and schedules, favouring the hygger controllers."
+  },
+  {
+   "title": "Mounting",
+   "description": "We weighed magnetic mounts and suction cups, including the FREESEA's 15 mm limit."
+  },
+  {
+   "title": "Noise and motor",
+   "description": "We favoured 24V DC units for quiet running."
+  },
+  {
+   "title": "Livestock safety",
+   "description": "Owner feedback patterns show that excessive flow stresses fish, so we scored adjustability."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Tank Size",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "5 to 10 gallon nano",
+      "hygger 5 to 10 Gallon Wave Maker",
+      "Three wave modes and six flow rates."
+     ],
+     [
+      "Small to medium tank",
+      "DaToo 800 GPH Pump",
+      "Simple circulation at 800 GPH."
+     ],
+     [
+      "55 to 125 gallon",
+      "FREESEA Dual-Head Wave Maker",
+      "Two aimable heads."
+     ],
+     [
+      "Display tank, limited space",
+      "JEREPET 2100 GPH Pump",
+      "Small body with 2100 GPH."
+     ],
+     [
+      "32 to 150 gallon",
+      "hygger 2300 GPH Wave Maker",
+      "Controller with 24/7 mode."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest",
+      "DaToo 800 GPH Pump",
+      "Simple pump."
+     ],
+     [
+      "Low to mid",
+      "hygger 5 to 10 Gallon Wave Maker",
+      "Wave modes for nanos."
+     ],
+     [
+      "Mid",
+      "FREESEA Dual-Head Wave Maker",
+      "Two heads for bigger tanks."
+     ],
+     [
+      "Upper mid",
+      "JEREPET 2100 GPH Pump",
+      "High flow with a controller."
+     ],
+     [
+      "Highest",
+      "hygger 2300 GPH Wave Maker",
+      "Scheduling and large tank range."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "Propeller vs Cross Flow",
+   "cards": [
+    {
+     "label": "Propeller powerhead",
+     "text": "Narrower, faster jets that push water through rock. The hygger 2300, JEREPET, FREESEA and DaToo use this."
+    },
+    {
+     "label": "Cross flow",
+     "text": "Wide, soft sheets of water that suit delicate livestock. The hygger 18W is the example."
+    }
+   ],
+   "note": "Pick a propeller for reef rock and large tanks, cross flow for gentle, even movement."
+  },
+  {
+   "subheading": "Control Style",
+   "table": {
+    "headers": [
+     "Preference",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Scheduled flow",
+      "hygger 2300 GPH Wave Maker",
+      "24/7 mode with four time ranges."
+     ],
+     [
+      "Natural wave modes",
+      "hygger 18W Cross Flow",
+      "LED controller modes."
+     ],
+     [
+      "Display and knob",
+      "JEREPET 2100 GPH Pump",
+      "Digital readout."
+     ],
+     [
+      "Steady flow only",
+      "DaToo 800 GPH Pump",
+      "No controller."
+     ],
+     [
+      "Two zones",
+      "FREESEA Dual-Head Wave Maker",
+      "Two heads aimed separately."
+     ]
+    ]
+   }
+  },
+  {
+   "subheading": "For Reef Tanks Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Varied flow, enough volume to carry waste and a feed mode that pauses current. Use two units for large tanks, set to alternate."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The hygger 2300 offers scheduled modes, and the hygger 18W cross flow gives soft surge for delicate corals."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You have a reef or a large tank. The hygger 2300 offers control that stable livestock rely on."
+    },
+    {
+     "label": "Save if",
+     "text": "You have a small freshwater tank. The DaToo is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the impeller",
+   "interval": "Every 1 to 2 months",
+   "why": "Algae and detritus slow the impeller and add noise. Rinse and brush it."
+  },
+  {
+   "task": "Check the magnet mount",
+   "interval": "Monthly",
+   "why": "Slipping mounts let the unit drop into the sand. Reseat the magnets."
+  },
+  {
+   "task": "Dry the controller",
+   "interval": "Weekly",
+   "why": "Moisture can damage electronics. Keep it out of splash zones."
+  },
+  {
+   "task": "Replace suction cups",
+   "interval": "Every 6 months",
+   "why": "Cups harden and slip. Replace them on schedule."
+  },
+  {
+   "task": "Inspect the cable",
+   "interval": "Every 3 months",
+   "why": "Cracked cables are a hazard. Replace damaged cables and keep a drip loop below the plug so water cannot track along it."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much flow does my tank need?",
+   "a": "Flow depends on livestock. Reef tanks with corals need strong, varied flow, while a planted community tank needs gentle circulation. As a start, choose a unit rated for your tank size, such as the hygger 2300 for 32 to 150 gallons, and use a controller to turn it down."
+  },
+  {
+   "q": "How much should I spend on a wave maker?",
+   "a": "Simple powerheads cost the least, controllers and wave modes cost more. Spend on control if you keep corals or a large tank, and save on a small freshwater tank. A controller is the feature most worth paying for, because it lets one pump serve many moods of flow and reduces the risk of over-driving a tank. Remember that a stronger pump also draws more power and generates a little heat, which matters in a small, warm room."
+  },
+  {
+   "q": "How long do wave makers last?",
+   "a": "DC units often run for years if the impeller is cleaned regularly. Sand and algae wear them out. Clean regularly and keep the controller dry."
+  },
+  {
+   "q": "Do I need two wave makers?",
+   "a": "In large reef tanks, two units on opposite sides, set to alternate, give better coverage. For small tanks, one is enough."
+  },
+  {
+   "q": "Will a wave maker blow sand around?",
+   "a": "It can, if aimed at the sand bed. Point it at the surface or the rock structure and reduce the flow rate. A controller helps. Many keepers also add a small sand-safe guard or place the unit higher on the glass so the jet clears the bed. Start at the lowest setting and raise it slowly over several days, watching how the sand, the fish and any floating food respond."
+  },
+  {
+   "q": "Is strong flow bad for fish?",
+   "a": "It can be. Slow swimmers such as bettas dislike strong current. Match flow to the weakest swimmer and give resting spots. Plants, driftwood and rock create calm pockets where fish can rest out of the current. If fish are pinned against the glass or struggle to feed, the flow is too strong and should be reduced or redirected."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41plSUOpb5L._SL500_.jpg"
+}

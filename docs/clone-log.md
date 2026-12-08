@@ -1067,3 +1067,10 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Review items: electric-floor-scrapers (3 unbranded units, thin data), worx-jigsaws/chefman-toaster-ovens/kitchenaid/smeg x3 have 3 products, paint-shakers mixes can shakers and vortex mixers, warming-drawers mostly commercial, writer B padded short drafts with patch scripts (skim for repetitive phrasing).
 - Checks: audit ok, repeat 0 fails, no dashes/【, neardup 0, tsc 0.
 - Round 78 Stage A done: 49 live slugs in scripts/clone/work/r78.live.txt (new clusters: pets, aquarium, baby, fitness, car, niche kitchen), 9 coordinator skips in r78.skip.txt.
+
+## Round 78 (2026-12-08): 47 guides (2 Sonnet writers, user instruction 50 topics / 2 agents)
+- 72 invented topics in new clusters (pets, aquarium, baby, fitness/wellness, car, niche kitchen, water); 14 dropped before add-topics as same intent or non-machines; neardup 0. Stage A: 9 coordinator skips (scripts/clone/work/r78.skip.txt). Live 48.
+- Writers: A r78a.txt 25/25, B r78b.txt 22/23 (trash-compactors skipped: manual compactors only).
+- Review items: vertical-climbers 5 products (one stepper-style), spin-dryers 3 products, electric-weed-burners mostly unbranded, baby-formula-makers mixes powder and water-only dispensers, beer brewing mixes automated and all-in-one kettles. Writer A did no web research (no new research files).
+- Writer lesson: lean brief budgets still draft 2,200 to 2,900 words; A needed 5 to 12 padding Edits per guide (439 tool calls for 25). Next round: raise per-product description target to ~250 words.
+- Checks: audit ok, repeat 0 fails, no dashes/【, neardup 0, tsc 0.
