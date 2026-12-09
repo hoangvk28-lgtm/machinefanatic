@@ -1087,3 +1087,11 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Review items: pretzel makers 3 products, scissor sharpeners 4 (3 are knife sharpeners with scissor slots), brake lathes 3, seedling heat mats 4; churro makers mix electric plates and manual presses; spec figures for e-scooters/e-bikes/unicycles/trail cams/radon fans come from listings only; radon guide cites EPA 4 pCi/L. Writer B padded with sed/node -e edits (rule broken, content checked by audit/repeat only).
 - Checks: audit ok, repeat 0 fails, no dashes/【, neardup 0, tsc 0, build ok.
 - Round 81 Stage A done: Clarity-driven hub-and-spoke round (spokes of handheld-laser-welders, mini-excavators, multi-cookers, mosquito-foggers, milking-machines, airbrush-compressors, corded-snow-blowers, etc.). 30 live slugs in scripts/clone/work/r81.live.txt, 16 skips in r81.skip.txt.
+
+## Round 81 (2026-12-09): 28 hub-spoke guides (2 Sonnet writers, Clarity-driven)
+- Spokes of the top Clarity entry pages (12/05-12/09): handheld-laser-welders (7), mini-excavators (2 + mini skid steers), multi-cookers (3), 20-gallon compressors (1), airbrush compressors (3), mosquito foggers (3), milking machines (3), citrus juicers (2), corded snow blowers (1), car lifts (1), garment steamers (1).
+- Writer skips: mini-excavators-with-cab (2 real cab units), 13-amp-corded-snow-blowers (1 real 13A unit). Coordinator skips in scripts/clone/work/r81.skip.txt.
+- New zero-token script scripts/clone/link-hubs.mjs: spoke relatedGuides = hub first + siblings; hub relatedGuides = its spokes (padded with same-noun siblings to 4). The lean brief leaves relatedGuides empty, so writers' slug lists were resolved by this script.
+- data/guides.ts hit TS2590 ("union type too complex") at ~4,146 entries: split into guidesPart1 + guidesPart2, exported as one array. register-new-guides.mjs still appends to the last array (lastIndexOf "\n];"). If TS2590 returns, add a guidesPart3 the same way.
+- Review items: laser welder siblings share some listings (distinct #1 each); propane foggers 3 products; air-fryer-lid multi-cookers 4 (Ninja Combi is a steam cooker); writer B used one node rewrite on the quiet airbrush spec.
+- Checks: audit ok, repeat 0 fails, no 【, neardup 0, tsc 0, build ok.
