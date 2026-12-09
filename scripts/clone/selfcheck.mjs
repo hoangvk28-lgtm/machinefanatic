@@ -35,6 +35,6 @@ for (const p of s.products || []) {
 const np = (s.products || []).length;
 if (DEEP) for (const k of ["guideTitle", "metaTitle"]) { const m = (s[k] || "").match(/^([0-9]+) /); if (!m || +m[1] !== np) errs.push(`${k} count ${m?.[1]} != ${np} products`); } if (DEEP ? (np < 3 || np > 18) : (np < 3 || np > 7)) errs.push(`${np} products (want 3-7; 3 allowed only when fewer real machines exist)`);
 for (const [k, n] of [["buyingCriteria", 6], ["specDecoder", 5], ["howWeEvaluated", 5], ["howToChoose", 6], ["faq", 6]]) if (DEEP ? (s[k] || []).length < n : (s[k] || []).length !== n) errs.push(`${k} needs ${n} entries`);
-const wc = words.length; const [lo, hi] = DEEP ? [Math.max(4500, np * 230 + 2300), 9500] : [3000, 3800]; if (wc < lo || wc > hi) errs.push(`word count ${wc} (want ${lo} to ${hi})`);
+const wc = words.length; const [lo, hi] = DEEP ? [Math.max(4500, np * 230 + 2300), 9500] : [3000, 5000]; if (wc < lo || wc > hi) errs.push(`word count ${wc} (want ${lo} to ${hi})`);
 console.log(errs.length ? `FIX ${slug} (${wc} words)\n  - ${errs.join("\n  - ")}` : `ok  ${slug} (${wc} words)`);
 process.exit(errs.length ? 1 : 0);

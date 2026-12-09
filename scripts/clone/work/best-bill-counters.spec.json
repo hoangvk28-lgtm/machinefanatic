@@ -1,0 +1,584 @@
+{
+ "guideSlug": "best-bill-counters",
+ "categorySlug": "home-machines",
+ "mainKeyword": "bill counters",
+ "guideTitle": "Best Bill Counters (2026)",
+ "metaTitle": "Best Bill Counters (2026): 6 Picks Compared",
+ "metaDescription": "Expert-reviewed bill counters compared on feed speed, counterfeit sensors, value counting and mixed denomination support, plus upkeep advice.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "heroImage": "https://m.media-amazon.com/images/I/41StWqgb+0L._SL500_.jpg",
+ "expertTake": "The MUNBYN IMC22 is the top pick for most small businesses because it scans both sides of each note and totals mixed stacks without presorting. The Aneken DC002 is the value pick when your cash already comes sorted by denomination. Anyone counting only a few hundred bills a week should skip the category and use a strap and a calculator.",
+ "introParagraphs": [
+  "A bill counter is a feed mechanism wrapped around a set of sensors. Rubber rollers peel one note at a time off the stack, optical gates tally each pass, and a handful of detectors judge whether the paper behaves like genuine currency. Most buyers fixate on the speed number and ignore what decides daily frustration: feeding consistency, jam recovery and how the machine handles mixed stacks.",
+  "The category splits into two families. Value counters multiply a note count by a denomination you set by hand, while mixed denomination models read each note and total the stack on their own. Price follows sensor count and display quality, but long-term cost follows roller wear and dust. This guide ranks six machines on those mechanics rather than on marketing acronyms."
+ ],
+ "products": [
+  {
+   "id": "B0FT81G62P",
+   "badge": "Best Overall",
+   "name": "MUNBYN IMC22 Mixed Denomination Counter, Dual Display",
+   "specs": [
+    "Mixed denomination",
+    "CIS/UV/IR/MG/MT",
+    "1,200 bills/min",
+    "Dual display"
+   ],
+   "specList": [
+    {
+     "label": "Counting mode",
+     "value": "Mixed denomination"
+    },
+    {
+     "label": "Rated speed",
+     "value": "1,200 bills/min"
+    },
+    {
+     "label": "Detection",
+     "value": "CIS, UV, IR, MG, MT"
+    },
+    {
+     "label": "Display",
+     "value": "Dual screens"
+    },
+    {
+     "label": "Currency",
+     "value": "Mixed stacks supported"
+    }
+   ],
+   "description": "The IMC22 uses a contact image sensor to scan each note, which is how it identifies the denomination instead of relying on you to declare it. That image data feeds mixed denomination counting, so a drawer pull of ones, fives and twenties produces a quantity breakdown and a total in one pass. The listing also names UV, magnetic, infrared and metal thread checks alongside the image sensor, which the maker markets as eleven layers of verification.\n\nThe tradeoff is price and fussiness. It costs noticeably more than the Aneken DC002 with its manual value mode, and an image-reading machine wants reasonably flat, clean notes. Its rated 1,200 bills per minute matches the Cassida 8800R V2, and the dual display lets a customer or coworker watch the total while you work. The 99.9 percent accuracy claim is a best-case marketing figure on crisp notes.\n\nOwnership is routine: brush the image sensor window and roller area, keep cash dry, and plan on replacing feed rollers eventually. It is a single-pocket machine, so a suspect note stops the count rather than being diverted.",
+   "bestFor": "Small retailers and offices that count mixed drawers daily and want one pass to a total.",
+   "pros": [
+    "Reads denomination itself, so no presorting before the count",
+    "Dual display lets a second person confirm the total",
+    "Five sensor types cover the common security features",
+    "Rated speed matches business-grade machines at a lower tier"
+   ],
+   "cons": [
+    "Costs well above value-count machines like the Aneken DC002",
+    "Worn or taped notes can stop an image-based read"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0FT81G62P?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41StWqgb+0L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B09JYRRC52",
+   "badge": "Best Value",
+   "name": "Aneken DC002 Value Count Money Counter, 1300 Bills/Min",
+   "specs": [
+    "Value count",
+    "1,300 bills/min",
+    "UV/MG/IR checks",
+    "USD and EUR"
+   ],
+   "specList": [
+    {
+     "label": "Counting mode",
+     "value": "Manual denomination value"
+    },
+    {
+     "label": "Rated speed",
+     "value": "1,300 bills/min"
+    },
+    {
+     "label": "Detection",
+     "value": "UV, MG, IR, thickness, size"
+    },
+    {
+     "label": "Currency",
+     "value": "USD and EUR"
+    },
+    {
+     "label": "Feed system",
+     "value": "Adaptive feeding rollers"
+    }
+   ],
+   "description": "The DC002 takes the simpler route: you press a key to declare the denomination and it multiplies the counted notes by that value. With no image sensor to keep clean, the mechanism is easy to reason about. The listing describes an adaptive feeding system with an optimized roller set, aimed at keeping the pull consistent across crisp and worn notes.\n\nDetection is a long list on paper, covering ultraviolet, magnetic, infrared, thickness and size checks, and it supports both dollars and euros. Its 1,300 bills per minute is the highest figure in this lineup, but that is a peak for neat, same-size stacks. The catch is that one stray five in a stack of twenties silently skews the total, which the MUNBYN IMC22 would flag.\n\nIt is the cheapest machine here by tier, which suits a church, a market stall or a cash-heavy side business that sorts bills by hand. Maintenance is the same as any friction feed unit: dust the sensors and wipe the rollers. The housing is light and easy to move but less rigid than the Cassida.",
+   "bestFor": "Cash handlers who already sort by denomination and want the lowest entry cost.",
+   "pros": [
+    "Lowest price tier in the comparison with a wide detection list",
+    "Highest rated speed here at 1,300 bills per minute",
+    "Few modes means a learning curve of minutes",
+    "No image sensor window to clean or recalibrate"
+   ],
+   "cons": [
+    "A stray denomination in the stack skews the value total silently",
+    "Light housing feels less durable than business-grade machines"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B09JYRRC52?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Gzz7QrG7L._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0BSBYQ8H9",
+   "badge": "Best Display and Modes",
+   "name": "Aneken N60 Mixed Denomination Counter, 3.5 Inch Screen",
+   "specs": [
+    "MDC/SDC/CNT modes",
+    "UV/MG/IR/DD",
+    "3.5 inch TFT",
+    "Batch counting"
+   ],
+   "specList": [
+    {
+     "label": "Counting modes",
+     "value": "Mixed, single, count only"
+    },
+    {
+     "label": "Detection",
+     "value": "UV, MG, IR, dimensional"
+    },
+    {
+     "label": "Display",
+     "value": "3.5 inch color TFT"
+    },
+    {
+     "label": "Batch function",
+     "value": "Yes"
+    },
+    {
+     "label": "Positioning",
+     "value": "Mid-to-upper price tier"
+    }
+   ],
+   "description": "The N60 sits between the value counters and the premium mixed machines. It offers mixed denomination counting, single denomination counting and a plain count mode, so you can drop to the simpler workflow when stacks are already sorted. Detection covers ultraviolet, magnetic, infrared and a dimensional check, with a 3.5 inch color TFT for readout.\n\nIts advantage over the Aneken DC002 is the mixed mode and a clearer screen that shows a breakdown instead of a single total. The limitation is that it lacks the two-sided image scanning the MUNBYN IMC01 advertises, so heavily worn notes may read less reliably. Listing language about bank-grade detection is promotional; a counter is a screening aid, not a verification instrument.\n\nCare is straightforward: keep the sensor path clear of lint and avoid feeding notes with staples or wet ink. A screen this size is easier to read at arm's length than the small LCD on cheaper units. Parts support runs through the seller, so keep the order record in case a feed roller needs replacing.",
+   "bestFor": "Buyers who want mode flexibility and a readable screen without paying for dual image sensors.",
+   "pros": [
+    "Three counting modes let you pick mixed or sorted workflows",
+    "Large color screen shows breakdowns at a glance",
+    "Batch function stops the count at a set quantity",
+    "Dimensional check adds a size-based screen to the usual sensors"
+   ],
+   "cons": [
+    "No dual-side image scanning like the MUNBYN IMC01",
+    "Seller-based parts support is less established than Cassida's"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0BSBYQ8H9?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/510skPjFMoL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DCZ1MQ6F",
+   "badge": "Best for Till Closing",
+   "name": "PONNOR Value Counter with ADD Mode, UV/MG/IR/MT/DD",
+   "specs": [
+    "Value count + ADD",
+    "UV/MG/IR/MT/DD",
+    "Roller feed",
+    "USD and EUR"
+   ],
+   "specList": [
+    {
+     "label": "Counting mode",
+     "value": "Value count with ADD"
+    },
+    {
+     "label": "Detection",
+     "value": "UV, MG, IR, MT, DD"
+    },
+    {
+     "label": "Feed",
+     "value": "Updated roller design"
+    },
+    {
+     "label": "Currency",
+     "value": "USD and EUR"
+    },
+    {
+     "label": "Price tier",
+     "value": "Lower-middle"
+    }
+   ],
+   "description": "This PONNOR is a value counter with an add workflow. You pick a denomination first, count a batch, and the machine accumulates totals across batches, which suits a cashier closing a drawer one denomination at a time. Detection combines ultraviolet, magnetic, infrared, metal thread and double-note checks, and the listing credits a newer roller design for pulling new notes cleanly.\n\nCompared with the cheaper SVANTTO, the extra sensors and batch accumulation give a more structured routine at the till. Compared with the MUNBYN IMC22, it requires you to presort, because no image sensor identifies the denomination. A presorted stack of fifty twenties counts quickly, but a mixed bundle from a deposit bag turns this into a two-step job.\n\nRoller design matters more than the headline sensor list. Clean the roller pair every week or two if you handle dusty or oily cash, and check that the hopper guides sit snug. At the lower-middle tier it is a sensible step up for a small shop that still sorts bills by hand.",
+   "bestFor": "Cashiers who close drawers by denomination and want running totals across batches.",
+   "pros": [
+    "ADD mode accumulates several denomination batches into one total",
+    "Double-note detection catches stuck pairs that skew counts",
+    "Five detection methods in a lower-middle price tier",
+    "Roller feed handles new crisp notes without clumping"
+   ],
+   "cons": [
+    "No image sensor, so mixed bundles must be presorted",
+    "Manual denomination selection invites operator error"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0DCZ1MQ6F?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51M3zrYCWLL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0GHM2P9MF",
+   "badge": "Best Portable",
+   "name": "SVANTTO Portable Value Counter, 200-Bill Hopper",
+   "specs": [
+    "Value count",
+    "200-bill hopper",
+    "5-way screening",
+    "Carry handle"
+   ],
+   "specList": [
+    {
+     "label": "Counting mode",
+     "value": "Value count"
+    },
+    {
+     "label": "Rated speed",
+     "value": "1,000 bills/min (listing varies)"
+    },
+    {
+     "label": "Hopper",
+     "value": "200 bills"
+    },
+    {
+     "label": "Detection",
+     "value": "MT, UV, MG, IR, DD"
+    },
+    {
+     "label": "Design",
+     "value": "Carry handle, portable"
+    }
+   ],
+   "description": "The SVANTTO is built around portability. A carry handle and a 200-bill hopper let it move between a checkout counter, a back office and a market stall. It counts in value mode with a set denomination and runs a five-way screen using metal thread, ultraviolet, magnetic, infrared and double-feed checks during the count.\n\nIts rating is confusing, because the listing mentions both 1,000 and 1,300 bills per minute. Plan on the lower figure and treat the higher as a peak. That is slower than the Cassida 8800R V2 at 1,200 and the Aneken DC002 at 1,300. For small teams the 200-note hopper is the more useful number, because it sets how often you reload.\n\nIt is the second cheapest here by tier, which means compromises in housing and display compared with the Aneken N60. Keep it covered when moving it, since a bouncing carry route knocks dust into the sensors. For occasional use this is a sound choice; for all-day deposit counting, buy a sturdier machine.",
+   "bestFor": "Pop-up vendors and multi-station shops that move one counter between locations.",
+   "pros": [
+    "Carry handle makes it easy to share across stations",
+    "200-bill hopper reduces reloading during larger counts",
+    "Five detection methods in a very low price tier",
+    "Double-feed screening protects counts while bills run"
+   ],
+   "cons": [
+    "Listing speed claims conflict, so plan on the lower rating",
+    "Lighter build and display than the mid-tier Aneken N60"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0GHM2P9MF?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41zbT7tiWQL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0D51KY2SM",
+   "badge": "Best Business Grade",
+   "name": "Cassida 8800R V2 Business Counter, 1,200 Notes/Min",
+   "specs": [
+    "1,200 notes/min",
+    "CIS/UV/IR/MG",
+    "Sort and mix modes",
+    "US support"
+   ],
+   "specList": [
+    {
+     "label": "Counting modes",
+     "value": "MIX, SORT, VSORT, COUNT, FACE, ORIENT"
+    },
+    {
+     "label": "Rated speed",
+     "value": "1,200 notes/min"
+    },
+    {
+     "label": "Detection",
+     "value": "CIS, UV, IR, MG"
+    },
+    {
+     "label": "Pockets",
+     "value": "Single pocket"
+    },
+    {
+     "label": "Support",
+     "value": "US-based company"
+    }
+   ],
+   "description": "The 8800R V2 is a business-grade single pocket counter from a US-based brand that handles inspection, shipping and support domestically. It combines an image sensor with ultraviolet, infrared and magnetic detection, and its mode list is the broadest here: mix, sort, value sort, count, face and orient. Those sort modes can group notes by denomination or face orientation, which helps when preparing bank deposits.\n\nIt is rated at 1,200 notes per minute, below the 1,300 of the Aneken DC002, but the mechanism targets steady duty cycles rather than peak bursts. The Cassida 9900R V2 adds dual image sensors and a touch display at a lower rated 1,000 notes per minute, so the 8800R V2 is the better choice when throughput matters. The price sits near the top of this lineup, which is a hard sell for a household.\n\nDomestic support is the real selling point. A named company with a warranty channel is worth money in year three, when feed rollers wear and you need a repair path instead of a replacement purchase. Clean the image sensor glass and roller path on a schedule, and keep the manual for error codes.",
+   "bestFor": "Businesses that count cash every day and value sort modes and local support.",
+   "pros": [
+    "Broadest mode list in the lineup, including sort and face orient",
+    "US-based support and inspection reduce long-term repair risk",
+    "Image sensor plus three other detectors in a business chassis",
+    "Rated speed holds up as a sustained figure, not only a peak"
+   ],
+   "cons": [
+    "Priced near the top of the comparison for a single-pocket unit",
+    "Fewer feature headlines than the touch-screen Cassida 9900R V2"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0D51KY2SM?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41LvpffKXuL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Value count or mixed denomination",
+   "explanation": "A value counter multiplies a note count by a denomination you set, while a mixed machine reads every note with an image sensor. Value counting is fine when stacks are sorted, but one stray bill ruins the total without warning. The Aneken DC002 and SVANTTO work this way. The MUNBYN IMC22 and Cassida 8800R V2 read each note instead. If your cash arrives mixed, pay for the image sensor."
+  },
+  {
+   "criterion": "Real speed and hopper size",
+   "explanation": "Rated bills per minute is a peak on flat, uniform notes. Worn or damp bills run slower, and every jam costs more time than the speed difference saves. The Aneken DC002 claims 1,300, the MUNBYN IMC22 and Cassida 8800R V2 claim 1,200, and the SVANTTO sits around 1,000. Hopper capacity decides reload frequency, and the SVANTTO's 200-bill hopper is worth noting."
+  },
+  {
+   "criterion": "Counterfeit sensor mix",
+   "explanation": "Ultraviolet looks for paper that glows when real currency should not. Magnetic and infrared check ink properties, and metal thread detects the embedded strip. Double-note checks keep counts honest. A longer acronym list helps only if the sensors are placed well. Treat any counter as a screening aid, and use a pen or visual check on large denominations."
+  },
+  {
+   "criterion": "Feed rollers and jam handling",
+   "explanation": "The roller pair is the wear part. Friction rollers glaze with cash grime, grab double notes and miss thin ones. Look for adjustable hopper guides and easy access to the roller path. The PONNOR highlights a newer roller design, and the Aneken DC002 an adaptive feed. Ask how long rollers last under daily use before you buy."
+  },
+  {
+   "criterion": "Display and counting modes",
+   "explanation": "A readable screen lets you confirm denomination breakdowns without squinting. Batch and add modes stop the count at a set quantity or accumulate totals, which saves hand math during till closing. The Aneken N60's 3.5 inch screen and the MUNBYN IMC22's dual display lead here. Cheaper units compress everything into a small LCD and a few shared keys."
+  },
+  {
+   "criterion": "Support and parts",
+   "explanation": "Counters are friction machines, so parts will wear. A seller that supplies rollers and answers warranty claims matters in year three more than any feature. The Cassida 8800R V2 is the one clearly backed by a US-based company. For marketplace brands, keep order records and read the return terms before the first count."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "CIS",
+   "meaning": "Contact image sensor scans a note's printed pattern to identify its denomination. It is what makes mixed denomination counting possible.",
+   "watchFor": "Dual CIS such as the MUNBYN IMC01 reads both sides, while single CIS units depend on note orientation."
+  },
+  {
+   "spec": "UV/MG/IR/MT",
+   "meaning": "Ultraviolet, magnetic, infrared and metal thread checks each test one physical property of genuine currency. Together they catch many cheap fakes.",
+   "watchFor": "The SVANTTO and PONNOR list all four, but sensor placement matters more than the acronym count."
+  },
+  {
+   "spec": "DD/DBL/HLF/CHN",
+   "meaning": "These detect double feeds, half notes and chained serial numbers. They protect the count rather than checking authenticity.",
+   "watchFor": "Aneken and VEVOR listings advertise them heavily, but treat them as count safeguards."
+  },
+  {
+   "spec": "Bills per minute",
+   "meaning": "Peak feed rate on flat, uniform notes under ideal conditions. Real rates drop with worn or damp bills.",
+   "watchFor": "The SVANTTO listing quotes two figures, so plan on the lower one."
+  },
+  {
+   "spec": "MDC/SDC/CNT",
+   "meaning": "Mixed, single and plain count modes define how the machine totals a stack. Mixed requires note recognition, single needs a declared denomination.",
+   "watchFor": "The Aneken N60 offers all three, while the DC002 offers value count only."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Mechanism review",
+   "description": "We compared how each machine identifies denomination, either by image sensor or by operator input. We then checked how that choice affects error risk in mixed stacks. Machines relying on manual value, like the Aneken DC002, were judged on how easily mistakes happen."
+  },
+  {
+   "title": "Sensor coverage",
+   "description": "We listed each detection method from the spec sheets and sorted them into authenticity checks and count safeguards. A machine with many count safeguards but few authenticity sensors scored differently from a balanced set."
+  },
+  {
+   "title": "Speed claims against reality",
+   "description": "We treated rated speed as a peak. The 1,300 and 1,200 bills per minute figures were weighed against hopper size and feed design, and the SVANTTO's conflicting listing numbers were handled by assuming the lower rating."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We looked at recurring themes from owners, such as roller wear, dust sensitivity, error messages on worn notes and support responsiveness. Patterns appearing across several machines counted more than any single complaint."
+  },
+  {
+   "title": "Fit for use",
+   "description": "Each pick was assigned to a use case: mixed drawers, sorted bundles, portable work or daily business counting. A machine had to fit its slot without needing features it lacks, such as the IMC22's mixed counting."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Counting Workflow",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Mixed bills from a drawer",
+      "MUNBYN IMC22",
+      "Image sensor identifies each note and totals the mixed stack."
+     ],
+     [
+      "Presorted bundles by denomination",
+      "Aneken DC002",
+      "Manual value mode is simple and low cost for sorted cash."
+     ],
+     [
+      "Batch totals across denominations",
+      "PONNOR ADD mode",
+      "Accumulates several denomination batches into one running total."
+     ],
+     [
+      "Switching between workflows",
+      "Aneken N60",
+      "Mixed, single and count modes cover both sorted and unsorted stacks."
+     ]
+    ]
+   },
+   "note": "Decide first whether you can presort. If you can, value counting saves money; if not, mixed machines save labor."
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Cheapest workable machine",
+      "Aneken DC002",
+      "Lowest price tier with a long sensor list and fast rating."
+     ],
+     [
+      "Low cost and portable",
+      "SVANTTO",
+      "Second cheapest tier and a carry handle for moving between stations."
+     ],
+     [
+      "Lower-middle with batch totals",
+      "PONNOR",
+      "Extra sensors and ADD mode for a modest step up."
+     ],
+     [
+      "Premium business machine",
+      "Cassida 8800R V2",
+      "Highest tier here, justified by modes and US support."
+     ]
+    ]
+   },
+   "note": "Prices move, so compare current listings. Spend on the image sensor only if your cash is mixed."
+  },
+  {
+   "subheading": "Value Counter vs Mixed Denomination Counter",
+   "cards": [
+    {
+     "label": "Value counter",
+     "text": "You declare the denomination and it multiplies. Cheaper and simpler, but a wrong key press or a stray bill silently corrupts the total. Suits sorted cash."
+    },
+    {
+     "label": "Mixed denomination counter",
+     "text": "An image sensor reads each note and totals a mixed stack. Costs more and wants cleaner notes, but removes the sorting step entirely."
+    }
+   ],
+   "note": "Retail tills and deposit prep lean mixed. Church offerings, stalls and sorted bundles lean value counting."
+  },
+  {
+   "subheading": "By Hopper and Portability",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Move between stations daily",
+      "SVANTTO",
+      "Carry handle and a 200-bill hopper make shared use easy."
+     ],
+     [
+      "Fixed countertop use",
+      "MUNBYN IMC22",
+      "Dual display faces the customer while the operator works."
+     ],
+     [
+      "Reload less often on big stacks",
+      "SVANTTO",
+      "The 200-bill hopper sets reload frequency more than speed does."
+     ],
+     [
+      "Shared desk, rugged use",
+      "Cassida 8800R V2",
+      "Business chassis suits permanent placement and heavy duty."
+     ]
+    ]
+   },
+   "note": "If the machine rarely moves, portability is irrelevant. Weight and footprint then matter less than feed quality."
+  },
+  {
+   "subheading": "For Daily Business Use Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "An image sensor, sort or batch modes, accessible rollers and a support channel that responds. Daily use wears rollers faster than any spec sheet suggests."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Cassida 8800R V2 leads on support and modes, with the MUNBYN IMC22 close behind on mixed counting at a lower tier."
+    }
+   ],
+   "note": "A machine counting hundreds of notes per day should be judged on repair path first."
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You count daily, handle mixed stacks, prepare bank deposits or need sort modes. Support quality saves money once rollers start wearing."
+    },
+    {
+     "label": "Save if",
+     "text": "Your cash is presorted and counting is occasional. The Aneken DC002 or SVANTTO covers that job at a fraction of the cost."
+    }
+   ],
+   "note": "The extra cost buys image sensing and support, not a faster count."
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Wipe feed rollers",
+   "interval": "Weekly under daily use",
+   "why": "Cash grime glazes rubber and causes slips or double feeds. A lightly damp lint-free cloth restores grip."
+  },
+  {
+   "task": "Clean sensor windows",
+   "interval": "Every 2 weeks",
+   "why": "Dust on image sensors and detectors causes false errors. Use a soft brush or dry cloth, never solvents."
+  },
+  {
+   "task": "Clear the note path",
+   "interval": "Before each session",
+   "why": "Staples, clips and paper scraps jam rollers and scratch sensor glass. Check the hopper and exit tray."
+  },
+  {
+   "task": "Cover when stored",
+   "interval": "After use",
+   "why": "Dust is the main enemy of optical gates. A simple cover reduces cleaning frequency."
+  },
+  {
+   "task": "Run self-check or calibration",
+   "interval": "Monthly or after moving",
+   "why": "Mixed machines like the IMC22 benefit from a recalibration if read errors rise. Follow the manual."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Should I buy a value counter or a mixed denomination counter?",
+   "a": "Choose by how your cash arrives. If you presort by denomination, a value counter like the Aneken DC002 is cheaper and works well. If bills arrive mixed, an image-sensing machine like the MUNBYN IMC22 removes the sorting step. Buying a value counter for mixed cash just moves the labor to you."
+  },
+  {
+   "q": "How much should I spend on a bill counter?",
+   "a": "Match the tier to the volume. Occasional counting suits the Aneken DC002 or SVANTTO. Daily till closing justifies the middle tier, including the Aneken N60 or PONNOR. Heavy business use warrants the Cassida 8800R V2 for its support. Prices move, so check listings before buying."
+  },
+  {
+   "q": "How long do bill counters last?",
+   "a": "The electronics usually outlast the rollers. Friction rollers glaze and wear, and dust degrades sensor reads. Weekly cleaning extends life considerably. Machines with a clear parts and warranty path, like the Cassida, are easier to keep running in year three than a marketplace unit without support."
+  },
+  {
+   "q": "Is 1,300 bills per minute really that fast?",
+   "a": "It is a peak rate on flat, uniform notes. Real rates drop with worn, damp or mixed bills, and jams cost more time than any speed gap saves. The Aneken DC002 claims 1,300 while the Cassida 8800R V2 claims 1,200. Feed consistency and hopper size matter more than the headline figure."
+  },
+  {
+   "q": "Can a bill counter catch every counterfeit?",
+   "a": "No. Ultraviolet, magnetic, infrared and metal thread checks catch many common fakes, but a good counterfeit can pass. Treat the machine as a screening aid. For large denominations or doubtful notes, add a counterfeit pen or visual inspection of the security features."
+  },
+  {
+   "q": "Can these machines count worn or foreign notes?",
+   "a": "Worn notes slow image-based readers and can trigger errors. Most machines here cover US dollars, and several add euros. VEVOR lists more currencies, but multi-currency stacks need a mixed machine. Check the listing for supported currencies before buying, because adding a currency later is not possible."
+  }
+ ],
+ "relatedGuides": []
+}

@@ -1,0 +1,584 @@
+{
+ "guideSlug": "best-co2-laser-cutters-for-acrylic",
+ "categorySlug": "power-tools",
+ "mainKeyword": "co2 laser cutters for acrylic",
+ "guideTitle": "Best CO2 Laser Cutters for Acrylic (2026)",
+ "metaTitle": "Best CO2 Laser Cutters for Acrylic (2026)",
+ "metaDescription": "Six CO2 laser cutters for acrylic compared by tube power, bed size, cooling and air assist, with firm picks for hobbyists and small shops.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "expertTake": "The xTool P2S is the best all-round pick because its airflow, cameras and bed suit real acrylic work. The OMTech K60 is the value pick, giving more tube and bed per dollar than anything else here. Anyone who only wants to engrave small trinkets, or who has nowhere to vent fumes outdoors, should skip CO2 entirely.",
+ "introParagraphs": [
+  "Acrylic is the material a CO2 laser was practically made for. The tube's far infrared beam is absorbed almost completely by the plastic, so it melts a narrow channel and leaves a flame polished edge that no saw or router can match without finishing work.",
+  "The catch is that desktop CO2 machines vary widely in how well they exploit that advantage. Tube power, cooling, air assist and fume extraction decide whether you get glossy edges or yellowed, wavy ones. This guide sorts through those differences."
+ ],
+ "products": [
+  {
+   "id": "B0DDXQYH36",
+   "badge": "Best Overall",
+   "name": "xTool P2S 55W CO2 Laser Cutter with Dual Cameras",
+   "specs": [
+    "55W CO2 tube",
+    "26 x 14 in bed",
+    "600 mm/s engraving",
+    "Dual 16MP cameras"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "55W CO2"
+    },
+    {
+     "label": "Work area",
+     "value": "26 x 14 inches"
+    },
+    {
+     "label": "Engraving speed",
+     "value": "Up to 600 mm/s"
+    },
+    {
+     "label": "Passthrough",
+     "value": "Up to 118 inches"
+    },
+    {
+     "label": "Positioning",
+     "value": "Dual 16MP cameras"
+    }
+   ],
+   "description": "The P2S is an enclosed 55W glass tube machine with stronger exhaust fans and a dual cylinder air pump than earlier xTool designs. For acrylic that matters more than the wattage figure, because clean edges depend on a steady stream of air across the kerf and fast removal of fumes. The dual cameras let you place artwork on the actual sheet, which saves offcuts of costly cast stock.\n\nA 55W tube handles 3mm to 6mm cast acrylic comfortably, while thicker sheet needs slow passes or multiple passes. The 26 by 14 inch bed beats the X1 at 24.2 by 12.6 inches, and the passthrough accepts stock up to 118 inches long for signage strips. The P3 offers more power and a bigger bed, but it costs more and needs far more bench space.\n\nPlan on venting the exhaust outdoors and wiping the lens often, since acrylic residue builds faster than wood soot. The tube is a consumable that you will eventually replace. xTool software is polished and beginner friendly, though it is a closed ecosystem.",
+   "bestFor": "Hobbyists and small shops who cut mixed thin acrylic and want a camera guided workflow.",
+   "pros": [
+    "Strong airflow gives cleaner polished edges on cast sheet",
+    "Large bed with passthrough for long signage strips",
+    "Cameras place artwork precisely on offcuts",
+    "Enclosed cabinet keeps fumes and light contained"
+   ],
+   "cons": [
+    "55W struggles with sheet thicker than about 8mm",
+    "Costs well above the entry level OMTech units"
+   ],
+   "rank": 1,
+   "amazonUrl": "https://www.amazon.com/dp/B0DDXQYH36?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Km2kIFvYL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C6X5CMLW",
+   "badge": "Best Value",
+   "name": "OMTech K60 65W CO2 Laser Cutter with LightBurn",
+   "specs": [
+    "65W CO2 tube",
+    "23.6 x 15.8 in bed",
+    "400 mm/s engraving",
+    "LightBurn included"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "65W CO2"
+    },
+    {
+     "label": "Work area",
+     "value": "23.6 x 15.8 inches"
+    },
+    {
+     "label": "Engraving speed",
+     "value": "Up to 400 mm/s"
+    },
+    {
+     "label": "Head",
+     "value": "Adjustable focus"
+    },
+    {
+     "label": "Software",
+     "value": "LightBurn"
+    }
+   ],
+   "description": "The K60 is a traditional hobby CO2 design with a 65W glass tube, an adjustable focus head, built in air assist and a bed close to two feet wide. It has no cameras or automation, so it relies on you to set focus and position work manually. That simplicity is exactly why it delivers so much tube power for the money.\n\nThe maker claims cuts up to 0.78 inches in acrylic, but treat that as a best case, since clean polished edges on cast sheet are realistic to roughly 10mm. Against the K40+ it gives about 20W more tube and nearly double the bed area, which changes what you can build. Against the P2S it gives up cameras and airflow refinement but gains 10W and a deeper bed.\n\nExpect to learn mirror alignment, because this class of machine drifts out of tune with transport and vibration. Water cooling needs distilled water checked regularly, and a small pump failure can kill a tube. Parts are common and the LightBurn workflow is widely documented by the community.",
+   "bestFor": "Budget minded makers who want thicker acrylic capacity and will do their own setup.",
+   "pros": [
+    "Extra tube power cuts thicker cast acrylic in fewer passes",
+    "Generous bed handles full sheet signage panels",
+    "LightBurn software is flexible and widely supported",
+    "Common parts make tube and lens replacement easy"
+   ],
+   "cons": [
+    "No camera, so positioning is manual and slower",
+    "Mirror alignment and water cooling need regular attention"
+   ],
+   "rank": 2,
+   "amazonUrl": "https://www.amazon.com/dp/B0C6X5CMLW?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31vout1k0CL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0C98QN12F",
+   "badge": "Best for Thick Stock",
+   "name": "OMTech Maker 90W CO2 Laser with Water Chiller",
+   "specs": [
+    "90W CO2 tube",
+    "28 x 20 in bed",
+    "Water chiller included",
+    "Blade and honeycomb beds"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "90W CO2"
+    },
+    {
+     "label": "Work area",
+     "value": "28 x 20 inches"
+    },
+    {
+     "label": "Engraving speed",
+     "value": "Up to 600 mm/s"
+    },
+    {
+     "label": "Cooling",
+     "value": "Water chiller"
+    },
+    {
+     "label": "Tube life rating",
+     "value": "Up to 8000 hours"
+    }
+   ],
+   "description": "The Maker 90W is closer to a small commercial machine than a desktop toy. Its Yongli H2 tube is rated at 90W, and the included water chiller holds coolant temperature steady, which protects tube output and lifespan during long cuts. A blade bed and a honeycomb bed ship with it, and the blade bed keeps the underside of acrylic from picking up flashback marks.\n\nThe extra tube power is what lets it cut 12mm or thicker acrylic with usable edges, work that 55W machines cannot do cleanly. The 28 by 20 inch bed is about a third larger than the K60's area. The tradeoff is a big, heavy cabinet that needs a dedicated workbench and a serious exhaust run.\n\nOwners should treat the rated 8000 hours as a best case figure and budget for a replacement tube eventually. The chiller adds another pump, fan and coolant loop to maintain. Cleaning the lens after every acrylic session keeps the beam from degrading.",
+   "bestFor": "Small shops cutting thick acrylic signage and displays on a regular basis.",
+   "pros": [
+    "90W tube cuts thick acrylic that smaller machines cannot",
+    "Included chiller steadies tube temperature on long jobs",
+    "Blade bed prevents underside marks on clear sheet",
+    "Biggest bed per dollar among the OMTech lineup"
+   ],
+   "cons": [
+    "Large footprint needs a dedicated bench and venting",
+    "No camera or automation, so setup stays manual"
+   ],
+   "rank": 3,
+   "amazonUrl": "https://www.amazon.com/dp/B0C98QN12F?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41nhbj0JMlL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0FMJLMNF8",
+   "badge": "Best Flagship",
+   "name": "xTool P3 80W CO2 Laser Cutter, 36 x 18 in bed",
+   "specs": [
+    "80W CO2 tube",
+    "36 x 18 in bed",
+    "1200 mm/s speed",
+    "LiDAR and dual cameras"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "80W CO2"
+    },
+    {
+     "label": "Work area",
+     "value": "36 x 18 inches"
+    },
+    {
+     "label": "Engraving speed",
+     "value": "Up to 1200 mm/s"
+    },
+    {
+     "label": "Focus",
+     "value": "LiDAR ranging"
+    },
+    {
+     "label": "Cameras",
+     "value": "Dual HD"
+    }
+   ],
+   "description": "The P3 is xTool's flagship, pairing an 80W tube with LiDAR based focus ranging and a dual HD camera system. The automated focus matters on acrylic because a lens off by a millimeter or two widens the kerf and leaves tapered, cloudy edges. Its 1200 mm/s top speed helps engraving throughput, though cutting thick acrylic is limited by tube power, not travel speed.\n\nCompared with the P2S, it adds 25W and a 36 by 18 inch bed, a big step for sign work or batch nesting. It also costs the most here and is physically large. Against the Maker 90W it offers less raw power and no included chiller, but far more automation and a cleaner workflow.\n\nOwnership is the xTool pattern: enclosed cabinet, ducted exhaust, consumable tube, and proprietary software with firmware updates. The cameras and sensors add parts that could fail outside the warranty. Keep the lens and the LiDAR window free of plastic residue.",
+   "bestFor": "Production minded owners who value automation and a very large desktop bed.",
+   "pros": [
+    "80W tube gives margin for thick cast acrylic",
+    "LiDAR focusing removes a common source of poor cuts",
+    "Largest bed here suits full length signage",
+    "Fast travel speed shortens engraving jobs"
+   ],
+   "cons": [
+    "Highest cost in this lineup by a wide margin",
+    "Big footprint and heavy cabinet need dedicated space"
+   ],
+   "rank": 4,
+   "amazonUrl": "https://www.amazon.com/dp/B0FMJLMNF8?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41TIUWqn+SL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HMX9TC7X",
+   "badge": "Best Expandable",
+   "name": "xTool X1 55W CO2 Laser Cutter, CoreXY large format",
+   "specs": [
+    "55W CO2 tube",
+    "24.2 x 12.6 in bed",
+    "CoreXY motion",
+    "Diode head upgrade"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "55W CO2"
+    },
+    {
+     "label": "Work area",
+     "value": "24.2 x 12.6 inches"
+    },
+    {
+     "label": "Motion system",
+     "value": "CoreXY"
+    },
+    {
+     "label": "Automation",
+     "value": "ACS workflow"
+    },
+    {
+     "label": "Upgrade path",
+     "value": "20W diode galvo head"
+    }
+   ],
+   "description": "The X1 uses CoreXY motion, which moves a lighter head around the bed and reduces the inertia that causes ringing during fast engraving. It carries a 55W CO2 tube plus xTool's ACS automated workflow, and you can add a 20W diode galvo head later for metal marking and fine detail. For acrylic the CO2 tube does all the cutting, so the upgrade path matters only if you also want other materials.\n\nIt matches the P2S on tube wattage but has a smaller bed, and its price tier sits above the P2S, which is hard to justify for acrylic alone. The expansion option is the reason to choose it, because a single machine can then cover cutting and fast marking. If your work is acrylic signs and parts, the P2S is the better buy.\n\nOwnership follows the same pattern as other xTool units: a consumable tube, exhaust venting, and regular lens cleaning. The galvo add on increases complexity and cost, so buy it only when you have a real use for it.",
+   "bestFor": "Makers who want CO2 acrylic cutting now and diode galvo marking later.",
+   "pros": [
+    "CoreXY motion keeps engraving smooth at higher speeds",
+    "Diode galvo head can be added for metal marking",
+    "Automated workflow shortens setup between jobs",
+    "Same 55W tube power as the P2S for thin acrylic"
+   ],
+   "cons": [
+    "Smaller bed than the P2S despite a higher price tier",
+    "Upgrade value is wasted on acrylic only workshops"
+   ],
+   "rank": 5,
+   "amazonUrl": "https://www.amazon.com/dp/B0HMX9TC7X?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41miodMP3nL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DFM5L5MD",
+   "badge": "Best Entry Level",
+   "name": "OMTech K40+ 45W Desktop CO2 Laser Cutter",
+   "specs": [
+    "45W CO2 tube",
+    "12 x 8 in bed",
+    "300 mm/s engraving",
+    "Built in air assist"
+   ],
+   "specList": [
+    {
+     "label": "Laser power",
+     "value": "45W CO2"
+    },
+    {
+     "label": "Work area",
+     "value": "12 x 8 inches"
+    },
+    {
+     "label": "Engraving speed",
+     "value": "Up to 300 mm/s"
+    },
+    {
+     "label": "Head",
+     "value": "Adjustable height"
+    },
+    {
+     "label": "Air assist",
+     "value": "Built in"
+    }
+   ],
+   "description": "The K40+ is an upgraded take on the classic small hobby CO2 cutter, with a 45W tube, a 12 by 8 inch bed, adjustable head height and built in air assist. The maker states it cuts 10mm acrylic, but in practice clean edges are realistic only on sheet around 3mm to 5mm. For small parts, jewelry blanks and keychains, it does the job well.\n\nThe K60 adds 20W and roughly double the bed area, and it is the first upgrade to consider if your acrylic projects exceed dinner plate size. The K40+ is the cheapest CO2 option here, and its compact bench footprint suits small workspaces. It lacks the cameras and sealed cabinet features of the xTool machines.\n\nExpect to align mirrors, set focus by hand and run exhaust through a window or duct. The small tube is cheaper to replace than larger ones, and the design is simple enough for owners to repair themselves. Use it for learning before committing to a bigger machine.",
+   "bestFor": "Beginners cutting small thin acrylic parts who want the lowest CO2 entry cost.",
+   "pros": [
+    "Lowest entry cost among the true CO2 machines here",
+    "Compact footprint fits a small bench or garage corner",
+    "Simple design lets owners repair and align it",
+    "Built in air assist helps keep thin acrylic edges clean"
+   ],
+   "cons": [
+    "Small 12 by 8 inch bed limits project size",
+    "Thick sheet claims are optimistic for a 45W tube"
+   ],
+   "rank": 6,
+   "amazonUrl": "https://www.amazon.com/dp/B0DFM5L5MD?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/316Y8AAwBkL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Real tube power for acrylic",
+   "explanation": "Acrylic cuts by melting and vaporizing along the beam path, so tube wattage sets how thick a sheet you can cut cleanly at a sensible speed. Treat the label as a ceiling, because lens and mirror losses reduce power at the material. A 45W tube like the K40+ suits roughly 3mm to 5mm sheet, the 55W P2S and X1 handle about 6mm comfortably, and the 65W K60 and 90W Maker reach thicker stock. Buyers often pay for thickness claims they never use."
+  },
+  {
+   "criterion": "Air assist and exhaust quality",
+   "explanation": "A gentle air stream across the cut blows molten plastic out and prevents flare ups, while strong extraction removes fumes that fog the lens. Too much air at the wrong angle can leave rippled edges, but too little yields yellow, burnt faces. The P2S stands out with a dual cylinder pump and upgraded exhaust fans. Entry machines such as the K40+ include air assist but need a good external fan and duct."
+  },
+  {
+   "criterion": "Bed size and passthrough",
+   "explanation": "Acrylic sheets are sold in standard sizes, so bed dimensions decide how much cutting you can do without trimming stock first. The K40+ at 12 by 8 inches suits small parts, the K60 at 23.6 by 15.8 inches handles typical signs, and the P3 at 36 by 18 inches fits full panels. The P2S passthrough takes material up to 118 inches long. Buyers often overbuy bed area they cannot power or afford to vent."
+  },
+  {
+   "criterion": "Cooling method and tube life",
+   "explanation": "A glass CO2 tube loses efficiency and fails early when it overheats, so coolant temperature control is essential for long cuts. The Maker 90W includes a chiller that holds temperature steady, while smaller units rely on a pump and a bucket or reservoir. Ratings such as 8000 hours assume ideal conditions, and real life is shorter. A tube is a consumable, so a model with common replacement parts reduces long term cost."
+  },
+  {
+   "criterion": "Software and camera workflow",
+   "explanation": "Good software shortens setup and reduces wasted acrylic sheets. The xTool P2S, X1 and P3 offer camera or LiDAR aided placement and automation that remove much of the trial and error of focusing. The OMTech K60 ships with LightBurn, which is flexible and community supported but manual. Pick automation if you run frequent short jobs, and pick LightBurn if you value control and cost."
+  },
+  {
+   "criterion": "Safety enclosure and ventilation",
+   "explanation": "CO2 beams are invisible and a stray reflection can injure skin or eyes, so a closed lid with an interlock matters. Burning acrylic produces fumes that must be vented outdoors, not into a living space. The xTool machines use enclosed cabinets with stronger fans, while the OMTech models need a proper duct run and eyewear rated for 10.6 micron light. Never cut materials you cannot identify, especially anything containing chlorine."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Tube wattage",
+   "meaning": "This is the rated optical output of the glass tube at its best. Real power at the material is lower after mirrors, lens and tube aging.",
+   "watchFor": "Compare the 45W K40+ and the 90W Maker by thickness capacity, not by the label alone."
+  },
+  {
+   "spec": "Engraving speed in mm/s",
+   "meaning": "This is the head's maximum travel speed during raster engraving. Cutting speed on acrylic is far slower because it is limited by power and thickness.",
+   "watchFor": "The P3 at 1200 mm/s will not cut thick sheet any faster than its 80W tube allows."
+  },
+  {
+   "spec": "Work area",
+   "meaning": "This is the usable cutting rectangle inside the machine. Material that is larger than this needs trimming, or a passthrough slot.",
+   "watchFor": "The P2S at 26 by 14 inches and the X1 at 24.2 by 12.6 inches differ in more than the headline."
+  },
+  {
+   "spec": "Maximum cut thickness",
+   "meaning": "This is the thickest acrylic the maker says the machine can cut. It usually describes a slow single pass with rough results.",
+   "watchFor": "The K40+ claim of 10mm acrylic is optimistic, and the K60 claim of 0.78 inch is a ceiling, not a norm."
+  },
+  {
+   "spec": "Tube lifespan hours",
+   "meaning": "This is a rated operating life before output drops sharply. It assumes steady cooling and moderate power settings.",
+   "watchFor": "The Maker 90W lists up to 8000 hours, so budget for an eventual replacement anyway."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Spec sheet analysis",
+   "description": "We compared tube power, work area, speed and cooling across all six machines. We decoded which numbers affect acrylic edge quality and which are marketing. Where a claim looked optimistic, we noted it."
+  },
+  {
+   "title": "Cooling and tube design",
+   "description": "We looked at how each machine manages tube temperature, from the pump based K40+ to the Maker 90W chiller. Tube life depends on stable coolant, so this carried real weight in our ranking."
+  },
+  {
+   "title": "Acrylic behavior",
+   "description": "We weighed air assist, exhaust power and bed type against how acrylic melts and flares. Machines with stronger airflow and blade beds ranked higher for clean edges."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We evaluated recurring owner reports about alignment drift, lens contamination, tube failures and support quality. We gave extra credit to machines with common parts and documented repairs."
+  },
+  {
+   "title": "Value by use case",
+   "description": "We matched each machine to a real workload, such as 3mm keychains on the K40+ or 12mm signage on the Maker 90W. Price tier was used only for ordering within that fit."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Acrylic Thickness",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Thin 3mm keychains and tags",
+      "OMTech K40+",
+      "A 45W tube cuts thin sheet cleanly on a compact, simple machine."
+     ],
+     [
+      "Mixed 3mm to 6mm signs",
+      "xTool P2S",
+      "Strong airflow and a 55W tube keep edges polished at moderate speed."
+     ],
+     [
+      "Frequent 8mm to 10mm sheet",
+      "OMTech K60",
+      "A 65W tube leaves margin for thicker cast acrylic in fewer passes."
+     ],
+     [
+      "12mm or thicker stock",
+      "OMTech Maker 90W",
+      "A 90W tube and chiller sustain the long cuts thick sheet needs."
+     ]
+    ]
+   },
+   "note": "Thickness is the first filter, because a tube that is too weak leaves tapered, wavy edges no matter how good the software is."
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest cost to get started",
+      "OMTech K40+",
+      "Cheapest true CO2 option here, suited to learning on small parts."
+     ],
+     [
+      "Value tier with more bed",
+      "OMTech K60",
+      "More tube and bed per dollar than any other machine in this group."
+     ],
+     [
+      "Upper mid tier with automation",
+      "xTool P2S",
+      "Cameras and airflow justify the extra cost for frequent daily use."
+     ],
+     [
+      "Premium for production",
+      "xTool P3",
+      "Highest tier with 80W, LiDAR and the largest bed for sign shops."
+     ]
+    ]
+   },
+   "note": "Prices move often and tiers shift, so compare current listings, and remember exhaust ducting and eyewear add to the total."
+  },
+  {
+   "subheading": "xTool Automation vs OMTech Value",
+   "cards": [
+    {
+     "label": "xTool approach",
+     "text": "The P2S, X1 and P3 use enclosed cabinets, cameras and guided focus. They cost more but cut setup time and reduce wasted sheet, which pays off on frequent jobs."
+    },
+    {
+     "label": "OMTech approach",
+     "text": "The K40+, K60 and Maker 90W put money into tube power and bed size, not automation. You handle alignment and focus yourself, and you get more cutting capacity per dollar."
+    }
+   ],
+   "note": "Choose xTool if time is money and you run varied jobs. Choose OMTech if you enjoy tuning and need thick or large format capacity."
+  },
+  {
+   "subheading": "By Bed Size",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Small parts and jewelry",
+      "OMTech K40+",
+      "Its 12 by 8 inch bed covers small blanks with a tiny footprint."
+     ],
+     [
+      "Standard signs and plaques",
+      "OMTech K60",
+      "The 23.6 by 15.8 inch bed fits most panels without trimming."
+     ],
+     [
+      "Long narrow signage strips",
+      "xTool P2S",
+      "Passthrough accepts material up to 118 inches for lengthy pieces."
+     ],
+     [
+      "Full panels and batch nesting",
+      "xTool P3",
+      "A 36 by 18 inch bed fits large sheets and many parts at once."
+     ]
+    ]
+   },
+   "note": "Pick the bed to match your usual sheet size, because oversized beds cost more and need more venting power."
+  },
+  {
+   "subheading": "For Acrylic Signage Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Look for strong air assist, a bed that supports the sheet without marking the underside, enough tube power for your usual thickness, and reliable fume extraction."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The P2S offers the best airflow, the Maker 90W adds a blade bed for thick sheet, and the K60 gives the best value for general signs."
+    }
+   ],
+   "note": "Signage rewards clean edges and consistent focus, so favor airflow and focus accuracy over top speed numbers."
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "Spend more if you cut daily, sell your work, or need thick sheet. The P3 and Maker 90W reduce passes and downtime, while the P2S saves setup time."
+    },
+    {
+     "label": "Save if",
+     "text": "Save if acrylic is an occasional hobby on thin sheet. The K40+ or K60 cover most small projects, and spending the difference on ventilation is wiser."
+    }
+   ],
+   "note": "A slightly cheaper machine with proper venting beats an expensive one run in a poorly ventilated room."
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the focus lens",
+   "interval": "Every 8 to 10 hours of cutting",
+   "why": "Acrylic residue builds on the lens and absorbs beam energy, which reduces cutting power. Use lens cleaner and a lint free swab."
+  },
+  {
+   "task": "Clean the mirrors",
+   "interval": "Weekly with regular use",
+   "why": "Dirty mirrors lose power and can crack when they overheat. Wipe gently, because the coating scratches easily."
+  },
+  {
+   "task": "Check coolant level and temperature",
+   "interval": "Before every session",
+   "why": "A tube without water flow can fail within minutes. Use distilled water and replace it every few months to prevent algae."
+  },
+  {
+   "task": "Clean exhaust fan and duct",
+   "interval": "Monthly",
+   "why": "Plastic residue clogs ducts and weakens airflow, which hurts edge quality. A clogged duct also increases fire risk."
+  },
+  {
+   "task": "Check mirror alignment",
+   "interval": "Every few months or after moving the machine",
+   "why": "Drift reduces power at the far corners of the bed. Test with tape and small burn marks, then adjust the mirrors."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why choose CO2 over a diode laser for acrylic?",
+   "a": "CO2 light at 10.6 microns is absorbed strongly by all colors of acrylic, including clear sheet. Diode lasers pass through clear acrylic and mostly cut only dark or opaque colors. A CO2 tube also leaves a polished edge. That is why the ACMER diode models were left out of this guide."
+  },
+  {
+   "q": "How much should I spend for acrylic work?",
+   "a": "Match the tube to your thickness first. A 45W machine covers thin hobby work, a 55W to 65W machine handles most signs, and a 90W machine suits thick stock. Then budget for ducting, a fan, distilled water and safety eyewear. Prices change often, so compare current listings."
+  },
+  {
+   "q": "How long will a CO2 laser last?",
+   "a": "The glass tube is the consumable part, and ratings such as 8000 hours assume steady cooling and moderate power. Real life is often shorter on hot, heavily used machines. Frames, rails and electronics usually last longer. A chiller, as on the Maker 90W, helps tube life."
+  },
+  {
+   "q": "Is the maximum acrylic thickness claim accurate?",
+   "a": "Treat it as a ceiling, not a typical result. A 45W tube may technically penetrate 10mm sheet, but the edge will taper and the speed will be painfully slow. Clean polished results come at about half the claimed thickness. Buy for the thickness you use daily."
+  },
+  {
+   "q": "Is laser cutting acrylic safe indoors?",
+   "a": "Only with proper ventilation. Burning acrylic produces fumes that must be vented outdoors, and the beam is invisible, so keep the lid closed and wear rated eyewear for any open frame work. Never cut PVC or vinyl, because it releases corrosive chlorine gas that harms the machine and you."
+  },
+  {
+   "q": "Should I buy cast or extruded acrylic?",
+   "a": "Cast acrylic engraves with a frosted white finish and cuts cleanly, so it suits signs and displays. Extruded sheet is cheaper and cuts with a polished edge, but engraving looks less contrasty and it can melt more. Choose cast when engraving matters. Choose extruded for plain cutouts."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41Km2kIFvYL._SL500_.jpg"
+}

@@ -1095,3 +1095,12 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - data/guides.ts hit TS2590 ("union type too complex") at ~4,146 entries: split into guidesPart1 + guidesPart2, exported as one array. register-new-guides.mjs still appends to the last array (lastIndexOf "\n];"). If TS2590 returns, add a guidesPart3 the same way.
 - Review items: laser welder siblings share some listings (distinct #1 each); propane foggers 3 products; air-fryer-lid multi-cookers 4 (Ninja Combi is a steam cooker); writer B used one node rewrite on the quiet airbrush spec.
 - Checks: audit ok, repeat 0 fails, no 【, neardup 0, tsc 0, build ok.
+
+## Rounds 82 + 83 (2026-12-10): 203 guides via Messages API (3 parallel Sonnet processes)
+- Written by scripts/clone/api-writer.mjs (new): calls the Messages API directly with the user's API key so the run bills API credits, not the Claude Code subscription (promo credits do not apply to Claude Code). System prompt = lean brief (cached), input = compact.json, up to 3 automatic fix turns from finish.mjs output, resumes from saved specs.
+- Round 82: 113 invented topics (Clarity hub spokes: hot chocolate, CO2 lasers, fog machines, wall heaters, recirculation pumps, misting fans, 3D printers; plus e-mobility, music, personal care, heated wearables, fitness). 12 coordinator skips (r82.skip.txt). Round 83: 109 topics (outdoor power, pumps, HVAC, appliances, commercial kitchen, office printers, shop/HVAC tools, marine/RV, pool, pet, farm). 1 coordinator skip.
+- API writer skips (scripts/clone/skip-api.txt): cordless-metal-cutting-circular-saws, large-delta-3d-printers, grain-dryers, trash-compactors-built-in, popsicle-machines, pool-sand-filters.
+- Word range: user OK'd guides above 3,800 (2026-12-10); selfcheck.mjs now accepts 3,000 to 5,000.
+- New scripts/clone/fix-table-rows.mjs: converts object-shaped howToChoose table rows to string arrays (one API spec broke tsc).
+- Review items: no web research; hub back-links not run for these rounds (relatedGuides fall back to auto related).
+- Checks: audit ok, repeat 0 fails, no 【, neardup 0, tsc 0, build ok.
