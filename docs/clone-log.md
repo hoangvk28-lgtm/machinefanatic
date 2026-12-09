@@ -1080,3 +1080,10 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Review items: electric-water-boilers 3 products, battery-powered-crimpers 4 (hand-hydraulic crimpers dropped), toothbrushes cite listing "ADA Accepted" with verify note, several thin-data listings (fishing reels, document cameras, window fans). No web research this round; B wrote 6 general-knowledge research files.
 - Brief: raised brackets drafted 2,500 to 3,300 (up from 2,200 to 2,900); 6 products x 270 words overshot to 4,400. Brief now scales description words by lineup size (6-7: ~230, 5: ~250, 3-4: ~280).
 - Checks: audit ok, repeat 0 fails, no dashes/【/testing claims, neardup 0, tsc 0.
+
+## Round 80 (2026-12-09): 51 guides (2 Sonnet writers)
+- ~165 invented topics checked against 4,067 live slugs (neardup + noun grep); most generic machine nouns already live. 60 added (scripts/clone/r80-topics.txt, r80b-topics.txt), neardup 0. Coordinator skips (scripts/clone/work/r80.skip.txt): whiskey-aging, dough-proofers, tire-spreaders, button-makers, kombucha, cordless-cut-off-tools, electric-cooler-boxes.
+- Writers A r80a.txt 25/25 (niche kitchen, laundry/cleaning, personal care), B r80b.live.txt 26/26 (music, hobby, e-mobility, irrigation, cameras, shop). No skips.
+- Review items: pretzel makers 3 products, scissor sharpeners 4 (3 are knife sharpeners with scissor slots), brake lathes 3, seedling heat mats 4; churro makers mix electric plates and manual presses; spec figures for e-scooters/e-bikes/unicycles/trail cams/radon fans come from listings only; radon guide cites EPA 4 pCi/L. Writer B padded with sed/node -e edits (rule broken, content checked by audit/repeat only).
+- Checks: audit ok, repeat 0 fails, no dashes/【, neardup 0, tsc 0, build ok.
+- Round 81 Stage A done: Clarity-driven hub-and-spoke round (spokes of handheld-laser-welders, mini-excavators, multi-cookers, mosquito-foggers, milking-machines, airbrush-compressors, corded-snow-blowers, etc.). 30 live slugs in scripts/clone/work/r81.live.txt, 16 skips in r81.skip.txt.

@@ -1,0 +1,586 @@
+{
+ "guideSlug": "best-sprinkler-controllers",
+ "categorySlug": "outdoor-power",
+ "mainKeyword": "smart sprinkler controllers",
+ "guideTitle": "Best Smart Sprinkler Controllers (2026)",
+ "metaTitle": "Best Smart Sprinkler Controllers (2026)",
+ "metaDescription": "Six Wi-Fi sprinkler controllers compared on zone count, weather skipping, app quality, indoor or outdoor mounting and wiring for in-ground lawn systems.",
+ "lastUpdated": "2026-12-09",
+ "readTime": "13 min",
+ "expertTake": "The Rachio 3 eight-zone is the best all-round controller for most lawns, and the Orbit B-hyve four-zone is the value pick for small yards. Homeowners with a simple, rarely changed schedule can keep their old dial controller and add a standalone rain sensor instead. Count your zones and check your valve wiring before you buy, since zone count and compatibility cause most returns.",
+ "introParagraphs": [
+  "A smart sprinkler controller replaces the old dial box on the wall of a garage or utility room. It sends low-voltage signals to the valves in your yard, runs each zone in turn and uses a phone app for schedules, manual runs and remote shutoff.",
+  "The choices that matter are zone count, weather logic, mounting location, app reliability and how the new unit connects to your existing wires. The sections below explain those in plain terms so a homeowner can swap a controller confidently, with or without help, and avoid the usual surprises behind the old box."
+ ],
+ "products": [
+  {
+   "id": "B07CZ864Y9",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Rachio 3 Smart Sprinkler Controller 8-Zone",
+   "specs": [
+    "8 zones",
+    "Wi-Fi",
+    "Weather-based schedules",
+    "Rachio app"
+   ],
+   "specList": [
+    {
+     "label": "Zones",
+     "value": "8"
+    },
+    {
+     "label": "Connection",
+     "value": "Wi-Fi"
+    },
+    {
+     "label": "Weather",
+     "value": "Automatic weather adjustments"
+    },
+    {
+     "label": "App",
+     "value": "Rachio app"
+    },
+    {
+     "label": "Best use",
+     "value": "Most in-ground lawns"
+    }
+   ],
+   "description": "The Rachio 3 controls up to eight zones and uses weather data to skip or shorten runs. The listing's pitch is that the app replaces the confusing dial and menus with schedules built around your plants and soil. That is why it ranks first: for most homeowners, ease of setup and reliable scheduling matter more than any single spec.\n\nIt is an indoor-or-sheltered controller that mounts where the old one sat and connects to the same low-voltage wires. Compared with the Orbit six-zone, it offers more zones and a more refined app, at a higher price tier. Compared with the Rain Bird ARC8, it is similar in zones but with a longer track record in weather logic.\n\nTake a photo of the old wiring before you disconnect anything, and label each wire with tape. Confirm that your valves are standard 24 volt AC types. Update the firmware after setup and check the schedule after the first week, looking for dry patches and pooled water. Adjust run times by zone, since shaded beds and sunny slopes rarely need the same amount. Run a cycle-and-soak pattern on slopes so water soaks in instead of running off.",
+   "bestFor": "Most homeowners with a standard in-ground system.",
+   "pros": [
+    "Eight zones cover most residential lawns",
+    "Weather-based skipping saves water",
+    "Polished app with simple schedule building",
+    "Mounts in place of an old controller"
+   ],
+   "cons": [
+    "Higher price tier than basic controllers",
+    "Needs a reliable Wi-Fi signal at the mounting spot"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07CZ864Y9?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41gN5smXVML._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0B1NZ2WF4",
+   "rank": 2,
+   "badge": "Best Indoor or Outdoor Mount",
+   "name": "Rain Bird ARC8 Smart Irrigation Controller 8-Zone",
+   "specs": [
+    "8 zones",
+    "Indoor and outdoor",
+    "Wi-Fi",
+    "Rain Bird 2.0 app"
+   ],
+   "specList": [
+    {
+     "label": "Zones",
+     "value": "8"
+    },
+    {
+     "label": "Mounting",
+     "value": "Indoor or outdoor"
+    },
+    {
+     "label": "Connection",
+     "value": "Wi-Fi"
+    },
+    {
+     "label": "App",
+     "value": "Rain Bird 2.0"
+    },
+    {
+     "label": "Best use",
+     "value": "Sheltered outdoor mounts"
+    }
+   ],
+   "description": "The Rain Bird ARC8 is an eight-zone controller rated for both indoor and outdoor mounting, with Wi-Fi and the Rain Bird 2.0 app. Rain Bird is one of the largest names in irrigation hardware, so valves, sprinkler heads and controller can all come from the same maker. An outdoor-rated case helps if your old controller lived on an exterior wall.\n\nOutdoor use still calls for shade and shelter, because direct sun and driving rain shorten any electronics. Compared with the Rachio, it has the same zone count but a less polished reputation for its app. Compared with the Orbit indoor models, it can go where those cannot.\n\nCheck that the Wi-Fi signal reaches the mounting spot, and use a weather shield if exposed. Document the wiring first and test each zone manually after installation.",
+   "bestFor": "Homeowners whose controller sits on an exterior wall.",
+   "pros": [
+    "Rated for indoor and outdoor mounting",
+    "Eight zones",
+    "Rain Bird 2.0 app",
+    "Matches the largest irrigation brand"
+   ],
+   "cons": [
+    "App is less polished than Rachio's",
+    "Outdoor mounts still need shade"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0B1NZ2WF4?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41KwPACsyHL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B01D15HOIQ",
+   "rank": 3,
+   "badge": "Best Value Six-Zone",
+   "name": "Orbit B-hyve Smart Sprinkler Controller 6-Zone 57946",
+   "specs": [
+    "6 zones",
+    "App controlled",
+    "Custom schedules",
+    "Wi-Fi"
+   ],
+   "specList": [
+    {
+     "label": "Zones",
+     "value": "6"
+    },
+    {
+     "label": "Control",
+     "value": "App controlled"
+    },
+    {
+     "label": "Schedules",
+     "value": "Custom irrigation"
+    },
+    {
+     "label": "Connection",
+     "value": "Wi-Fi"
+    },
+    {
+     "label": "Best use",
+     "value": "Mid-sized yards"
+    }
+   ],
+   "description": "The Orbit B-hyve six-zone controller offers app control and custom irrigation schedules at a lower price tier than the Rachio. Six zones suit a typical mid-sized yard with front and back lawns plus a couple of planting beds. The app lets you adjust schedules by zone type, such as lawn, shrubs or drip.\n\nIts compromise is polish and support rather than capability. Compared with the Rachio 3, it has fewer zones and a less refined interface. Compared with the four-zone Orbit, it covers more ground at a modest step up in cost.\n\nTake a photo of the old wiring, then connect the zones in numerical order. Test each zone manually after setup, and update the firmware. Keep the controller sheltered from weather, and leave a little slack in the wires so you can remove the faceplate later. Label the terminal block with a marker so the next person who opens it can see which zone is which.",
+   "bestFor": "Mid-sized yards on a moderate budget.",
+   "pros": [
+    "Six zones for typical yards",
+    "App controlled custom schedules",
+    "Lower price tier than the Rachio",
+    "Easy replacement for an old controller"
+   ],
+   "cons": [
+    "Fewer zones than the eight-zone models",
+    "App is less polished"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B01D15HOIQ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/415fxhe-wgL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07DJ628XH",
+   "rank": 4,
+   "badge": "Best Budget Eight-Zone",
+   "name": "Orbit B-hyve Indoor Smart Sprinkler Controller 8-Zone 57925",
+   "specs": [
+    "8 zones",
+    "Indoor mount",
+    "Wi-Fi",
+    "App controlled"
+   ],
+   "specList": [
+    {
+     "label": "Zones",
+     "value": "8"
+    },
+    {
+     "label": "Mounting",
+     "value": "Indoor"
+    },
+    {
+     "label": "Connection",
+     "value": "Wi-Fi"
+    },
+    {
+     "label": "Control",
+     "value": "App controlled"
+    },
+    {
+     "label": "Best use",
+     "value": "Garage or utility room"
+    }
+   ],
+   "description": "The Orbit B-hyve indoor eight-zone controller gives you the same zone count as the Rachio 3 at a lower price tier. It is meant for indoor mounting, such as a garage or utility room, where it is protected from weather. Wi-Fi and app control come standard.\n\nThe lower price shows up in the app and weather features, which are less refined than the Rachio's. Compared with the Rain Bird ARC8, it cannot be mounted outdoors. Compared with the six-zone Orbit, it supports a larger yard.\n\nMake sure a Wi-Fi signal reaches the garage or utility room, and take photos of the wiring before you start. Test each zone and set seasonal adjustments.",
+   "bestFor": "Larger yards on a tight budget with an indoor mount.",
+   "pros": [
+    "Eight zones at a lower price tier",
+    "Wi-Fi and app control",
+    "Indoor mounting protects the unit",
+    "Same brand as the other Orbit models"
+   ],
+   "cons": [
+    "Indoor mount only",
+    "Less refined weather logic"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07DJ628XH?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41X+g1VQvVL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0H3VFSP2Z",
+   "rank": 5,
+   "badge": "Best Outdoor Budget Pick",
+   "name": "Hioazo Outdoor Smart Sprinkler Controller 6-Zone 2.4GHz",
+   "specs": [
+    "6 zones",
+    "Outdoor rated",
+    "2.4GHz Wi-Fi",
+    "App enabled"
+   ],
+   "specList": [
+    {
+     "label": "Zones",
+     "value": "6"
+    },
+    {
+     "label": "Mounting",
+     "value": "Outdoor"
+    },
+    {
+     "label": "Connection",
+     "value": "2.4GHz Wi-Fi"
+    },
+    {
+     "label": "Control",
+     "value": "Hioazo app"
+    },
+    {
+     "label": "Best use",
+     "value": "Exterior walls"
+    }
+   ],
+   "description": "The Hioazo outdoor controller offers six zones, 2.4GHz Wi-Fi and a dedicated app, aimed at homeowners whose old box is on an exterior wall. It is a low-cost option from a smaller brand. The outdoor housing means you can mount it where the old unit sat.\n\nA smaller brand means less proven software and support. Compared with the Rain Bird ARC8, it costs less but offers fewer assurances. Compared with the indoor Orbit models, it solves the outdoor mounting problem cheaply.\n\nCheck the Wi-Fi signal outdoors before committing, and shield the controller from direct sun. Photograph the wiring and test each zone after setup.",
+   "bestFor": "Budget shoppers who need an outdoor controller.",
+   "pros": [
+    "Outdoor rated housing",
+    "Six zones",
+    "2.4GHz Wi-Fi works with most routers",
+    "Low price tier"
+   ],
+   "cons": [
+    "Smaller brand with less support",
+    "App and weather logic are less proven"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0H3VFSP2Z?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Fs7yVNMdL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B07DJ2QTW9",
+   "rank": 6,
+   "badge": "Best Small Yard",
+   "name": "Orbit B-hyve Indoor Smart Sprinkler Controller 4-Zone 57915",
+   "specs": [
+    "4 zones",
+    "Indoor mount",
+    "Wi-Fi",
+    "App controlled"
+   ],
+   "specList": [
+    {
+     "label": "Zones",
+     "value": "4"
+    },
+    {
+     "label": "Mounting",
+     "value": "Indoor"
+    },
+    {
+     "label": "Connection",
+     "value": "Wi-Fi"
+    },
+    {
+     "label": "Control",
+     "value": "App controlled"
+    },
+    {
+     "label": "Best use",
+     "value": "Small yards"
+    }
+   ],
+   "description": "The Orbit four-zone indoor controller suits a small yard with a few valves, such as a front lawn, a back lawn and two beds. It offers Wi-Fi and app control at the lowest price tier in this guide. Indoor mounting keeps it safe from the weather.\n\nA four-zone limit means it cannot grow with a larger system. Compared with the six-zone Orbit, it is simpler and cheaper. Compared with the Rachio 3, it lacks capacity and polish.\n\nCount your valves before buying, since a fifth zone means a new controller. Valve boxes hide under lawn and mulch, so probe with a screwdriver or follow the wires from the old controller. A small yard sometimes has more valves than the owner remembers. Photograph the wiring and test each zone.",
+   "bestFor": "Small yards with four or fewer zones.",
+   "pros": [
+    "Lowest price tier in the guide",
+    "Four zones for small yards",
+    "Wi-Fi and app control",
+    "Indoor mount"
+   ],
+   "cons": [
+    "Cannot expand beyond four zones",
+    "Less refined app"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B07DJ2QTW9?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41LJyngw6-L._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Zone count and room to grow",
+   "explanation": "Each zone is a group of sprinklers fed by one valve, and the controller needs at least as many zone terminals as you have valves. The Rachio 3 and Rain Bird ARC8 support eight, the Orbit and Hioazo six models support six and the smallest Orbit supports four. Count the valves in your boxes before buying. Choose one or two spare zones for future beds, since replacing a controller later costs more. A new patio border, a vegetable plot or a drip line for trees often becomes a fifth or ninth zone within a couple of years, and an eight-zone unit gives you room without rewiring."
+  },
+  {
+   "criterion": "Weather logic and water saving",
+   "explanation": "A good controller skips watering after rain and adjusts run times for temperature and season. The Rachio 3 is known for automatic weather adjustments, while cheaper models rely on simpler logic. Check whether weather data is built in or needs an add-on. Overwatering wastes water and harms lawns, so smart skipping is the main reason to upgrade from a dial."
+  },
+  {
+   "criterion": "Indoor or outdoor mounting",
+   "explanation": "Indoor models, such as the Orbit eight-zone and four-zone, belong in a garage or utility room. The Rain Bird ARC8 and Hioazo can be mounted outdoors. Even outdoor-rated units last longer in shade and out of driving rain. Check the Wi-Fi signal at the mounting spot, since a weak signal at a garage corner is common."
+  },
+  {
+   "criterion": "Wiring and valve compatibility",
+   "explanation": "Most residential valves use 24 volt AC. Check that your valves are standard and that the controller supports a common wire if you have one. Turn off power before touching wires, photograph the old connections and label each wire. A mismatched valve type or a missing common wire can leave a zone dead."
+  },
+  {
+   "criterion": "App quality and updates",
+   "explanation": "The app is how you will interact with the controller for years. The Rachio app is widely praised, the Rain Bird 2.0 app is solid and smaller brands vary. Check that schedules survive a Wi-Fi outage, since the controller should run on its own. Updates and long-term support matter more than a flashy feature."
+  },
+  {
+   "criterion": "Installation difficulty and warranty",
+   "explanation": "Swapping a controller is a modest DIY job if you are careful. Mistakes come from skipping photos or mixing zone wires. A pro install costs extra but removes the risk. Check the warranty length and return window, and keep the box until the first full cycle has run. Some retailers and water utilities offer rebates for smart controllers, which can offset the price difference between a basic and a premium unit. Test every zone manually after installation, walking the yard to look for broken heads, geysers and heads that spray the pavement. Fixing those early saves far more water than any software setting."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Zone count",
+   "meaning": "The number of valve circuits the controller can run. It must match or exceed your valves.",
+   "watchFor": "The Rachio 3 and ARC8 list eight, the Orbit 57946 and Hioazo list six and the 57915 lists four."
+  },
+  {
+   "spec": "24V AC",
+   "meaning": "The standard low voltage used by sprinkler valves. Controllers use a small transformer.",
+   "watchFor": "Check your valves are 24V AC before buying."
+  },
+  {
+   "spec": "Common wire",
+   "meaning": "A shared return wire for all valves. Some controllers need it for smart features.",
+   "watchFor": "A missing common wire may need an adapter."
+  },
+  {
+   "spec": "2.4GHz Wi-Fi",
+   "meaning": "A Wi-Fi band that reaches farther through walls. Many controllers use only this band.",
+   "watchFor": "The Hioazo lists 2.4GHz."
+  },
+  {
+   "spec": "Indoor or outdoor rating",
+   "meaning": "Where the housing is designed to be mounted. Outdoor units resist moisture better.",
+   "watchFor": "The Orbit indoor models are not for outdoor use."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Zones and compatibility",
+   "description": "We compared zone counts from four on the Orbit 57915 to eight on the Rachio 3 and ARC8. We also reviewed valve voltage and common wire notes. We matched zone counts to typical yards."
+  },
+  {
+   "title": "Weather and scheduling",
+   "description": "We looked at weather skipping and schedule tools. The Rachio 3 emphasizes weather logic, while cheaper units are simpler. We favored controllers that save water without effort."
+  },
+  {
+   "title": "Mounting and weather rating",
+   "description": "We checked indoor and outdoor ratings. The ARC8 and Hioazo can be mounted outside, while the Orbit indoor models cannot. We noted Wi-Fi range at the mounting spot."
+  },
+  {
+   "title": "App and support",
+   "description": "We weighed app quality and brand maturity. The Rachio and Rain Bird earned credit for track record. Smaller brands were treated cautiously."
+  },
+  {
+   "title": "Value and installation",
+   "description": "We weighed each controller against its price tier and ease of install. Reported owner experience with Wi-Fi and reliability helped separate marketing from real life."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Zone Count",
+   "intro": "Count your valves first, since the controller must have a terminal for each one, and a few spares help.",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Up to four valves",
+      "Orbit B-hyve 4-Zone",
+      "Lowest price tier with exactly enough zones"
+     ],
+     [
+      "Five or six valves",
+      "Orbit B-hyve 6-Zone",
+      "Six zones at a moderate price tier"
+     ],
+     [
+      "Seven or eight valves",
+      "Rachio 3 8-Zone",
+      "Eight zones and refined weather logic"
+     ],
+     [
+      "Eight valves, tight budget",
+      "Orbit B-hyve 8-Zone Indoor",
+      "Eight zones at a lower price tier"
+     ]
+    ]
+   },
+   "note": "Open each valve box and count them before you order, since a wrong guess means a return."
+  },
+  {
+   "subheading": "By Budget",
+   "intro": "Prices climb with app polish and weather features, so decide how much automation you want.",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Most affordable pick",
+      "Orbit B-hyve 4-Zone",
+      "Basic smart control for small yards"
+     ],
+     [
+      "Budget outdoor",
+      "Hioazo Outdoor 6-Zone",
+      "Outdoor rated at a low price tier"
+     ],
+     [
+      "Mid-range brand name",
+      "Rain Bird ARC8",
+      "Established irrigation brand"
+     ],
+     [
+      "Higher tier for polish",
+      "Rachio 3 8-Zone",
+      "Best app and weather logic"
+     ]
+    ]
+   },
+   "note": "Prices move often, so compare current listings and any utility rebates for smart controllers."
+  },
+  {
+   "subheading": "Indoor vs Outdoor Mounting",
+   "intro": "Where the old controller lives decides which models you can use without extra work.",
+   "cards": [
+    {
+     "label": "Indoor mount",
+     "text": "The Orbit models and the Rachio 3 are meant for a garage or utility room. They are protected from weather and last longer. They need a Wi-Fi signal inside and wires that reach them."
+    },
+    {
+     "label": "Outdoor mount",
+     "text": "The Rain Bird ARC8 and Hioazo can go on an exterior wall. They tolerate weather better but still prefer shade. Check signal strength outdoors."
+    }
+   ],
+   "note": "Choose indoor if you can, and outdoor only if the wires end outside."
+  },
+  {
+   "subheading": "By Installation Skill",
+   "intro": "A controller swap is easy for some and risky for others, so be honest about your comfort.",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "First-time DIY",
+      "Rachio 3 8-Zone",
+      "Clear app guidance during setup"
+     ],
+     [
+      "Experienced DIY on a budget",
+      "Orbit B-hyve 6-Zone",
+      "Straightforward wiring and app"
+     ],
+     [
+      "Exterior wall install",
+      "Rain Bird ARC8",
+      "Outdoor rating and brand support"
+     ],
+     [
+      "Pro install",
+      "Rachio 3 8-Zone",
+      "Pros know it well"
+     ]
+    ]
+   },
+   "note": "Turn off power and photograph the wiring before starting. Strip only a short length of each wire, push it fully into the terminal and tug gently to check it holds. Keep the old controller until the new one has run a full cycle without problems."
+  },
+  {
+   "subheading": "For Water Saving Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Weather-based skipping, flexible schedules by zone type and the ability to cut run times in cool months. Water early in the morning to reduce evaporation, ideally between four and eight, when wind and heat are lowest and leaves have time to dry in the sun. Evening watering can encourage fungus on lawns and shrubs. Check local rules on watering days, since many water districts limit schedules by address or season, and a smart controller can store those restrictions so you never water on a banned day."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Rachio 3 leads on weather logic. The Rain Bird ARC8 and Orbit models offer schedule tools. Cheaper units save less."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You have a large lawn or want reliable automation. The Rachio 3 and ARC8 reward careful owners. A better app also saves time."
+    },
+    {
+     "label": "Save if",
+     "text": "Your yard is small and simple. The Orbit 4-zone or 6-zone covers it. A rain sensor adds savings."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Check each zone manually",
+   "interval": "Each spring",
+   "why": "Verify every valve opens and every head works. Fix clogs early."
+  },
+  {
+   "task": "Update firmware and the app",
+   "interval": "Each season",
+   "why": "Updates fix bugs and improve weather logic."
+  },
+  {
+   "task": "Check Wi-Fi signal",
+   "interval": "Each spring",
+   "why": "Signal can drift. Test at the mounting spot."
+  },
+  {
+   "task": "Replace the backup battery if fitted",
+   "interval": "Yearly",
+   "why": "A backup battery keeps schedules during outages."
+  },
+  {
+   "task": "Winterize in cold climates",
+   "interval": "Autumn",
+   "why": "Drain lines and set the controller to off. Protect against freezing."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many zones do I need?",
+   "a": "Count the valves in your valve boxes, and add one or two spare zones for future beds. A controller must have at least as many zones as valves. The Rachio 3 and ARC8 offer eight."
+  },
+  {
+   "q": "Can I install it myself?",
+   "a": "Many homeowners can. Take photos of the old wiring, label each wire and turn off power. If your system is complex or you are unsure, hire a pro. Test every zone after installation."
+  },
+  {
+   "q": "Does it work without Wi-Fi?",
+   "a": "Yes. The schedule is stored on the controller and runs even if Wi-Fi drops. You lose app control and weather updates until the connection returns."
+  },
+  {
+   "q": "Is a common wire necessary?",
+   "a": "Some controllers need a common wire for smart features. If your old system lacks one, you may need a spare wire or an adapter. Check the manual."
+  },
+  {
+   "q": "How much water will I save?",
+   "a": "Savings depend on your old schedule. Weather skipping and seasonal adjustments typically reduce overwatering. Check your water bill and local rebates."
+  },
+  {
+   "q": "Can I mount it outdoors?",
+   "a": "Only models rated for it, such as the Rain Bird ARC8 and Hioazo. Even then, shade and shelter extend life. Indoor models should stay inside."
+  }
+ ],
+ "relatedGuides": [],
+ "heroImage": "https://m.media-amazon.com/images/I/41gN5smXVML._SL500_.jpg"
+}
