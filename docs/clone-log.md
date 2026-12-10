@@ -1139,3 +1139,8 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Skips: best-mobile-column-lifts (coordinator: data is standing desks and signs), best-professional-chainsaws (writer: 1 real pro saw).
 - Review items: fireplace-blowers and commercial-bread-slicers have 3 products; best-water-heaters guideTitle is "Best Electric Water Heaters (2026)"; smart-thermostats, bread slicers and butcher band saws were padded to 3,000 words (least dense); writer B used one sed on the commercial-exhaust-fans spec; no web research this round (writer B wrote docs/research/home-hvac-r87.md from knowledge).
 - Checks: audit ok, repeat ok, no 【, no dashes, neardup 0, no near-total lineup overlap with published guides, tsc 0.
+
+## Round 88 (2026-12-10): 48 guides (2 Sonnet writers + 1 finishing writer)
+- List: scripts/clone/work/r88a.txt + r88b.txt (48 live). All 48 written, registered (dynamic + data/guides.ts), marked done. audit-guides ok, 0 `【`, neardup 0, tsc + build green.
+- Skips marked: best-diesel-marine-generators (parts, not generators), best-chainsaws-for-milling-lumber (mill attachments), best-electric-bread-slicers (2 real units), best-hybrid-table-saws (1 true hybrid).
+- Fix: stump-grinders-for-homeowners referenced an off-lineup PTO grinder (MechMaxx SG24) in a howToChoose row, expertTake and metaDescription; replaced with the towbar MechMaxx from the lineup.
