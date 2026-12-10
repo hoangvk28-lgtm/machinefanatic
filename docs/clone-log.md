@@ -1104,3 +1104,25 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - New scripts/clone/fix-table-rows.mjs: converts object-shaped howToChoose table rows to string arrays (one API spec broke tsc).
 - Review items: no web research; hub back-links not run for these rounds (relatedGuides fall back to auto related).
 - Checks: audit ok, repeat 0 fails, no 【, neardup 0, tsc 0, build ok.
+
+### Prefilter skips (2026-12-10)
+| Skipped slug | Reason |
+|---|---|
+| best-cordless-garden-augers-under-150 | prefilter: only 1 distinct items match price <= 150 after extra searches |
+| best-ice-augers-under-300 | prefilter: only 2 distinct items match price <= 300 after extra searches |
+| best-hot-chocolate-machines-under-100 | prefilter: only 2 distinct items match brand hot + price <= 100 after extra searches |
+| best-beer-brewing-machines-under-500 | prefilter: only 2 distinct items match price <= 500 after extra searches |
+| best-under-desk-bikes-under-150 | prefilter: only 0 distinct items match price <= 150 after extra searches |
+| best-cordless-rivet-guns-under-150 | prefilter: only 2 distinct items match price <= 150 after extra searches |
+
+### Prefilter skips (2026-12-10)
+| Skipped slug | Reason |
+|---|---|
+| best-rotary-tools-under-80 | prefilter: only 2 distinct items match price <= 80 after extra searches |
+
+## Rounds 84 + 85 + 86 (2026-12-10): 195 guides via Messages API (3 parallel Sonnet processes)
+- Round 84: 34 invented new-machine topics (drywall lifts, parts washers, vacuum formers, glass kilns, industrial/leather sewing, takoyaki makers, breast pumps...). ~100 brainstormed topics dropped as already published (neardup + noun grep).
+- Rounds 85-86: under-N budget push, 203 caps on published parents that had no cap. Dropped before Stage A as same intent as an existing bare-noun cap page (electric/compact/quiet/portable/mulching variants at the same cap, ~35 slugs).
+- Prefilter skips: 7. API writer skips (<3 real machines under cap): 25, marked skip. 2 r86 slugs that returned broken JSON were also marked skip.
+- Lineup check: 8 higher-cap siblings shipped identical lineups to a lower cap (wood chippers 300, sous vide 150, pressure cookers 150, cordless immersion blenders 150, infrared heaters 200, enclosed lasers 1000, truck winches 500, recumbent bikes 300): unregistered, files deleted, marked skip.
+- Checks: audit ok, no 【, neardup 0, tsc 0, build ok. No web research; hub back-links not run.

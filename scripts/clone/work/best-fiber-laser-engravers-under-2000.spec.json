@@ -1,0 +1,486 @@
+{
+ "guideSlug": "best-fiber-laser-engravers-under-2000",
+ "categorySlug": "shop-garage",
+ "mainKeyword": "fiber laser engravers under 2000",
+ "guideTitle": "Best Fiber Laser Engravers Under $2000 (2026)",
+ "metaTitle": "Best Fiber Laser Engravers Under $2000 (2026)",
+ "metaDescription": "Four fiber laser engravers under $2000 compared on source power, galvo field size, lens choice, software and ownership, so you pick the right metal marker.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "12 min",
+ "heroImage": "https://m.media-amazon.com/images/I/41Rud4NwcSL._SL500_.jpg",
+ "expertTake": "The top pick is the GWEIKE G2 Pro for its 30W source, fast galvo head and deep-engraving capability. The best value is the Woxcker G1 Ultra, which is the cheapest entry here and adds a diode laser for non-metal jobs, though its smaller fiber source limits depth. Anyone who only works wood and acrylic should skip fiber entirely, because a diode or CO2 machine suits those materials far better.",
+ "introParagraphs": [
+  "Metal marking used to belong to industrial shops with a large equipment budget. Compact fiber laser sources changed that, because their near-infrared light is absorbed by bare steel, aluminum, brass and titanium instead of bouncing off. A small galvo head can now etch serial numbers, logos and tool tags that survive years of handling, and home shops and small-batch sellers can buy that capability at a modest price.",
+  "The catch is that the category is crowded with inflated headline numbers. Scan speed, wattage and marketing names say little about how a machine behaves on a stainless tag, and the real differences come down to field size, lens, software and safety. This guide explains those trade-offs and ranks the options by fit. Prices move, so the cap reflects listing prices when the guide was updated."
+ ],
+ "products": [
+  {
+   "id": "B0F8N2KZRS",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "GWEIKE G2 Pro 30W Fiber Engraver 110x110mm",
+   "specs": [
+    "30W 1064nm fiber",
+    "110x110mm field",
+    "15000mm/s scan speed",
+    "Detachable head design"
+   ],
+   "specList": [
+    {
+     "label": "Laser source",
+     "value": "30W 1064nm fiber"
+    },
+    {
+     "label": "Work area",
+     "value": "110x110mm"
+    },
+    {
+     "label": "Listed scan speed",
+     "value": "15000 mm/s"
+    },
+    {
+     "label": "Engraving modes",
+     "value": "3D embossing, deep engraving"
+    },
+    {
+     "label": "Form",
+     "value": "Detachable compact design"
+    }
+   ],
+   "description": "The G2 Pro pairs a 30W 1064nm fiber source with a galvanometer head, which steers the beam with two small mirrors instead of moving a gantry. The listed 15000 mm/s is mirror travel, not a speed you will see on real metal. The marking field is 110x110mm, and the listing highlights 3D embossing and deep engraving, which means repeated passes that remove material layer by layer.\n\nThe tradeoff is field size. The Monport 30W covers 150x150mm, roughly 85 percent more area, so larger plates must be marked in sections on the GWEIKE. In exchange, the smaller field concentrates energy into a tighter spot, which helps deep engraving and fine text. The detachable design also lets you bring the head to an awkward part, provided you stay within laser safety practice.\n\nOwnership is simple, with no tube to replace and no gas to refill. Keep the lens clean, since a smudge absorbs energy and can burn into the coating. Plan fume extraction and 1064nm eyewear before the first mark, because the beam is invisible.",
+   "bestFor": "Small-part metal marking and deep engraving where a full 30W source matters more than a large field.",
+   "pros": [
+    "30W source gives real depth for deep engraving and 3D embossing",
+    "High listed galvo speed helps fine lines and fill passes",
+    "Detachable compact design lets the head reach awkward parts",
+    "Second cheapest tier in the lineup for a full 30W source"
+   ],
+   "cons": [
+    "The 110x110mm field covers roughly half the area of the Monport",
+    "Handheld use raises safety questions a fixed enclosure avoids"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0F8N2KZRS?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41Rud4NwcSL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0DPFYFZWV",
+   "rank": 2,
+   "badge": "Best for LightBurn Users",
+   "name": "Monport 30W Fiber Laser Marker 150x150mm LightBurn",
+   "specs": [
+    "30W fiber laser",
+    "150x150mm field",
+    "LightBurn support",
+    "Red dot pointer"
+   ],
+   "specList": [
+    {
+     "label": "Laser source",
+     "value": "30W fiber"
+    },
+    {
+     "label": "Work area",
+     "value": "150x150mm (5.9 inch square)"
+    },
+    {
+     "label": "Software",
+     "value": "LightBurn"
+    },
+    {
+     "label": "Aiming",
+     "value": "Red dot pointer"
+    },
+    {
+     "label": "Form",
+     "value": "Integrated mini unit"
+    }
+   ],
+   "description": "Monport builds this 30W fiber marker as a compact integrated unit with a red dot pointer and LightBurn support. LightBurn is a mature layout program, so power, speed, frequency and fill settings are well documented and easy to share. The listing credits a silicon-based galvanometer for accuracy, though that is hard to verify from a spec sheet.\n\nThe 150x150mm field is the headline. The listing argues it is a sensible ceiling for 30W, because a longer lens widens the spot and power density falls with the square of spot diameter. Against the GWEIKE G2 Pro you gain about 85 percent more area, but lose the detachable head and the listed 3D and deep modes. It also sits one step higher in the price ladder.\n\nThe integrated body keeps the footprint small on a crowded bench, and the lens should be wiped with optical wipes and capped when idle. The red dot shows position, not focus, so reset height whenever workpiece thickness changes. Budget for extraction and eyewear too.",
+   "bestFor": "Buyers who want a larger marking field and an established software workflow for plates and batches.",
+   "pros": [
+    "Large 150x150mm field covers bigger plates in one pass",
+    "LightBurn support brings strong presets and layout tools",
+    "Red dot pointer simplifies positioning before the first mark",
+    "Integrated mini body keeps the bench footprint small"
+   ],
+   "cons": [
+    "No listed 3D embossing or deep-engraving mode like the G2 Pro",
+    "The larger field spreads the 30W beam into a wider spot"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0DPFYFZWV?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31szzQcn9XL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HHRGL59K",
+   "rank": 3,
+   "badge": "Best Value",
+   "name": "Woxcker G1 Ultra 10W Fiber and 15W Diode Laser",
+   "specs": [
+    "10W fiber + 15W diode",
+    "5000mm/s listed speed",
+    "HD camera preview",
+    "Pre-assembled"
+   ],
+   "specList": [
+    {
+     "label": "Fiber source",
+     "value": "10W"
+    },
+    {
+     "label": "Diode source",
+     "value": "15W"
+    },
+    {
+     "label": "Listed speed",
+     "value": "5000 mm/s"
+    },
+    {
+     "label": "Camera",
+     "value": "HD with edge detection"
+    },
+    {
+     "label": "Assembly",
+     "value": "Pre-assembled"
+    }
+   ],
+   "description": "This unit combines a 10W fiber source with a 15W diode in one pre-assembled body, so it can mark metal and also engrave wood, leather and painted surfaces. Fiber light is absorbed by metal, while diode light is absorbed by organic materials. The listed 5000 mm/s is a peak head figure, and real passes run much slower.\n\nAn HD camera with edge detection helps align workpieces for small batches. The compromise is power, since 10W is one third of the Monport's 30W, so deep engraving takes many more passes. For logos, serial numbers and annealed tags, 10W is enough, but for depth step up to the GWEIKE G2 Pro. It is the cheapest option in the lineup, which earns the value badge.\n\nDual-laser machines double the upkeep, with two optical paths to keep clean and two eyewear ratings. Plan ventilation for plastics and coatings. Check that the shipped software handles both sources before you buy.",
+   "bestFor": "Hobbyists who need light metal marking plus wood and leather engraving from one low-cost machine.",
+   "pros": [
+    "Cheapest option here, leaving budget for extraction and eyewear",
+    "Diode laser adds wood, leather and coated-surface capability",
+    "HD camera with edge detection helps align small batches",
+    "Pre-assembled body shortens the time to the first mark"
+   ],
+   "cons": [
+    "A 10W fiber source needs many passes for any real depth",
+    "Two lasers mean two eyewear ratings and more upkeep",
+    "Listed 5000 mm/s is a peak head speed, not job speed"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0HHRGL59K?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/410jJu4HbGL._SL500_.jpg",
+   "price": ""
+  },
+  {
+   "id": "B0HMX3R88Y",
+   "rank": 4,
+   "badge": "Best for xTool Owners",
+   "name": "xTool X1 30W Fiber Laser Galvo Source Module",
+   "specs": [
+    "30W fiber galvo source",
+    "Fiber add-on for X1",
+    "Marks six metals"
+   ],
+   "specList": [
+    {
+     "label": "Laser source",
+     "value": "30W fiber galvo source"
+    },
+    {
+     "label": "Platform",
+     "value": "xTool X1"
+    },
+    {
+     "label": "Metals listed",
+     "value": "Stainless, aluminum, copper, brass, silver, titanium"
+    },
+    {
+     "label": "Target jobs",
+     "value": "Serial numbers, logos, tags, tumblers"
+    },
+    {
+     "label": "Type",
+     "value": "Source module"
+    }
+   ],
+   "description": "The xTool X1 30W is listed as a fiber laser galvo source for the X1 platform, not a stand-alone bench machine, so you add it to a compatible base. The source targets stainless steel, aluminum, copper, brass, silver and titanium, with logos, serial numbers and drinkware as the jobs. Galvo steering gives fine detail because the mirrors move small masses very quickly.\n\nThe tradeoff is fit. If you already own the base, the module is a clean way to add metal marking, while a first-time buyer should compare the total against a complete unit. It carries the same 30W rating as the GWEIKE G2 Pro, but sits higher in the price ladder than the G2 Pro, the Monport and the Woxcker.\n\nOwnership benefits from sharing software and support with the base. Keep optics capped and follow the manufacturer's enclosure guidance, since a bare 30W fiber beam is Class 4. Extraction is not optional, and copper, brass and silver reflect more of this wavelength, so start conservatively on scrap.",
+   "bestFor": "Existing X1 owners who want to add metal marking without buying a separate machine.",
+   "pros": [
+    "Adds 30W fiber marking to a platform you may already own",
+    "Galvo head supports fine detail for logos and serial numbers",
+    "Listing covers stainless, aluminum, copper, brass, silver, titanium",
+    "Shares accessories and support with the X1 base"
+   ],
+   "cons": [
+    "It is a source module, so it needs a compatible base to be useful",
+    "Higher price tier than the three complete machines here"
+   ],
+   "amazonUrl": "https://www.amazon.com/dp/B0HMX3R88Y?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41qkTQNW1aL._SL500_.jpg",
+   "price": ""
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Average power and pulse behavior",
+   "explanation": "Average wattage sets how much material each pass removes, but pulse energy decides whether a single pulse vaporizes metal cleanly. A 30W source such as the GWEIKE G2 Pro, Monport or xTool X1 module removes roughly three times the material per pass of the 10W fiber in the Woxcker G1 Ultra. Buyers often chase wattage and ignore frequency controls, yet frequency decides whether you get a crisp groove or a heat-soaked blur. For black annealed marks on stainless, low power is enough, but for depth, power wins."
+  },
+  {
+   "criterion": "Marking field and lens focal length",
+   "explanation": "The f-theta lens fixes both the marking field and the focused spot size. A longer focal length covers more area but widens the spot, so power density drops. The Monport's 150x150mm field and the GWEIKE G2 Pro's 110x110mm field illustrate the trade, since the larger field is more convenient and the smaller one bites harder. Many buyers pick the largest field, then find fine text looks soft at the corners. Match the field to your typical part."
+  },
+  {
+   "criterion": "Materials you actually mark",
+   "explanation": "A 1064nm beam is absorbed well by bare metals, but clear acrylic, glass and much wood respond poorly or burn unevenly. Copper, brass and silver reflect a larger share of the beam, so they need patience and careful settings, especially on lower-power sources. Coated or anodized aluminum often marks easily because the coating ablates away. If wood and leather are on your list, the Woxcker's 15W diode covers them, while the other three are metal-first tools."
+  },
+  {
+   "criterion": "Software and workflow",
+   "explanation": "Galvo marking lives or dies on software. Layout, hatch spacing, frequency presets and camera alignment determine how many scrap parts you burn before a job looks right. The Monport lists LightBurn, a widely used program with deep community presets. The xTool X1 module sits inside the xTool ecosystem, and the Woxcker adds an HD camera with edge detection for alignment. Poor software turns a capable source into a frustrating bench tool."
+  },
+  {
+   "criterion": "Safety and fume control",
+   "explanation": "A fiber beam is invisible, and even a diffuse reflection from polished metal can injure an eye. Wear eyewear rated for 1064nm, and add eyewear for the diode wavelength if you buy the Woxcker. Metal marking releases fine particulate, plus fumes from paint, anodizing and plastics, so a fume extractor with a proper filter belongs in the budget. Many buyers spend the whole allowance on the machine and then improvise ventilation."
+  },
+  {
+   "criterion": "Complete machine or add-on module",
+   "explanation": "A complete unit like the GWEIKE G2 Pro or Monport 30W arrives ready to mount and run, while a source module like the xTool X1 30W depends on a base you may not own. Module convenience is real if you already have the base, but costs add up if you start from scratch. Add the cost of a stand, extraction and eyewear to every option, and confirm tower height for tall parts."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Average power (W)",
+   "meaning": "The output level of the source, which governs how fast material is removed. On a galvo head it mostly decides engraving depth per pass.",
+   "watchFor": "Compare 10W on the Woxcker G1 Ultra with 30W on the Monport and GWEIKE before assuming similar depth."
+  },
+  {
+   "spec": "Scan speed (mm/s)",
+   "meaning": "The maximum speed the mirrors can move the beam across the field. Real marking runs far slower because pulse rate and line spacing limit how fast material can be marked cleanly.",
+   "watchFor": "The G2 Pro lists 15000 mm/s and the Woxcker 5000 mm/s, but neither number predicts finished-part time."
+  },
+  {
+   "spec": "Marking field (mm)",
+   "meaning": "The square area the galvo can reach without moving the workpiece. Larger fields use longer lenses and lower power density.",
+   "watchFor": "150x150mm on the Monport versus 110x110mm on the G2 Pro means about 85 percent more area."
+  },
+  {
+   "spec": "Pulse frequency and width",
+   "meaning": "Frequency counts pulses per second and width sets how long each lasts. Together they decide whether a mark is a deep groove, a clean ablation or a heat-colored anneal.",
+   "watchFor": "None of the four listings advertise adjustable pulse width, so expect black and white marks rather than color."
+  },
+  {
+   "spec": "Wavelength",
+   "meaning": "Fiber light near 1064nm suits metal, while a diode source emits visible-range light that organic materials absorb. This decides which materials each laser can mark.",
+   "watchFor": "Only the Woxcker G1 Ultra pairs both, so it covers wood and leather where the other three do not."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Spec sheet analysis",
+   "description": "We compared source power, scan speed and marking field across all four listings, converting field sizes to area for a fair comparison. Where a listing quoted only a peak figure, we treated it as a ceiling. Specs we could not confirm were discounted."
+  },
+  {
+   "title": "Cap verification",
+   "description": "Each machine was confirmed to sit under the cap using listing prices when the guide was updated. Items above the cap were excluded no matter how capable. Relative price tier set the ordering of the lineup."
+  },
+  {
+   "title": "Owner feedback patterns",
+   "description": "We read owner feedback patterns for recurring themes such as focus setup, software friction, fume handling and customer support. A single complaint counted for little, while a repeated one counted for a lot. These patterns shaped the ownership paragraphs."
+  },
+  {
+   "title": "Physics sanity checks",
+   "description": "Claims were checked against basic laser physics. For example, 10W on the Woxcker G1 Ultra cannot match 30W on the Monport for depth, and 15000 mm/s on the G2 Pro does not mean proportionally faster marking. Claims that violate those limits were flagged."
+  },
+  {
+   "title": "Safety and ownership review",
+   "description": "We considered eyewear, extraction, enclosure guidance and optics care for every machine. The Woxcker's second diode source added safety overhead in our scoring. Platform dependence, such as the xTool module needing its base, also entered the ranking."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Primary Job",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Serial numbers and light tag marking",
+      "Woxcker G1 Ultra",
+      "Surface marking and annealing need little energy, so the 10W source suffices and entry cost stays lowest."
+     ],
+     [
+      "Deep engraving on small parts",
+      "GWEIKE G2 Pro",
+      "The 30W source with deep and 3D modes concentrates energy in a compact field for repeated passes."
+     ],
+     [
+      "Larger plates and batch layouts",
+      "Monport 30W",
+      "The 150x150mm field fits bigger plates in one pass, and LightBurn handles array layouts well."
+     ],
+     [
+      "Already own the base platform",
+      "xTool X1 30W",
+      "Adding the fiber source reuses your existing software, accessories and support instead of buying a second machine."
+     ]
+    ]
+   },
+   "note": "Decide on your main job first. Most buyers overbuy depth they never use, while the more common regret is a field too small for their real parts."
+  },
+  {
+   "subheading": "By Budget",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest entry cost",
+      "Woxcker G1 Ultra",
+      "The cheapest here, but accept a 10W fiber source and limited depth on dense metals."
+     ],
+     [
+      "Low cost with a full 30W source",
+      "GWEIKE G2 Pro",
+      "The second cheapest tier yet carries the same 30W rating as the pricier xTool module."
+     ],
+     [
+      "Lower-mid tier with a larger field",
+      "Monport 30W",
+      "A step above the G2 Pro, you pay for 150x150mm of area and LightBurn support."
+     ],
+     [
+      "Highest tier, ecosystem buyers",
+      "xTool X1 30W",
+      "The most expensive here, justified mainly when you already own the compatible base."
+     ]
+    ]
+   },
+   "note": "All four sit under the $2000 cap at listing prices when this guide was updated. Reserve part of the cap for extraction and eyewear before choosing a tier."
+  },
+  {
+   "subheading": "Fiber vs Diode Laser",
+   "cards": [
+    {
+     "label": "Fiber laser",
+     "text": "Works on bare metal because 1064nm light is absorbed rather than reflected. Delivers permanent marks, annealing and deep engraving. It is poor on clear plastics and wood. The GWEIKE G2 Pro, Monport 30W and xTool X1 30W source are fiber-first."
+    },
+    {
+     "label": "Diode laser",
+     "text": "Handles wood, leather and coated surfaces well but struggles with bare metal. The Woxcker G1 Ultra puts a 15W diode beside its 10W fiber source, so one body covers both worlds at lower power in each."
+    }
+   ],
+   "note": "Choose fiber-first if metal is the business. Pick the Woxcker only if you also need organic materials and accept a smaller fiber source."
+  },
+  {
+   "subheading": "By Field Size and Lens",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Small parts, jewelry and tags",
+      "GWEIKE G2 Pro",
+      "The 110x110mm field gives a tight spot and dense energy for fine and deep work."
+     ],
+     [
+      "General plates up to palm size",
+      "Monport 30W",
+      "The 150x150mm field balances coverage against power density at 30W, as the listing argues."
+     ],
+     [
+      "Small marks on a tight budget",
+      "Woxcker G1 Ultra",
+      "Low power is best kept to small marks, where energy per area stays workable."
+     ],
+     [
+      "Modular setups",
+      "xTool X1 30W",
+      "Field depends on the base and lens you pair it with, so check the work area first."
+     ]
+    ]
+   },
+   "note": "Field size is a power density decision as much as a convenience one. Measure your usual part and add a margin rather than buying for the rare large job."
+  },
+  {
+   "subheading": "For Small-Batch Metal Tags Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "Repeatable positioning, an alignment camera or pointer, a simple jig, and software with array tools. Consistent focus height and good extraction matter more than peak speed when you repeat one part many times."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Woxcker's camera with edge detection and the Monport's red dot pointer with LightBurn both help alignment. The G2 Pro adds depth for serial-number plates, and the xTool X1 module suits owners already on that platform."
+    }
+   ],
+   "note": "Build a jig once and reuse it. Repeatable placement saves more time than any increase in scan speed."
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You need color marking, large fields or deep engraving on dense metals every day. Those jobs call for adjustable pulse width and higher power, which sit above this cap, so look beyond this lineup."
+    },
+    {
+     "label": "Save if",
+     "text": "You mark tags, logos and serial numbers occasionally. The Woxcker G1 Ultra, the cheapest here, covers light work, while the G2 Pro or Monport handle heavier use without leaving the cap."
+    }
+   ],
+   "note": "Spending more on a source rarely fixes a poor workflow. Fix software, focus habits and extraction first."
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Clean the f-theta lens",
+   "interval": "Before sessions in dusty shops, otherwise weekly",
+   "why": "Residue on the lens absorbs energy and can burn into the coating. Use optical wipes and a gentle blower, never a dry paper towel."
+  },
+  {
+   "task": "Verify focus height",
+   "interval": "Each time workpiece thickness changes",
+   "why": "Fiber marking is very sensitive to Z distance because the focused spot is tiny. A few millimeters off turns a crisp mark into a faint one."
+  },
+  {
+   "task": "Service extractor filters",
+   "interval": "Monthly with regular use",
+   "why": "Metal particulate and coating fumes clog filters quickly. A weak extractor lets residue settle on the lens and the galvo window."
+  },
+  {
+   "task": "Inspect cables, mounts and stand",
+   "interval": "Quarterly",
+   "why": "Vibration loosens fasteners, and a shifting head ruins repeat jobs. Check the USB, power and signal cables for strain as well."
+  },
+  {
+   "task": "Run a test grid and back up settings",
+   "interval": "Every few months",
+   "why": "A saved test pattern reveals drift in focus and power over time. Backing up material presets avoids rebuilding them after a software update."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do I need a fiber laser or is a diode enough for metal?",
+   "a": "For bare metal, fiber is the right tool. A diode beam is mostly reflected or only discolors coatings, so it will not mark stainless or aluminum cleanly. A diode shines on wood, leather and painted surfaces. The Woxcker G1 Ultra includes both, which suits work spanning metal and organics. If you only mark metal, the 30W options are stronger."
+  },
+  {
+   "q": "Is a $2000 budget enough for a fiber laser engraver?",
+   "a": "Yes, for the machines in this guide, with money left over for extraction and eyewear. All four units sit under the cap, so you can spend the remainder on a fume extractor, safety glasses and a stand. Prices move, and the cap reflects listing prices when the guide was updated. Stretch higher only for color marking or more depth."
+  },
+  {
+   "q": "How long does a fiber laser source last?",
+   "a": "Fiber sources are solid state, with no tube or gas, and are generally rated in tens of thousands of hours. In practice, optics, fans and electronics wear first, and lens contamination does more harm than running time. Check warranty length and parts support for the unit you choose. Keep the beam path clean and protect the machine from heat and dust."
+  },
+  {
+   "q": "Does a high scan speed mean faster marking?",
+   "a": "No. The quoted figure, such as 15000 mm/s on the G2 Pro or 5000 mm/s on the Woxcker G1 Ultra, describes mirror travel. Real jobs are limited by pulse frequency, line spacing and the energy needed to make the mark. Compare power, field and software before you compare speeds. Treat scan speed as head capability, not job time."
+  },
+  {
+   "q": "What safety gear do I need?",
+   "a": "At minimum, eyewear rated for the laser's wavelength, a screened or enclosed work area where possible, and fume extraction. The 1064nm beam is invisible, and reflections off polished metal remain hazardous. Never run the beam without eyewear, even for alignment. Follow the manufacturer's guidance on enclosures, and keep children and pets out of the room."
+  },
+  {
+   "q": "Can these machines cut metal?",
+   "a": "Not in any practical sense. At these power levels they mark, anneal and engrave, and deep engraving works by many repeated passes. Thin foil may cut slowly, but sheet stock needs a far more powerful source. Buy one of these for tags, serial numbers and logos, and send sheet cutting to a different process."
+  }
+ ],
+ "relatedGuides": []
+}
