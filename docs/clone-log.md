@@ -1126,3 +1126,16 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Prefilter skips: 7. API writer skips (<3 real machines under cap): 25, marked skip. 2 r86 slugs that returned broken JSON were also marked skip.
 - Lineup check: 8 higher-cap siblings shipped identical lineups to a lower cap (wood chippers 300, sous vide 150, pressure cookers 150, cordless immersion blenders 150, infrared heaters 200, enclosed lasers 1000, truck winches 500, recumbent bikes 300): unregistered, files deleted, marked skip.
 - Checks: audit ok, no 【, neardup 0, tsc 0, build ok. No web research; hub back-links not run.
+
+### Prefilter skips (2026-12-10)
+| Skipped slug | Reason |
+|---|---|
+| best-printer-filament-under-30 | prefilter: only 0 distinct items match price <= 30 after extra searches |
+
+## Round 87 (2026-12-10): 48 guides from the competitor gap list (2 Sonnet writers)
+- New source: docs/research/competitor-serp-2026-12.md (SERP study of long-tail machine keywords; Bing/Yahoo block scripts, DDG rate-limits, so WebSearch was the proxy) and docs/rounds/competitor-topics-500.txt (500 machine slugs harvested from findingdulcinea, homegrail, inspectandtest, logsplitterlab, woodturningonline sitemaps, minus published/indexed/synonym duplicates).
+- Round 87 took the first 50 after a pass-2 eyeball (25 dropped as same intent or not a machine, e.g. pressure-washers-for-driveways = for-concrete, palm-routers = trim-routers, orange-juicers = citrus-juicers, brand drill pages; renamed jointer -> jointers, cement-mixers -> concrete-mixers; rv-generators = rv-generator replaced).
+- The 34 leftover todo gadget slugs (oven mitts, filaments, mops) were reset to todo and not written; best-printer-filament-under-30 skipped by prefilter.
+- Skips: best-mobile-column-lifts (coordinator: data is standing desks and signs), best-professional-chainsaws (writer: 1 real pro saw).
+- Review items: fireplace-blowers and commercial-bread-slicers have 3 products; best-water-heaters guideTitle is "Best Electric Water Heaters (2026)"; smart-thermostats, bread slicers and butcher band saws were padded to 3,000 words (least dense); writer B used one sed on the commercial-exhaust-fans spec; no web research this round (writer B wrote docs/research/home-hvac-r87.md from knowledge).
+- Checks: audit ok, repeat ok, no 【, no dashes, neardup 0, no near-total lineup overlap with published guides, tsc 0.
