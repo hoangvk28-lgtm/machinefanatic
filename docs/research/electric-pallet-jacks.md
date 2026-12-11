@@ -1,0 +1,14 @@
+# Electric pallet jacks (walk-behind)
+- Pallet jack rating is the safe load at the forks; 3,300 lb (1.5 ton) suits most warehouse pallets, 4,400 lb (2 ton) covers dense stock and heavy pallets.
+- Standard fork size is 27 by 48 inches; fork lowered height around 3 inches lets it enter a two-way pallet; lifted height 7 to 8 inches is lift only, not stacking.
+- Lithium (LiFePO4) packs charge fast, hold voltage, need no watering and handle opportunity charging; lead-acid is cheaper up front, heavier and needs care.
+- Voltage and amp-hours (24V 20Ah, 48V 20Ah, 24V 75Ah lead-acid) set runtime; a bigger pack means more pallets between charges but also more weight.
+- Walk-behind units steer with a tiller handle that carries a throttle, lift and lower buttons and often a belly (safety reversing) button for the operator's chest.
+- Electromagnetic brake engages when the tiller is released; test the brake before every shift.
+- Turning radius around 55 to 60 inches suits aisles of 6 to 8 ft; manual jacks turn tighter, but electric units save arms and backs.
+- Ramps and slopes: ratings for grade climbing are usually modest, typically around 5 to 8 percent loaded; never use on steep dock plates.
+- Full-electric units drive and lift on motors; semi-electric lift on a motor and push by hand.
+- Add-on drive bars convert a manual jack but void the jack's rating; use only if the base jack matches the rating.
+- Indoor use on hard flat floors; polyurethane wheels grip dry concrete, slip on oil and wet floors.
+- Charger, battery and controller are the usual failure points; battery warranty and parts availability matter more than headline specs.
+- Inspect forks for bends and cracks, grease pivots, check hydraulic oil level and leaks monthly; never exceed the data plate.

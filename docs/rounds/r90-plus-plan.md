@@ -1,0 +1,400 @@
+# Round 90+ plan: topics skipped earlier from competitor-topics-500.txt (made 2026-12-11)
+
+Why this exists: the user ruled on 2026-12-11 that long-tail slugs are not duplicates (see CLAUDE.md, "long-tail topics are NOT duplicates"). Rounds 87 to 89 dropped these slugs on same-intent or not-a-machine grounds; every one now gets a best guide.
+
+## True duplicates (stay skipped: 100% or near-identical to a published or queued slug)
+```
+best-jointer
+best-cyclone-dust-collector
+best-benchtop-belt-sander
+best-20-inch-chainsaw
+best-18-inch-chainsaw
+best-commercial-paint-sprayer
+best-vinyl-cutters-for-small-businesses
+best-heat-presses-for-t-shirts
+best-heat-press-machines-for-shirts
+best-heat-presses-for-tshirt-makers
+best-floor-drill-press
+best-worm-drive-saws
+```
+
+## How to run
+- Take 50 slugs per round, in the order below. Group them by cluster when splitting between the 2 Sonnet writers (about 25 each).
+- Write add-topics lines as `<slug-without-best>|<Title>|<category>`, then run add-topics.mjs, neardup.mjs (key check only), Stage A (next-batch with SLUGS_FILE, compact, prefilter), writers, and Finish.
+- Skip a slug only when compact.json has fewer than 3 real products. Write each long-tail around its qualifier, with a distinct #1 pick from the bare-noun guide where the data allows.
+
+
+## Round 90
+- best-pressure-washers-for-driveways
+- best-battery-powered-lawn-mowers
+- best-multimeters
+- best-portable-dishwashers
+- best-countertop-ovens
+- best-heat-presses
+- best-beekeeping-smokers
+- best-milwaukee-drills
+- best-dewalt-drills
+- best-makita-drills
+- best-palm-routers
+- best-motorhome-generators
+- best-wood-lathe
+- best-impact-driver
+- best-router-lifts
+- best-axe-sharpeners
+- best-cement-mixers
+- best-scissor-jacks
+- best-hand-tillers
+- best-automotive-multimeters
+- best-analog-multimeters
+- best-fertilizer-spreader
+- best-pruning-saws
+- best-benchtop-bandsaws
+- best-manual-juicers
+- best-orange-juicers
+- best-pomegranate-juicers
+- best-corded-vacuums
+- best-hvac-multimeter
+- best-travel-mobility-scooters
+- best-commercial-drink-coolers
+- best-commercial-hand-dryers
+- best-commercial-cooler-carts
+- best-hydraulic-pallet-jacks
+- best-material-lift-carts
+- best-hydraulic-lift-tables
+- best-koi-pond-aerators
+- best-external-pond-pumps
+- best-water-feature-pumps
+- best-pond-vacuum-cleaners
+- best-water-garden-pumps
+- best-solar-pond-pumps
+- best-steel-welding-tables
+- best-commercial-meat-mixers
+- best-hand-water-pumps
+- best-countertop-water-coolers
+- best-air-fryer-ovens
+- best-power-steering-pumps
+- best-chest-press-machines
+- best-smart-clothes-dryers
+
+## Round 91
+- best-enameling-kiln-sets
+- best-dishwashers-under-300
+- best-well-pressure-tanks
+- best-water-transfer-pumps
+- best-water-pressure-regulators
+- best-kitchen-exhaust-fans
+- best-electric-garage-heaters
+- best-electric-stove-heaters
+- best-chainsaws-for-firewood
+- best-treadmills-for-garages
+- best-treadmills-under-1000
+- best-treadmills-for-apartments
+- best-ellipticals-for-seniors
+- best-heaters-for-garages
+- best-combo-heat-presses
+- best-desktop-laser-engravers
+- best-hydroponic-water-chillers
+- best-grow-room-humidifiers
+- best-hydroponic-reservoir-pumps
+- best-freezers-for-garages
+- best-treadmills-for-basements
+- best-wet-tile-saws
+- best-commercial-yogurt-incubators
+- best-commercial-honey-extractors
+- best-propane-pool-heaters
+- best-masonry-wet-saws
+- best-hvlp-finish-sprayers
+- best-commercial-rice-cookers
+- best-commercial-donut-fryers
+- best-pizza-press-machines
+- best-pole-drywall-sanders
+- best-nail-dust-collectors
+- best-foldable-mobility-scooters
+- best-hydraulic-boat-lifts
+- best-radon-mitigation-fans
+- best-car-air-purifiers
+- best-electric-pepper-grinders
+- best-adjustable-aquarium-heaters
+- best-smart-ceiling-fans
+- best-rv-water-softeners
+- best-water-cooler-dispensers
+- best-manual-log-splitter
+- best-mini-metal-lathe
+- best-midi-wood-lathe
+- best-wood-lathe-chucks
+- best-snowblowers-under-1000
+- best-pneumatic-framing-nailer
+- best-benchtop-milling-machines
+- best-drill-press-tables
+- best-electric-jack-hammers
+
+## Round 92
+- best-drill-press-vises
+- best-cordless-hammer-drills
+- best-12v-air-compressors
+- best-20v-cordless-drills
+- best-vertical-panel-saws
+- best-manual-hand-drills
+- best-aluminum-floor-jacks
+- best-surface-pressure-washers
+- best-submersible-well-pump
+- best-camping-rv-generators
+- best-hand-crank-generators
+- best-manual-lawn-edger
+- best-lawn-mower-lifts
+- best-chainsaws-under-400
+- best-bandsaws-for-resawing
+- best-metal-chop-saws
+- best-chainsaws-for-women
+- best-indoor-paint-sprayers
+- best-handheld-paint-sprayers
+- best-pool-vacuum-heads
+- best-hot-tub-vacuums
+- best-pool-pump-timers
+- best-blenders-for-juicing
+- best-portable-travel-blenders
+- best-juicers-for-ginger
+- best-cold-press-juicers
+- best-juicers-for-carrots
+- best-blenders-under-50
+- best-juicers-for-beginners
+- best-juicer-blender-combo
+- best-blender-for-margaritas
+- best-single-serve-blenders
+- best-battery-operated-blenders
+- best-juicer-for-beets
+- best-vacuums-for-stairs
+- best-energy-efficient-dehumidifiers
+- best-snowblowers-under-500
+- best-lathes-for-woodworking
+- best-dehumidifiers-for-grow-rooms
+- best-compact-refrigerators-for-garages
+- best-pressure-canners-for-meat
+- best-baseboard-heaters-for-bedrooms
+- best-water-softeners-for-apartments
+- best-pellet-smokers-under-1000
+- best-griddle-presses-for-burgers
+- best-patio-heaters-for-decks
+- best-mosquito-foggers-for-backyards
+- best-four-wheel-mobility-scooters
+
+## Round 93
+- best-espresso-machines-under-3000
+- best-commercial-paint-sprayers-contractors
+- best-water-heaters-for-coffee
+- best-pizza-ovens-for-backyards
+- best-sewing-machines-for-elderly
+- best-air-purifiers-for-apartments
+- best-propane-heaters-for-workshops
+- best-gas-fireplace-log-sets
+- best-well-water-filtration-systems
+- best-well-pumps-for-homes
+- best-upright-freezers-for-garages
+- best-garden-sprayers-for-weeds
+- best-embroidery-machines-for-beginners
+- best-sergers-for-home-sewing
+- best-band-saws-for-resawing
+- best-battery-chainsaws-for-homeowners
+- best-scroll-saws-for-beginners
+- best-benchtop-jointers-for-woodworking
+- best-thickness-planers-for-woodworking
+- best-wood-lathes-for-beginners
+- best-router-tables-for-woodworking
+- best-wood-routers-for-woodworking
+- best-drill-presses-for-metalworking
+- best-miter-saws-for-woodworking
+- best-table-saws-for-beginners
+- best-log-splitters-for-firewood
+- best-engine-hoists-for-garages
+- best-floor-jacks-for-trucks
+- best-floor-jacks-for-cars
+- best-thermostats-for-smart-homes
+- best-beverage-refrigerators-for-garages
+- best-window-fans-for-bedrooms
+- best-garage-heaters-for-winter
+- best-treadmills-for-tall-runners
+- best-treadmills-for-small-spaces
+- best-air-compressors-for-garages
+- best-sump-pumps-for-basements
+- best-space-heaters-for-basements
+- best-grills-for-pontoon-boats
+- best-force-dryers-for-dogs
+- best-carpet-blowers-for-drying
+- best-upholstery-extractors-for-detailing
+- best-electric-scooters-for-adults
+- best-smokers-for-home-charcuterie
+- best-marine-refrigerators-for-sailboats
+- best-fruit-presses-for-cidermakers
+- best-reef-tank-aquarium-chillers
+- best-paint-sprayers-for-contractors
+- best-commercial-airless-paint-sprayers
+- best-commercial-countertop-convection-ovens
+
+## Round 94
+- best-framing-nailers-for-contractors
+- best-commercial-sous-vide-circulators
+- best-commercial-reach-in-freezers
+- best-parts-washers-for-shops
+- best-commercial-juicers-for-cafes
+- best-heavy-duty-mobility-scooters
+- best-pure-sine-rv-inverters
+- best-geothermal-heat-pump-systems
+- best-motorized-chainsaw-chain-sharpeners
+- best-professional-sod-cutter-machine
+- best-battery-powered-mini-chainsaws
+- best-cast-iron-parallelogram-jointers
+- best-handheld-fiber-laser-welders
+- best-countertop-convection-toaster-ovens
+- best-home-canning-pressure-cookers
+- best-battery-powered-leaf-blowers
+- best-whole-house-standby-generators
+- best-wet-dry-shop-vacuums
+- best-smart-washers-and-dryers
+- best-drill-press-for-metal
+- best-sanders-for-deck-refinishing
+- best-sander-for-kitchen-cabinets
+- best-sanders-for-furniture-refinishing
+- best-water-powered-sump-pump
+- best-drill-presses-for-woodworking
+- best-air-compressors-under-500
+- best-cordless-drills-for-homeowners
+- best-tractor-snow-blower-combinations
+- best-multimeter-for-electronics-technicians
+- best-chainsaws-for-cutting-firewood
+- best-table-saws-under-200
+- best-above-ground-pool-heaters
+- best-blenders-for-green-smoothies
+- best-juicers-for-leafy-greens
+- best-vacuums-for-intex-pools
+- best-commercial-cold-press-juicers
+- best-easy-to-clean-juicers
+- best-easy-to-clean-blenders
+- best-thermostats-for-heat-pumps
+- best-mini-split-heat-pumps
+- best-vacuums-for-hardwood-floors
+- best-vacuums-for-car-detailing
+- best-vacuums-for-tile-floors
+- best-space-heaters-for-apartments
+- best-energy-efficient-air-conditioners
+- best-paint-sprayers-for-furniture
+- best-propane-patio-heaters-for-decks
+- best-patio-heaters-for-windy-backyards
+- best-outdoor-heaters-for-screened-porches
+- best-ice-augers-for-thick-ice
+
+## Round 95
+- best-pressure-canners-for-green-beans
+- best-upright-freezers-for-food-storage
+- best-quiet-blenders-for-early-mornings
+- best-robot-vacuums-for-thick-carpet
+- best-stackable-food-dehydrators-for-herbs
+- best-food-dehydrators-for-fruit-leather
+- best-stick-vacuums-under-200
+- best-shop-vacuums-for-garage-cleanup
+- best-electric-fireplace-heaters-for-apartments
+- best-portable-air-conditioners-for-garages
+- best-air-purifiers-for-pet-odors
+- best-towing-winches-for-utility-trailers
+- best-spool-guns-for-aluminum-welding
+- best-welding-carts-for-home-shops
+- best-plasma-cutters-under-1000
+- best-chop-saws-for-metal-cutting
+- best-metal-bandsaws-for-home-shops
+- best-mig-welders-under-1000
+- best-water-softeners-for-large-families
+- best-floor-jacks-for-lifted-trucks
+- best-air-compressors-for-garage-use
+- best-transmission-jacks-for-home-mechanics
+- best-dual-action-polishers-for-beginners
+- best-carpet-extractors-for-car-interiors
+- best-pellet-grills-for-large-families
+- best-offset-smokers-for-backyard-beginners
+- best-electric-smokers-for-cold-climates
+- best-vertical-pellet-smokers-for-jerky
+- best-pizza-ovens-for-neapolitan-pizza
+- best-diesel-heaters-for-camper-vans
+- best-rv-dehumidifiers-for-humid-climates
+- best-ice-fishing-heaters-for-shelters
+- best-outdoor-wood-stoves-for-patios
+- best-pruning-shears-for-arthritic-hands
+- best-air-purifiers-for-eczema-sufferers
+- best-ductless-mini-split-air-conditioners
+- best-pool-vacuums-for-gunite-pool
+- best-sewing-machines-for-general-sewing
+- best-mig-welders-for-home-shops
+- best-stump-grinders-for-diy-removal
+- best-cabinet-table-saws-for-woodworking
+- best-rancilio-espresso-machines-for-enthusiasts
+- best-overland-refrigerators-for-serious-adventurers
+- best-vacuum-cleaners-for-carpet-floor
+- best-abrasive-chop-saws-for-metal
+- best-tuckpointing-grinders-for-mortar-restoration
+- best-dog-treadmills-under-500
+- best-pond-aerators-for-farm-ponds
+- best-cider-presses-for-backyard-orchards
+- best-pellet-stoves-for-cabin-heating
+
+## Round 96
+- best-trailer-jacks-for-heavy-trailers
+- best-propane-wall-heaters-for-cabins
+- best-fireplace-inserts-for-farmhouse-heating
+- best-sump-pumps-for-wet-basements
+- best-riding-lawn-mowers-for-acreage
+- best-cistern-pumps-for-rainwater-systems
+- best-robotic-mowers-for-large-lawns
+- best-stick-welders-for-farm-repairs
+- best-plasma-cutters-for-home-garages
+- best-cnc-routers-for-hobbyist-woodworkers
+- best-thickness-planers-for-reclaimed-lumber
+- best-scroll-saws-for-detailed-woodworking
+- best-bench-grinders-for-sharpening-tools
+- best-metal-lathes-for-home-machinists
+- best-hydraulic-shop-presses-for-metalworking
+- best-router-tables-for-woodworking-shops
+- best-woodworking-bandsaws-for-small-shops
+- best-dust-collectors-for-woodworking-shops
+- best-stand-mixers-for-homestead-baking
+- best-charcoal-grills-for-outdoor-cooking
+- best-pellet-grills-for-smoking-meat
+- best-offset-smokers-for-backyard-bbq
+- best-honey-extractors-for-small-apiaries
+- best-flail-mowers-for-rough-terrain
+- best-cold-saws-for-metal-cutting
+- best-impact-sprinklers-for-pasture-irrigation
+- best-manual-pallet-jacks-for-barns
+- best-zero-turn-mowers-for-hills
+- best-gas-pressure-washers-for-concrete
+- best-air-fryers-for-small-kitchens
+- best-snow-blowers-for-heavy-snow
+- best-water-softeners-for-hard-water
+- best-patio-heaters-for-outdoor-use
+- best-dust-collectors-for-small-shops
+- best-pole-saws-for-tall-trees
+- best-paper-shredders-for-home-offices
+- best-space-heaters-for-cold-weather
+- best-garage-heaters-for-cold-weather
+- best-water-pressure-regulators-for-rvs
+- best-floor-scrubbers-for-commercial-use
+- best-carpet-extractors-for-commercial-use
+- best-floor-buffers-for-commercial-use
+- best-pressure-washers-for-commercial-use
+- best-ozone-generators-for-odor-removal
+- best-yogurt-incubators-for-home-dairy
+- best-beekeeping-smokers-for-hive-inspection
+- best-electric-kayak-motors-for-fishing
+- best-laser-engraving-machines-for-hobbyists
+- best-backyard-sawmills-for-hobbyist-millers
+- best-greenhouse-heaters-for-winter-growing
+
+## Round 97
+- best-battery-powered-handheld-pool-vacuums
+- best-pressure-side-automatic-pool-cleaners
+- best-commercial-meat-slicer-for-deli
+- best-pond-aerators-for-fish-health
+- best-professional-garden-tillers-and-cultivators
+- best-professional-cnc-wood-carving-machine
+- best-ice-augers-for-ice-fishing
+- best-roofing-nailers-for-shingle-installation
+- best-concrete-grinders-for-surface-preparation
+- best-battery-chainsaws-for-occasional-use
+- best-coolers-with-wheels-for-camping

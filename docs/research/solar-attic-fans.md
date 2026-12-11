@@ -1,0 +1,13 @@
+# Solar attic ventilation fans
+- Solar attic fans pull hot air out through a roof or gable and draw cooler air in through soffit vents; they need intake vent area at least equal to the fan's exhaust, roughly 1 sq ft of net free area per 300 CFM.
+- Rated CFM is a free-air number at full sun; mounted on a real roof with restrictions, airflow falls; sizing runs about 0.7 CFM per square foot of attic floor.
+- Panel wattage (25 to 50 W) sets how long and how hard the fan runs; cloud and shade cut speed; roof-mount panel tilt and south orientation matter.
+- Brushless DC motors last longer and run quieter than brushed; look for stated warranty length.
+- Thermostat and humidistat starts the fan at set temperature (often 77 to 100 F); smart models report to apps.
+- Hybrid units add an AC backup so the fan can run at night or in clouds, but they use some grid power.
+- Roof-mounted units cut a hole in the roof and need flashing; a gable-mount fan mounts on the gable wall and is simpler but moves less air at ridge level.
+- Installation safety: working at height; hire a roofer if you are uncomfortable; use proper flashing and sealant, never just caulk.
+- Never connect a solar fan to an attic with gas appliance backdrafting risk without checking combustion air; a strong exhaust fan can pull flue gases back.
+- Winter use: running in winter can pull moist air and cause condensation; a thermostat set to a higher on temperature helps.
+- Fans reduce attic heat and moisture but do not replace insulation or air sealing.
+- Clean the panel and check the screen each year; motors can fail early if cheap.

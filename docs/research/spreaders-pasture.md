@@ -1,0 +1,13 @@
+# Broadcast spreaders for pasture seeding
+- A broadcast spreader drops seed onto a spinning plate that throws it in a fan; swath width depends on seed weight, plate speed and gate setting.
+- Pasture seed varies: clover and small grass seed are light and drift; ryegrass and fescue are heavier; mixes segregate so keep the hopper agitated.
+- Calibrate: set gate, weigh seed over a measured area, adjust; seed rates are in pounds per acre, which is more important than any hopper label.
+- Tow-behind units on a UTV or tractor cover an acre in minutes; push and hand-crank units suit under half an acre; chest-mount units reach rough ground.
+- Hopper capacity 50 to 130 lb; 100 lb is about a half-acre of light seeding.
+- Tire type: pneumatic gives traction and shock absorption, plastic wheels tire out and slip; wheel-driven plates stop when you stop.
+- Ground speed changes rate on wheel-driven spreaders only if the plate is gear driven; 3 to 4 mph is a steady walk or UTV crawl.
+- Wind over 10 mph wrecks seeding; spread in the early morning, cross-pass half rates.
+- Seed contact: after broadcast, drag, harrow or roll so seed touches soil; unrolled seed lies on thatch and fails.
+- Rust: poly hoppers and stainless parts last; steel plates and gate rust; rinse after fertilizer, which is corrosive.
+- Battery handhelds are small-hopper tools for spot repair and edges, not pasture work.
+- Sowing dates: cool-season grasses in early fall or very early spring, warm-season in late spring; inoculate legumes.

@@ -1,0 +1,13 @@
+# Mobility scooters research
+- Weight capacity is the first filter: choose a rating comfortably above rider weight plus cargo; many travel models stop near 300 to 330 lb, heavy duty models list 400 to 500 lb.
+- Seat width, seat height and legroom decide comfort for larger riders; wide swivel seats ease transfers.
+- Travel scooters trade capacity, range and ground clearance for low weight and a fold; the heaviest piece after disassembly matters for lifting into a car.
+- Folding models fold in one to two steps; check folded dimensions against your trunk.
+- Airlines limit spare lithium batteries by watt hours; a common limit is 160 Wh per battery, so two removable batteries each under that limit are the travel-friendly design. Always confirm with the airline before flying.
+- Battery range figures are quoted for ideal rider weight and flat ground; heavier riders, hills and cold cut range substantially.
+- Small wheels (about 8 inch) suit smooth surfaces; larger pneumatic or all terrain tires handle gravel and grass but add weight.
+- Motor power (watts) affects hill climbing; 250 to 350 W suits flat travel use, 500 to 1000 W suits heavy riders and slopes.
+- Turning radius matters indoors; four wheel units are more stable, three wheel units turn tighter.
+- Charge batteries after each use and avoid deep discharge; lithium packs last years if stored at partial charge.
+- Check brakes, tires and controls before every ride; anti tip wheels and a parking brake add safety.
+- Some scooters are registered as medical devices; a rider with health concerns should consult a clinician.

@@ -1,0 +1,13 @@
+# Vacuum veneer presses (notes)
+- A vacuum press is a sealed bag plus a vacuum source; atmospheric pressure does the clamping. Full vacuum is about 14.7 psi, roughly 2,100 pounds per square foot; real shop vacuum is 20 to 25 inHg, about 10 to 12 psi.
+- Pump CFM matters less than ultimate vacuum and leak-free bag; a bag leaks, so the pump must keep running or cycle on a switch.
+- Electric diaphragm or rotary-vane pumps: quiet to moderate, need power, 1 to 2 CFM is enough for a bag up to about 4 by 8 ft if it is tight.
+- Venturi pumps run on compressed air; they need a compressor with real CFM (often 4 to 8 CFM at 90 psi) and are loud; they never wear out but waste air.
+- Hand-pump bag kits (membrane style) hold vacuum with a one-way valve; good for small curved work and occasional use, slow on big bags.
+- Polyurethane bag 20 mil is flexible and reusable; PVC bags are cheaper and stiffen in cold shops. Use breather mesh under the bag so air can reach every corner.
+- Glue choice: cold-press urea resin, plastic resin glue or PVA veneer glue; avoid thick glues that skin before pressure builds; contact adhesives are not for vacuum press.
+- Veneer needs a flat, rigid platen (MDF or melamine); curved work uses a form; always press for the glue manufacturer's time, often 2 to 4 hours.
+- Check bag seals with a gauge; a gauge that falls fast means a leak at the zipper, the pump fitting or a pinhole.
+- Pumps should have a check valve so the bag stays under vacuum when the pump cycles off.
+- Oil-free diaphragm pumps need little service; replace diaphragms after years of heavy use.
+- Do not press with fast-gelling glue or in a cold shop; temperature drives glue open time.

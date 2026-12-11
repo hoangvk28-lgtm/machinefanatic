@@ -1144,3 +1144,9 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - List: scripts/clone/work/r88a.txt + r88b.txt (48 live). All 48 written, registered (dynamic + data/guides.ts), marked done. audit-guides ok, 0 `【`, neardup 0, tsc + build green.
 - Skips marked: best-diesel-marine-generators (parts, not generators), best-chainsaws-for-milling-lumber (mill attachments), best-electric-bread-slicers (2 real units), best-hybrid-table-saws (1 true hybrid).
 - Fix: stump-grinders-for-homeowners referenced an off-lineup PTO grinder (MechMaxx SG24) in a howToChoose row, expertTake and metaDescription; replaced with the towbar MechMaxx from the lineup.
+
+## Round 89 (2026-12-11): 31 guides from competitor-topics-500.txt, tail after line 408 (2 Sonnet writers)
+- List: scripts/clone/work/r89a.txt + r89b.txt (33 live), 31 written, registered, and marked done. Audit is ok, 0 `【`, and neardup reports 0.
+- Skips (data, fewer than 3 real products): miter-saws-for-trim-carpentry, wood-lathes-for-turning-bowls, disc-sanders-for-metal-finishing, wood-kilns-for-lumber-drying, screen-printing-conveyor-belt-dryers, meat-curing-refrigerators-for-charcuterie.
+- MISTAKE: 55 tail slugs were dropped as "same intent". On 2026-12-11 the user ruled that long-tail slugs are not duplicates (CLAUDE.md rule). All 359 unused slugs from the 500 list are now queued in docs/rounds/r90-plus-plan.md as rounds 90 to 97; only 12 true twins stay skipped.
+- Review items: handheld-leaf-shredders guide is titled "Portable" (no handheld units in data); lawn-mowers-for-large-yards needed one extra search.
