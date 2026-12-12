@@ -1,0 +1,602 @@
+{
+ "guideSlug": "best-automotive-multimeters",
+ "categorySlug": "outdoor-power",
+ "mainKeyword": "automotive multimeters",
+ "guideTitle": "Best Automotive Multimeters (2026)",
+ "metaTitle": "Best Automotive Multimeters (2026)",
+ "metaDescription": "Six automotive multimeters compared on input impedance, duty cycle, RPM, dwell and temperature functions, plus battery and charging checks.",
+ "lastUpdated": "2026-11-07",
+ "readTime": "13 min",
+ "heroImage": "https://m.media-amazon.com/images/I/31mlSLNNU7L._SL500_.jpg",
+ "expertTake": "The Fluke 88V is the pick for serious automotive work because its 10 megohm input impedance and fast, accurate readings do not disturb sensitive vehicle circuits. The Innova 3340 is the value pick for home mechanics who want alternator diode, duty cycle and solenoid functions in a car-focused layout. Anyone who only checks a battery now and then should skip the specialist meters and buy a basic auto-ranging unit.",
+ "introParagraphs": [
+  "A car is a collection of circuits that are easy to damage with the wrong probe. Sensors run on tiny currents, modules monitor signals measured in millivolts and a meter that loads the circuit can set a fault code or give a false reading. An automotive multimeter is built to read those signals without disturbing them.",
+  "The features that matter are different from household meters. Input impedance, duty cycle, frequency, RPM and dwell matter more than a high voltage range, because a car runs on twelve or fourteen volts. The six meters below were compared on those functions, on build and on how well each supports a realistic diagnostic workflow."
+ ],
+ "products": [
+  {
+   "id": "B000WTB67K",
+   "rank": 1,
+   "badge": "Best Overall",
+   "name": "Fluke 88V Deluxe Automotive Multimeter",
+   "amazonUrl": "https://www.amazon.com/dp/B000WTB67K?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/31mlSLNNU7L._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "10 MOhm input",
+    "Pulse width",
+    "Hybrid capable",
+    "Automotive functions"
+   ],
+   "specList": [
+    {
+     "label": "Input impedance",
+     "value": "10 megohm"
+    },
+    {
+     "label": "Targets",
+     "value": "Conventional and hybrid vehicles"
+    },
+    {
+     "label": "Signals",
+     "value": "Pulse width, duty cycle"
+    },
+    {
+     "label": "Brand",
+     "value": "Fluke"
+    },
+    {
+     "label": "Class",
+     "value": "Deluxe automotive"
+    }
+   ],
+   "description": "The Fluke 88V is the professional automotive multimeter, and its listing leads with the feature that matters most: a 10 megohm input impedance that does not disturb sensitive circuits. In a modern car, a meter with a low input impedance can pull enough current from a sensor line to change the signal, which gives a wrong reading and sometimes sets a trouble code. A 10 megohm input draws almost nothing.\n\nIt is built for conventional and hybrid vehicles and includes the functions a technician needs, such as pulse width, duty cycle, frequency and temperature. Those measure fuel injector timing, solenoid control and sensor outputs that a plain voltage reading cannot reveal. It also has a fast response that catches intermittent faults.\n\nThe tradeoff is cost, since it is the most expensive meter in the group. For a home mechanic who works on one car, the Innova may be enough. For anyone who diagnoses modern vehicles regularly, the 88V pays for itself in time saved and in avoiding false leads.",
+   "bestFor": "Technicians and serious home mechanics who diagnose modern cars.",
+   "pros": [
+    "10 megohm input does not disturb sensor circuits",
+    "Pulse width and duty cycle for injectors and solenoids",
+    "Works on conventional and hybrid vehicles",
+    "Fluke build quality and support"
+   ],
+   "cons": [
+    "Most expensive meter in this group",
+    "More functions than a casual user needs",
+    "Large and heavy for a glove box"
+   ]
+  },
+  {
+   "id": "B000KIMHRQ",
+   "rank": 2,
+   "badge": "Best Home Mechanic",
+   "name": "Innova 3340 Professional Automotive Digital Multimeter",
+   "amazonUrl": "https://www.amazon.com/dp/B000KIMHRQ?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/41u-jw15GBL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "Auto-ranging",
+    "Alternator diode check",
+    "Duty cycle",
+    "Solenoid test"
+   ],
+   "specList": [
+    {
+     "label": "Ranging",
+     "value": "Auto-ranging"
+    },
+    {
+     "label": "Alternator",
+     "value": "Diode check"
+    },
+    {
+     "label": "Signals",
+     "value": "Duty cycle, dwell"
+    },
+    {
+     "label": "Protection",
+     "value": "Overload and auto shut-off"
+    },
+    {
+     "label": "Targets",
+     "value": "Solenoids, breaker points, wiring"
+    }
+   ],
+   "description": "The Innova 3340 is designed to pinpoint engine problems, and its listing names the functions that matter: alternator diodes, duty cycle, solenoids, breaker points and wiring. That specificity is its value, since a general meter may measure voltage but give you no easy way to check whether an alternator's rectifier diodes are leaking, which is a common cause of a battery that drains overnight.\n\nIt is auto-ranging, with auto shut-off and overload protection, which makes it forgiving for a home mechanic. Compared with the Fluke 88V, it gives up input impedance and build for a much lower price, but it keeps the functions most home repairs need.\n\nExpect to replace the leads and the battery over time, and to check the fuse if the current function stops working. For someone who wants a car-focused meter without a professional price, it is the most practical pick.",
+   "bestFor": "Home mechanics who diagnose charging and ignition problems.",
+   "pros": [
+    "Alternator diode check finds drain problems",
+    "Duty cycle and solenoid functions",
+    "Auto-ranging with overload protection",
+    "Car-focused layout"
+   ],
+   "cons": [
+    "Lower build quality than a Fluke",
+    "Less suited to sensitive modern sensors",
+    "Limited support compared with Fluke"
+   ]
+  },
+  {
+   "id": "B0DMK53DQC",
+   "rank": 3,
+   "badge": "Best Engine Analyzer",
+   "name": "ANENG SZ26 Digital Multimeter Engine Analyzer 500-10000 RPM Tachometer",
+   "amazonUrl": "https://www.amazon.com/dp/B0DMK53DQC?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51Cj+yzAVRL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "500-10000 RPM tach",
+    "Dwell angle",
+    "Engine analyzer",
+    "Digital display"
+   ],
+   "specList": [
+    {
+     "label": "Tachometer",
+     "value": "500 to 10,000 RPM"
+    },
+    {
+     "label": "Dwell angle",
+     "value": "Supported"
+    },
+    {
+     "label": "Type",
+     "value": "Engine analyzer multimeter"
+    },
+    {
+     "label": "Use",
+     "value": "Older and small engines"
+    },
+    {
+     "label": "Build",
+     "value": "Ruggedized"
+    }
+   ],
+   "description": "The ANENG SZ26 is a multimeter and engine analyzer in one, with a tachometer range of 500 to 10,000 RPM and a dwell angle function. Those two measurements are staples for tuning older engines with points ignition, as well as small engines on motorcycles, mowers and generators, where you can set idle speed and check dwell without a separate tach.\n\nIts value is in this pairing. A pure multimeter cannot tell you engine speed, and a standalone tach cannot measure a battery or a wire. For an owner who works on classic cars, motorcycles or small engines, the SZ26 saves buying two tools.\n\nThe tradeoff is that dwell and points are less relevant on modern electronic ignition, and the build is less rugged than the Fluke. Use it where a tach and dwell reading are valuable.",
+   "bestFor": "Classic car, motorcycle and small engine owners.",
+   "pros": [
+    "Built-in tachometer for RPM checks",
+    "Dwell angle for points ignition",
+    "Multimeter and analyzer in one",
+    "Compact"
+   ],
+   "cons": [
+    "Dwell is less useful on modern cars",
+    "Build is less rugged than a Fluke",
+    "Specialist tool for older engines"
+   ]
+  },
+  {
+   "id": "B08CX9W7G3",
+   "rank": 4,
+   "badge": "Best Value",
+   "name": "KAIWEETS Digital Multimeter with Case for Car Battery DIY",
+   "amazonUrl": "https://www.amazon.com/dp/B08CX9W7G3?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51qfVPcadbL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "AC/DC voltage",
+    "Battery check",
+    "Carry case",
+    "Lifetime support"
+   ],
+   "specList": [
+    {
+     "label": "Voltage",
+     "value": "AC/DC"
+    },
+    {
+     "label": "Use",
+     "value": "Car battery and DIY"
+    },
+    {
+     "label": "Case",
+     "value": "Included"
+    },
+    {
+     "label": "Support",
+     "value": "Lifetime after-sale service"
+    },
+    {
+     "label": "Type",
+     "value": "Auto-ranging digital"
+    }
+   ],
+   "description": "The KAIWEETS meter is a general-purpose digital multimeter marketed for car battery and DIY use, with a carrying case and a promise of lifetime after-sale service. It measures AC and DC voltage and the usual basics, which is enough to read a battery's resting voltage, check a charging system and trace a blown fuse.\n\nIts value is price and support. For a home owner who needs a meter for the occasional car problem, a basic unit with a case and a service promise is a sensible purchase. It lacks the duty cycle, dwell and pulse width functions of the Innova and Fluke, so it cannot diagnose injectors or solenoids.\n\nReplace the leads and the battery as needed. It is the pick for a driver who wants to check a battery and not much else.",
+   "bestFor": "Drivers who check batteries and fuses occasionally.",
+   "pros": [
+    "Simple and affordable",
+    "Includes a carrying case",
+    "Lifetime support promise",
+    "Good for battery and charging checks"
+   ],
+   "cons": [
+    "No duty cycle or dwell",
+    "Not for injector diagnosis",
+    "Basic build"
+   ]
+  },
+  {
+   "id": "B0CQRKR17W",
+   "rank": 5,
+   "badge": "Best Display",
+   "name": "FNIRSI DMT-99 Digital Multimeter 9999 Counts TRMS Rechargeable",
+   "amazonUrl": "https://www.amazon.com/dp/B0CQRKR17W?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51cczpWxoJL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "9999 counts",
+    "True RMS",
+    "Rechargeable",
+    "Graphing display"
+   ],
+   "specList": [
+    {
+     "label": "Counts",
+     "value": "9,999"
+    },
+    {
+     "label": "Reading type",
+     "value": "True RMS"
+    },
+    {
+     "label": "Power",
+     "value": "Rechargeable battery"
+    },
+    {
+     "label": "Display",
+     "value": "Graphing"
+    },
+    {
+     "label": "Ranging",
+     "value": "Auto-ranging"
+    }
+   ],
+   "description": "The FNIRSI DMT-99 offers 9,999 counts of resolution, true RMS and a rechargeable battery with a display that can graph readings over time. Graphing is the standout feature for automotive work: watching a voltage trace as you crank the engine or wiggle a harness shows dips and intermittent faults that a single number cannot.\n\nIts 9,999 counts give finer resolution than the 2,000 or 6,000-count meters, and true RMS handles non-sinusoidal signals. A rechargeable battery means no hunting for a 9 volt battery, though it also means a dead meter if you forget to charge it.\n\nIts brand lacks the long track record of Fluke, and safety certification should be checked before using it on mains. For automotive 12 volt work, it is a strong feature-rich option.",
+   "bestFor": "Hobbyists who want to graph voltage during cranking and charging.",
+   "pros": [
+    "Graphing shows intermittent faults",
+    "9,999 counts for fine resolution",
+    "True RMS and auto-ranging",
+    "Rechargeable battery"
+   ],
+   "cons": [
+    "Brand has a short track record",
+    "Safety certification needs checking for mains",
+    "Rechargeable battery can run flat"
+   ]
+  },
+  {
+   "id": "B071JL6LLL",
+   "rank": 6,
+   "badge": "Best Budget TRMS",
+   "name": "AstroAI Digital Multimeter TRMS 6000 Counts for Automotive and Home",
+   "amazonUrl": "https://www.amazon.com/dp/B071JL6LLL?tag=machinefanatic-20",
+   "imageUrl": "https://m.media-amazon.com/images/I/51d2N7iy4BL._SL500_.jpg",
+   "price": "",
+   "specs": [
+    "6000 counts",
+    "True RMS",
+    "Auto-ranging",
+    "Duty cycle"
+   ],
+   "specList": [
+    {
+     "label": "Counts",
+     "value": "6,000"
+    },
+    {
+     "label": "Reading type",
+     "value": "True RMS"
+    },
+    {
+     "label": "Functions",
+     "value": "Capacitance, frequency, duty cycle"
+    },
+    {
+     "label": "Ranging",
+     "value": "Auto"
+    },
+    {
+     "label": "Use",
+     "value": "Automotive and home"
+    }
+   ],
+   "description": "The AstroAI is a 6,000-count true RMS meter that measures AC and DC voltage and current, capacitance, frequency and duty cycle, and it is marketed for automotive and home use. Duty cycle is the useful automotive extra, as it shows how long a solenoid or injector is on.\n\nIt is inexpensive, which is the reason to buy it. It lacks the 10 megohm impedance claim of the Fluke and the car-specific functions of the Innova, so use it for basic checks and for general electronics.\n\nTreat it as a good, low-cost workshop meter and replace the leads when they wear. Its data hold and backlit display help when you are reading a meter under a dashboard or in a dim engine bay. Because the listing does not state a CAT rating, keep it to 12 volt automotive and low-voltage electronics work, and use a rated meter for household panels. Its true RMS reading is a small bonus for checking alternator ripple.",
+   "bestFor": "Budget buyers who want true RMS and duty cycle.",
+   "pros": [
+    "True RMS and auto-ranging",
+    "Duty cycle and frequency",
+    "6,000 counts",
+    "Low cost"
+   ],
+   "cons": [
+    "No clear safety category",
+    "No alternator or dwell functions",
+    "Less rugged"
+   ]
+  }
+ ],
+ "buyingCriteria": [
+  {
+   "criterion": "Input impedance",
+   "explanation": "Input impedance is the load a meter places on the circuit it measures. A 10 megohm input, as on the Fluke 88V, draws almost no current and does not disturb sensor signals. A low-impedance input can change a reading or set a fault code on a modern car. Always check the spec sheet for sensor and module work. The risk is greatest on circuits that carry a reference voltage or a signal from a sensor, because the meter itself becomes part of the circuit. A rule many technicians follow is to use a high-impedance digital meter for any electronic signal and keep a test light for load checks only. If a reading looks odd, compare it against a second meter before you replace a part."
+  },
+  {
+   "criterion": "Duty cycle and pulse width",
+   "explanation": "Duty cycle shows the percentage of time a signal is on, which is how injectors, solenoids and some sensors are controlled. The Fluke 88V, Innova 3340 and AstroAI list duty cycle or pulse width, and a basic meter does not. If you plan to diagnose idle control valves or injectors, make sure the meter has it. On a fuel injector, duty cycle changes with engine load, so a reading of a few percent at idle and a higher figure under load shows the engine computer responding. On a solenoid-controlled valve, such as an idle air control or a purge valve, a steady duty cycle that does not change with conditions can point to a stuck valve or a wiring fault. A plain voltage reading cannot show any of that."
+  },
+  {
+   "criterion": "RPM and dwell",
+   "explanation": "The ANENG SZ26 measures 500 to 10,000 RPM and dwell, which are useful on older and small engines. On modern engines with coil-on-plug ignition, dwell is less useful, but RPM still helps for idle checks. Decide whether you work on older or newer engines before paying for these functions."
+  },
+  {
+   "criterion": "Alternator and battery checks",
+   "explanation": "A multimeter should read battery voltage at rest, during cranking and while charging, which tells you the health of the battery and alternator. The Innova's diode check goes further, finding leaking rectifier diodes that drain a battery. A reading of about 12.6 volts at rest and 13.8 to 14.7 volts with the engine running is typical. Check the battery after the car has sat for several hours, since a surface charge from recent driving inflates the number. During cranking, voltage should stay above about 9.6 volts, and a drop below that points to a weak battery or a poor connection. Voltage drop tests across cables and grounds with the meter on a low range find the corroded terminals that cause slow cranking."
+  },
+  {
+   "criterion": "Resolution and graphing",
+   "explanation": "A meter with 9,999 counts, like the FNIRSI, shows finer changes than a 2,000-count meter, and a graphing display shows trends as you crank or wiggle a connector. Intermittent faults are the hardest automotive problems, and seeing a dip on a graph is faster than watching a number. A min and max record function, which several of these meters offer, also catches brief spikes while you work on something else. Pair the meter with a back-probe pin set so you can read a signal at a connector without piercing the wire insulation, which causes corrosion over time."
+  },
+  {
+   "criterion": "Safety and durability",
+   "explanation": "A car meter lives in a garage, on a fender and in the dirt. Look for a protective holster, a fused current input and proper leads. A safety category rating matters when you use the meter on a household circuit as well, and Fluke's rating is more trusted than a generic meter's."
+  }
+ ],
+ "specDecoder": [
+  {
+   "spec": "Input impedance",
+   "meaning": "The load a meter puts on a circuit. Higher is gentler.",
+   "watchFor": "The Fluke 88V lists 10 megohm."
+  },
+  {
+   "spec": "Duty cycle",
+   "meaning": "The percentage of time a signal is high.",
+   "watchFor": "Listed on the Innova, Fluke and AstroAI."
+  },
+  {
+   "spec": "Dwell angle",
+   "meaning": "How long points stay closed, used in older ignitions.",
+   "watchFor": "The ANENG SZ26 supports it."
+  },
+  {
+   "spec": "Counts",
+   "meaning": "Display resolution.",
+   "watchFor": "The FNIRSI has 9,999, the AstroAI 6,000."
+  },
+  {
+   "spec": "True RMS",
+   "meaning": "Accurate reading of non-sinusoidal signals.",
+   "watchFor": "The FNIRSI and AstroAI list it."
+  }
+ ],
+ "howWeEvaluated": [
+  {
+   "title": "Circuit safety for sensors",
+   "description": "We weighed input impedance, since a meter that loads a circuit can mislead. The Fluke's 10 megohm figure led."
+  },
+  {
+   "title": "Automotive functions",
+   "description": "We compared duty cycle, dwell, RPM and diode checks across the group."
+  },
+  {
+   "title": "Resolution",
+   "description": "We looked at counts and graphing for catching intermittent faults."
+  },
+  {
+   "title": "Build",
+   "description": "We considered leads, fuses, holsters and brand support."
+  },
+  {
+   "title": "Fit to the job",
+   "description": "We matched each meter to a type of mechanic."
+  }
+ ],
+ "howToChoose": [
+  {
+   "subheading": "By Skill and Use",
+   "intro": "The meter should match the jobs you do.",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Daily diagnostic work",
+      "Fluke 88V",
+      "10 megohm input and pulse width."
+     ],
+     [
+      "Home charging problems",
+      "Innova 3340",
+      "Alternator diode check."
+     ],
+     [
+      "Classic car tune-ups",
+      "ANENG SZ26",
+      "RPM and dwell."
+     ],
+     [
+      "Intermittent faults",
+      "FNIRSI DMT-99",
+      "Graphing display."
+     ],
+     [
+      "Battery checks",
+      "KAIWEETS",
+      "Simple and affordable."
+     ]
+    ]
+   },
+   "note": "Pick the meter that matches your tasks."
+  },
+  {
+   "subheading": "By Budget",
+   "intro": "Specialist functions cost more.",
+   "table": {
+    "headers": [
+     "Budget tier",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Lowest",
+      "KAIWEETS",
+      "Basics and a case."
+     ],
+     [
+      "Low",
+      "AstroAI",
+      "True RMS and duty cycle."
+     ],
+     [
+      "Mid",
+      "ANENG SZ26",
+      "Tach and dwell."
+     ],
+     [
+      "Upper mid",
+      "Innova 3340",
+      "Car-focused functions."
+     ],
+     [
+      "Highest",
+      "Fluke 88V",
+      "Professional grade."
+     ]
+    ]
+   },
+   "note": "Spend more if you diagnose often."
+  },
+  {
+   "subheading": "Specialist vs general meter",
+   "intro": "Choose by the number of tasks.",
+   "cards": [
+    {
+     "label": "Specialist",
+     "text": "The Fluke 88V, Innova 3340 and ANENG SZ26 include automotive functions. They suit regular repair work."
+    },
+    {
+     "label": "General",
+     "text": "The KAIWEETS, FNIRSI and AstroAI are good all-round meters but lack some car functions."
+    }
+   ],
+   "note": "Choose specialist for regular repairs and general for occasional checks."
+  },
+  {
+   "subheading": "By Vehicle Age",
+   "intro": "Engine age determines the functions.",
+   "table": {
+    "headers": [
+     "Situation",
+     "Pick",
+     "Why"
+    ],
+    "rows": [
+     [
+      "Points ignition",
+      "ANENG SZ26",
+      "Dwell angle."
+     ],
+     [
+      "Modern fuel injection",
+      "Fluke 88V",
+      "Pulse width."
+     ],
+     [
+      "Mixed fleet",
+      "Innova 3340",
+      "Wide function set."
+     ],
+     [
+      "Hybrids",
+      "Fluke 88V",
+      "Built for hybrid vehicles."
+     ]
+    ]
+   },
+   "note": "Check the manual for service procedures."
+  },
+  {
+   "subheading": "For Battery Drain Problems Specifically",
+   "cards": [
+    {
+     "label": "Look for",
+     "text": "A meter with a milliamp range and a diode check, so you can measure parasitic draw and check the alternator rectifier."
+    },
+    {
+     "label": "In this comparison",
+     "text": "The Innova 3340 offers an alternator diode check, and the Fluke handles low-current draws."
+    }
+   ]
+  },
+  {
+   "subheading": "When to Spend More",
+   "cards": [
+    {
+     "label": "Spend more if",
+     "text": "You diagnose modern cars often. The Fluke's impedance and accuracy save time."
+    },
+    {
+     "label": "Save if",
+     "text": "You check batteries now and then. A KAIWEETS or AstroAI is enough."
+    }
+   ]
+  }
+ ],
+ "maintenance": [
+  {
+   "task": "Inspect leads",
+   "interval": "Each use",
+   "why": "Oil and heat crack the insulation."
+  },
+  {
+   "task": "Check the fuse",
+   "interval": "Each season",
+   "why": "A blown fuse reads zero current."
+  },
+  {
+   "task": "Replace the battery or charge",
+   "interval": "As needed",
+   "why": "A weak battery gives false readings."
+  },
+  {
+   "task": "Wipe off oil and grime",
+   "interval": "After each use",
+   "why": "Contamination hurts the display and dial."
+  },
+  {
+   "task": "Store in the case",
+   "interval": "Always",
+   "why": "Protects the meter from drops and moisture."
+  }
+ ],
+ "faq": [
+  {
+   "q": "What should a car battery read?",
+   "a": "About 12.6 volts at rest when fully charged, 12.4 or less indicates partial discharge, and 13.8 to 14.7 volts with the engine running means the alternator is charging. A reading under 10 volts during cranking suggests a weak battery."
+  },
+  {
+   "q": "How do I check for a parasitic drain?",
+   "a": "Disconnect the negative cable, put the meter in series on the milliamp or amp range and wait for the modules to sleep. A drain over about 50 milliamps usually points to a problem. After you open the circuit, avoid opening doors or turning on lights, which wakes modules and spikes the reading, and remember that many meters limit the amp range to 10 amps for a short time. Pull fuses one at a time and watch the reading drop to locate the circuit responsible, and never crank the engine with the meter connected in the amps position."
+  },
+  {
+   "q": "Do I need a special meter for modern cars?",
+   "a": "A high input impedance helps, because a low-impedance meter can disturb sensitive circuits. The Fluke 88V is the best match."
+  },
+  {
+   "q": "What is dwell?",
+   "a": "Dwell is the number of degrees of distributor rotation that the points stay closed. It is used on older ignitions to set the points gap. A larger points gap gives a smaller dwell angle and a weaker spark at high speed, while a smaller gap raises dwell and can burn the points. Most classic car manuals list a dwell specification in degrees for each engine, and setting the gap by dwell is more accurate than using a feeler gauge alone because it accounts for wear on the distributor cam."
+  },
+  {
+   "q": "Can I measure injectors with a multimeter?",
+   "a": "You can check resistance and, with duty cycle or pulse width, see how long they are on. A noid light or scope gives more detail."
+  },
+  {
+   "q": "Is True RMS needed for cars?",
+   "a": "Not usually, because most automotive signals are DC. It helps with alternator ripple and some sensor signals. A failing alternator diode produces AC ripple on the DC charging line, and a meter set to AC volts across the battery terminals with the engine running will show it, with more than about half a volt of AC suggesting a bad diode. True RMS reads that ripple correctly, while an average-responding meter may under-read it, so the feature is a small but real advantage for charging diagnosis."
+  }
+ ],
+ "relatedGuides": []
+}

@@ -1150,3 +1150,8 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Skips (data, fewer than 3 real products): miter-saws-for-trim-carpentry, wood-lathes-for-turning-bowls, disc-sanders-for-metal-finishing, wood-kilns-for-lumber-drying, screen-printing-conveyor-belt-dryers, meat-curing-refrigerators-for-charcuterie.
 - MISTAKE: 55 tail slugs were dropped as "same intent". On 2026-12-11 the user ruled that long-tail slugs are not duplicates (CLAUDE.md rule). All 359 unused slugs from the 500 list are now queued in docs/rounds/r90-plus-plan.md as rounds 90 to 97; only 12 true twins stay skipped.
 - Review items: handheld-leaf-shredders guide is titled "Portable" (no handheld units in data); lawn-mowers-for-large-yards needed one extra search.
+
+## Round 90 (2026-12-12): 47 guides from docs/rounds/r90-plus-plan.md (2 Sonnet writers)
+- Lists: scripts/clone/work/r90a.txt (outdoor, pond pumps, lifts/jacks, multimeters) + r90b.txt (kitchen, juicers, drills/routers/shop, commercial, home). neardup 0 before and after; audit ok; 0 `【`; tsc + build green.
+- Skips (data, fewer than 3 real products): motorhome-generators (accessories only), hand-water-pumps (mixed manual pump gear), power-steering-pumps (vehicle-specific parts).
+- Review items: scissor-jacks mixes car jacks with RV stabilizers; water-garden/water-feature pumps share 3 products (distinct #1); 4 multimeter guides share 2 products (distinct #1s); several non-powered topics written per the long-tail rule.
