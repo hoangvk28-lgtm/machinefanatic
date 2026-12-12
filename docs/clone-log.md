@@ -1155,3 +1155,14 @@ Finish: register-dynamic + register-new on all 76, mark done/skip, `audit-guides
 - Lists: scripts/clone/work/r90a.txt (outdoor, pond pumps, lifts/jacks, multimeters) + r90b.txt (kitchen, juicers, drills/routers/shop, commercial, home). neardup 0 before and after; audit ok; 0 `【`; tsc + build green.
 - Skips (data, fewer than 3 real products): motorhome-generators (accessories only), hand-water-pumps (mixed manual pump gear), power-steering-pumps (vehicle-specific parts).
 - Review items: scissor-jacks mixes car jacks with RV stabilizers; water-garden/water-feature pumps share 3 products (distinct #1); 4 multimeter guides share 2 products (distinct #1s); several non-powered topics written per the long-tail rule.
+
+### Prefilter skips (2026-12-12)
+| Skipped slug | Reason |
+|---|---|
+| best-snowblowers-under-1000 | prefilter: only 0 distinct items match price <= 1000 after extra searches |
+
+## Round 91 (2026-12-12): 48 guides from docs/rounds/r90-plus-plan.md (2 Sonnet writers + 1 finishing writer)
+- Lists: scripts/clone/work/r91a.txt + r91b.txt (49 live). 48 written, registered (dynamic + data/guides.ts), marked done. best-propane-pool-heaters was finished by a third Sonnet writer in a resumed session.
+- Skips: best-dishwashers-under-300 (0 dishwashers under cap), best-hydraulic-boat-lifts (no real boat lifts in data).
+- Review items: best-snowblowers-under-1000 was listed as a prefilter skip but the writer produced it (selfcheck ok); propane-pool-heaters is 4,896 words, near the 5,000 cap.
+- Checks: audit ok, 0 `【`, neardup 0 (50 vs 4766 published).
